@@ -196,6 +196,7 @@ COUNTRIES = [
   },
   {
     "slug": "spain", "name": "Spain", "adjective": "Spanish",
+    "hero_video": True,
     "title": "Spain Tailor-Made Trips: Andalusia & Beyond | Travel Personally",
     "description": "Private Spain trips designed by a local planner: Seville, Granada, Córdoba, the Basque Country and the Balearics. See an example itinerary and plan yours.",
     "h1": "Spain, <em>after dark</em> and before noon",
@@ -251,6 +252,7 @@ COUNTRIES = [
   },
   {
     "slug": "croatia", "name": "Croatia", "adjective": "Croatian",
+    "hero_video": True,
     "title": "Croatia Tailor-Made Trips & Island Hopping | Travel Personally",
     "description": "Bespoke Croatia itineraries from a local planner: Dubrovnik, Split, Hvar, Vis and Plitvice Lakes. See an example trip and start planning yours.",
     "h1": "Croatia, <em>island by island</em>",
@@ -306,6 +308,7 @@ COUNTRIES = [
   },
   {
     "slug": "portugal", "name": "Portugal", "adjective": "Portuguese",
+    "hero_video": True,
     "title": "Portugal Tailor-Made Trips: Lisbon, Douro & Algarve | Travel Personally",
     "description": "Private Portugal trips from a local planner: Lisbon, Sintra, Porto and the Douro Valley, the Alentejo and the Algarve. See an example itinerary and plan yours.",
     "h1": "Portugal, <em>slow and golden</em>",
@@ -414,6 +417,7 @@ COUNTRIES = [
     ],
   },  {
     "slug": "turkey", "name": "Turkey", "adjective": "Turkish",
+    "hero_video": True,
     "title": "Turkey Tailor-Made Trips: Istanbul, Cappadocia & Coast | Travel Personally",
     "description": "Private Turkey trips planned by a local expert: Istanbul, Cappadocia's balloons and the Turquoise Coast by gulet. See an example itinerary and plan yours.",
     "h1": "Turkey, <em>two continents</em> in one trip",
@@ -469,6 +473,7 @@ COUNTRIES = [
   },
   {
     "slug": "austria", "name": "Austria", "adjective": "Austrian",
+    "hero_video": True,
     "title": "Austria Tailor-Made Trips: Vienna, Salzburg & the Alps | Travel Personally",
     "description": "Bespoke Austria itineraries from a local planner: Vienna, Salzburg, Hallstatt and the lakes and peaks of the Alps. See an example trip and plan yours.",
     "h1": "Austria, <em>coffee house to alpine lake</em>",
