@@ -85,7 +85,7 @@ function doPost(e) {
       console.error('Could not log lead to sheet', sheetErr);
     }
 
-    const lines = FIELDS.map(([label, key]) => `${label}: ${clean_(p[key], 2000) || '(not given)'}`);
+    const values = FIELDS.map(([label, key]) => [label, clean_(p[key], 2000) || '(not given)']);
     const visit = [
       src.utm_source && `Ad tags: ${[src.utm_source, src.utm_medium, src.utm_campaign].filter(Boolean).join(' / ')}`,
       src.click_id && `Ad click: ${src.click_id}`,
@@ -95,24 +95,49 @@ function doPost(e) {
       src.first_visit && `First visit: ${src.first_visit}` +
         (src.first_referrer || src.first_utm_source ? ` (from ${src.first_utm_source || src.first_referrer})` : ''),
     ].filter(Boolean);
+
+    // The email is sent by the script's account and lands in a shared inbox, so
+    // "reply" there doesn't reach the client. These links open a new email to
+    // the client from whoever clicks them, so each planner answers from their own address.
+    const first = name.split(/\s+/)[0];
+    const reply = replyLinks_(email, `Your trip with Travel Personally (${lead})`, `Hi ${first},\n\n`);
+
     const body = [
       `New enquiry from the Travel Personally website.`,
+      ``,
+      `Reply to ${first} (from your own address): ${reply.gmail}`,
+      `Or with your mail app: ${reply.mailto}`,
       ``,
       `Lead number: ${lead}`,
       `Received: ${received.toString()}`,
       ``,
-      ...lines,
+      ...values.map(([label, v]) => `${label}: ${v}`),
       ``,
       `Source: ${source}`,
       ...visit,
-      ``,
-      `Reply to this email to answer ${name} directly.`,
     ].join('\n');
+
+    const esc = esc_;
+    const htmlBody = `<div style="font-family:Arial,sans-serif;font-size:14px;color:#222;line-height:1.5">
+<p>New enquiry from the Travel Personally website.</p>
+<p style="margin:20px 0">
+  <a href="${esc(reply.gmail)}" style="background:#C94A1F;color:#fff;text-decoration:none;padding:12px 22px;border-radius:6px;font-weight:bold;display:inline-block">Reply to ${esc(first)}</a>
+  &nbsp; <a href="${esc(reply.mailto)}" style="color:#555;font-size:13px">or use your mail app</a>
+</p>
+<p style="color:#666;font-size:12px;margin-top:-8px">Opens a new email to ${esc(email)} from your own address. Don't use Reply on this message: it goes to the shared inbox.</p>
+<table cellpadding="6" style="border-collapse:collapse;margin-top:12px">
+  <tr><td style="color:#666">Lead number</td><td><b>${esc(lead)}</b></td></tr>
+  <tr><td style="color:#666">Received</td><td>${esc(received.toString())}</td></tr>
+${values.map(([label, v]) => `  <tr><td style="color:#666;vertical-align:top">${esc(label)}</td><td style="white-space:pre-wrap">${esc(v)}</td></tr>`).join('\n')}
+</table>
+<p style="color:#666;font-size:12px;margin-top:20px">Source: ${esc(source)}${visit.map(v => '<br>' + esc(v)).join('')}</p>
+</div>`;
 
     MailApp.sendEmail({
       to: recipients,
       subject: `Travel Personally Lead #${lead}`,
       body: body,
+      htmlBody: htmlBody,
       name: 'Travel Personally Website',
       replyTo: email,
     });
@@ -197,6 +222,19 @@ function nextLeadNumber_(props) {
 
 function clean_(v, max) {
   return String(v || '').trim().slice(0, max);
+}
+
+/** Links that start a new email to the client: a Gmail compose page and a plain mailto: link. */
+function replyLinks_(to, subject, body) {
+  const q = encodeURIComponent;
+  return {
+    gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${q(to)}&su=${q(subject)}&body=${q(body)}`,
+    mailto: `mailto:${q(to).replace(/%40/g, '@')}?subject=${q(subject)}&body=${q(body)}`,
+  };
+}
+
+function esc_(v) {
+  return String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
 function json_(obj) {
