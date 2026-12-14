@@ -413,7 +413,7 @@ COUNTRIES = [
     },
     "images": [
       {"file": "Èze und Cap Ferrat-Grande Corniche.jpg", "alt": "The hilltop village of Èze above the sea with Cap Ferrat beyond", "caption": "Èze and Cap Ferrat, Côte d'Azur", "author": "Tobi 87", "license": "CC BY-SA 3.0"},
-      {"file": "Tour Eiffel Wikimedia Commons.jpg", "alt": "The Eiffel Tower seen from the Champ de Mars, Paris", "caption": "The Eiffel Tower, Paris", "author": "Benh Lieu Song", "license": "CC BY-SA 3.0"},
+      {"file": "Tour Eiffel Wikimedia Commons.jpg", "alt": "The Eiffel Tower seen from the Champ de Mars, Paris", "caption": "The Eiffel Tower, Paris", "author": "Benh Lieu Song", "license": "Public domain"},
     ],
   },  {
     "slug": "turkey", "name": "Turkey", "adjective": "Turkish",
