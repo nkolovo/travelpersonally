@@ -39,9 +39,11 @@ PHOTO_DIR = os.path.join(ROOT, "images", "photos")
 META = os.path.join(ROOT, "tools", "photos.json")
 REPORT = os.path.join(ROOT, "PHOTO-LICENSES.md")
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "site-photo-fetch/1.0 (python urllib)"
+# Wikimedia's robot policy wants a contact in the User-Agent; set COMMONS_CONTACT to an
+# email or URL to add one. Without it, Commons may throttle hard (HTTP 429).
+UA = "site-photo-fetch/1.0" + (f" ({os.environ['COMMONS_CONTACT']})" if os.environ.get("COMMONS_CONTACT") else "")
 SIZES = ((1920, "", 82), (1200, "-1200", 80))  # width, suffix, JPEG quality
-PAUSE = 6  # seconds between downloads
+PAUSE = 8  # seconds between downloads
 
 
 def local_name(file):
@@ -126,6 +128,21 @@ def strip(s):
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
+def thumb_urls(ii):
+    """Where to get a ~1920 px copy, best first. Commons only serves standard thumbnail
+    widths, and its own thumburl can point at thumb.wikimedia.org, which isn't reachable
+    from everywhere, so also try the same thumbnail on upload.wikimedia.org."""
+    url, out = ii["url"].split("?")[0], []
+    if ii["width"] > 1920:
+        name = url.rsplit("/", 1)[1]
+        base = url.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/", 1)
+        if ii.get("thumburl"):
+            out.append(ii["thumburl"].split("?")[0].replace("//thumb.wikimedia.org/", "//upload.wikimedia.org/"))
+        out += [f"{base}/1920px-{name}", f"{base}/3840px-{name}"]
+    out.append(url)
+    return out
+
+
 def commons_info(files):
     """Licence, author and a 1920 px thumbnail URL for each file, 50 per request."""
     out = {}
@@ -147,8 +164,8 @@ def commons_info(files):
             v = lambda k: strip(em.get(k, {}).get("value", ""))  # noqa: E731
             out[name] = {
                 "file": name,
-                "page": ii["descriptionurl"],
-                "thumb": ii.get("thumburl") or ii["url"],
+                "page": ii["descriptionurl"].split("?")[0],
+                "thumbs": thumb_urls(ii),
                 "width": ii["width"], "height": ii["height"],
                 "author": v("Artist"),
                 "credit": v("Credit"),
@@ -255,7 +272,7 @@ def main():
         if f not in info:
             continue
         m = dict(info[f])
-        thumb = m.pop("thumb")
+        thumbs = m.pop("thumbs")
         name = local_name(f)
         m["local"] = f"images/photos/{name}.jpg"
         meta[f] = m
@@ -266,7 +283,15 @@ def main():
             time.sleep(PAUSE)
         first = False
         print("downloading", f)
-        save_sizes(get(thumb), name)
+        for i, url in enumerate(thumbs):
+            try:
+                save_sizes(get(url), name)
+                break
+            except (urllib.error.URLError, OSError) as e:
+                print("  ", url, "->", e)
+                if i == len(thumbs) - 1:
+                    raise
+                time.sleep(PAUSE)
     meta.update({k: v for k, v in old.items() if k not in meta and k in files})
     with open(META, "w", encoding="utf-8") as fh:
         json.dump(meta, fh, ensure_ascii=False, indent=1, sort_keys=True)
