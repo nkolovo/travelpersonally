@@ -11,7 +11,8 @@ The "Let's start your trip" form on `index.html` posts to a small Google Apps Sc
 4. Back in the editor, pick `sendTestLead` in the function menu and click **Run**. Approve the permissions Google asks for. Both inboxes should get "Travel Personally Lead #TP-1001".
    (Optional: to restart numbering, edit or delete the `LEAD_COUNTER` property. Numbers continue from its value + 1.)
 5. Click **Deploy** → **New deployment** → type **Web app**. Set **Execute as: Me** and **Who has access: Anyone**. Click **Deploy** and copy the **Web app URL** (ends in `/exec`).
-6. In `index.html`, set `const LEAD_ENDPOINT = '...';` to that URL, then publish the site.
+   On a Google Workspace account the list may only offer "Anyone within <your domain>". That blocks website visitors (they get a Google sign-in page and the form shows an error). A Workspace admin must first allow it: admin.google.com → Apps → Google Workspace → Drive and Docs → Sharing settings → allow sharing outside the organization. Then pick **Anyone**.
+6. In `js/site.js`, set `const LEAD_ENDPOINT = '...';` to that URL, then publish the site.
 
 ## Lead sheet and source tracking
 
@@ -35,4 +36,4 @@ To tag a link you share (an email, a partner's site, an Instagram bio), add para
 
 To change who gets the emails later, edit `LEAD_RECIPIENTS` in Script Properties. No website change or redeploy is needed. If you change `Code.gs`, use **Deploy → Manage deployments → Edit → New version** so the URL stays the same.
 
-Limits: a free Google account can send email to about 100 recipients a day, which is about 50 enquiries a day with two recipients.
+Limits: a free Google account can send email to about 100 recipients a day; a Google Workspace account about 1,500. A Google Group counts as one recipient.
