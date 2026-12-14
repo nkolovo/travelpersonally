@@ -19,6 +19,7 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from countries import COUNTRIES, HOMEPAGE_DAY_PHOTOS, HOMEPAGE_HERO_PHOTOS, LICENSES  # noqa: E402
+from fetch_photos import local_name  # noqa: E402
 
 SITE = "https://travelpersonally.com"
 BRAND = "Travel Personally"
@@ -52,9 +53,19 @@ def commons_page(f):
     return "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(f.replace(" ", "_"))
 
 
-def img_src(im, width):
+def local_photo(file, width):
+    """Our saved copy of a Commons photo (tools/fetch_photos.py), or None if it isn't downloaded.
+    Widths over 1200 get the 1920 px file, the rest the 1200 px one."""
+    name = local_name(file) + ("" if width > 1200 else "-1200") + ".jpg"
+    return "images/photos/" + name if os.path.exists(os.path.join(ROOT, "images", "photos", name)) else None
+
+
+def img_src(im, width, prefix="../"):
     if "src" in im:
-        return "../" + im["src"]
+        return prefix + im["src"]
+    local = local_photo(im["file"], width)
+    if local:
+        return prefix + local
     return ("https://commons.wikimedia.org/wiki/Special:FilePath/"
             + urllib.parse.quote(im["file"].replace(" ", "_")) + f"?width={width}")
 
@@ -256,7 +267,7 @@ def day_photos(c):
 
 
 def photo_src(im, prefix, width=1200):
-    return img_src(im, width) if "file" in im else prefix + im["src"]
+    return img_src(im, width, prefix)
 
 
 def photo_attrs(im, prefix):
@@ -341,7 +352,7 @@ def hero_title(c):
 def page(c, start, footer):
     url = f"{SITE}/{c['slug']}/"
     hero = c["images"][0]
-    hero_abs = img_src(hero, 2000) if "file" in hero else f"{SITE}/{hero['src']}"
+    hero_abs = img_src(hero, 2000, SITE + "/")
     others = [o for o in COUNTRIES if o["slug"] != c["slug"]]
     more = "\n".join(f'      <a href="../{o["slug"]}/">{esc(o["name"])}<span>Explore →</span></a>' for o in others)
     glance = "\n".join(f"        <div><dt>{esc(k)}</dt><dd>{esc(v).replace(chr(10), "<br>")}</dd></div>" for k, v in c["glance"])
@@ -538,7 +549,7 @@ def card_photos():
         if c["slug"] == "greece":
             continue
         im = c["images"][0]
-        src = img_src(im, 900) if "file" in im else im["src"]
+        src = img_src(im, 900, "")
         pat = re.compile(r'(<a href="' + c["slug"] + r'/" class="poster [^"]*?)( has-img)?( reveal")(?: style="[^"]*")?')
         s, n = pat.subn(lambda m: f'{m.group(1)} has-img{m.group(3)} style="--card-img:url(&quot;{src}&quot;)"', s)
         if not n:
@@ -549,6 +560,7 @@ def card_photos():
     if not n:
         print("no homepage nav Destinations")
     s = homepage_day_photos(s)
+    s = localize_index(s)
     open(path, "w", encoding="utf-8").write(s)
     print("updated homepage card photos")
 
@@ -566,6 +578,24 @@ def homepage_day_photos(s):
         if not n:
             print("no homepage sample day", i)
     return s
+
+
+def localize_index(s):
+    """Point the hand-written Commons links in index.html (hero slides written as
+    C+'File_name.jpg?width=N', and Special:FilePath URLs) at our saved copies."""
+    def local(quoted, width):
+        f = urllib.parse.unquote(quoted).replace("_", " ")
+        return local_photo(f, int(width or 1200))
+
+    def slide(m):
+        src = local(m.group(1), 1920)  # full-screen hero: always the big copy
+        return f"'{src}'" if src else m.group(0)
+
+    def url(m):
+        return local(m.group(1), m.group(2)) or m.group(0)
+
+    s = re.sub(r"C\+'([^?']+)(?:\?width=(\d+))?'", slide, s)
+    return re.sub(r"https://commons\.wikimedia\.org/wiki/Special:FilePath/([^?'\"&]+)(?:\?width=(\d+))?", url, s)
 
 
 def card_planners(s):
