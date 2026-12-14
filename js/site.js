@@ -152,6 +152,19 @@ function sourceFields() {
   return out;
 }
 
+// Lead conversion: runs only after the Apps Script confirmed the enquiry was saved.
+// Tag Manager (GTM-NBJTV7ZP, loaded in every page's <head>) listens for the
+// "generate_lead" event; set the Google Ads conversion tag up there on that trigger.
+// To send it straight from here instead, fill in ADS_CONVERSION (e.g. 'AW-123456789/AbCdEfGh').
+const ADS_CONVERSION = '';
+function trackLead(lead, destinations, budget) {
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'generate_lead', lead_id: lead, destinations, budget, form_page: location.pathname });
+  if (ADS_CONVERSION && typeof window.gtag === 'function') {
+    window.gtag('event', 'conversion', { send_to: ADS_CONVERSION, transaction_id: lead });
+  }
+}
+
 // Trip form → Google Apps Script web app (see form-handler/README.md).
 // The script holds the recipient addresses, so they never appear in this page.
 const LEAD_ENDPOINT = 'https://script.google.com/a/macros/travelpersonally.com/s/AKfycbwkoTp0ZiFEXjR1hnBqV3lygXiZN73A1tdl0myOQ4axwejOrSRtJrUH9LDDpIZ86wt9/exec'; // Apps Script web app URL (form-handler/README.md)
@@ -211,6 +224,8 @@ if (tripForm) tripForm.addEventListener('submit', async e => {
   } else {
     console.warn('LEAD_ENDPOINT is not set: this enquiry was not sent anywhere.');
   }
+
+  if (LEAD_ENDPOINT) trackLead(lead, data.get('destinations'), data.get('budget'));
 
   document.getElementById('doneTitle').textContent = `Wonderful, ${name.value.trim()} — it's started.`;
   if (lead) { const ref = document.getElementById('leadRef'); ref.textContent = `Your reference: ${lead}`; ref.hidden = false; }

@@ -369,6 +369,7 @@ def page(c, start, footer):
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
+{GOOGLE_TAG}
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{esc(c["title"])}</title>
@@ -506,6 +507,7 @@ def credits_page(footer):
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
+{GOOGLE_TAG}
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Photo credits | {BRAND}</title>
@@ -610,10 +612,31 @@ def card_planners(s):
     return s
 
 
+# Google tag (Tag Manager container GTM-NBJTV7ZP), right after <head> on every page.
+# Written into the generated pages and kept in index.html between <!--google-tag--> markers.
+# The lead-form conversion is pushed to dataLayer by js/site.js (event "generate_lead").
+GTM_ID = "GTM-NBJTV7ZP"
+GOOGLE_TAG = f'''<!--google-tag-->
+<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
+<!--/google-tag-->'''
+
+
+def google_tag(s):
+    """Put GOOGLE_TAG right after <head> in a hand-written page (replacing an older copy)."""
+    s = re.sub(r"<!--google-tag-->.*?<!--/google-tag-->\n?", "", s, flags=re.S)
+    return s.replace("<head>\n", "<head>\n" + GOOGLE_TAG + "\n", 1)
+
+
 def stamp_assets(path):
-    """Point a hand-written page (index.html, 404.html) at the current asset version."""
+    """Point a hand-written page (index.html) at the current asset version and add the Google tag."""
     s = open(path, encoding="utf-8").read()
     s2 = re.sub(r'((?:\.\./)?(?:css/site\.css|js/site\.js))(?:\?v=[0-9a-f]+)?"', lambda m: f'{m.group(1)}?v={ASSET_V}"', s)
+    s2 = google_tag(s2)
     if s2 != s:
         open(path, "w", encoding="utf-8").write(s2)
 
