@@ -33,7 +33,7 @@ MONI_NAXOS = _p("Moni Naxos Greece 2018080818570N06177.jpg", "Wooden chairs and 
                 "A village taverna in Moni, Naxos", "Stepanps", "CC BY-SA 4.0")
 GREEK_TABLE = _p("Greek salad and Tzatziki.jpg", "A Greek salad with feta, tzatziki and bread on a taverna table",
                  "Greek salad, tzatziki and bread", "Paasikivi", "CC BY-SA 4.0")
-AMALFI = _p("AmalfiCoast.jpg", "Colourful houses stacked above the sea on the Amalfi Coast", "The Amalfi Coast", "Майкл Гиммельфарб", "CC BY-SA 4.0")
+AMALFI = _p("Atrani (Costiera Amalfitana, 23-8-2011).jpg", "The village of Atrani tumbling down to the sea on the Amalfi Coast", "Atrani, Amalfi Coast", "Paolo Costa Baldi", "CC BY 3.0")
 POSITANO = _p("Positano Sea.JPG", "Positano's houses stacked up the cliffs, seen from the sea", "Positano from the sea", "JeCCo", "CC BY 4.0")
 COLOSSEUM = _p("Colosseum in Rome, Italy - April 2007.jpg", "The Colosseum in Rome under a blue sky", "The Colosseum, Rome", "Diliff", "CC BY-SA 2.5")
 VAL_DORCIA = _p("In Val d'Orcia.jpg", "Cypress trees and rolling green hills in the Val d'Orcia, Tuscany", "The Val d'Orcia, Tuscany", "JP Vets", "CC BY-SA 4.0")
