@@ -365,6 +365,7 @@ COUNTRIES = [
   },
   {
     "slug": "france", "name": "France", "adjective": "French",
+    "hero_video": True,
     "title": "France Tailor-Made Trips: Provence, Riviera & Paris | Travel Personally",
     "description": "Bespoke France itineraries from a local planner: Paris, Provence, the Côte d'Azur and the Loire Valley. See an example trip and start planning yours.",
     "h1": "France, <em>village by village</em>",
@@ -530,6 +531,7 @@ COUNTRIES = [
   },
   {
     "slug": "switzerland", "name": "Switzerland", "adjective": "Swiss",
+    "hero_video": True,
     "title": "Switzerland Tailor-Made Trips: Alps, Lakes & Scenic Trains | Travel Personally",
     "description": "Bespoke Switzerland itineraries from a local planner: Zermatt and the Matterhorn, the Bernese Oberland, Lucerne and the scenic rail routes. See an example trip and plan yours.",
     "h1": "Switzerland, <em>above the clouds</em>",
@@ -640,6 +642,7 @@ COUNTRIES = [
   },
   {
     "slug": "hungary", "name": "Hungary", "adjective": "Hungarian",
+    "hero_video": True,
     "title": "Hungary Tailor-Made Trips: Budapest, the Danube & Tokaj | Travel Personally",
     "description": "Private, tailor-made Hungary trips from a local planner: Budapest's thermal baths, the Danube Bend, Lake Balaton and the Tokaj wine region. See an example itinerary and start planning yours.",
     "h1": "Hungary, <em>where the Danube slows down</em>",
