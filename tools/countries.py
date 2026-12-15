@@ -83,6 +83,7 @@ HU_DANUBE_BEND = _p("Views from Visegrád Castle, 2006 (01).jpg", "The Danube cu
 COUNTRIES = [
   {
     "slug": "greece", "name": "Greece", "adjective": "Greek",
+    "hero_video": True,
     "title": "Greece Tailor-Made Trips & Island Itineraries | Travel Personally",
     "description": "Private, tailor-made Greece trips planned by a local expert: Athens, the Cyclades, Crete and the Peloponnese. See an example itinerary and start planning yours.",
     "h1": "Greece, <em>A Country That Has Never Quite Learned to Be Ordinary</em>", "h1_long": True,
