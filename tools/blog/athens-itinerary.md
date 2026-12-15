@@ -1,0 +1,82 @@
+---
+title: Athens itinerary: 2 days in Athens (plus 1, 3 and 5-day plans)
+meta_title: Athens Itinerary: 2 Days in Athens, Plus 1, 3 and 5 Days
+description: A local's Athens itinerary: how to spend 2 days in Athens, plus plans for 1 day, a weekend, 3 days and 5 days with day trips to Delphi, Sounion and Hydra.
+keyword: athens itinerary
+---
+
+This Athens itinerary is built around two days, because that's how long most travellers spend in the city before heading to the islands. Two days is enough to see the Acropolis, the ancient Agora and the best museums, and to eat very well, without rushing. If you have less time or more, we've added plans for one day, a weekend, three days and five days with day trips.
+
+Athens surprises people. Many arrive expecting a quick stop on the way to Santorini and leave wishing they'd stayed longer. The ancient sites are extraordinary, but so are the neighbourhoods, the food markets, the rooftop bars with Acropolis views and the tavernas where Athenians actually eat.
+
+## Athens itinerary at a glance
+
+| Time in Athens | What you'll see |
+| --- | --- |
+| 1 day | Acropolis, Acropolis Museum, Plaka and Anafiotika, sunset on Filopappou Hill |
+| 2 days | Day 1, plus the Ancient Agora, Monastiraki, the Central Market, Syntagma and Lycabettus Hill |
+| 3 days or a weekend | Days 1 and 2, plus the National Archaeological Museum and a sunset at Cape Sounion |
+| 5 days | The 3-day plan, plus day trips to Delphi and an island like Hydra or Aegina |
+
+## Athens itinerary for 2 days
+
+### Day 1: the Acropolis and the old town
+
+**Morning.** Start at the Acropolis as early as you can. It opens at 8 am, and the first hours are the coolest and calmest. Entry is by a timed ticket, so book your slot online in advance. Allow about two hours for the Parthenon, the Erechtheion with its famous Caryatids, and the views over the city.
+
+**Midday.** Walk down to the Acropolis Museum, a few minutes from the south slope. The top floor displays the Parthenon sculptures in the same layout as the temple, with the real building visible through the glass walls. The museum café terrace is a good spot for lunch.
+
+**Afternoon.** Wander through Plaka, the oldest neighbourhood in the city, and climb into Anafiotika, a tiny cluster of whitewashed houses built by builders from the island of Anafi. It feels like a Cycladic village hidden under the Acropolis.
+
+**Evening.** Watch the sunset from Filopappou Hill or the Areopagus rock, both facing the Parthenon. Then have dinner in Psiri or Koukaki, where the tavernas are more local and the prices lower than in Plaka.
+
+### Day 2: ancient Agora, markets and the modern city
+
+**Morning.** Visit the Ancient Agora, the heart of ancient Athens, where Socrates once walked. The Temple of Hephaestus there is one of the best-preserved Greek temples anywhere. From there it's a short walk to Monastiraki Square and its flea market.
+
+**Midday.** Head up Athinas Street to the Central Market, a noisy, wonderful hall of butchers, fishmongers and spice shops. Eat lunch at one of the simple tavernas around it.
+
+**Afternoon.** Walk to Syntagma Square to see the changing of the guard at the Tomb of the Unknown Soldier, which happens every hour. Then cross the National Garden to the Panathenaic Stadium, the marble stadium of the first modern Olympics in 1896.
+
+**Evening.** Take the funicular or walk up Lycabettus Hill for the highest view in the city, with the Acropolis lit up below you. Finish with dinner in Pangrati or Kolonaki.
+
+**A local tip:** in summer, Athens is very hot from late morning to about 5 pm. Do the outdoor sites first thing, save the museums for the afternoon, and have a long lunch somewhere shady, like an Athenian would.
+
+## 1 day in Athens
+
+With 1 day in Athens, focus on the essentials: the Acropolis at opening time, the Acropolis Museum, lunch in Plaka, a walk through Anafiotika and Monastiraki, and sunset from Filopappou Hill or a rooftop bar facing the Parthenon. It's a full day, but everything is within walking distance.
+
+One day is enough to see the highlights if you're only passing through, for example between a flight and a ferry. If you can, though, give the city a second day.
+
+## 3 days in Athens, or a weekend in Athens
+
+With 3 days in Athens, follow the two-day plan and add:
+
+- **The National Archaeological Museum.** One of the great museums of the world, with treasures from all over Greece, including the gold "Mask of Agamemnon" from Mycenae. Give it at least two to three hours.
+- **Cape Sounion at sunset.** The Temple of Poseidon stands on a cliff at the tip of Attica, about an hour and a half by car along the coast. Stop for a swim and a fish lunch on the way.
+- **A slower neighbourhood.** Spend an evening in Koukaki or Pangrati, or browse the galleries and cafés of Kolonaki.
+
+This also works as a weekend in Athens: the Acropolis and old town on Friday or Saturday, the Agora and markets the next day, and the museum or Sounion before you leave.
+
+## 5 days in Athens: add day trips
+
+With 5 days in Athens, use the city as a base and add two day trips:
+
+1. **Delphi.** The ancient sanctuary of the oracle sits high on the slopes of Mount Parnassus, about two and a half hours' drive from Athens. It's a long day, but one of the most memorable in Greece. You can also stay a night and continue to the monasteries of Meteora.
+2. **An island day.** Hydra, with no cars and a beautiful stone harbour, is about two hours away by fast ferry. Aegina is closer, about 40 minutes, and known for its pistachios and the Temple of Aphaia.
+3. **The Peloponnese.** Alternatively, drive to Nafplio, a lovely Venetian harbour town, and see the ancient theatre of Epidaurus and the ruins of Mycenae on the way.
+
+## Where to stay in Athens
+
+- **Plaka and Monastiraki:** right under the Acropolis, perfect for a first visit and for walking everywhere.
+- **Koukaki:** quieter and more local, close to the Acropolis Museum, with good tavernas and cafés.
+- **Syntagma:** central and well connected, with direct metro to the airport.
+- **Kolonaki:** elegant and residential, with boutiques and smart restaurants, a short walk uphill from Syntagma.
+
+## Fitting Athens into your Greece itinerary
+
+Most Athens Greece itineraries put the city at the start or end of the trip. We usually suggest two nights at the start, to get over the flight and see the sites while you have energy, and one more night at the end if your flight home leaves early. From Athens, the islands are a ferry from Piraeus or Rafina, or a short flight.
+
+If you're combining Athens with island hopping or the mainland, our two-week Greece itinerary shows how it all fits together. Check our guide to the best time to visit Greece too: Athens is at its best in spring and autumn, when it's warm but not too hot.
+
+The best Athens itinerary depends on what you love, whether that's ancient history, food or simply wandering. Our Greece planner, Chris, is Greek and knows the city's best neighbourhoods, guides and tables. [Tell Chris a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days in Athens and the rest of Greece. The first conversation is free and there's no commitment.

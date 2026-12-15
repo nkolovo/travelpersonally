@@ -5,7 +5,7 @@
     python3 tools/fetch_photos.py --force    # re-download everything
     python3 tools/fetch_photos.py --report   # only rewrite PHOTO-LICENSES.md (no network)
 
-Finds the photos in tools/countries.py (any dict with a "file") and in the
+Finds the photos in tools/countries.py and tools/blog_posts.py (any dict with a "file") and in the
 homepage hero slides in index.html. For each one it saves two web-sized JPEGs:
 
     images/photos/<name>.jpg         1920 px wide (heroes, full-screen slides)
@@ -34,6 +34,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import countries  # noqa: E402
+import blog_posts  # noqa: E402
 
 PHOTO_DIR = os.path.join(ROOT, "images", "photos")
 META = os.path.join(ROOT, "tools", "photos.json")
@@ -68,9 +69,10 @@ def known_photos():
             for v in o:
                 walk(v)
 
-    for k in sorted(dir(countries)):
-        if k.isupper():
-            walk(getattr(countries, k))
+    for mod in (countries, blog_posts):
+        for k in sorted(dir(mod)):
+            if k.isupper():
+                walk(getattr(mod, k))
     return out
 
 
@@ -98,9 +100,10 @@ def site_files():
             for v in o:
                 walk(v)
 
-    for k in sorted(dir(countries)):
-        if k.isupper():
-            walk(getattr(countries, k))
+    for mod in (countries, blog_posts):
+        for k in sorted(dir(mod)):
+            if k.isupper():
+                walk(getattr(mod, k))
     s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
     for m in re.findall(r"Special:FilePath/([^?'\"&]+)", s):
         f = urllib.parse.unquote(m).replace("_", " ")
