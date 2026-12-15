@@ -69,18 +69,45 @@ def slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 
 
+def facts(line):
+    """':: High 23°C | Sea 18 to 19°C | Moderate' -> a row of small fact pills.
+    The last pill is the crowd level, coloured calm / busy / peak."""
+    parts = [x.strip() for x in line[2:].split("|")]
+    pills = []
+    for i, x in enumerate(parts):
+        if i == len(parts) - 1:
+            low = x.lower()
+            level = "peak" if "peak" in low else "calm" if "quiet" in low else "busy"
+            pills.append(f'<span class="pill crowd-{level}">{inline(x)}</span>')
+        else:
+            label, _, value = x.partition(" ")
+            pills.append(f'<span class="pill"><small>{esc(label)}</small> {inline(value)}</span>')
+    return '<p class="facts">' + "".join(pills) + "</p>"
+
+
 def md_to_html(md, figure):
     """## / ### headings, paragraphs, - and 1. lists, pipe tables. figure(heading) returns
-    the <figure> to put right under a heading, or ""."""
-    out = []
+    the <figure> to put right under a heading, or "". [[months]] ... [[/months]] wraps the
+    ### blocks between them in a grid of month cards; a ":: a | b | c" line is a row of fact pills."""
+    out, in_grid = [], False
     for block in re.split(r"\n\s*\n", md.strip()):
         lines = block.split("\n")
         first = lines[0]
-        if first.startswith("### ") or first.startswith("## "):
+        if first == "[[months]]":
+            out.append('<div class="month-grid">')
+            in_grid = True
+        elif first == "[[/months]]":
+            out.append("</div>")
+            in_grid = False
+        elif first.startswith("### ") or first.startswith("## "):
             level = 3 if first.startswith("### ") else 2
             text = first[level + 1:]
-            out.append(f'<h{level} id="{slugify(text)}">{inline(text)}</h{level}>')
-            out.append(figure(text))
+            rest = "".join(facts(l) if l.startswith(":: ") else f"<p>{inline(l)}</p>" for l in lines[1:])
+            h = f'<h{level} id="{slugify(text)}">{inline(text)}</h{level}>'
+            if in_grid:
+                out.append(f'<section class="month">{h}{rest}</section>')
+            else:
+                out += [h, figure(text), rest]
         elif first.startswith("|"):
             out.append(table_html(lines))
         elif all(l.startswith("- ") for l in lines):
@@ -147,6 +174,7 @@ def card(p, meta, href_prefix, img_src, img_prefix):
 def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asset_v):
     """Write blog/<slug>/index.html for every post and blog/index.html. Returns the URLs for the sitemap."""
     posts = {p["slug"]: (p, *read_post(p["slug"], root)) for p in BLOG_POSTS}
+    listed = [t for t in posts.values() if not t[0].get("preview")]
     deep_nav = nav_html.replace('href="../', 'href="../../')
     deep_footer = footer.replace('href="../', 'href="../../')
     fonts = ('<link rel="preconnect" href="https://fonts.googleapis.com"/>\n'
@@ -173,7 +201,12 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
         body = md_to_html(md, figure).replace('href="https://travelpersonally.com/', f'href="{prefix}')
         hero = p["hero"]
         url = f"{site}/blog/{slug}/"
-        urls.append(url)
+        if p.get("preview"):
+            # a design alternative to compare with p["preview"]: not listed, not indexed,
+            # and its canonical points at the real post
+            url = f"{site}/blog/{p['preview']}/"
+        else:
+            urls.append(url)
         country = p["country"].title()
         related = "\n".join(card(posts[r][0], posts[r][1], "../", img_src, prefix) for r in p["related"])
         ld = {
@@ -192,7 +225,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{esc(meta["meta_title"])} | {brand}</title>
 <meta name="description" content="{esc(meta["description"])}"/>
-<link rel="canonical" href="{url}"/>
+<link rel="canonical" href="{url}"/>{chr(10) + '<meta name="robots" content="noindex, follow"/>' if p.get("preview") else ""}
 <meta property="og:type" content="article"/>
 <meta property="og:title" content="{esc(meta["meta_title"])}"/>
 <meta property="og:description" content="{esc(meta["description"])}"/>
@@ -248,7 +281,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
         if figs:
             print("  blog: no heading for figures", list(figs))
 
-    order = sorted(posts.values(), key=lambda t: (t[0]["country"] != "greece", t[0]["country"]))
+    order = sorted(listed, key=lambda t: (t[0]["country"] != "greece", t[0]["country"]))
     cards = "\n".join(card(p, meta, "", img_src, "../") for p, meta, _ in order)
     index = f'''<!DOCTYPE html>
 <html lang="en">

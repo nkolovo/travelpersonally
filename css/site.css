@@ -716,3 +716,16 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .blog-index .lede{margin-bottom:2.6rem;max-width:620px}
 .post-body .post-cta a.btn{color:var(--white);text-decoration:none}
 .post-table:not(.cmp) td:first-child{white-space:nowrap}
+/* Month cards: the alternative to a month table (blog/best-time-to-visit-greece-sections/) */
+.month-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.8rem -80px 2rem}
+.month{background:var(--white);border-radius:16px;padding:1.1rem 1.2rem 1.15rem;box-shadow:0 0 0 1px var(--line),0 12px 30px -24px rgba(60,35,15,.45);border-top:4px solid var(--saffron)}
+.post-body .month h3{font-size:1.15rem;margin:0 0 .6rem}
+.post-body .month p{font-size:.92rem;line-height:1.55;margin:0}
+.post-body .facts{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .65rem}
+.pill{display:inline-flex;align-items:baseline;gap:.3rem;font-size:.8rem;font-weight:600;color:var(--ink);background:var(--sand);border-radius:100px;padding:.22rem .65rem;line-height:1.4}
+.pill small{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pill.crowd-calm{background:var(--olive-lt);color:var(--olive-dk)}
+.pill.crowd-busy{background:var(--saffron-lt);color:#8a5a06}
+.pill.crowd-peak{background:#F6D3C4;color:var(--terracotta-dk)}
+@media (max-width:1079px){.month-grid{margin-left:0;margin-right:0;grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.month-grid{grid-template-columns:1fr}}
