@@ -311,6 +311,22 @@ nav.open .nav-toggle span::after{transform:translateY(-7px) rotate(-45deg)}
 .poster.has-img{color:var(--white)}
 .poster.has-img::before{background:linear-gradient(to top,rgba(20,18,25,.8) 0%,rgba(20,18,25,.15) 55%,rgba(20,18,25,0) 75%),var(--card-img) center/cover,var(--poster-fallback,#3a3a3a)}
 .poster.has-img .poster-go{background:rgba(255,255,255,.18)}
+/* Terms and Privacy pages (terms/, privacy/ from tools/legal/*.md) */
+.legal{padding:9rem 0 6rem}
+.legal .wrap{max-width:820px}
+.legal h1{margin-bottom:1rem}
+.legal h2{font-size:1.45rem;margin:2.4rem 0 .9rem}
+.legal p,.legal li{font-size:.98rem;line-height:1.7;color:var(--ink-soft)}
+.legal p{margin-bottom:1rem}
+.legal ul{list-style:none;margin:0 0 1.2rem 1.4rem;display:grid;gap:.45rem}
+.legal strong{color:var(--ink)}
+.legal a{text-decoration:underline;text-underline-offset:2px}
+.legal-table{overflow-x:auto;margin:0 0 1.4rem}
+.legal table{width:100%;border-collapse:collapse;font-size:.92rem}
+.legal th,.legal td{text-align:left;vertical-align:top;padding:.7rem .8rem;border-bottom:1px solid var(--line)}
+.legal th{color:var(--ink);font-weight:600}
+.legal td{color:var(--ink-soft)}
+
 /* Photo credits page (credits/index.html) */
 .credits{padding:9rem 0 6rem}
 .credits .lede{max-width:640px;margin-bottom:2.5rem}
