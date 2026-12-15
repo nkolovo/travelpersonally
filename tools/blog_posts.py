@@ -74,6 +74,76 @@ VENICE = _p("Panorama of Canal Grande and Ponte di Rialto, Venice - September 20
 FLORENCE = _p("Florence Duomo from Michelangelo hill.jpg", "Florence and Brunelleschi's dome seen from Piazzale Michelangelo",
               "Florence from Piazzale Michelangelo", "Petar Milošević", "CC BY-SA 4.0")
 
+# Italy photos for the Dec 15 posts (subject, photographer and licence checked on Commons on 2026-12-15)
+TREVI = _p("Trevi Fountain, Rome, Italy 2 - May 2007.jpg", "The Trevi Fountain in Rome, with its statue of Oceanus and white marble basin", "The Trevi Fountain, Rome", "Diliff", "CC BY 3.0")
+PANTHEON = _p("Pantheon (Rome), Dome interior.jpg", "The coffered dome of the Pantheon in Rome, with its open oculus", "Inside the Pantheon, Rome", "Wilfredo Rodríguez", "CC0")
+ST_PETERS = _p("Basilica di San Pietro in Vaticano September 2015-1a.jpg", "The facade and dome of St Peter's Basilica in Vatican City", "St Peter's Basilica, Vatican City", "Alvesgaspar", "CC BY-SA 4.0")
+VATICAN_STAIRS = _p("Circular staircase of the Vatican Museums 02.jpg", "The spiral staircase of the Vatican Museums seen from above", "The spiral staircase, Vatican Museums", "Wilfredo Rodríguez", "CC0")
+VATICAN_MAPS = _p("Galleria delle carte geografiche (Vatican Museums) September 2015-5.jpg", "The gilded ceiling and painted maps of the Gallery of Maps in the Vatican Museums", "The Gallery of Maps, Vatican Museums", "Alvesgaspar", "CC BY-SA 4.0")
+FORUM = _p("Foro Romano visto dal Vittoriano Roma.jpg", "The ruins of the Roman Forum seen from above", "The Roman Forum, Rome", "Wolfgang Moroder", "CC BY-SA 3.0")
+NAVONA = _p("PiazzaNavona1.jpg", "Piazza Navona in Rome, with Bernini's Fountain of the Four Rivers and the church of Sant'Agnese", "Piazza Navona, Rome", "Meshari Alawfi", "CC BY 4.0")
+SANT_ANGELO = _p("Castel Sant'Angelo at dusk, Rome, Italy.jpg", "Castel Sant'Angelo lit up at dusk above the Tiber", "Castel Sant'Angelo at dusk, Rome", "Jebulon", "CC0")
+APPIAN = _p("Appian Way.jpg", "The ancient paving stones of the Appian Way, lined with umbrella pines", "The Appian Way, Rome", "Livioandronico2013", "CC BY-SA 4.0")
+SPANISH_STEPS = _p("Escalinata de la plaza de España, Roma, Italia, 2022-09-14, DD 20.jpg", "The Spanish Steps climbing to the church of Trinità dei Monti", "The Spanish Steps, Rome", "Diego Delso", "CC BY-SA 4.0")
+ORVIETO = _p("Duomo di Orvieto 2014.JPG", "The striped Gothic facade of Orvieto Cathedral", "Orvieto Cathedral", "Livioandronico2013", "CC BY-SA 3.0")
+CIVITA = _p("Civita (Bagnoregio) - Panorama.jpg", "Civita di Bagnoregio on its eroded hilltop, reached by a long footbridge", "Civita di Bagnoregio", "New2022", "CC BY-SA 4.0")
+OSTIA = _p("Theater (Ostia Antica).jpg", "The Roman theatre at Ostia Antica", "The theatre, Ostia Antica", "Rabax63", "CC BY-SA 4.0")
+POMPEII = _p("Forum (Pompeii) and the Vesuvio.jpg", "The forum of Pompeii with Mount Vesuvius behind", "The forum of Pompeii and Vesuvius", "Commonists", "CC BY-SA 4.0")
+MILAN_DUOMO = _p("Milan Duomo with tourists in Piazza.jpg", "The white marble facade of Milan Cathedral above the Piazza del Duomo", "The Duomo, Milan", "Daniel Case", "CC BY-SA 3.0")
+MILAN_ROOF = _p("View west along Duomo roof, Milan.jpg", "Marble spires and statues on the roof of Milan Cathedral", "On the roof of the Duomo, Milan", "Daniel Case", "CC BY-SA 3.0")
+GALLERIA = _p("The glass dome - Galleria Vittorio Emanuele II - Milan.jpg", "The iron and glass dome of the Galleria Vittorio Emanuele II", "The Galleria Vittorio Emanuele II, Milan", "Terragio67", "CC BY-SA 4.0")
+BELLAGIO = _p("La Punta, Bellagio, Lago de Como, Italia, 2016-06-25, DD 11.jpg", "The point of Bellagio between two arms of Lake Como, with mountains behind", "Bellagio, Lake Como", "Diego Delso", "CC BY-SA 4.0")
+VARENNA = _p("Vista de Varenna, lago de Como, Italia, 2016-06-25, DD 10.jpg", "Varenna on the shore of Lake Como", "Varenna, Lake Como", "Diego Delso", "CC BY-SA 4.0")
+PONTE_VECCHIO = _p("Ponte Vecchio at sunset from Piazzale Michelangelo Florence 2023 dllu.jpg", "The Ponte Vecchio over the Arno at sunset, seen from Piazzale Michelangelo", "The Ponte Vecchio at sunset, Florence", "Daniel Lu", "CC BY-SA 4.0")
+FLORENCE_DOME = _p("Dome of Cattedrale di Santa Maria del Fiore (Florence).jpg", "Vasari's Last Judgement frescoes inside Brunelleschi's dome in Florence", "Inside the dome of the Duomo, Florence", "Livioandronico2013", "CC BY-SA 4.0")
+FLORENCE_NIGHT = _p("Florence Cathedral seen from Piazzale Michelangelo night dllu.jpg", "Florence and the cathedral dome lit up at night, seen from Piazzale Michelangelo", "Florence at night", "Daniel Lu", "CC BY-SA 4.0")
+UFFIZI = _p("Florence - Uffizi from Arno.jpg", "The Uffizi and the Palazzo Vecchio tower seen from across the Arno", "The Uffizi from the Arno, Florence", "Ingo Mehling", "CC BY-SA 4.0")
+SIENA = _p("Piazza del Campo 2014 01.jpg", "The shell-shaped Piazza del Campo in Siena", "Piazza del Campo, Siena", "Perituss", "CC0")
+SAN_GIMIGNANO = _p("The Towers of San Gimignano at Sunset from the Rocca of Montestaffoli.jpg", "The medieval towers of San Gimignano at sunset", "The towers of San Gimignano", "Julian Lupyan", "CC0")
+CHIANTI = _p("Colline del chianti Gaiole in Chianti.jpg", "Vineyards on the hills of Chianti near Gaiole", "Vineyards in Chianti", "Anna.Massini", "CC BY-SA 4.0")
+VITALETA = _p("Cappella della Madonna di Vitaleta Panorama.jpg", "The little chapel of the Madonna di Vitaleta among cypresses in the Val d'Orcia", "The Vitaleta chapel, Val d'Orcia", "Costaetrusca", "CC BY-SA 4.0")
+BAGNO_VIGNONI = _p("Bagno Vignoni Piazza delle Sorgenti 01.jpg", "The thermal pool that takes the place of a square in Bagno Vignoni", "The hot spring pool, Bagno Vignoni", "Spike", "CC BY-SA 4.0")
+MONTEPULCIANO = _p("Vue de la ville (Montepulciano).jpg", "The hill town of Montepulciano above the Tuscan countryside", "Montepulciano", "Gzen92", "CC BY-SA 4.0")
+LUCCA = _p("Walls of Lucca, May 2013 (02).JPG", "The tree-lined Renaissance walls of Lucca", "The walls of Lucca", "Ardfern", "CC BY-SA 3.0")
+AMALFI_DUOMO = _p("Duomo (Amalfi) 01.jpg", "The striped facade and steps of Amalfi Cathedral", "Amalfi Cathedral", "Bernard Gagnon", "CC BY 4.0")
+CIMBRONE = _p("Cimbrone IMG 9843.JPG", "A shady pergola in the gardens of Villa Cimbrone in Ravello", "The gardens of Villa Cimbrone, Ravello", "Deror_avi", "CC BY-SA 4.0")
+PATH_OF_GODS = _p("Sentiero degli Dei 15 Campania.jpg", "The Amalfi Coast and the sea seen from the Path of the Gods", "The view from the Path of the Gods", "Wolfgang Moroder", "CC BY-SA 3.0")
+CAPRI = _p("Capri BW 2013-05-14 15-13-38 DxO.jpg", "The Faraglioni rocks off the coast of Capri", "The Faraglioni, Capri", "Berthold Werner", "CC BY-SA 3.0")
+SORRENTO = _p("Sorrento BW 2013-05-12 14-22-51.jpg", "Sorrento's houses on the cliffs above the sea", "Sorrento", "Berthold Werner", "CC BY-SA 3.0")
+POSITANO_TOWN = _p("Positano, Italia, 2023-03-26, DD 13.jpg", "Positano's houses tumbling down the cliffs to the sea", "Positano", "Diego Delso", "CC BY-SA 4.0")
+MANAROLA = _p("Manarola NW Cinque Terre Sep23 A7C 07233.jpg", "The colourful houses of Manarola on their rock above the sea", "Manarola, Cinque Terre", "Timothy A. Gonsalves", "CC BY-SA 4.0")
+VERNAZZA = _p("Vernazza dal Sentiero Azzurro.jpg", "Vernazza and its harbour seen from the Sentiero Azzurro", "Vernazza from the coastal path", "СССР", "CC BY-SA 2.5 CA")
+RIOMAGGIORE = _p("Riomaggiore From Ferry Cinque Terre Italy Sep23 A7C 07414.jpg", "Riomaggiore seen from a ferry", "Riomaggiore from the sea", "Timothy A. Gonsalves", "CC BY-SA 4.0")
+PALERMO = _p("Palermo Cathedral BW 2025-04-29 11-14-42.jpg", "Palermo Cathedral, with its Arab-Norman towers and dome", "Palermo Cathedral", "Berthold Werner", "CC BY-SA 4.0")
+TAORMINA = _p("Taormina BW 2012-10-05 16-23-05 stitch.jpg", "The ancient theatre of Taormina", "The ancient theatre, Taormina", "Berthold Werner", "CC BY-SA 3.0")
+ETNA = _p("Mount Etna 2024 26.jpg", "A crater on the black volcanic slopes of Mount Etna", "Mount Etna", "Cayambe", "CC BY 4.0")
+AGRIGENTO = _p("Temple of Concordia, Agrigento BW 2012-10-07 13-09-13.jpg", "The Greek Temple of Concordia in the Valley of the Temples", "The Temple of Concordia, Agrigento", "Berthold Werner", "CC BY-SA 3.0")
+ORTIGIA = _p("Syrakus BW 2012-10-06 15-01-55.JPG", "A baroque palace in Ortigia, the old town of Syracuse", "Ortigia, Syracuse", "Berthold Werner", "CC BY-SA 3.0")
+CEFALU = _p("Cefalù BW 2025-05-01 09-35-46.jpg", "The seafront of Cefalù in Sicily", "Cefalù", "Berthold Werner", "CC BY-SA 4.0")
+NOTO = _p("Noto Cathedral BW 2025-04-26 11-08-40.jpg", "The honey-coloured baroque cathedral of Noto", "Noto Cathedral", "Berthold Werner", "CC BY-SA 4.0")
+CANNOLI = _p("Cannoli siciliani al Caffè Impero, ad Alcamo.jpg", "Sicilian cannoli filled with ricotta", "Sicilian cannoli", "Ensahequ", "CC BY-SA 4.0")
+ALBEROBELLO = _p("Trulli in Alberobello 2015.jpg", "Whitewashed trulli with cone-shaped stone roofs in Alberobello", "Trulli in Alberobello", "Livioandronico2013", "CC BY-SA 4.0")
+POLIGNANO = _p("Lama Monachile.jpg", "The cove of Lama Monachile between the cliffs of Polignano a Mare", "Lama Monachile, Polignano a Mare", "Calogero77", "CC BY-SA 4.0")
+OSTUNI = _p("Ostuni col drone.jpg", "The white town of Ostuni on its hill, seen from the air", "Ostuni, the White City", "ParisTaras", "CC BY 4.0")
+LECCE = _p("Basilica of Santa Croce, Lecce 03.jpg", "The carved baroque facade of the Basilica of Santa Croce in Lecce", "Santa Croce, Lecce", "Bernard Gagnon", "CC0")
+OTRANTO = _p("Otranto 01.jpg", "The walled old town of Otranto above the sea", "Otranto", "Bernard Gagnon", "CC0")
+MATERA = _p("View of Sassi di Matera, Matera, Italy (PPL1-Corrected) julesvernex2.jpg", "The ancient cave houses of the Sassi di Matera", "The Sassi, Matera", "Jules Verne Times Two", "CC BY-SA 4.0")
+ORECCHIETTE = _p("Le orecchiette di Bari.jpg", "Handmade orecchiette drying in Bari", "Handmade orecchiette, Bari", "Maddy16869", "CC BY-SA 4.0")
+PORTO_CESAREO = _p("Porto Cesareo 4.jpg", "Clear shallow water off the coast at Porto Cesareo", "Porto Cesareo, Salento", "Paolo Damiano Dolce", "CC BY-SA 4.0")
+TRE_CIME = _p("Drei Zinnen Tre Cime di Lavaredo Dolomites.jpg", "The three rock towers of the Tre Cime di Lavaredo", "The Tre Cime di Lavaredo", "Wolfgang Moroder", "CC BY-SA 3.0")
+SECEDA = _p("Seceda Gherdeina.JPG", "The jagged ridge of Seceda above Val Gardena", "Seceda, Val Gardena", "Wolfgang Moroder", "CC BY-SA 3.0")
+BRAIES = _p("Lago di Braies South Tyrol 3.jpg", "The emerald water of Lago di Braies under its rock wall", "Lago di Braies", "kallerna", "CC BY-SA 4.0")
+SIUSI = _p("Seiser Alm 04.jpg", "Green meadows of the Alpe di Siusi with peaks behind", "The Alpe di Siusi", "H. Zell", "CC BY-SA 3.0")
+SORAPIS = _p("Lago di Sorapis 1.jpg", "The milky turquoise Lago di Sorapis under the peaks", "Lago di Sorapis", "kallerna", "CC BY-SA 4.0")
+CORTINA = _p("Faloria Cortina d'Ampezzo 10.jpg", "Cortina d'Ampezzo in its valley, ringed by Dolomite peaks", "Cortina d'Ampezzo", "kallerna", "CC BY-SA 4.0")
+ORTISEI = _p("Urtijëi dal pas de Pinëi.JPG", "The village of Ortisei in Val Gardena", "Ortisei, Val Gardena", "Wolfgang Moroder", "CC BY-SA 3.0")
+BURANO = _p("Burano Venice 17.jpg", "Brightly painted houses along a canal on Burano", "Burano", "kallerna", "CC BY-SA 4.0")
+SPRITZ = _p("Aperol Spritz 2014a.jpg", "An orange spritz with ice and a slice of orange", "A spritz at aperitivo time", "Geolina163", "CC BY-SA 4.0")
+VILLA_ESTE = _p("Fontana dell'organo - Villa d'Este - Tivoli, Italy - DSC03877.jpg", "The Fountain of the Organ cascading down the gardens of Villa d'Este", "The Fountain of the Organ, Villa d'Este, Tivoli", "Daderot", "Public domain")
+HADRIANS_VILLA = _p("Hadrian's Villa - Canopus and Serapeum.jpg", "The long pool of the Canopus, lined with statues and columns, at Hadrian's Villa", "The Canopus, Hadrian's Villa, Tivoli", "SRP1998", "CC BY 4.0")
+TAGLIATELLE = _p("Tagliatelle al ragù.jpg", "A plate of tagliatelle with a rich meat ragù", "Tagliatelle al ragù", "Catia Giaccherini", "CC BY-SA 3.0")
+MONTALCINO = _p("Fortezza-Montalcino-SI-IT.jpg", "The medieval fortress of Montalcino", "The fortress, Montalcino", "Type17", "CC BY 2.5")
+
 # Each post: slug (= tools/blog/<slug>.md), country page it sells, hero photo, the date it
 # was written, and "figures": (start of an H2/H3 heading, photo) = the photo goes right
 # under that heading. "links": (exact words in the text, link) = the first time those words
@@ -132,5 +202,100 @@ BLOG_POSTS = [
                  ("Days 8 to 10: Rome", COLOSSEUM), ("Days 11 to 14", AMALFI)],
      "links": [],
      "itinerary": [VENICE, FLORENCE, VAL_DORCIA, COLOSSEUM, POSITANO],
-     "related": ["2-week-greece-itinerary", "must-see-things-in-greece", "best-time-to-visit-greece"]},
+     "related": ["10-day-italy-itinerary", "3-week-italy-itinerary", "amalfi-coast-itinerary"]},
+    {"slug": "1-week-italy-itinerary", "country": "italy", "date": "2026-12-15", "hero": PONTE_VECCHIO,
+     "figures": [("Days 1 to 3", PANTHEON), ("Days 4 and 5", FLORENCE_DOME), ("Days 6 and 7", VENICE), ("Other ways", POSITANO_TOWN)],
+     "links": [],
+     "itinerary": [COLOSSEUM, FLORENCE, VENICE],
+     "related": ["10-day-italy-itinerary", "3-days-in-rome", "rome-vs-florence"]},
+    {"slug": "10-day-italy-itinerary", "country": "italy", "date": "2026-12-15", "hero": VAL_DORCIA,
+     "figures": [("Days 1 to 3", TREVI), ("Days 6 and 7", MONTEPULCIANO), ("Days 8 to 10", POSITANO_TOWN), ("A 10 day Italy itinerary with Venice", BURANO)],
+     "links": [],
+     "itinerary": [COLOSSEUM, PONTE_VECCHIO, VITALETA, AMALFI],
+     "related": ["1-week-italy-itinerary", "2-week-italy-itinerary", "amalfi-coast-itinerary"]},
+    {"slug": "3-week-italy-itinerary", "country": "italy", "date": "2026-12-15", "hero": VENICE,
+     "figures": [("Days 4 and 5", VARENNA), ("Days 9 to 11", VAL_DORCIA), ("Days 16 to 18", CAPRI), ("Days 19 to 21", TAORMINA), ("Another way", ALBEROBELLO)],
+     "links": [],
+     "itinerary": [BURANO, BELLAGIO, FLORENCE, VITALETA, COLOSSEUM, POSITANO, ETNA],
+     "related": ["2-week-italy-itinerary", "sicily-itinerary", "dolomites-itinerary"]},
+    {"slug": "amalfi-coast-itinerary", "country": "italy", "date": "2026-12-15", "hero": POSITANO_TOWN,
+     "figures": [("Where to stay", AMALFI), ("Day 2", PATH_OF_GODS), ("Day 3", AMALFI_DUOMO), ("Day 4", CAPRI), ("7 days", POMPEII)],
+     "links": [],
+     "itinerary": [POSITANO, PATH_OF_GODS, CIMBRONE, CAPRI],
+     "related": ["best-time-to-visit-the-amalfi-coast", "cinque-terre-vs-amalfi-coast", "10-day-italy-itinerary"]},
+    {"slug": "best-time-to-visit-the-amalfi-coast", "country": "italy", "date": "2026-12-15", "hero": AMALFI,
+     "figures": [("Best time to visit the Amalfi Coast for swimming", CAPRI), ("Best time to visit the Amalfi Coast for walking", PATH_OF_GODS),
+                 ("Winter", AMALFI_DUOMO), ("Summer", CIMBRONE)],
+     "links": [],
+     "related": ["amalfi-coast-itinerary", "best-time-to-visit-italy", "cinque-terre-vs-amalfi-coast"]},
+    {"slug": "3-days-in-rome", "country": "italy", "date": "2026-12-15", "hero": COLOSSEUM,
+     "figures": [("Day 1", FORUM), ("Day 2", ST_PETERS), ("Day 3", NAVONA), ("Where to stay", SPANISH_STEPS)],
+     "links": [],
+     "itinerary": [FORUM, VATICAN_STAIRS, PANTHEON],
+     "related": ["things-to-do-in-rome", "1-week-rome-itinerary", "rome-vs-florence"]},
+    {"slug": "1-week-rome-itinerary", "country": "italy", "date": "2026-12-15", "hero": ST_PETERS,
+     "figures": [("Days 1 to 3", TREVI), ("Day 4", HADRIANS_VILLA), ("Day 5", SPANISH_STEPS), ("Day 6", ORVIETO), ("Day 7", POMPEII), ("More ideas", APPIAN)],
+     "links": [],
+     "itinerary": [NAVONA, COLOSSEUM, VATICAN_MAPS, VILLA_ESTE, SANT_ANGELO, OSTIA, POMPEII],
+     "related": ["3-days-in-rome", "things-to-do-in-rome", "rome-vs-florence"]},
+    {"slug": "sicily-itinerary", "country": "italy", "date": "2026-12-15", "hero": TAORMINA,
+     "figures": [("Days 1 to 3", ETNA), ("Days 4 and 5", ORTIGIA), ("Days 6 and 7", NOTO), ("3 days in Sicily", PALERMO), ("10 days in Sicily", CEFALU),
+                 ("Top things to do in Sicily", AGRIGENTO), ("When to visit", CANNOLI)],
+     "links": [],
+     "itinerary": [TAORMINA, ORTIGIA, NOTO],
+     "related": ["3-week-italy-itinerary", "puglia-itinerary", "things-to-do-in-italy"]},
+    {"slug": "puglia-itinerary", "country": "italy", "date": "2026-12-15", "hero": POLIGNANO,
+     "figures": [("Things to do in Bari", ORECCHIETTE), ("Day 3", ALBEROBELLO), ("Day 4", OSTUNI), ("Days 5 to 7", LECCE), ("Adding Matera", MATERA),
+                 ("When to visit", PORTO_CESAREO)],
+     "links": [],
+     "itinerary": [ORECCHIETTE, ALBEROBELLO, OTRANTO],
+     "related": ["sicily-itinerary", "things-to-do-in-italy", "3-week-italy-itinerary"]},
+    {"slug": "dolomites-itinerary", "country": "italy", "date": "2026-12-15", "hero": TRE_CIME,
+     "figures": [("Where to stay", ORTISEI), ("Day 2", SECEDA), ("Day 3", SIUSI), ("Day 4", BRAIES), ("Day 6", SORAPIS), ("When to visit", CORTINA)],
+     "links": [],
+     "itinerary": [ORTISEI, SECEDA, SIUSI, BRAIES, TRE_CIME, CORTINA],
+     "related": ["3-week-italy-itinerary", "best-time-to-visit-italy", "things-to-do-in-italy"]},
+    {"slug": "things-to-do-in-italy", "country": "italy", "date": "2026-12-15", "hero": AMALFI,
+     "figures": [("1. The Colosseum", COLOSSEUM), ("2. The Vatican", VATICAN_MAPS), ("4. The Grand Canal", VENICE), ("6. Pompeii", POMPEII),
+                 ("8. The Val d'Orcia", VAL_DORCIA), ("9. The Cinque Terre", MANAROLA), ("10. The Dolomites", TRE_CIME), ("11. Lake Como", BELLAGIO),
+                 ("12. Mount Etna", ETNA), ("13. Take a cooking class", TAGLIATELLE), ("16. Go for aperitivo", SPRITZ), ("17. Sleep in a trullo", ALBEROBELLO),
+                 ("18. Walk the Sassi", MATERA)],
+     "links": [],
+     "related": ["best-time-to-visit-italy", "1-week-italy-itinerary", "things-to-do-in-rome"]},
+    {"slug": "things-to-do-in-rome", "country": "italy", "date": "2026-12-15", "hero": TREVI,
+     "figures": [("1. The Colosseum", COLOSSEUM), ("2. The Roman Forum", FORUM), ("3. The Vatican Museums", VATICAN_STAIRS), ("4. St Peter", ST_PETERS),
+                 ("5. The Pantheon", PANTHEON), ("7. Piazza Navona", NAVONA), ("10 more things", APPIAN), ("Things to do in Rome at night", SANT_ANGELO)],
+     "links": [],
+     "related": ["3-days-in-rome", "1-week-rome-itinerary", "rome-vs-florence"]},
+    {"slug": "things-to-do-in-florence", "country": "italy", "date": "2026-12-15", "hero": FLORENCE,
+     "figures": [("1. Climb the Duomo", FLORENCE_DOME), ("3. The Uffizi", UFFIZI), ("5. The Ponte Vecchio", PONTE_VECCHIO),
+                 ("9. Sunset at Piazzale", FLORENCE_NIGHT), ("Day trips from Florence", SIENA)],
+     "links": [],
+     "related": ["rome-vs-florence", "florence-vs-tuscany", "things-to-do-in-tuscany"]},
+    {"slug": "things-to-do-in-milan", "country": "italy", "date": "2026-12-15", "hero": MILAN_DUOMO,
+     "figures": [("1. Walk on the roof", MILAN_ROOF), ("3. The Galleria", GALLERIA), ("6. Aperitivo", SPRITZ), ("Day trips from Milan", BELLAGIO)],
+     "links": [],
+     "related": ["things-to-do-in-italy", "3-week-italy-itinerary", "best-time-to-visit-italy"]},
+    {"slug": "things-to-do-in-tuscany", "country": "italy", "date": "2026-12-15", "hero": VITALETA,
+     "figures": [("Siena", SIENA), ("San Gimignano", SAN_GIMIGNANO), ("Montepulciano and Pienza", MONTEPULCIANO), ("Lucca", LUCCA),
+                 ("Taste Brunello", MONTALCINO), ("Explore Chianti", CHIANTI), ("Soak in a hot spring", BAGNO_VIGNONI)],
+     "links": [],
+     "related": ["florence-vs-tuscany", "things-to-do-in-florence", "10-day-italy-itinerary"]},
+    {"slug": "rome-vs-florence", "country": "italy", "date": "2026-12-15", "hero": FLORENCE,
+     "figures": [("Sights and history", FORUM), ("Art and museums", UFFIZI), ("Food and wine", TAGLIATELLE), ("Day trips", SIENA)],
+     "links": [],
+     "related": ["things-to-do-in-rome", "things-to-do-in-florence", "1-week-italy-itinerary"]},
+    {"slug": "florence-vs-tuscany", "country": "italy", "date": "2026-12-15", "hero": VAL_DORCIA,
+     "figures": [("What you'll see", PONTE_VECCHIO), ("Pace", VITALETA), ("Where to stay", CHIANTI), ("Can you see Tuscany", SAN_GIMIGNANO)],
+     "links": [],
+     "related": ["things-to-do-in-tuscany", "things-to-do-in-florence", "rome-vs-florence"]},
+    {"slug": "cinque-terre-vs-amalfi-coast", "country": "italy", "date": "2026-12-15", "hero": MANAROLA,
+     "figures": [("The villages", VERNAZZA), ("Beaches and the sea", POSITANO_TOWN), ("Hiking", RIOMAGGIORE), ("Where to stay", AMALFI)],
+     "links": [],
+     "related": ["amalfi-coast-itinerary", "best-time-to-visit-the-amalfi-coast", "things-to-do-in-italy"]},
+    {"slug": "best-time-to-visit-italy", "country": "italy", "date": "2026-12-15", "hero": VAL_DORCIA,
+     "figures": [("Best time to visit Italy's cities", FLORENCE_NIGHT), ("Best time to visit the Italian coast", POSITANO_TOWN),
+                 ("Best time to visit the Italian countryside", CHIANTI), ("Best time to visit the Dolomites", BRAIES)],
+     "links": [],
+     "related": ["best-time-to-visit-the-amalfi-coast", "10-day-italy-itinerary", "things-to-do-in-italy"]},
 ]
