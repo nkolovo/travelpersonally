@@ -11,14 +11,39 @@ Below is the day-by-day route, a second version for travellers who want only isl
 
 ## 2 week Greece itinerary at a glance
 
-| Days | Where | Nights | Highlights |
-| --- | --- | --- | --- |
-| 1 to 3 | Athens | 3 | Acropolis, museums, Plaka, Cape Sounion |
-| 4 | Delphi | 1 | Sanctuary of Apollo, Arachova |
-| 5 | Meteora | 1 | Monasteries on rock pillars, sunset |
-| 6 | Back to Athens | 1 | Drive or train, a last evening in the city |
-| 7 to 9 | Naxos | 3 | Sandy beaches, mountain villages, the Portara |
-| 10 to 14 | Santorini | 4, flying home on day 14 | Caldera walk, wineries, sunset sail |
+[[itinerary]]
+title: Athens, the mountains and the islands
+meta: 14 days · Athens, Delphi, Meteora, Naxos, Santorini
+== Days 1–3 | Athens | Ancient Athens, <em>slowly</em>
+- Day 1 | The Acropolis and its museum | At opening time, then Plaka and Anafiotika.
+- Day 2 | The Agora and the Central Market | Sunset on Lycabettus Hill.
+- Day 3 | National Archaeological Museum | Then sunset at Cape Sounion.
+note: Pick up the car on day 4, not at the airport. You won't want it in Athens.
+== Day 4 | Delphi | The centre of <em>the ancient world</em>
+- 09:00 | Drive to Delphi | About 2.5 hours through olive country.
+- 12:30 | The Sanctuary of Apollo | Museum first, then up past the theatre to the stadium.
+- 18:00 | Arachova | A stone mountain village for dinner and the night.
+== Day 5 | Meteora | Monasteries <em>in the sky</em>
+- 10:00 | Drive north | About 3.5 hours to Kalambaka.
+- 14:30 | Two or three monasteries | Check which are open that day; shoulders and knees covered.
+- 19:30 | Sunset viewpoint | The rock pillars glowing above the plain.
+planb: A monastery closed that day? Your route switches to the ones that are open.
+== Day 6 | Back to Athens | One more monastery, <em>then the coast</em>
+- 08:30 | An early monastery visit | Before the tour buses arrive.
+- 11:00 | Drive or train to Athens | About 4.5 hours by car.
+- 20:00 | A night near the port | Ready for the morning ferry.
+== Days 7–9 | Naxos | Beaches and <em>marble villages</em>
+- Day 7 | Ferry to Naxos | Afternoon on Agios Prokopios beach.
+- Day 8 | Mountain villages | Halki, Filoti and the marble lanes of Apiranthos.
+- Day 9 | A slow beach day | Plaka beach, then sunset at the Portara.
+note: Order the local potatoes and a glass of kitron. Trust me.
+== Days 10–14 | Santorini | The caldera, <em>the quiet way</em>
+- Day 10 | Fast ferry to Santorini | Check in on the caldera in Imerovigli.
+- Day 11 | Fira to Oia on foot | The cliff path, early, before the heat.
+- Day 12 | Wineries | Basket-woven vines around Pyrgos and Megalochori.
+- Day 13 | Sunset sail | The volcano, the hot springs and a swim stop.
+- Day 14 | Fly home | From Santorini, or a short hop to Athens.
+[[/itinerary]]
 
 ## Days 1 to 3: Athens
 
@@ -62,12 +87,10 @@ If you'd rather end the trip with beaches and nightlife, our guide to Santorini 
 
 If you'd rather spend all your time by the sea, try this version instead:
 
-| Days | Where | Nights |
-| --- | --- | --- |
-| 1 to 2 | Athens | 2 |
-| 3 to 6 | Paros or Naxos | 4 |
-| 7 to 9 | Santorini | 3 |
-| 10 to 14 | Crete (Chania) | 4, flying home on day 14 |
+- **Days 1 and 2:** Athens, 2 nights
+- **Days 3 to 6:** Paros or Naxos, 4 nights
+- **Days 7 to 9:** Santorini, 3 nights
+- **Days 10 to 14:** Crete (Chania), 4 nights, flying home on day 14
 
 Fast ferries link Santorini and Crete in summer. In Crete, base yourselves in Chania and use a car to reach the lagoon at Balos, the beach at Elafonisi and the Samaria Gorge. If you only have 10 days, our 10-day island hopping itinerary covers Athens, Paros, Naxos and Santorini.
 

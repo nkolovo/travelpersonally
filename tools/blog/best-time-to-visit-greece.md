@@ -11,19 +11,47 @@ Below, our Greece team goes through the year month by month: the weather, the se
 
 ## Best time to visit Greece at a glance
 
-If you only read one thing, read this table. Temperatures are typical daytime highs on the Cycladic islands, and the sea is the average around Mykonos. Athens runs a few degrees hotter in summer and a little cooler in winter.
+Temperatures are typical daytime highs on the Cycladic islands, and the sea is the average around Mykonos. Athens runs a few degrees hotter in summer and a little cooler in winter.
 
-| Month | Daytime high | Sea | Crowds and prices | Best for |
-| --- | --- | --- | --- | --- |
-| January to February | 14°C | 15 to 16°C | Very quiet, lowest prices | Athens, museums, Crete, skiing in the mountains |
-| March | 16°C | 15°C | Quiet | Athens and ancient sites, Greek Independence Day on 25 March |
-| April | 19°C | 16°C | Busier around Easter | Wildflowers, sightseeing, Greek Easter |
-| May | 23°C | 18 to 19°C | Moderate | Sightseeing and island walks, first swims |
-| June | 27°C | 21 to 22°C | Busy by late June | Beaches and islands before the peak |
-| July to August | 30°C, often more | 23 to 24°C | Peak crowds and prices | Beach holidays, nightlife, festivals |
-| September | 27°C | 23 to 24°C | Busy early, easing later | Swimming, island hopping, wine harvest |
-| October | 23°C | 21 to 22°C | Quieter | Walking, mainland trips, late swims |
-| November to December | 16 to 19°C | 17 to 19°C | Very quiet | Athens, food, Christmas in the city |
+[[months]]
+
+### Greece in January and February
+:: High 14°C | Sea 15 to 16°C | Very quiet, lowest prices
+Best for Athens, museums, Crete and skiing in the mountains.
+
+### Greece in March
+:: High 16°C | Sea 15°C | Quiet
+Best for Athens and the ancient sites, and Greek Independence Day on 25 March.
+
+### Greece in April
+:: High 19°C | Sea 16°C | Busier around Easter
+Best for wildflowers, sightseeing and Greek Easter.
+
+### Greece in May
+:: High 23°C | Sea 18 to 19°C | Moderate
+Best for sightseeing, island walks and your first swims.
+
+### Greece in June
+:: High 27°C | Sea 21 to 22°C | Busy by late June
+Best for beaches and islands before the peak.
+
+### Greece in July and August
+:: High 30°C+ | Sea 23 to 24°C | Peak crowds and prices
+Best for beach holidays, nightlife and summer festivals.
+
+### Greece in September
+:: High 27°C | Sea 23 to 24°C | Busy early, easing later
+Best for swimming, island hopping and the wine harvest.
+
+### Greece in October
+:: High 23°C | Sea 21 to 22°C | Quieter
+Best for walking, mainland trips and late swims.
+
+### Greece in November and December
+:: High 16 to 19°C | Sea 17 to 19°C | Very quiet
+Best for Athens, food and Christmas in the city.
+
+[[/months]]
 
 The short version: go in **late May, June or September** for an island holiday, **April, May or October** for sightseeing, and **winter** only for Athens and the mainland.
 

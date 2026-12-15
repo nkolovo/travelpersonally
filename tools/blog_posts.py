@@ -77,21 +77,14 @@ FLORENCE = _p("Florence Duomo from Michelangelo hill.jpg", "Florence and Brunell
 # Each post: slug (= tools/blog/<slug>.md), country page it sells, hero photo, the date it
 # was written, and "figures": (start of an H2/H3 heading, photo) = the photo goes right
 # under that heading. "links": (exact words in the text, link) = the first time those words
-# appear they become a link. "related": three other posts shown at the end.
+# appear they become a link. "related": three other posts shown at the end. "itinerary": one
+# cover photo per tab of the post's [[itinerary]] box, in tab order.
 BLOG_POSTS = [
     {"slug": "santorini-vs-mykonos", "country": "greece", "date": "2026-12-14", "hero": OIA,
      "figures": [("Nightlife", MYKONOS_WINDMILLS), ("Food and wine", SIGALAS)],
      "links": [("best time to visit Greece", "best-time-to-visit-greece"), ("Naxos vs Paros", "naxos-vs-paros")],
      "related": ["naxos-vs-paros", "best-greek-islands-for-couples", "greek-islands-trip"]},
     {"slug": "best-time-to-visit-greece", "country": "greece", "date": "2026-12-15", "hero": PLAKA_NAXOS_SUNSET,
-     "figures": [("Best time to visit the Greek islands", KLEFTIKO), ("Best time to visit Athens", ACROPOLIS_PHILOPAPPOS),
-                 ("Spring: March to May", POPPIES_PELLA)],
-     "links": [("Santorini or Mykonos", "santorini-vs-mykonos"), ("two days in Athens", "athens-itinerary"),
-               ("our guide to planning a Greek islands trip", "greek-islands-trip"), ("two-week trip", "2-week-greece-itinerary")],
-     "related": ["greek-islands-trip", "2-week-greece-itinerary", "athens-itinerary"]},
-    # Same post with the month table as month cards instead (Nik, Dec 15: compare before choosing)
-    {"slug": "best-time-to-visit-greece-sections", "preview": "best-time-to-visit-greece", "country": "greece", "date": "2026-12-15",
-     "hero": PLAKA_NAXOS_SUNSET,
      "figures": [("Best time to visit the Greek islands", KLEFTIKO), ("Best time to visit Athens", ACROPOLIS_PHILOPAPPOS),
                  ("Spring: March to May", POPPIES_PELLA)],
      "links": [("Santorini or Mykonos", "santorini-vs-mykonos"), ("two days in Athens", "athens-itinerary"),
@@ -110,6 +103,7 @@ BLOG_POSTS = [
     {"slug": "athens-itinerary", "country": "greece", "date": "2026-12-15", "hero": ACROPOLIS_NIGHT,
      "figures": [("Day 1:", ANAFIOTIKA), ("1 day in Athens", PLAKA_ATHENS), ("5 days in Athens", SOUNION)],
      "links": [("two-week Greece itinerary", "2-week-greece-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [ACROPOLIS_PHILOPAPPOS, ANAFIOTIKA, SOUNION, DELPHI],
      "related": ["2-week-greece-itinerary", "must-see-things-in-greece", "greek-islands-trip"]},
     {"slug": "greek-islands-trip", "country": "greece", "date": "2026-12-15", "hero": FERRY,
      "figures": [("Best Greek islands for friends", MYKONOS_WINDMILLS), ("Best Greek islands for families", ELAFONISI),
@@ -117,12 +111,14 @@ BLOG_POSTS = [
      "links": [("best time to visit Greece", "best-time-to-visit-greece"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
                ("best Greek islands for couples", "best-greek-islands-for-couples"), ("Athens itinerary", "athens-itinerary"),
                ("Naxos vs Paros", "naxos-vs-paros"), ("two-week Greece itinerary", "2-week-greece-itinerary")],
+     "itinerary": [ACROPOLIS_NIGHT, NAOUSSA, PORTARA, OIA],
      "related": ["naxos-vs-paros", "2-week-greece-itinerary", "best-time-to-visit-greece"]},
     {"slug": "2-week-greece-itinerary", "country": "greece", "date": "2026-12-15", "hero": METEORA,
      "figures": [("Days 1 to 3", PLAKA_ATHENS), ("Day 4: Delphi", DELPHI), ("Days 7 to 9", PORTARA), ("Another way", BALOS)],
      "links": [("Athens itinerary", "athens-itinerary"), ("Naxos vs Paros", "naxos-vs-paros"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
                ("10-day island hopping itinerary", "greek-islands-trip"), ("best time to visit Greece", "best-time-to-visit-greece"),
                ("must-see things in Greece", "must-see-things-in-greece")],
+     "itinerary": [ACROPOLIS_PHILOPAPPOS, DELPHI, METEORA, SOUNION, APEIRANTHOS, OIA],
      "related": ["athens-itinerary", "greek-islands-trip", "must-see-things-in-greece"]},
     {"slug": "must-see-things-in-greece", "country": "greece", "date": "2026-12-15", "hero": ACROPOLIS_PHILOPAPPOS,
      "figures": [("Must-see Greek islands", KLEFTIKO), ("Must-see places on the mainland", METEORA), ("Must-see things in Crete", KNOSSOS),
@@ -135,5 +131,6 @@ BLOG_POSTS = [
      "figures": [("Days 1 and 2: Venice", VENICE), ("Days 3 to 5: Florence", FLORENCE), ("Days 6 and 7: Tuscany", VAL_DORCIA),
                  ("Days 8 to 10: Rome", COLOSSEUM), ("Days 11 to 14", AMALFI)],
      "links": [],
+     "itinerary": [VENICE, FLORENCE, VAL_DORCIA, COLOSSEUM, POSITANO],
      "related": ["2-week-greece-itinerary", "must-see-things-in-greece", "best-time-to-visit-greece"]},
 ]

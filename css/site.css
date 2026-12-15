@@ -729,3 +729,17 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .pill.crowd-peak{background:#F6D3C4;color:var(--terracotta-dk)}
 @media (max-width:1079px){.month-grid{margin-left:0;margin-right:0;grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.month-grid{grid-template-columns:1fr}}
+/* Itinerary box inside a blog post (same .doc card as the homepage sample trip) */
+.post-body .post-doc{margin:2rem -80px 2.4rem;color:var(--ink)}
+.post-body .post-doc h3{margin:0}
+.post-body .post-doc ol.timeline{margin:0;gap:1.1rem}
+.post-body .post-doc .timeline li{display:grid}
+.post-body .post-doc .timeline li::marker{content:none}
+.post-body .post-doc p{margin:0}
+.post-doc .timeline{--t-col:58px}
+.post-doc .timeline li{grid-template-columns:var(--t-col) 1fr}
+.post-doc .timeline::before{left:calc(var(--t-col) + 8px)}
+.post-doc .timeline li::before{left:calc(var(--t-col) + 4px)}
+.post-doc .t-time{white-space:nowrap}
+.post-doc .margin-note{margin:1.4rem -34px -2.6rem auto}
+@media (max-width:1079px){.post-body .post-doc{margin-left:0;margin-right:0}.post-doc .margin-note{margin-right:0}}

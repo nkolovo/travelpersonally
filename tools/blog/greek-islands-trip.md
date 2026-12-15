@@ -60,20 +60,28 @@ For couples, we love Santorini for the views and the hotels, and Milos and Foleg
 
 This is the 10-day route we recommend most often for a first Greek islands trip. It combines Athens with three islands that each feel different, in a straight line with short ferry hops.
 
-| Days | Where | Nights |
-| --- | --- | --- |
-| 1 to 2 | Athens | 2 |
-| 3 to 4 | Paros | 2 |
-| 5 to 6 | Naxos | 2 |
-| 7 to 10 | Santorini | 3, flying home on day 10 |
+[[itinerary]]
+title: Athens and three Cycladic islands
+meta: 10 days · Athens, Paros, Naxos, Santorini
+== Days 1–2 | Athens | Ancient Athens, <em>then the sea</em>
+- Day 1 | The Acropolis and its museum | Evening in Plaka or Koukaki.
+- Day 2 | The Ancient Agora and the Central Market | An early night before the ferry.
+== Days 3–4 | Paros | Harbour towns and <em>granite coves</em>
+- Day 3 | Morning ferry from Piraeus | About 3 to 4 hours. Afternoon in Naoussa's harbour.
+- Day 4 | Kolymbithres or Antiparos | Swim among the granite rocks, or take the 10-minute boat across.
+note: Book dinner on the water in Naoussa. Ask for a table by the fishing boats.
+== Days 5–6 | Naxos | Sandy beaches, <em>mountain villages</em>
+- Day 5 | Ferry to Naxos | Under an hour. Beach afternoon at Agios Prokopios.
+- Day 6 | Halki and Apiranthos | Marble villages, kitron and sunset at the Portara.
+== Days 7–10 | Santorini | The caldera, <em>to finish</em>
+- Day 7 | Fast ferry to Santorini | About 1.5 to 2 hours. First sunset from your terrace.
+- Day 8 | Fira to Oia on foot | The cliff path, early.
+- Day 9 | Wine and a sunset sail | Vineyards in the morning, the volcano by boat at dusk.
+- Day 10 | Fly home | From Santorini, or a short flight to Athens.
+planb: Ferry cancelled by the wind? There's a flight or a later boat already in mind, and no ferry on your last day.
+[[/itinerary]]
 
-**Days 1 and 2: Athens.** Arrive, see the Acropolis and the Acropolis Museum, and spend the evening in Plaka or Koukaki. On day 2, visit the Ancient Agora and the Central Market. Our Athens itinerary has the full two days in Athens.
-
-**Days 3 and 4: Paros.** Take the morning ferry from Piraeus, about three to four hours. Spend the afternoon in Naoussa's harbour, and the next day swim at Kolymbithres or take the short boat to Antiparos.
-
-**Days 5 and 6: Naxos.** The ferry from Paros takes under an hour. Spend one day on the sandy beaches of the west coast and one in the mountain villages of Halki and Apiranthos. Watch sunset at the Portara. If you'd rather pick just one of these two islands, our guide to Naxos vs Paros will help.
-
-**Days 7 to 10: Santorini.** The fast ferry from Naxos takes about one and a half to two hours. Finish the trip with the caldera walk from Fira to Oia, a wine tasting and a sunset sail. Fly home from Santorini, or take a short flight back to Athens.
+For more depth on each stop, our Athens itinerary covers the first two days in detail, and our guide to Naxos vs Paros compares the two middle islands. You can also swap either of them for Milos or Folegandros.
 
 **A local tip:** end your trip on the island with the airport you'll fly home from, and keep the last night free of ferries. Summer winds can delay or cancel boats, and you don't want to risk your flight home.
 

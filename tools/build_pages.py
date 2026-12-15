@@ -512,7 +512,7 @@ def credits_page(footer):
     </section>''')
     seen_blog = []
     for bp in blog.BLOG_POSTS:
-        for im in [bp["hero"]] + [f[1] for f in bp["figures"]]:
+        for im in [bp["hero"]] + [f[1] for f in bp["figures"]] + bp.get("itinerary", []):
             if "file" in im and im not in seen_blog:
                 seen_blog.append(im)
     if seen_blog:

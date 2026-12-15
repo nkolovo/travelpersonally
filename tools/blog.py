@@ -16,7 +16,7 @@ esc = html.escape
 PLANNERS = {
     # country slug -> (planner name for the call to action, photo or None)
     "greece": ("Chris", "images/planners/chris-face.jpg"),
-    "italy": (None, None),
+    "italy": (None, None),  # no named Italy planner yet
 }
 
 
@@ -85,15 +85,76 @@ def facts(line):
     return '<p class="facts">' + "".join(pills) + "</p>"
 
 
-def md_to_html(md, figure):
+def itinerary_box(block, photos, planner, prefix, img_src):
+    """[[itinerary]] ... [[/itinerary]] -> the same tabbed itinerary card as the homepage's sample
+    trip (css .doc, tabs handled by js/site.js). Lines: "title: ", "meta: ", then per tab
+    "== tab label | place | heading", "- when | what | why" stops, optional "note: " and "planb: ".
+    photos = one cover photo per tab (the cover swaps when a tab is picked)."""
+    title = meta = ""
+    tabs = []
+    for line in block.strip().split("\n")[1:-1]:
+        if line.startswith("title: "):
+            title = line[7:]
+        elif line.startswith("meta: "):
+            meta = line[6:]
+        elif line.startswith("== "):
+            label, place, heading = (x.strip() for x in line[3:].split("|"))
+            tabs.append({"label": label, "place": place, "heading": heading, "stops": [], "note": "", "planb": ""})
+        elif line.startswith("- "):
+            when, what, why = (x.strip() for x in (line[2:] + "|").split("|")[:3])
+            tabs[-1]["stops"].append((when, what, why))
+        elif line.startswith("note: "):
+            tabs[-1]["note"] = line[6:]
+        elif line.startswith("planb: "):
+            tabs[-1]["planb"] = line[7:]
+    name, photo = planner
+    signer = name or "Your planner"
+    face = f'<img src="{prefix}{photo}" alt=""/>' if photo else "TP"
+    btns, panels = [], []
+    for i, t in enumerate(tabs, 1):
+        on = i == 1
+        im = photos[i - 1] if i <= len(photos) else None
+        data = f' data-photo="{esc(img_src(im, 1200, prefix))}" data-alt="{esc(im["alt"])}"' if im else ""
+        btns.append(f'<button class="tab" role="tab" aria-selected="{str(on).lower()}" aria-controls="d{i}" id="t{i}"'
+                    f'{"" if on else " tabindex=\"-1\""}>{esc(t["label"])}</button>')
+        lis = "\n".join(f'<li><span class="t-time">{esc(w)}</span><div><div class="t-what">{esc(what)}</div>'
+                        + (f'<div class="t-why">{esc(why)}</div>' if why else "") + "</div></li>" for w, what, why in t["stops"])
+        extra = (f'<div class="planb"><b>Plan B</b><span>{esc(t["planb"])}</span></div>' if t["planb"] else "")
+        extra += (f'<div class="margin-note"><p>{esc(t["note"])}</p><span>— {esc(signer)}</span></div>' if t["note"] else "")
+        # the heading may carry <em> for the terracotta word, like the homepage
+        heading = esc(t["heading"]).replace("&lt;em&gt;", "<em>").replace("&lt;/em&gt;", "</em>")
+        panels.append(f'<div class="day{" active" if on else ""}" role="tabpanel" id="d{i}" aria-labelledby="t{i}"{data}{"" if on else " hidden"}>'
+                      f'<div class="day-head"><h3>{heading}</h3><span class="day-place">{esc(t["place"])}</span></div>'
+                      f'<ol class="timeline">\n{lis}\n</ol>{extra}</div>')
+    cover = photos[0] if photos else None
+    cover_html = (f'<div class="doc-cover"><img src="{esc(img_src(cover, 1200, prefix))}" alt="{esc(cover["alt"])}" loading="lazy"/></div>'
+                  if cover else "")
+    return f'''<div class="doc post-doc">
+{cover_html}
+<div class="doc-top"><div><div class="doc-title">{esc(title)}</div><div class="doc-meta">{esc(meta)}</div></div>
+<div class="doc-planner"><span class="face f1">{face}</span>Planned by {esc(signer)}</div></div>
+<div class="tabs" role="tablist" aria-label="Itinerary days">{"".join(btns)}</div>
+{chr(10).join(panels)}
+</div>'''
+
+
+def md_to_html(md, figure, itinerary=None):
     """## / ### headings, paragraphs, - and 1. lists, pipe tables. figure(heading) returns
     the <figure> to put right under a heading, or "". [[months]] ... [[/months]] wraps the
     ### blocks between them in a grid of month cards; a ":: a | b | c" line is a row of fact pills."""
     out, in_grid = [], False
+    boxes = []
+    if itinerary:
+        def stash(m):
+            boxes.append(itinerary(m.group(0)))
+            return f"[[box {len(boxes) - 1}]]"
+        md = re.sub(r"\[\[itinerary\]\].*?\[\[/itinerary\]\]", stash, md, flags=re.S)
     for block in re.split(r"\n\s*\n", md.strip()):
         lines = block.split("\n")
         first = lines[0]
-        if first == "[[months]]":
+        if first.startswith("[[box "):
+            out.append(boxes[int(first[6:-2])])
+        elif first == "[[months]]":
             out.append('<div class="month-grid">')
             in_grid = True
         elif first == "[[/months]]":
@@ -198,7 +259,8 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
                     return (f'<figure class="post-fig"><img src="{img_src(im, 1200, prefix)}" alt="{esc(im["alt"])}" loading="lazy"/>'
                             f'<figcaption>{esc(im["caption"])}. {credit(im, short=True)}</figcaption></figure>')
             return ""
-        body = md_to_html(md, figure).replace('href="https://travelpersonally.com/', f'href="{prefix}')
+        planner = PLANNERS.get(p["country"], (None, None))
+        body = md_to_html(md, figure, lambda b: itinerary_box(b, p.get("itinerary", []), planner, prefix, img_src)).replace('href="https://travelpersonally.com/', f'href="{prefix}')
         hero = p["hero"]
         url = f"{site}/blog/{slug}/"
         if p.get("preview"):

@@ -11,12 +11,30 @@ Athens surprises people. Many arrive expecting a quick stop on the way to Santor
 
 ## Athens itinerary at a glance
 
-| Time in Athens | What you'll see |
-| --- | --- |
-| 1 day | Acropolis, Acropolis Museum, Plaka and Anafiotika, sunset on Filopappou Hill |
-| 2 days | Day 1, plus the Ancient Agora, Monastiraki, the Central Market, Syntagma and Lycabettus Hill |
-| 3 days or a weekend | Days 1 and 2, plus the National Archaeological Museum and a sunset at Cape Sounion |
-| 5 days | The 3-day plan, plus day trips to Delphi and an island like Hydra or Aegina |
+[[itinerary]]
+title: Athens, the way we'd plan it
+meta: 1 to 5 days · Acropolis, Plaka, the Agora, Sounion, Delphi
+== Day 1 | Acropolis and old town | The Acropolis, <em>before the crowds</em>
+- 08:00 | The Acropolis at opening time | Timed ticket booked; the Parthenon in the cool, quiet first hour.
+- 11:00 | The Acropolis Museum | The Parthenon sculptures on the glass top floor, the real temple right outside.
+- 15:00 | Plaka and Anafiotika | Whitewashed lanes that feel like an island village under the rock.
+- 19:30 | Sunset on Filopappou Hill | The Parthenon turns gold, then dinner in Koukaki.
+note: Do the Acropolis first thing. By 11 the queues and the heat both arrive.
+== Day 2 | Agora, markets, Lycabettus | Markets, ruins and <em>the best view</em>
+- 09:00 | The Ancient Agora | Where Socrates walked, and the best-preserved temple in Athens.
+- 12:30 | The Central Market | Butchers, fishmongers, spice shops and a cheap, perfect lunch.
+- 16:00 | Syntagma and the National Garden | The changing of the guard, then a shady walk to the marble stadium.
+- 20:00 | Lycabettus Hill | The whole city lit up below you, then dinner in Pangrati.
+planb: Too hot to walk? Swap the afternoon for the air-conditioned Benaki Museum and come back out at 6.
+== Day 3 | Museum and Sounion | Treasures and <em>a temple by the sea</em>
+- 09:30 | National Archaeological Museum | The gold of Mycenae and bronzes pulled from the sea.
+- 15:00 | The Athens Riviera | A swim and a fish lunch on the coast road.
+- 19:30 | Sunset at Cape Sounion | The Temple of Poseidon on its cliff, the sun dropping into the Aegean.
+note: Sit on the rocks just below the temple. Same sunset, half the people.
+== Days 4–5 | Day trips | Delphi, or <em>an island day</em>
+- Day 4 | Delphi | The oracle's sanctuary on Mount Parnassus, about 2.5 hours' drive.
+- Day 5 | Hydra or Aegina | No cars on Hydra, pistachios and a temple on Aegina. Back for dinner.
+[[/itinerary]]
 
 ## Athens itinerary for 2 days
 

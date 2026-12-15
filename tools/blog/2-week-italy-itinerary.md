@@ -11,13 +11,31 @@ Two weeks sounds like a lot, but Italy has more than enough to fill it. The tric
 
 ## 2 week Italy itinerary at a glance
 
-| Days | Where | Nights | Highlights |
-| --- | --- | --- | --- |
-| 1 to 2 | Venice | 2 | St Mark's Square, the Grand Canal, Murano and Burano |
-| 3 to 5 | Florence | 3 | The Duomo, the Uffizi, Michelangelo's David |
-| 6 to 7 | Tuscany | 2 | Siena, the Val d'Orcia, wine tasting |
-| 8 to 10 | Rome | 3 | The Colosseum, the Vatican, Trastevere |
-| 11 to 14 | Amalfi Coast | 3, flying home from Naples on day 14 | Positano, Amalfi, Ravello, Capri |
+[[itinerary]]
+title: Venice to the Amalfi Coast
+meta: 14 days · Venice, Florence, Tuscany, Rome, Amalfi Coast
+== Days 1–2 | Venice | Canals, <em>early and late</em>
+- Day 1 | Lanes and the Grand Canal | St Mark's and the Doge's Palace with booked tickets, vaporetto 1 at sunset.
+- Day 2 | Murano and Burano | Glass makers and painted houses, then cicchetti in a bacaro.
+note: Stay the night. Venice is a different city once the day visitors leave.
+== Days 3–5 | Florence | The Renaissance, <em>up close</em>
+- Day 3 | Fast train to Florence | About 2 hours. Climb the Duomo, cross the Ponte Vecchio.
+- Day 4 | The Uffizi and the David | Both booked in advance.
+- Day 5 | Pitti Palace and Boboli | Sunset at Piazzale Michelangelo.
+== Days 6–7 | Tuscany | Cypress roads and <em>wine country</em>
+- Day 6 | Into the Val d'Orcia | Pick up a car, check into a farm stay.
+- Day 7 | Siena and the hill towns | Montepulciano, Pienza and a family winery.
+== Days 8–10 | Rome | Ancient Rome and <em>long dinners</em>
+- Day 8 | Train to Rome | About 1.5 hours. The Colosseum and the Forum.
+- Day 9 | The Vatican | The museums, the Sistine Chapel and St Peter's, early.
+- Day 10 | Rome on foot | The Pantheon, Trevi and Piazza Navona, dinner in Trastevere.
+planb: Vatican sold out? An early-entry guided visit is booked instead.
+== Days 11–14 | Amalfi Coast | Lemons, cliffs and <em>the sea</em>
+- Day 11 | Train to Naples, transfer to the coast | Positano, Amalfi or Ravello.
+- Day 12 | A day on a boat | Along the coast, swimming in the coves.
+- Day 13 | The Path of the Gods, or Capri | High above the sea, or the Blue Grotto.
+- Day 14 | Fly home from Naples | 
+[[/itinerary]]
 
 Fly into Venice and home from Naples, so you never retrace your steps.
 
