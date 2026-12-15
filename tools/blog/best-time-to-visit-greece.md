@@ -5,7 +5,7 @@ description: The best time to visit Greece, month by month: weather, sea tempera
 keyword: best time to visit greece
 ---
 
-The best time to visit Greece, for most travellers, is late May to mid-June or September to early October. The sea is warm enough to swim, the ferries and island tavernas are all open, and you avoid the heat and crowds of July and August. But "best" depends on what you want from the trip. A week of beaches, a few days walking around ancient sites and a winter city break in Athens each have a different answer.
+Greece is amazing all year round for cultural and historical exploration. The best time to visit Greece, for most travellers, is late May to mid-June or September to early October. The sea is warm enough to swim, the ferries and island tavernas are all open, and you avoid the heat and crowds of July and August. But "best" depends on what you want from the trip. A week of beaches, a few days walking around ancient sites and a winter city break in Athens each have a different answer.
 
 Below, our Greece team goes through the year month by month: the weather, the sea, the crowds and prices, and what each season is best for.
 
