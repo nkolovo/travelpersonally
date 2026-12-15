@@ -73,6 +73,6 @@ Timing matters too. June and September are the most romantic months on the islan
 
 ## Planning a trip as a couple
 
-The right island depends on how you like to spend your days together, and on details that are hard to judge from home: which hotel has the quiet terrace, which beach is sheltered from the wind that week, which taverna is worth the drive. That's what our Greece planner, Chris, helps with every day. Chris is Greek, knows these islands well, and plans trips around the couple rather than the guidebook.
+The right island depends on how you like to spend your days together, and on details that are hard to judge from home: which hotel has the quiet terrace, which beach is sheltered from the wind that week, which taverna is worth the drive. That's what our Greece planner, Christos, helps with every day. Christos is Greek, knows these islands well, and plans trips around the couple rather than the guidebook.
 
-Ready to plan? [Tell Chris a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the islands that suit you both. The first conversation is free and there's no commitment.
+Ready to plan? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the islands that suit you both. The first conversation is free and there's no commitment.

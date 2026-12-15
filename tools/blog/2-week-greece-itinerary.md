@@ -107,6 +107,6 @@ A third option for history lovers swaps the islands for the Peloponnese: Nafplio
 
 Two weeks in Greece is enough for a rich first trip: one great city, the mainland highlights and two islands, without rushing. You won't see everything, and that's fine. Our list of must-see things in Greece has plenty of ideas for the next trip.
 
-The best 2 week Greece itinerary is the one built around you, though: how fast you like to travel, what you love, and when you can go. Our Greece planner, Chris, is Greek and plans routes like this every day, from where to stop for lunch between Delphi and Meteora to which ferry is worth the early start.
+The best 2 week Greece itinerary is the one built around you, though: how fast you like to travel, what you love, and when you can go. Our Greece planner, Christos, is Greek and plans routes like this every day, from where to stop for lunch between Delphi and Meteora to which ferry is worth the early start.
 
-Ready to plan your two weeks? [Tell Chris a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.
+Ready to plan your two weeks? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

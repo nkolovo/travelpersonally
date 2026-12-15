@@ -68,6 +68,6 @@ Choose **Paros** if you want pretty harbour towns, a bit of evening buzz and a s
 
 Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands.
 
-The right answer also depends on where you stay. A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes. That's the kind of choice our Greece planner, Chris, helps with every day. Chris is Greek, knows both islands well, and knows which tavernas and family-run hotels are worth your time.
+The right answer also depends on where you stay. A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows both islands well, and knows which tavernas and family-run hotels are worth your time.
 
-Still deciding? [Tell Chris a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Naxos, your Paros, or both. The first conversation is free and there's no commitment.
+Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Naxos, your Paros, or both. The first conversation is free and there's no commitment.

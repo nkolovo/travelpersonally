@@ -69,4 +69,4 @@ You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow tra
 
 When you go matters too. Spring and autumn are ideal for the ancient sites, while June and September are best for the islands. Our guide to the best time to visit Greece covers it month by month.
 
-The right list for you depends on what you love, whether that's history, beaches, food or hiking. Our Greece planner, Chris, is Greek and builds trips around the places that matter most to each traveller. [Tell Chris a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the must-sees that suit you. The first conversation is free and there's no commitment.
+The right list for you depends on what you love, whether that's history, beaches, food or hiking. Our Greece planner, Christos, is Greek and builds trips around the places that matter most to each traveller. [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the must-sees that suit you. The first conversation is free and there's no commitment.

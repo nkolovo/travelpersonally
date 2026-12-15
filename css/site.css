@@ -476,7 +476,7 @@ footer a:hover{color:var(--saffron)}
   .trust-row{grid-template-columns:1fr;justify-content:start}
   .trust-ic{flex-basis:40px;height:40px}
   .how{padding:2.5rem 0 5rem}
-  /* Chris's line breaks are for wide screens; on phones the text just flows */
+  /* Christos's line breaks are for wide screens; on phones the text just flows */
   .step p br,.sample-copy .lede br{display:none}
   .hero-lede p+p{margin-top:.2rem}
   .hero-lede,.sample-copy .lede{line-height:1.55}

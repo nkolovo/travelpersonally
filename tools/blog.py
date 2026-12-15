@@ -15,7 +15,7 @@ from blog_posts import BLOG_POSTS  # noqa: F401 (build_pages.py reads it from he
 esc = html.escape
 PLANNERS = {
     # country slug -> (planner name for the call to action, photo or None)
-    "greece": ("Chris", "images/planners/chris-face.jpg"),
+    "greece": ("Christos", "images/planners/chris-face.jpg"),
     "italy": (None, None),  # no named Italy planner yet
 }
 
@@ -183,7 +183,7 @@ def md_to_html(md, figure, itinerary=None):
 
 
 def cta_card(last_p, country, planner, prefix):
-    """Turn the closing paragraph ("Still deciding? [Tell Chris ...](form) and you'll get back ...")
+    """Turn the closing paragraph ("Still deciding? [Tell Christos ...](form) and you'll get back ...")
     into the dark call-to-action card: a short question becomes its heading, the link its button."""
     m = re.match(r"(.*?)\[([^\]]+)\]\(https://travelpersonally\.com/([a-z]+/#start)\)(.*)", last_p, re.S)
     if not m:

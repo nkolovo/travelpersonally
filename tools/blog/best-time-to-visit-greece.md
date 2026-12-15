@@ -101,6 +101,6 @@ For a first trip with Athens and two or three islands, we usually recommend **th
 
 If you're planning a longer trip, like a two-week trip around the mainland and the islands, start in the cooler places and finish by the sea. In June, for example, spend the first days in Athens and Delphi, then head to the islands as the water warms up. If you'd like to go island hopping, our guide to planning a Greek islands trip has a full 10-day route.
 
-The right month also depends on where you'll stay and what you love doing. A quiet bay on Naxos and a cave suite in Santorini feel very different in August. That's the kind of choice our Greece planner, Chris, helps with every day. Chris is Greek, knows when each island is at its best, and can tell you when a quieter week is worth a small change of plans.
+The right month also depends on where you'll stay and what you love doing. A quiet bay on Naxos and a cave suite in Santorini feel very different in August. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows when each island is at its best, and can tell you when a quieter week is worth a small change of plans.
 
-Still deciding when to go? [Tell Chris a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the right time and the right places. The first conversation is free and there's no commitment.
+Still deciding when to go? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the right time and the right places. The first conversation is free and there's no commitment.

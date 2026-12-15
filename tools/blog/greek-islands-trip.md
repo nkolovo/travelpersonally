@@ -99,6 +99,6 @@ With only a week, drop one stop. Spend one night in Athens, then three nights on
 
 ## Planning your trip
 
-A good Greek islands trip comes down to the details: which ferry to take, which side of the island to stay on, which day to leave room for the wind. Our Greece planner, Chris, is Greek and plans island routes every day, from the classic Cyclades loop to quieter combinations most visitors never think of. If you also want to see the mainland, our two-week Greece itinerary adds Delphi and Meteora.
+A good Greek islands trip comes down to the details: which ferry to take, which side of the island to stay on, which day to leave room for the wind. Our Greece planner, Christos, is Greek and plans island routes every day, from the classic Cyclades loop to quieter combinations most visitors never think of. If you also want to see the mainland, our two-week Greece itinerary adds Delphi and Meteora.
 
-Ready to start? [Tell Chris a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands and your ferries. The first conversation is free and there's no commitment.
+Ready to start? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands and your ferries. The first conversation is free and there's no commitment.

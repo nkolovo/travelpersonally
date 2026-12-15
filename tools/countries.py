@@ -27,7 +27,7 @@ LICENSES = {
 
 # Planners. "short" is the name used to sign itinerary notes; "face" is a square
 # close-up for the small round badges (falls back to "photo").
-CHRIS = {"name": "Christos", "short": "Chris", "initials": "C", "color": "p1", "region": "Greece · the mainland & the islands",
+CHRIS = {"name": "Christos", "short": "Christos", "initials": "C", "color": "p1", "region": "Greece · the mainland & the islands",
          "photo": "images/planners/chris.jpg", "face": "images/planners/chris-face.jpg",
          "card_bio": "Family roots below Mount Olympus and near Delphi. Planning tailor-made Greece trips for over 15 years.",
          # Christos's own words (light punctuation fixes only). Blank lines split paragraphs.
