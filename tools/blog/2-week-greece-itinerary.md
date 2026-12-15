@@ -1,0 +1,112 @@
+---
+title: 2 week Greece itinerary: Athens, the mainland and the islands
+meta_title: 2 Week Greece Itinerary: Athens, Mainland and Islands
+description: A 2 week Greece itinerary from our Greek planner: Athens, Delphi, Meteora, Naxos and Santorini in 14 days, plus an islands-and-Crete version.
+keyword: 2 week greece itinerary
+---
+
+This 2 week Greece itinerary is the trip we'd plan for a friend visiting for the first time. It starts with Athens, heads into the mountains for two of the most spectacular ancient and spiritual sites in the country, Delphi and Meteora, and finishes with a week on the islands. In two weeks, you see the Greece most visitors miss, and still get plenty of time by the sea.
+
+Below is the day-by-day route, a second version for travellers who want only islands and Crete, and our tips on getting around.
+
+## 2 week Greece itinerary at a glance
+
+[[itinerary]]
+title: Athens, the mountains and the islands
+meta: 14 days · Athens, Delphi, Meteora, Naxos, Santorini
+== Days 1–3 | Athens | Ancient Athens, <em>slowly</em>
+- Day 1 | The Acropolis and its museum | At opening time, then Plaka and Anafiotika.
+- Day 2 | The Agora and the Central Market | Sunset on Lycabettus Hill.
+- Day 3 | National Archaeological Museum | Then sunset at Cape Sounion.
+note: Pick up the car on day 4, not at the airport. You won't want it in Athens.
+== Day 4 | Delphi | The centre of <em>the ancient world</em>
+- 09:00 | Drive to Delphi | About 2.5 hours through olive country.
+- 12:30 | The Sanctuary of Apollo | Museum first, then up past the theatre to the stadium.
+- 18:00 | Arachova | A stone mountain village for dinner and the night.
+== Day 5 | Meteora | Monasteries <em>in the sky</em>
+- 10:00 | Drive north | About 3.5 hours to Kalambaka.
+- 14:30 | Two or three monasteries | Check which are open that day; shoulders and knees covered.
+- 19:30 | Sunset viewpoint | The rock pillars glowing above the plain.
+planb: A monastery closed that day? Your route switches to the ones that are open.
+== Day 6 | Back to Athens | One more monastery, <em>then the coast</em>
+- 08:30 | An early monastery visit | Before the tour buses arrive.
+- 11:00 | Drive or train to Athens | About 4.5 hours by car.
+- 20:00 | A night near the port | Ready for the morning ferry.
+== Days 7–9 | Naxos | Beaches and <em>marble villages</em>
+- Day 7 | Ferry to Naxos | Afternoon on Agios Prokopios beach.
+- Day 8 | Mountain villages | Halki, Filoti and the marble lanes of Apiranthos.
+- Day 9 | A slow beach day | Plaka beach, then sunset at the Portara.
+note: Order the local potatoes and a glass of kitron. Trust me.
+== Days 10–14 | Santorini | The caldera, <em>the quiet way</em>
+- Day 10 | Fast ferry to Santorini | Check in on the caldera in Imerovigli.
+- Day 11 | Fira to Oia on foot | The cliff path, early, before the heat.
+- Day 12 | Wineries | Basket-woven vines around Pyrgos and Megalochori.
+- Day 13 | Sunset sail | The volcano, the hot springs and a swim stop.
+- Day 14 | Fly home | From Santorini, or a short hop to Athens.
+[[/itinerary]]
+
+## Days 1 to 3: Athens
+
+Spend your first two days on the classic sights: the Acropolis at opening time, the Acropolis Museum, the Ancient Agora, the old streets of Plaka and Anafiotika, and the Central Market. Our Athens itinerary has a full plan for two days in Athens.
+
+On day 3, visit the National Archaeological Museum in the morning, then drive down the coast to the Temple of Poseidon at Cape Sounion for sunset, about an hour and a half each way.
+
+**A local tip:** pick up your rental car on day 4 rather than at the airport. You won't need it in Athens, where traffic and parking are hard work.
+
+## Day 4: Delphi
+
+Drive about two and a half hours north-west to Delphi, which the ancient Greeks believed was the centre of the world. The Sanctuary of Apollo, where the oracle gave her prophecies, climbs the slope of Mount Parnassus above a valley of olive trees that runs down to the sea. Start at the museum, walk up through the Treasury of the Athenians and the theatre to the stadium, then see the round Tholos a short walk down the road.
+
+Stay the night in Delphi or in Arachova, a mountain village nearby with stone houses and great tavernas.
+
+## Day 5: Meteora
+
+Continue north, about three and a half hours' drive, to Meteora. Here, Orthodox monasteries sit on top of huge sandstone pillars, some rising hundreds of metres above the plain. Six are still active and open to visitors on a rotating schedule, so check which are open that day. Visit two or three, then watch sunset from one of the viewpoints along the road.
+
+Stay in Kalambaka or the village of Kastraki, right under the rocks.
+
+**A local tip:** dress for the monasteries. Shoulders and knees should be covered, and women are usually asked to wear a skirt. Most monasteries lend wraps at the door.
+
+## Day 6: back to Athens
+
+See one more monastery early, before the tour buses, then drive back to Athens, about four and a half hours. Alternatively, drop the car in Kalambaka and take the train to Athens. Spend the night near Piraeus or Rafina port, or back in the centre for a last dinner in the city.
+
+## Days 7 to 9: Naxos
+
+Take the morning ferry to Naxos. Spend the first day on the long sandy beaches south of Naxos Town, like Agios Prokopios and Plaka. On the second, drive into the mountain villages: Halki, Filoti and the marble lanes of Apiranthos. Leave time for sunset at the Portara, the giant marble gateway beside the harbour.
+
+Prefer something a bit livelier? Swap Naxos for Paros. Our guide to Naxos vs Paros explains the difference.
+
+## Days 10 to 14: Santorini
+
+The fast ferry from Naxos to Santorini takes about one and a half to two hours. With four nights, you can take Santorini slowly: walk the caldera path from Fira to Oia, spend a morning tasting wine around Pyrgos and Megalochori, swim at the black-sand beaches of the south, and sail around the volcano at sunset. Fly home from Santorini on day 14, or take a short flight to Athens for your connection.
+
+If you'd rather end the trip with beaches and nightlife, our guide to Santorini vs Mykonos compares the two.
+
+## Another way to spend 2 weeks in Greece: islands and Crete
+
+If you'd rather spend all your time by the sea, try this version instead:
+
+- **Days 1 and 2:** Athens, 2 nights
+- **Days 3 to 6:** Paros or Naxos, 4 nights
+- **Days 7 to 9:** Santorini, 3 nights
+- **Days 10 to 14:** Crete (Chania), 4 nights, flying home on day 14
+
+Fast ferries link Santorini and Crete in summer. In Crete, base yourselves in Chania and use a car to reach the lagoon at Balos, the beach at Elafonisi and the Samaria Gorge. If you only have 10 days, our 10-day island hopping itinerary covers Athens, Paros, Naxos and Santorini.
+
+A third option for history lovers swaps the islands for the Peloponnese: Nafplio, Epidaurus, Mycenae and ancient Olympia, followed by a few days on an island.
+
+## Getting around in two weeks
+
+- **Car on the mainland.** A rental car is the easiest way to see Delphi and Meteora. Roads are good, and the national highways have tolls.
+- **Ferries for the islands.** Book in advance for June to September. Conventional ferries are cheaper and steadier, fast boats are quicker.
+- **Domestic flights.** Short flights from Athens to the islands can save half a day.
+- **Timing.** Spring and autumn are perfect for this route, because the mainland is pleasant and the sea is warm enough by late May. Our guide to the best time to visit Greece covers each month.
+
+## Is 2 weeks in Greece enough?
+
+Two weeks in Greece is enough for a rich first trip: one great city, the mainland highlights and two islands, without rushing. You won't see everything, and that's fine. Our list of must-see things in Greece has plenty of ideas for the next trip.
+
+The best 2 week Greece itinerary is the one built around you, though: how fast you like to travel, what you love, and when you can go. Our Greece planner, Christos, is Greek and plans routes like this every day, from where to stop for lunch between Delphi and Meteora to which ferry is worth the early start.
+
+Ready to plan your two weeks? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

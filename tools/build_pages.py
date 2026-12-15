@@ -6,7 +6,8 @@
 Content lives in tools/countries.py. The trip form and the footer are copied
 from index.html each time, so edit them there and re-run this script.
 Writes <slug>/index.html for every country (served as /greece/, /italy/, ...).
-The Terms (/terms/) and Privacy Policy (/privacy/) are built from tools/legal/*.md.
+The Terms (/terms/) and Privacy Policy (/privacy/) are built from tools/legal/*.md,
+and the blog (/blog/) from tools/blog/*.md (see tools/blog.py and tools/blog_posts.py).
 """
 import datetime
 import hashlib
@@ -21,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from countries import COUNTRIES, HOMEPAGE_DAY_PHOTOS, HOMEPAGE_HERO_PHOTOS, LICENSES  # noqa: E402
 from fetch_photos import local_name  # noqa: E402
+import blog  # noqa: E402
 
 SITE = "https://travelpersonally.com"
 BRAND = "Travel Personally"
@@ -508,6 +510,19 @@ def credits_page(footer):
 {rows}
       </ul>
     </section>''')
+    seen_blog = []
+    for bp in blog.BLOG_POSTS:
+        for im in [bp["hero"]] + [f[1] for f in bp["figures"]] + bp.get("itinerary", []):
+            if "file" in im and im not in seen_blog:
+                seen_blog.append(im)
+    if seen_blog:
+        rows = "\n".join(f'        <li><strong>{esc(im["caption"])}</strong>. {credit(im)}</li>' for im in seen_blog)
+        sections.append(f'''    <section class="credits-country">
+      <h2><a href="../blog/">Blog</a></h2>
+      <ul>
+{rows}
+      </ul>
+    </section>''')
     body = "\n".join(sections)
     nav_html = subpage_nav()
     return f'''<!DOCTYPE html>
@@ -745,8 +760,9 @@ def main():
         with open(os.path.join(ROOT, slug, "index.html"), "w", encoding="utf-8") as f:
             f.write(legal_page(slug, title, description, footer))
         print(f"wrote {slug}/index.html")
+    blog_urls = blog.build(ROOT, SITE, BRAND, GOOGLE_TAG, subpage_nav(), footer, img_src, credit, ASSET_V)
     urls = ([SITE + "/"] + [f"{SITE}/{c['slug']}/" for c in COUNTRIES]
-            + [f"{SITE}/{slug}/" for slug, _, _ in LEGAL_PAGES])
+            + [f"{SITE}/{slug}/" for slug, _, _ in LEGAL_PAGES] + blog_urls)
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in urls:

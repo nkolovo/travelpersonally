@@ -1,0 +1,101 @@
+---
+title: 2 week Italy itinerary: Venice, Florence, Tuscany, Rome and the Amalfi Coast
+meta_title: 2 Week Italy Itinerary: Venice, Florence, Rome & Amalfi
+description: A 2 week Italy itinerary for a first trip: Venice, Florence, Tuscany, Rome and the Amalfi Coast by train, plus routes for the lakes, Sicily and Puglia.
+keyword: 2 week italy itinerary
+---
+
+This 2 week Italy itinerary is the route we recommend most for a first visit: Venice, Florence, the Tuscan countryside, Rome and the Amalfi Coast. It covers the places most people dream about, in an order that flows from north to south by fast train, with enough time in each to enjoy it rather than just tick it off.
+
+Two weeks sounds like a lot, but Italy has more than enough to fill it. The trick is choosing a route that doesn't double back, and leaving room for long lunches, evening walks and the moments that make a trip to Italy what it is. Below is the day-by-day plan, other ways to spend two weeks in Italy, and our tips for getting around.
+
+## 2 week Italy itinerary at a glance
+
+[[itinerary]]
+title: Venice to the Amalfi Coast
+meta: 14 days · Venice, Florence, Tuscany, Rome, Amalfi Coast
+== Days 1–2 | Venice | Canals, <em>early and late</em>
+- Day 1 | Lanes and the Grand Canal | St Mark's and the Doge's Palace with booked tickets, vaporetto 1 at sunset.
+- Day 2 | Murano and Burano | Glass makers and painted houses, then cicchetti in a bacaro.
+note: Stay the night. Venice is a different city once the day visitors leave.
+== Days 3–5 | Florence | The Renaissance, <em>up close</em>
+- Day 3 | Fast train to Florence | About 2 hours. Climb the Duomo, cross the Ponte Vecchio.
+- Day 4 | The Uffizi and the David | Both booked in advance.
+- Day 5 | Pitti Palace and Boboli | Sunset at Piazzale Michelangelo.
+== Days 6–7 | Tuscany | Cypress roads and <em>wine country</em>
+- Day 6 | Into the Val d'Orcia | Pick up a car, check into a farm stay.
+- Day 7 | Siena and the hill towns | Montepulciano, Pienza and a family winery.
+== Days 8–10 | Rome | Ancient Rome and <em>long dinners</em>
+- Day 8 | Train to Rome | About 1.5 hours. The Colosseum and the Forum.
+- Day 9 | The Vatican | The museums, the Sistine Chapel and St Peter's, early.
+- Day 10 | Rome on foot | The Pantheon, Trevi and Piazza Navona, dinner in Trastevere.
+planb: Vatican sold out? An early-entry guided visit is booked instead.
+== Days 11–14 | Amalfi Coast | Lemons, cliffs and <em>the sea</em>
+- Day 11 | Train to Naples, transfer to the coast | Positano, Amalfi or Ravello.
+- Day 12 | A day on a boat | Along the coast, swimming in the coves.
+- Day 13 | The Path of the Gods, or Capri | High above the sea, or the Blue Grotto.
+- Day 14 | Fly home from Naples | 
+[[/itinerary]]
+
+Fly into Venice and home from Naples, so you never retrace your steps.
+
+## Days 1 and 2: Venice
+
+Venice is best in the early morning and late evening, after the day visitors have left. Spend your first day getting lost in the lanes away from St Mark's Square, then see the basilica and the Doge's Palace with booked tickets. Ride vaporetto line 1 down the Grand Canal at sunset.
+
+On day 2, take a boat to the glass-making island of Murano and the colourful fishing village of Burano. In the evening, go for *cicchetti*, small Venetian snacks, with a glass of wine in a *bacaro*, a traditional wine bar.
+
+**A local tip:** on busy days in spring and early summer, Venice charges day visitors an entry fee. Hotel guests don't pay it, which is one more reason to stay the night.
+
+## Days 3 to 5: Florence
+
+The fast train to Florence takes about two hours. Florence is the cradle of the Renaissance, and three days lets you see the highlights without museum fatigue.
+
+- **Day 3:** Climb Brunelleschi's dome on the Duomo, then walk across the Ponte Vecchio to the Oltrarno, the artisan side of the river.
+- **Day 4:** The Uffizi Gallery in the morning, Michelangelo's David at the Accademia in the afternoon. Book both in advance.
+- **Day 5:** The Pitti Palace and Boboli Gardens, then sunset at Piazzale Michelangelo, with the whole city below you.
+
+Eat *bistecca alla fiorentina*, a thick T-bone steak grilled over coals, at least once, and try a *lampredotto* sandwich from a street stall if you're brave.
+
+## Days 6 and 7: Tuscany
+
+Pick up a rental car and head into the countryside. Stay at an *agriturismo*, a farm stay, or a small hotel in the Val d'Orcia, the landscape of cypress-lined roads and golden hills you've seen on postcards. Visit Siena's shell-shaped Piazza del Campo, the hill towns of Montepulciano and Pienza, and taste Brunello and Vino Nobile at a family winery.
+
+Return the car in Florence or Chiusi and take the train to Rome.
+
+## Days 8 to 10: Rome
+
+The train from Florence to Rome takes about an hour and a half.
+
+- **Day 8:** Ancient Rome: the Colosseum, the Roman Forum and the Palatine Hill. Book a timed ticket in advance.
+- **Day 9:** The Vatican Museums and the Sistine Chapel, then St Peter's Basilica. Go early or late to avoid the worst of the crowds.
+- **Day 10:** The Pantheon, the Trevi Fountain, Piazza Navona and the Spanish Steps on foot, then dinner in Trastevere.
+
+**A local tip:** Romans eat dinner late, from around 8.30 pm. Try the four classic Roman pastas: *cacio e pepe*, *carbonara*, *amatriciana* and *gricia*.
+
+## Days 11 to 14: the Amalfi Coast
+
+Take the fast train to Naples, about an hour and ten minutes, then continue to the coast by private transfer, or by train and ferry. Base yourselves in Positano for the views, Amalfi for convenience or Ravello for peace and gardens.
+
+Spend your days on a boat along the coast, walking the Path of the Gods high above the sea, and taking a day trip to Capri for the Blue Grotto and the views from Anacapri. Eat lemon everything, and finish with *limoncello*. Fly home from Naples on day 14.
+
+## Other ways to spend 2 weeks in Italy
+
+The classic route isn't the only one. A few alternatives we love:
+
+- **The lakes and the north:** Milan, Lake Como, the Dolomites and Verona, then Venice. Best for scenery and hiking.
+- **Sicily:** Palermo, Cefalù, Taormina, Mount Etna, Syracuse and the Valley of the Temples. Best for food, history and a road trip.
+- **Puglia and the south:** Bari, the trulli houses of Alberobello, Ostuni, Lecce and the beaches of the Salento. Best for slow travel and fewer crowds.
+- **Rome, Tuscany and Umbria:** a slower version of the classic route, with more time in the hill towns of Tuscany and Umbria.
+
+## Getting around Italy by train
+
+Italy's high-speed trains are fast, comfortable and right in the city centres. Venice, Florence, Rome and Naples are all connected directly. Book in advance for the best fares, especially in summer, and remember that you don't need a car until you reach the countryside. In the cities, a car is more trouble than help: many historic centres are restricted traffic zones with heavy fines.
+
+## Is 2 weeks in Italy enough?
+
+Two weeks in Italy is enough to see the highlights of the classic route at a comfortable pace, or to explore one region in depth. You won't see everything, and that's the best excuse to come back.
+
+The best 2 week Italy itinerary is the one shaped around you: your pace, your interests and when you travel. Our Italy planner lives in Italy and knows which hotels, guides and trattorias are worth your time, and how to avoid the queues.
+
+Ready to start planning? [Tell our Italy planner a little about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your two weeks in Italy. The first conversation is free and there's no commitment.

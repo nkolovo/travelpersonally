@@ -1,0 +1,449 @@
+"""The blog: blog/index.html and blog/<slug>/index.html, from tools/blog/*.md.
+
+Called by build_pages.py (python3 tools/build_pages.py builds everything).
+Which photos go where, internal links and related posts are set in tools/blog_posts.py.
+"""
+import datetime
+import html
+import json
+import math
+import os
+import re
+
+from blog_posts import BLOG_POSTS  # noqa: F401 (build_pages.py reads it from here too)
+
+esc = html.escape
+PLANNERS = {
+    # country slug -> (planner name for the call to action, photo or None)
+    "greece": ("Christos", "images/planners/chris-face.jpg"),
+    "italy": (None, None),  # no named Italy planner yet
+}
+
+
+def read_post(slug, root):
+    text = open(os.path.join(root, "tools", "blog", slug + ".md"), encoding="utf-8").read()
+    m = re.match(r"---\n(.*?)\n---\n", text, re.S)
+    meta = dict(line.split(": ", 1) for line in m.group(1).split("\n"))
+    return meta, text[m.end():].strip()
+
+
+def inline(t):
+    t = esc(t, quote=False)
+    t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    return re.sub(r"(?<![\w*])\*(?!\s)(.+?)\*(?!\w)", r"<em>\1</em>", t)
+
+
+def add_links(md, links):
+    """The first time each phrase appears in body text (not a heading, table or existing link), link it."""
+    lines = md.split("\n")
+    for phrase, slug in links:
+        for i, line in enumerate(lines):
+            if line.startswith(("#", "|")) or phrase not in line:
+                continue
+            # skip a phrase that's already inside [link text]
+            pos = line.find(phrase)
+            if line.rfind("[", 0, pos) > line.rfind("]", 0, pos):
+                continue
+            lines[i] = line[:pos] + f"[{phrase}](../{slug}/)" + line[pos + len(phrase):]
+            break
+        else:
+            print("  blog: link text not found:", phrase)
+    return "\n".join(lines)
+
+
+def table_html(lines):
+    rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lines if not re.match(r"^\|[\s|:-]+\|$", l)]
+    head, body = rows[0], rows[1:]
+    cmp = (" cmp" if head[0] == "" else "") + (" wide" if len(head) >= 4 else "")
+    th = "".join(f'<th scope="col">{inline(c)}</th>' for c in head)
+    trs = []
+    for r in body:
+        tds = "".join(f'<td data-label="{esc(head[j])}">{inline(c)}</td>' for j, c in enumerate(r))
+        trs.append(f"      <tr>{tds}</tr>")
+    return (f'<div class="post-table{cmp}"><table>\n  <thead><tr>{th}</tr></thead>\n  <tbody>\n'
+            + "\n".join(trs) + "\n  </tbody>\n</table></div>")
+
+
+def slugify(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+
+def facts(line):
+    """':: High 23°C | Sea 18 to 19°C | Moderate' -> a row of small fact pills.
+    The last pill is the crowd level, coloured calm / busy / peak."""
+    parts = [x.strip() for x in line[2:].split("|")]
+    pills = []
+    for i, x in enumerate(parts):
+        if i == len(parts) - 1:
+            low = x.lower()
+            level = "peak" if "peak" in low else "calm" if "quiet" in low else "busy"
+            pills.append(f'<span class="pill crowd-{level}">{inline(x)}</span>')
+        else:
+            label, _, value = x.partition(" ")
+            pills.append(f'<span class="pill"><small>{esc(label)}</small> {inline(value)}</span>')
+    return '<p class="facts">' + "".join(pills) + "</p>"
+
+
+def itinerary_box(block, photos, planner, prefix, img_src):
+    """[[itinerary]] ... [[/itinerary]] -> the same tabbed itinerary card as the homepage's sample
+    trip (css .doc, tabs handled by js/site.js). Lines: "title: ", "meta: ", then per tab
+    "== tab label | place | heading", "- when | what | why" stops, optional "note: " and "planb: ".
+    photos = one cover photo per tab (the cover swaps when a tab is picked)."""
+    title = meta = ""
+    tabs = []
+    for line in block.strip().split("\n")[1:-1]:
+        if line.startswith("title: "):
+            title = line[7:]
+        elif line.startswith("meta: "):
+            meta = line[6:]
+        elif line.startswith("== "):
+            label, place, heading = (x.strip() for x in line[3:].split("|"))
+            tabs.append({"label": label, "place": place, "heading": heading, "stops": [], "note": "", "planb": ""})
+        elif line.startswith("- "):
+            when, what, why = (x.strip() for x in (line[2:] + "|").split("|")[:3])
+            tabs[-1]["stops"].append((when, what, why))
+        elif line.startswith("note: "):
+            tabs[-1]["note"] = line[6:]
+        elif line.startswith("planb: "):
+            tabs[-1]["planb"] = line[7:]
+    name, photo = planner
+    signer = name or "Your planner"
+    face = f'<img src="{prefix}{photo}" alt=""/>' if photo else "TP"
+    btns, panels = [], []
+    for i, t in enumerate(tabs, 1):
+        on = i == 1
+        im = photos[i - 1] if i <= len(photos) else None
+        data = f' data-photo="{esc(img_src(im, 1200, prefix))}" data-alt="{esc(im["alt"])}"' if im else ""
+        btns.append(f'<button class="tab" role="tab" aria-selected="{str(on).lower()}" aria-controls="d{i}" id="t{i}"'
+                    f'{"" if on else " tabindex=\"-1\""}>{esc(t["label"])}</button>')
+        lis = "\n".join(f'<li><span class="t-time">{esc(w)}</span><div><div class="t-what">{esc(what)}</div>'
+                        + (f'<div class="t-why">{esc(why)}</div>' if why else "") + "</div></li>" for w, what, why in t["stops"])
+        extra = (f'<div class="planb"><b>Plan B</b><span>{esc(t["planb"])}</span></div>' if t["planb"] else "")
+        extra += (f'<div class="margin-note"><p>{esc(t["note"])}</p><span>— {esc(signer)}</span></div>' if t["note"] else "")
+        # the heading may carry <em> for the terracotta word, like the homepage
+        heading = esc(t["heading"]).replace("&lt;em&gt;", "<em>").replace("&lt;/em&gt;", "</em>")
+        panels.append(f'<div class="day{" active" if on else ""}" role="tabpanel" id="d{i}" aria-labelledby="t{i}"{data}{"" if on else " hidden"}>'
+                      f'<div class="day-head"><h3>{heading}</h3><span class="day-place">{esc(t["place"])}</span></div>'
+                      f'<ol class="timeline">\n{lis}\n</ol>{extra}</div>')
+    cover = photos[0] if photos else None
+    cover_html = (f'<div class="doc-cover"><img src="{esc(img_src(cover, 1200, prefix))}" alt="{esc(cover["alt"])}" loading="lazy"/></div>'
+                  if cover else "")
+    return f'''<div class="doc post-doc">
+{cover_html}
+<div class="doc-top"><div><div class="doc-title">{esc(title)}</div><div class="doc-meta">{esc(meta)}</div></div>
+<div class="doc-planner"><span class="face f1">{face}</span>Planned by {esc(signer)}</div></div>
+<div class="tabs" role="tablist" aria-label="Itinerary days">{"".join(btns)}</div>
+{chr(10).join(panels)}
+</div>'''
+
+
+def md_to_html(md, figure, itinerary=None):
+    """## / ### headings, paragraphs, - and 1. lists, pipe tables. figure(heading) returns
+    the <figure> to put right under a heading, or "". [[months]] ... [[/months]] wraps the
+    ### blocks between them in a grid of month cards; a ":: a | b | c" line is a row of fact pills."""
+    out, in_grid = [], False
+    boxes = []
+    if itinerary:
+        def stash(m):
+            boxes.append(itinerary(m.group(0)))
+            return f"[[box {len(boxes) - 1}]]"
+        md = re.sub(r"\[\[itinerary\]\].*?\[\[/itinerary\]\]", stash, md, flags=re.S)
+    for block in re.split(r"\n\s*\n", md.strip()):
+        lines = block.split("\n")
+        first = lines[0]
+        if first.startswith("[[box "):
+            out.append(boxes[int(first[6:-2])])
+        elif first == "[[months]]":
+            out.append('<div class="month-grid">')
+            in_grid = True
+        elif first == "[[/months]]":
+            out.append("</div>")
+            in_grid = False
+        elif first.startswith("### ") or first.startswith("## "):
+            level = 3 if first.startswith("### ") else 2
+            text = first[level + 1:]
+            rest = "".join(facts(l) if l.startswith(":: ") else f"<p>{inline(l)}</p>" for l in lines[1:])
+            h = f'<h{level} id="{slugify(text)}">{inline(text)}</h{level}>'
+            if in_grid:
+                out.append(f'<section class="month">{h}{rest}</section>')
+            else:
+                out += [h, figure(text), rest]
+        elif first.startswith("|"):
+            out.append(table_html(lines))
+        elif all(l.startswith("- ") for l in lines):
+            out.append("<ul>\n" + "\n".join(f"  <li>{inline(l[2:])}</li>" for l in lines) + "\n</ul>")
+        elif all(re.match(r"\d+\. ", l) or l.startswith("    ") for l in lines):
+            items = [re.sub(r"^\d+\. ", "", l) for l in lines if re.match(r"\d+\. ", l)]
+            out.append("<ol>\n" + "\n".join(f"  <li>{inline(i)}</li>" for i in items) + "\n</ol>")
+        else:
+            cls = ' class="tip"' if first.startswith("**A local tip:**") else ""
+            out.append(f"<p{cls}>" + inline(" ".join(lines)) + "</p>")
+    return "\n".join(x for x in out if x)
+
+
+def cta_card(last_p, country, planner, prefix):
+    """Turn the closing paragraph ("Still deciding? [Tell Christos ...](form) and you'll get back ...")
+    into the dark call-to-action card: a short question becomes its heading, the link its button."""
+    m = re.match(r"(.*?)\[([^\]]+)\]\(https://travelpersonally\.com/([a-z]+/#start)\)(.*)", last_p, re.S)
+    if not m:
+        return None
+    before, button, href, after = (x.strip() for x in m.groups())
+    name, photo = planner
+    if before.endswith("?") and len(before) < 60:
+        heading, text = before, button + " " + after
+    else:
+        heading = f"Plan your {country.title()} trip" + (f" with {name}" if name else "")
+        text = (before + " " + button + " " + after).strip()
+    img = f'<img src="{prefix}{photo}" alt="{esc(name)}, our {country.title()} planner"/>' if photo else ""
+    hand = f"Talk to {name}" if name else "Talk to a local planner"
+    return f'''<aside class="post-cta{"" if photo else " no-photo"}">
+  {img}
+  <div>
+    <span class="hand">{hand}</span>
+    <h2>{inline(heading)}</h2>
+    <p>{inline(text)}</p>
+    <a href="{prefix}{href}" class="btn">{esc(button)} <span class="arrow">→</span></a>
+  </div>
+</aside>'''
+
+
+def absolute(src, site):
+    return src if src.startswith("http") else f"{site}/{src}"
+
+
+def read_minutes(md):
+    return max(3, math.ceil(len(re.findall(r"\w+", md)) / 230))
+
+
+def nice_date(d):
+    return datetime.date.fromisoformat(d).strftime("%-d %B %Y")
+
+
+def card(p, meta, href_prefix, img_src, img_prefix):
+    im = p["hero"]
+    return f'''      <a class="blog-card" href="{href_prefix}{p["slug"]}/" data-country="{p["country"]}">
+        <img src="{img_src(im, 800, img_prefix)}" alt="{esc(im["alt"])}" loading="lazy"/>
+        <div>
+          <span class="eyebrow">{esc(p["country"].title())}</span>
+          <h3>{esc(meta["title"])}</h3>
+          <p>{esc(meta["description"])}</p>
+        </div>
+      </a>'''
+
+
+PER_PAGE = 9  # cards per blog index page (per filter)
+
+
+def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asset_v):
+    """Write blog/<slug>/index.html for every post and blog/index.html. Returns the URLs for the sitemap."""
+    posts = {p["slug"]: (p, *read_post(p["slug"], root)) for p in BLOG_POSTS}
+    listed = [t for t in posts.values() if not t[0].get("preview")]
+    deep_nav = nav_html.replace('href="../', 'href="../../')
+    deep_footer = footer.replace('href="../', 'href="../../')
+    fonts = ('<link rel="preconnect" href="https://fonts.googleapis.com"/>\n'
+             '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>\n'
+             '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700'
+             '&family=DM+Sans:opsz,wght@9..40,300..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet"/>')
+    urls = [f"{site}/blog/"]
+    for slug, (p, meta, md) in posts.items():
+        prefix = "../../"
+        md = add_links(md, p["links"])
+        paras = re.split(r"\n\s*\n", md)
+        cta = cta_card(paras[-1], p["country"], PLANNERS.get(p["country"], (None, None)), prefix)
+        if cta:
+            md = "\n\n".join(paras[:-1])
+        figs = dict(p["figures"])
+
+        def figure(heading):
+            for start, im in figs.items():
+                if heading.startswith(start):
+                    figs.pop(start)
+                    return (f'<figure class="post-fig"><img src="{img_src(im, 1200, prefix)}" alt="{esc(im["alt"])}" loading="lazy"/>'
+                            f'<figcaption>{esc(im["caption"])}. {credit(im, short=True)}</figcaption></figure>')
+            return ""
+        planner = PLANNERS.get(p["country"], (None, None))
+        body = md_to_html(md, figure, lambda b: itinerary_box(b, p.get("itinerary", []), planner, prefix, img_src)).replace('href="https://travelpersonally.com/', f'href="{prefix}')
+        hero = p["hero"]
+        url = f"{site}/blog/{slug}/"
+        if p.get("preview"):
+            # a design alternative to compare with p["preview"]: not listed, not indexed,
+            # and its canonical points at the real post
+            url = f"{site}/blog/{p['preview']}/"
+        else:
+            urls.append(url)
+        country = p["country"].title()
+        related = "\n".join(card(posts[r][0], posts[r][1], "../", img_src, prefix) for r in p["related"])
+        ld = {
+            "@context": "https://schema.org", "@type": "BlogPosting", "headline": meta["title"],
+            "description": meta["description"], "datePublished": p["date"], "dateModified": p["date"],
+            "mainEntityOfPage": url, "image": absolute(img_src(hero, 1920, ""), site),
+            "author": {"@type": "Organization", "name": brand, "url": site + "/"},
+            "publisher": {"@type": "Organization", "name": brand, "url": site + "/",
+                          "logo": {"@type": "ImageObject", "url": site + "/images/favicon.png"}},
+        }
+        page = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+{head_extra}
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>{esc(meta["meta_title"])} | {brand}</title>
+<meta name="description" content="{esc(meta["description"])}"/>
+<link rel="canonical" href="{url}"/>{chr(10) + '<meta name="robots" content="noindex, follow"/>' if p.get("preview") else ""}
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="{esc(meta["meta_title"])}"/>
+<meta property="og:description" content="{esc(meta["description"])}"/>
+<meta property="og:url" content="{url}"/>
+<meta property="og:image" content="{esc(ld["image"])}"/>
+<link rel="icon" href="{prefix}images/favicon.png"/>
+{fonts}
+<link rel="stylesheet" href="{prefix}css/site.css?v={asset_v}"/>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+</head>
+<body>
+<!-- Generated by tools/build_pages.py from tools/blog/{slug}.md and tools/blog_posts.py. Edit those, not this file. -->
+
+{deep_nav}
+
+<main>
+<header class="post-head">
+  <div class="wrap">
+    <p class="post-crumbs"><a href="../">Blog</a> · <a href="{prefix}{p["country"]}/">{country}</a></p>
+    <span class="eyebrow">{country} travel guide</span>
+    <h1>{esc(meta["title"])}</h1>
+    <p class="post-meta"><span>By the <strong>{brand}</strong> {country} team</span><span>{nice_date(p["date"])}</span><span>{read_minutes(md)} min read</span></p>
+  </div>
+</header>
+<figure class="post-hero">
+  <img src="{img_src(hero, 1920, prefix)}" alt="{esc(hero["alt"])}"/>
+  <figcaption>{esc(hero["caption"])}. {credit(hero, short=True)}</figcaption>
+</figure>
+<article class="post-body">
+{body}
+{cta or ""}
+</article>
+<section class="post-foot">
+  <div class="wrap">
+    <h2>Keep reading</h2>
+    <div class="blog-grid">
+{related}
+    </div>
+  </div>
+</section>
+</main>
+
+{deep_footer}
+
+<script src="{prefix}js/site.js?v={asset_v}"></script>
+</body>
+</html>
+'''
+        d = os.path.join(root, "blog", slug)
+        os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page)
+        print("wrote blog/" + slug + "/index.html")
+        if figs:
+            print("  blog: no heading for figures", list(figs))
+
+    order = sorted(listed, key=lambda t: (t[0]["country"] != "greece", t[0]["country"]))
+    cards = "\n".join(card(p, meta, "", img_src, "../") for p, meta, _ in order)
+    counts = {}
+    for p, _, _ in order:
+        counts[p["country"]] = counts.get(p["country"], 0) + 1
+    chips = "\n".join(
+        [f'      <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All <span>{len(order)}</span></button>']
+        + [f'      <button type="button" class="chip" data-filter="{c}" aria-pressed="false">{esc(c.title())} <span>{n}</span></button>'
+           for c, n in counts.items()])
+    index = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+{head_extra}
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Travel guides and itineraries | {brand}</title>
+<meta name="description" content="Itineraries, island comparisons and when-to-go guides for Greece and Italy, written by our local trip planners."/>
+<link rel="canonical" href="{site}/blog/"/>
+<link rel="icon" href="../images/favicon.png"/>
+{fonts}
+<link rel="stylesheet" href="../css/site.css?v={asset_v}"/>
+</head>
+<body>
+<!-- Generated by tools/build_pages.py from tools/blog/*.md. Edit those, not this file. -->
+
+{nav_html}
+
+<main class="blog-index">
+  <div class="wrap">
+    <span class="eyebrow">The blog</span>
+    <h1 class="h2">Travel guides from <em>our local planners</em></h1>
+    <p class="lede">Itineraries, island comparisons and when-to-go advice, written by the people who plan these trips every day.</p>
+    <div class="blog-filter" role="group" aria-label="Filter guides by country">
+{chips}
+    </div>
+    <div class="blog-grid" id="blogGrid" data-per-page="{PER_PAGE}">
+{cards}
+    </div>
+    <div class="blog-pages" id="blogPages" role="navigation" aria-label="Blog pages" hidden></div>
+  </div>
+</main>
+<script>
+/* Country filter + pagination. All cards are in the HTML (crawlable); this only hides some.
+   State lives in the URL (?country=greece&page=2) so a filtered page can be linked and shared. */
+(function () {{
+  var grid = document.getElementById("blogGrid"), pager = document.getElementById("blogPages");
+  var cards = [].slice.call(grid.querySelectorAll(".blog-card"));
+  var chips = [].slice.call(document.querySelectorAll(".blog-filter .chip"));
+  var per = +grid.dataset.perPage || 9;
+  var q = new URLSearchParams(location.search);
+  var country = q.get("country") || "all", page = Math.max(1, +q.get("page") || 1);
+  if (!chips.some(function (c) {{ return c.dataset.filter === country; }})) country = "all";
+  function render(scroll) {{
+    var shown = cards.filter(function (c) {{ return country === "all" || c.dataset.country === country; }});
+    var pages = Math.max(1, Math.ceil(shown.length / per));
+    if (page > pages) page = pages;
+    cards.forEach(function (c) {{ c.hidden = true; }});
+    shown.slice((page - 1) * per, page * per).forEach(function (c) {{ c.hidden = false; }});
+    chips.forEach(function (c) {{
+      var on = c.dataset.filter === country;
+      c.classList.toggle("is-on", on); c.setAttribute("aria-pressed", on);
+    }});
+    pager.innerHTML = "";
+    pager.hidden = pages < 2;
+    function btn(label, n, extra) {{
+      var b = document.createElement("button");
+      b.type = "button"; b.innerHTML = label; b.className = extra || "";
+      if (n === page && !extra) {{ b.className = "is-on"; b.setAttribute("aria-current", "page"); }}
+      if (n < 1 || n > pages) b.disabled = true;
+      b.addEventListener("click", function () {{ page = n; render(true); }});
+      pager.appendChild(b);
+    }}
+    if (pages > 1) {{
+      btn("&larr;<span> Newer</span>", page - 1, "step");
+      for (var i = 1; i <= pages; i++) btn(String(i), i);
+      btn("<span>Older </span>&rarr;", page + 1, "step");
+    }}
+    var u = new URLSearchParams();
+    if (country !== "all") u.set("country", country);
+    if (page > 1) u.set("page", page);
+    var qs = u.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
+    if (scroll) document.querySelector(".blog-filter").scrollIntoView({{ behavior: "smooth", block: "start" }});
+  }}
+  chips.forEach(function (c) {{
+    c.addEventListener("click", function () {{ country = c.dataset.filter; page = 1; render(false); }});
+  }});
+  render(false);
+}})();
+</script>
+
+{footer}
+
+<script src="../js/site.js?v={asset_v}"></script>
+</body>
+</html>
+'''
+    os.makedirs(os.path.join(root, "blog"), exist_ok=True)
+    open(os.path.join(root, "blog", "index.html"), "w", encoding="utf-8").write(index)
+    print("wrote blog/index.html")
+    return urls

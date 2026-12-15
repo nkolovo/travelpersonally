@@ -476,7 +476,7 @@ footer a:hover{color:var(--saffron)}
   .trust-row{grid-template-columns:1fr;justify-content:start}
   .trust-ic{flex-basis:40px;height:40px}
   .how{padding:2.5rem 0 5rem}
-  /* Chris's line breaks are for wide screens; on phones the text just flows */
+  /* Christos's line breaks are for wide screens; on phones the text just flows */
   .step p br,.sample-copy .lede br{display:none}
   .hero-lede p+p{margin-top:.2rem}
   .hero-lede,.sample-copy .lede{line-height:1.55}
@@ -633,3 +633,127 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
   .planner.big.solo .portrait{max-width:none;aspect-ratio:4/5}
   .planner.big.solo h3{font-size:1.7rem}
 }
+
+/* ── BLOG (blog/ and blog/<slug>/, built by tools/blog.py from tools/blog/*.md) ── */
+.post-head{padding:8.5rem 0 2.2rem}
+.post-head .wrap,.post-body,.post-foot .wrap{max-width:780px}
+.post-crumbs{font-size:.82rem;color:var(--muted);margin-bottom:1.2rem}
+.post-crumbs a{border-bottom:1px solid var(--sand-2)}
+.post-crumbs a:hover{color:var(--terracotta)}
+.post-head h1{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.08;margin:.9rem 0 1.1rem}
+.post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;font-size:.86rem;color:var(--muted)}
+.post-meta img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.post-meta strong{color:var(--ink);font-weight:600}
+.post-hero{max-width:1100px;margin:0 auto 3rem;padding:0 24px}
+.post-hero img{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.post-hero figcaption,.post-fig figcaption{font-size:.76rem;color:var(--muted);margin-top:.6rem}
+.post-hero figcaption a,.post-fig figcaption a{text-decoration:underline;text-underline-offset:2px}
+.post-body{margin:0 auto;padding:0 24px 3rem;font-size:1.06rem;line-height:1.75;color:var(--ink-soft)}
+.post-body>p:first-child{font-size:1.2rem;line-height:1.65;color:var(--ink)}
+.post-body p{margin-bottom:1.15rem}
+.post-body h2{font-size:clamp(1.6rem,2.8vw,2.1rem);line-height:1.15;color:var(--ink);margin:3rem 0 1rem;scroll-margin-top:6rem}
+.post-body h3{font-size:1.3rem;color:var(--ink);margin:2rem 0 .6rem}
+.post-body strong{color:var(--ink);font-weight:600}
+.post-body a{color:var(--terracotta-dk);text-decoration:underline;text-decoration-color:var(--saffron);text-decoration-thickness:2px;text-underline-offset:3px}
+.post-body a:hover{color:var(--terracotta)}
+.post-body ul,.post-body ol{margin:0 0 1.3rem 1.3rem;display:grid;gap:.55rem}
+.post-body li::marker{color:var(--terracotta);font-weight:600}
+.post-body .tip{position:relative;background:var(--saffron-lt);border-radius:16px;padding:1.3rem 1.5rem 1.2rem 1.5rem;margin:1.8rem 0;color:var(--ink)}
+.post-body .tip strong:first-child{display:block;font-family:var(--hand);font-size:1.55rem;line-height:1;color:var(--terracotta-dk);margin-bottom:.4rem}
+.post-fig{margin:2.2rem 0}
+.post-fig img{width:100%;border-radius:16px;aspect-ratio:3/2;object-fit:cover}
+
+/* Tables: a card with a dark header; on phones each row becomes its own small card */
+.post-table{margin:1.8rem 0 2rem;border-radius:18px;overflow:hidden;background:var(--white);box-shadow:0 14px 40px -22px rgba(60,35,15,.35),0 0 0 1px var(--line)}
+.post-table table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.5}
+.post-table thead th{background:var(--ink);color:var(--limewash);text-align:left;padding:.95rem 1.1rem;font-family:var(--serif);font-weight:500;font-size:1.05rem;letter-spacing:0}
+.post-table thead th:empty{background:var(--ink)}
+.post-table td{padding:.85rem 1.1rem;vertical-align:top;color:var(--ink-soft);border-top:1px solid var(--line)}
+.post-table tbody tr:nth-child(even) td{background:rgba(243,233,216,.38)}
+.post-table tbody tr:hover td{background:var(--saffron-lt)}
+.post-table td:first-child{color:var(--ink);font-weight:600}
+.post-table.cmp td:first-child{width:22%;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terracotta);padding-top:1.05rem}
+@media (min-width:1080px){.post-table.wide{margin-left:-80px;margin-right:-80px}}
+.post-table.cmp thead th:not(:first-child){border-left:1px solid rgba(255,255,255,.12)}
+.post-table.cmp td:not(:first-child){border-left:1px solid var(--line)}
+@media (max-width:640px){
+  .post-table{background:none;box-shadow:none;border-radius:0;overflow:visible}
+  .post-table table,.post-table tbody,.post-table tr,.post-table td{display:block;width:100%}
+  .post-table thead{display:none}
+  .post-table tr{background:var(--white);border-radius:14px;box-shadow:0 0 0 1px var(--line),0 10px 26px -20px rgba(60,35,15,.4);margin-bottom:.8rem;overflow:hidden}
+  .post-table tbody tr:nth-child(even) td,.post-table tbody tr:hover td{background:none}
+  .post-table td{border:0;padding:.35rem 1rem}
+  .post-table td::before{content:attr(data-label);display:block;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .post-table td:first-child,.post-table.cmp td:first-child{width:auto;background:var(--ink)!important;color:var(--limewash);font-family:var(--serif);font-size:1.08rem;font-weight:500;letter-spacing:0;text-transform:none;padding:.7rem 1rem}
+  .post-table td:first-child::before{display:none}
+  .post-table td:nth-child(2){padding-top:.75rem}
+  .post-table td:last-child{padding-bottom:.85rem}
+  .post-table.cmp td:not(:first-child){border:0}
+}
+
+/* Planner call to action at the end of a post */
+.post-cta{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center;background:var(--ink);color:var(--limewash);border-radius:var(--radius);padding:2rem 2.2rem;margin:2.5rem 0 1rem;box-shadow:var(--shadow)}
+.post-cta img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--saffron)}
+.post-cta .hand{color:var(--saffron);font-size:1.5rem;line-height:1}
+.post-cta h2{font-size:1.6rem;margin:.3rem 0 .5rem;color:var(--limewash)}
+.post-cta p{color:rgba(251,247,240,.78);font-size:.98rem;margin-bottom:1.1rem}
+.post-cta.no-photo{grid-template-columns:1fr}
+@media (max-width:640px){.post-cta{grid-template-columns:1fr;padding:1.6rem}}
+
+/* Related posts and the blog index */
+.post-foot{padding:1rem 0 6rem}
+.post-foot h2{font-size:1.7rem;margin-bottom:1.2rem}
+.post-foot .wrap{max-width:1100px}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.6rem}
+.blog-card{display:flex;flex-direction:column;background:var(--white);border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line);transition:transform .25s,box-shadow .25s}
+.blog-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.blog-card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.blog-card div{padding:1.1rem 1.3rem 1.4rem}
+.blog-card .eyebrow{font-size:.66rem}
+.blog-card h3{font-size:1.3rem;line-height:1.2;margin:.5rem 0 .5rem}
+.blog-card p{font-size:.9rem;color:var(--ink-soft);line-height:1.55}
+.blog-index{padding:8.5rem 0 6rem}
+.blog-index .lede{margin-bottom:2.6rem;max-width:620px}
+.post-body .post-cta a.btn{color:var(--white);text-decoration:none}
+.post-table:not(.cmp) td:first-child{white-space:nowrap}
+/* Month cards: the alternative to a month table (blog/best-time-to-visit-greece-sections/) */
+.month-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.8rem -80px 2rem}
+.month{background:var(--white);border-radius:16px;padding:1.1rem 1.2rem 1.15rem;box-shadow:0 0 0 1px var(--line),0 12px 30px -24px rgba(60,35,15,.45);border-top:4px solid var(--saffron)}
+.post-body .month h3{font-size:1.15rem;margin:0 0 .6rem}
+.post-body .month p{font-size:.92rem;line-height:1.55;margin:0}
+.post-body .facts{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .65rem}
+.pill{display:inline-flex;align-items:baseline;gap:.3rem;font-size:.8rem;font-weight:600;color:var(--ink);background:var(--sand);border-radius:100px;padding:.22rem .65rem;line-height:1.4}
+.pill small{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pill.crowd-calm{background:var(--olive-lt);color:var(--olive-dk)}
+.pill.crowd-busy{background:var(--saffron-lt);color:#8a5a06}
+.pill.crowd-peak{background:#F6D3C4;color:var(--terracotta-dk)}
+@media (max-width:1079px){.month-grid{margin-left:0;margin-right:0;grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.month-grid{grid-template-columns:1fr}}
+/* Itinerary box inside a blog post (same .doc card as the homepage sample trip) */
+.post-body .post-doc{margin:2rem -80px 2.4rem;color:var(--ink)}
+.post-body .post-doc h3{margin:0}
+.post-body .post-doc ol.timeline{margin:0;gap:1.1rem}
+.post-body .post-doc .timeline li{display:grid}
+.post-body .post-doc .timeline li::marker{content:none}
+.post-body .post-doc p{margin:0}
+.post-doc .timeline{--t-col:58px}
+.post-doc .timeline li{grid-template-columns:var(--t-col) 1fr}
+.post-doc .timeline::before{left:calc(var(--t-col) + 8px)}
+.post-doc .timeline li::before{left:calc(var(--t-col) + 4px)}
+.post-doc .t-time{white-space:nowrap}
+.post-doc .margin-note{margin:1.4rem -34px -2.6rem auto}
+@media (max-width:1079px){.post-body .post-doc{margin-left:0;margin-right:0}.post-doc .margin-note{margin-right:0}}
+/* Blog index: country filter chips + pagination */
+.blog-filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem;scroll-margin-top:110px}
+.blog-filter .chip{font:inherit;font-size:.86rem;font-weight:600;letter-spacing:.02em;padding:.55rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.blog-filter .chip span{font-weight:500;opacity:.55;margin-left:.25rem}
+.blog-filter .chip:hover{border-color:var(--ink)}
+.blog-filter .chip.is-on{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.blog-grid .blog-card[hidden]{display:none}
+.blog-pages{display:flex;justify-content:center;flex-wrap:wrap;gap:.45rem;margin-top:3rem}
+.blog-pages[hidden]{display:none}
+.blog-pages button{font:inherit;font-size:.9rem;min-width:2.6rem;height:2.6rem;padding:0 .8rem;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
+.blog-pages button:hover:not(:disabled){border-color:var(--ink)}
+.blog-pages button.is-on{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.blog-pages button:disabled{opacity:.35;cursor:default}
+@media(max-width:560px){.blog-pages .step span{display:none}}
