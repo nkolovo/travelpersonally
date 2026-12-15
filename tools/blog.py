@@ -222,7 +222,7 @@ def nice_date(d):
 
 def card(p, meta, href_prefix, img_src, img_prefix):
     im = p["hero"]
-    return f'''      <a class="blog-card" href="{href_prefix}{p["slug"]}/">
+    return f'''      <a class="blog-card" href="{href_prefix}{p["slug"]}/" data-country="{p["country"]}">
         <img src="{img_src(im, 800, img_prefix)}" alt="{esc(im["alt"])}" loading="lazy"/>
         <div>
           <span class="eyebrow">{esc(p["country"].title())}</span>
@@ -230,6 +230,9 @@ def card(p, meta, href_prefix, img_src, img_prefix):
           <p>{esc(meta["description"])}</p>
         </div>
       </a>'''
+
+
+PER_PAGE = 9  # cards per blog index page (per filter)
 
 
 def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asset_v):
@@ -345,6 +348,13 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 
     order = sorted(listed, key=lambda t: (t[0]["country"] != "greece", t[0]["country"]))
     cards = "\n".join(card(p, meta, "", img_src, "../") for p, meta, _ in order)
+    counts = {}
+    for p, _, _ in order:
+        counts[p["country"]] = counts.get(p["country"], 0) + 1
+    chips = "\n".join(
+        [f'      <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All <span>{len(order)}</span></button>']
+        + [f'      <button type="button" class="chip" data-filter="{c}" aria-pressed="false">{esc(c.title())} <span>{n}</span></button>'
+           for c, n in counts.items()])
     index = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -368,11 +378,64 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
     <span class="eyebrow">The blog</span>
     <h1 class="h2">Travel guides from <em>our local planners</em></h1>
     <p class="lede">Itineraries, island comparisons and when-to-go advice, written by the people who plan these trips every day.</p>
-    <div class="blog-grid">
+    <div class="blog-filter" role="group" aria-label="Filter guides by country">
+{chips}
+    </div>
+    <div class="blog-grid" id="blogGrid" data-per-page="{PER_PAGE}">
 {cards}
     </div>
+    <div class="blog-pages" id="blogPages" role="navigation" aria-label="Blog pages" hidden></div>
   </div>
 </main>
+<script>
+/* Country filter + pagination. All cards are in the HTML (crawlable); this only hides some.
+   State lives in the URL (?country=greece&page=2) so a filtered page can be linked and shared. */
+(function () {{
+  var grid = document.getElementById("blogGrid"), pager = document.getElementById("blogPages");
+  var cards = [].slice.call(grid.querySelectorAll(".blog-card"));
+  var chips = [].slice.call(document.querySelectorAll(".blog-filter .chip"));
+  var per = +grid.dataset.perPage || 9;
+  var q = new URLSearchParams(location.search);
+  var country = q.get("country") || "all", page = Math.max(1, +q.get("page") || 1);
+  if (!chips.some(function (c) {{ return c.dataset.filter === country; }})) country = "all";
+  function render(scroll) {{
+    var shown = cards.filter(function (c) {{ return country === "all" || c.dataset.country === country; }});
+    var pages = Math.max(1, Math.ceil(shown.length / per));
+    if (page > pages) page = pages;
+    cards.forEach(function (c) {{ c.hidden = true; }});
+    shown.slice((page - 1) * per, page * per).forEach(function (c) {{ c.hidden = false; }});
+    chips.forEach(function (c) {{
+      var on = c.dataset.filter === country;
+      c.classList.toggle("is-on", on); c.setAttribute("aria-pressed", on);
+    }});
+    pager.innerHTML = "";
+    pager.hidden = pages < 2;
+    function btn(label, n, extra) {{
+      var b = document.createElement("button");
+      b.type = "button"; b.innerHTML = label; b.className = extra || "";
+      if (n === page && !extra) {{ b.className = "is-on"; b.setAttribute("aria-current", "page"); }}
+      if (n < 1 || n > pages) b.disabled = true;
+      b.addEventListener("click", function () {{ page = n; render(true); }});
+      pager.appendChild(b);
+    }}
+    if (pages > 1) {{
+      btn("&larr;<span> Newer</span>", page - 1, "step");
+      for (var i = 1; i <= pages; i++) btn(String(i), i);
+      btn("<span>Older </span>&rarr;", page + 1, "step");
+    }}
+    var u = new URLSearchParams();
+    if (country !== "all") u.set("country", country);
+    if (page > 1) u.set("page", page);
+    var qs = u.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
+    if (scroll) document.querySelector(".blog-filter").scrollIntoView({{ behavior: "smooth", block: "start" }});
+  }}
+  chips.forEach(function (c) {{
+    c.addEventListener("click", function () {{ country = c.dataset.filter; page = 1; render(false); }});
+  }});
+  render(false);
+}})();
+</script>
 
 {footer}
 
