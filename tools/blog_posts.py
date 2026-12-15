@@ -86,7 +86,6 @@ SANT_ANGELO = _p("Castel Sant'Angelo at dusk, Rome, Italy.jpg", "Castel Sant'Ang
 APPIAN = _p("Appian Way.jpg", "The ancient paving stones of the Appian Way, lined with umbrella pines", "The Appian Way, Rome", "Livioandronico2013", "CC BY-SA 4.0")
 SPANISH_STEPS = _p("Escalinata de la plaza de España, Roma, Italia, 2022-09-14, DD 20.jpg", "The Spanish Steps climbing to the church of Trinità dei Monti", "The Spanish Steps, Rome", "Diego Delso", "CC BY-SA 4.0")
 ORVIETO = _p("Duomo di Orvieto 2014.JPG", "The striped Gothic facade of Orvieto Cathedral", "Orvieto Cathedral", "Livioandronico2013", "CC BY-SA 3.0")
-CIVITA = _p("Civita (Bagnoregio) - Panorama.jpg", "Civita di Bagnoregio on its eroded hilltop, reached by a long footbridge", "Civita di Bagnoregio", "New2022", "CC BY-SA 4.0")
 OSTIA = _p("Theater (Ostia Antica).jpg", "The Roman theatre at Ostia Antica", "The theatre, Ostia Antica", "Rabax63", "CC BY-SA 4.0")
 POMPEII = _p("Forum (Pompeii) and the Vesuvio.jpg", "The forum of Pompeii with Mount Vesuvius behind", "The forum of Pompeii and Vesuvius", "Commonists", "CC BY-SA 4.0")
 MILAN_DUOMO = _p("Milan Duomo with tourists in Piazza.jpg", "The white marble facade of Milan Cathedral above the Piazza del Duomo", "The Duomo, Milan", "Daniel Case", "CC BY-SA 3.0")
@@ -109,7 +108,6 @@ AMALFI_DUOMO = _p("Duomo (Amalfi) 01.jpg", "The striped facade and steps of Amal
 CIMBRONE = _p("Cimbrone IMG 9843.JPG", "A shady pergola in the gardens of Villa Cimbrone in Ravello", "The gardens of Villa Cimbrone, Ravello", "Deror_avi", "CC BY-SA 4.0")
 PATH_OF_GODS = _p("Sentiero degli Dei 15 Campania.jpg", "The Amalfi Coast and the sea seen from the Path of the Gods", "The view from the Path of the Gods", "Wolfgang Moroder", "CC BY-SA 3.0")
 CAPRI = _p("Capri BW 2013-05-14 15-13-38 DxO.jpg", "The Faraglioni rocks off the coast of Capri", "The Faraglioni, Capri", "Berthold Werner", "CC BY-SA 3.0")
-SORRENTO = _p("Sorrento BW 2013-05-12 14-22-51.jpg", "Sorrento's houses on the cliffs above the sea", "Sorrento", "Berthold Werner", "CC BY-SA 3.0")
 POSITANO_TOWN = _p("Positano, Italia, 2023-03-26, DD 13.jpg", "Positano's houses tumbling down the cliffs to the sea", "Positano", "Diego Delso", "CC BY-SA 4.0")
 MANAROLA = _p("Manarola NW Cinque Terre Sep23 A7C 07233.jpg", "The colourful houses of Manarola on their rock above the sea", "Manarola, Cinque Terre", "Timothy A. Gonsalves", "CC BY-SA 4.0")
 VERNAZZA = _p("Vernazza dal Sentiero Azzurro.jpg", "Vernazza and its harbour seen from the Sentiero Azzurro", "Vernazza from the coastal path", "СССР", "CC BY-SA 2.5 CA")
@@ -218,10 +216,10 @@ BLOG_POSTS = [
      "links": [],
      "itinerary": [BURANO, BELLAGIO, FLORENCE, VITALETA, COLOSSEUM, POSITANO, ETNA],
      "related": ["2-week-italy-itinerary", "sicily-itinerary", "dolomites-itinerary"]},
-    {"slug": "amalfi-coast-itinerary", "country": "italy", "date": "2026-12-15", "hero": POSITANO_TOWN,
+    {"slug": "amalfi-coast-itinerary", "country": "italy", "date": "2026-12-15", "hero": POSITANO,
      "figures": [("Where to stay", AMALFI), ("Day 2", PATH_OF_GODS), ("Day 3", AMALFI_DUOMO), ("Day 4", CAPRI), ("7 days", POMPEII)],
      "links": [],
-     "itinerary": [POSITANO, PATH_OF_GODS, CIMBRONE, CAPRI],
+     "itinerary": [POSITANO_TOWN, PATH_OF_GODS, CIMBRONE, CAPRI],
      "related": ["best-time-to-visit-the-amalfi-coast", "cinque-terre-vs-amalfi-coast", "10-day-italy-itinerary"]},
     {"slug": "best-time-to-visit-the-amalfi-coast", "country": "italy", "date": "2026-12-15", "hero": AMALFI,
      "figures": [("Best time to visit the Amalfi Coast for swimming", CAPRI), ("Best time to visit the Amalfi Coast for walking", PATH_OF_GODS),

@@ -1,6 +1,6 @@
 ---
-title: Amalfi Coast itinerary: how to spend 3, 5 or 7 days on the coast
-meta_title: Amalfi Coast Itinerary: 3, 5 or 7 Days on the Coast
+title: Amalfi Coast itinerary: how to spend 3, 4 or 7 days on the coast
+meta_title: Amalfi Coast Itinerary: 3, 4 or 7 Days on the Coast
 description: An Amalfi Coast itinerary from our Italy team: where to stay, a 4-day plan with Positano, Amalfi, Ravello, Capri and the Path of the Gods, plus 3 and 7-day trips.
 keyword: amalfi coast itinerary
 ---
