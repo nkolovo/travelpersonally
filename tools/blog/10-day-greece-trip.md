@@ -43,7 +43,7 @@ note: Order the local potatoes, graviera cheese and a glass of kitron. Naxos fee
 
 Arrive, check in somewhere central like Plaka, Koukaki or Makrygianni, and spend your first afternoon strolling the walkways of central Athens, then have dinner with a view of the moonlit Parthenon. On day 2, be at the Acropolis when it opens, before the heat and the large tour groups. Then walk down through the Ancient Agora to the Central Market, and finish the day on Lycabettus Hill as the city lights come on. Our Athens itinerary has the full two-day plan, with where to eat.
 
-**We can arrange this:** a licensed private guide for the Acropolis at opening time, before the heat and the cruise groups, and an evening food walk through the old town with a local.
+**We can arrange this:** your private Acropolis guide at opening time, an evening food walk through Plaka with a local, and a dinner table with a view of the Parthenon.
 
 ### Days 3 to 6: Naxos
 
@@ -59,7 +59,7 @@ The fast ferry to Santorini takes about one and a half to two hours, and deliver
 
 Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two. And if you'd rather see three islands in your ten days, our 10-day island hopping itinerary adds Paros to the route.
 
-**We can arrange this:** a sunset sail around the caldera on a catamaran, a wine tour of Santorini's volcanic vineyards, and a guide for prehistoric Akrotiri.
+**We can arrange this:** a guided day around the island, from Akrotiri to the vineyards of Pyrgos, and a sunset sail on the caldera, shared or just for you.
 
 ## 10 day Greece itinerary 2: Athens and the mainland
 
@@ -103,7 +103,7 @@ As in the first route: the Acropolis Museum on arrival, the Acropolis at opening
 
 Drive west from Athens and stop after about an hour at the Corinth Canal, a narrow channel cut straight through the rock, far below the bridge. Continue to Mycenae, the citadel of King Agamemnon, where you walk in through the Lion Gate, built more than 3,000 years ago. From there, it's half an hour to Nafplio, Greece's first capital, for two nights in its old town of Venetian houses, bougainvillea and seafront cafés.
 
-**We can arrange this:** a private driver-guide for the whole mainland loop, if you'd rather not drive, and licensed guides at Mycenae, Epidaurus, Olympia and Delphi, where the stories are half the visit.
+**We can arrange this:** a private driver for the whole mainland loop, if you'd rather not drive, the guides at Mycenae, Epidaurus, Olympia and Delphi, and the tasting in Nemea.
 
 ### Day 4: Epidaurus and Nafplio
 

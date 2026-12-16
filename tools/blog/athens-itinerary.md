@@ -48,7 +48,7 @@ note: Sit on the rocks just below the temple. Same sunset, half the people.
 
 **Evening.** Watch the sunset from Filopappou Hill or the Areopagus rock, both facing the Parthenon. Then have dinner in Psiri or Koukaki, where the tavernas are more local and the prices lower than in Plaka.
 
-**We can arrange this:** a licensed private guide for the Acropolis at opening time, before the heat and the crowds, with the timed ticket booked, then the Acropolis Museum with the same guide.
+**We can arrange this:** a licensed private guide for the Acropolis at opening time, with the ticket booked, then the Acropolis Museum with the same guide.
 
 ### Day 2: ancient Agora, markets and the modern city
 

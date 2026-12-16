@@ -86,7 +86,7 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 - **10 days:** add the east. Spend three nights near Elounda or Agios Nikolaos, with a boat to Spinalonga, the Venetian island fortress that was once a leper colony, and visits to the mountain plateau of Lasithi.
 - **2 weeks:** add the south coast, with its quiet villages like Loutro, reached only by boat or on foot, and Plakias or Matala.
 
-**We can arrange this:** a cooking class in a Cretan village, an olive oil tasting and a visit to a family winery in the hills.
+**We can arrange this:** a cooking class in a Cretan village kitchen, and the winery and olive mill visits to go with it.
 
 ## Tips for planning a Crete itinerary
 

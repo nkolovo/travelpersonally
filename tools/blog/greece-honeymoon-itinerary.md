@@ -42,7 +42,7 @@ Most honeymoons in Greece start in Athens, because that's where the internationa
 
 Stay somewhere with a view of the Acropolis, in Koukaki, Makrygianni or Plaka. Spend the first afternoon in the Acropolis Museum and the evening on a rooftop. On day 2, be at the Acropolis when it opens, wander down through the little whitewashed lanes of Anafiotika, then drive an hour down the coast to Cape Sounion for sunset at the Temple of Poseidon. It's one of the most romantic places in Greece, and Poseidon, who was not famous for his restraint, at least picked a very good spot.
 
-**We can arrange this:** a licensed private guide for the Acropolis at opening time, and a private transfer from the airport to your hotel.
+**We can arrange this:** a private transfer from the airport to your hotel, your Acropolis guide, and a rooftop table facing the Parthenon for your first evening.
 
 ### Days 3 to 6: Santorini
 
