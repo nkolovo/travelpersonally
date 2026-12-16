@@ -20,15 +20,16 @@ meta: 14 days · Venice, Florence, Tuscany, Rome, Amalfi Coast
 note: Stay the night. Venice is a different city once the day visitors leave.
 == Days 3–5 | Florence | The Renaissance, <em>up close</em>
 - Day 3 | Fast train to Florence | About 2 hours. Climb the Duomo, cross the Ponte Vecchio.
-- Day 4 | The Uffizi and the David | Both booked in advance.
+- Day 4 | The Uffizi and the David | Both booked in advance, and both closed on Mondays.
 - Day 5 | Pitti Palace and Boboli | Sunset at Piazzale Michelangelo.
 == Days 6–7 | Tuscany | Cypress roads and <em>wine country</em>
 - Day 6 | Into the Val d'Orcia | Pick up a car, check into a farm stay.
 - Day 7 | Siena and the hill towns | Montepulciano, Pienza and a family winery.
 == Days 8–10 | Rome | Ancient Rome and <em>long dinners</em>
-- Day 8 | Train to Rome | About 1.5 hours. The Colosseum and the Forum.
+- Day 8 | Return the car, train to Rome | About 2 hours from Chiusi. The Colosseum and the Forum in the afternoon.
 - Day 9 | The Vatican | The museums, the Sistine Chapel and St Peter's, early.
 - Day 10 | Rome on foot | The Pantheon, Trevi and Piazza Navona, dinner in Trastevere.
+note: Plan the Vatican for any day but Sunday, when it's closed most weeks.
 planb: Vatican sold out? An early-entry guided visit is booked instead.
 == Days 11–14 | Amalfi Coast | Lemons, cliffs and <em>the sea</em>
 - Day 11 | Train to Naples, transfer to the coast | Positano, Amalfi or Ravello.

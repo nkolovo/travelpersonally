@@ -50,7 +50,7 @@ Walk the cliff path from Fira to Oia early in the morning, taste wine from the i
 
 ### Days 7 to 10: Milos
 
-From Santorini, a ferry takes you to Milos, an island of volcanic rock in every colour, with more than seventy beaches and a very relaxed idea of time. Stay in Plaka, the hilltop village, or in a hotel by the sea near Pollonia. Spend one day on a boat to Kleftiko, a cove of white rock arches and caves that you can only reach by sea. See Sarakiniko's moon-white rocks at sunrise, before anyone else arrives, and eat grilled fish by the water in the little fishing harbours of the north coast. Our Milos itinerary has a full four-day plan.
+From late spring to early autumn, ferries link Santorini and Milos in a few hours, sometimes with a stop or two on the way. Milos is an island of volcanic rock in every colour, with more than seventy beaches and a very relaxed idea of time. Stay in Plaka, the hilltop village, or in a hotel by the sea near Pollonia. Spend one day on a boat to Kleftiko, a cove of white rock arches and caves that you can only reach by sea. See Sarakiniko's moon-white rocks at sunrise, before anyone else arrives, and eat grilled fish by the water in the little fishing harbours of the north coast. Our Milos itinerary has a full four-day plan.
 
 **A local tip:** don't plan a ferry on your last day. Fly from Milos to Athens the day before your flight home, or early on the day if your connection is late. Summer winds can delay boats, and you don't want the first argument of your marriage to be about a cancelled catamaran.
 

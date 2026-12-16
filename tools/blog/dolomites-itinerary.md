@@ -25,7 +25,7 @@ note: Go up on the first lift. By late morning the clouds often roll in.
 - All day | Gondola from Ortisei or Siusi | Easy, flat walks with the Sassolungo all around you.
 == Day 4 | Val di Funes and Braies | Churches and <em>emerald water</em>
 - Morning | St Johann in Ranui | The little church in front of the Odle peaks.
-- Afternoon | Lago di Braies | Walk around the lake, then on to Cortina.
+- Afternoon | Lago di Braies | Walk around the lake (in summer, book your parking or arrive early), then on to Cortina.
 planb: Raining? The Messner Mountain Museum at Plan de Corones, above the clouds.
 == Day 5 | Tre Cime di Lavaredo | The great <em>towers</em>
 - All day | The loop from Rifugio Auronzo | About 10 km and 4 hours, around the three peaks.

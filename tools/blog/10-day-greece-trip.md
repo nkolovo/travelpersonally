@@ -27,7 +27,7 @@ meta: 10 days · 9 nights · Athens 2, Naxos 4, Santorini 3
 - Day 2 | The Acropolis at opening time | Then the Ancient Agora, the Central Market and sunset on Lycabettus Hill.
 note: Book your Acropolis time slot before you fly. The first slot of the day is the one to get.
 == Days 3–6 | Naxos | Beaches and <em>marble villages</em>
-- Day 3 | Morning ferry from Piraeus | About 4 to 6 hours. Afternoon on Agios Prokopios beach.
+- Day 3 | Morning ferry from Piraeus | About 3.5 to 6 hours, fast boat or conventional. Afternoon on Agios Prokopios beach.
 - Day 4 | Mountain villages | Halki, Filoti and the marble lanes of Apiranthos, with lunch in a village taverna.
 - Day 5 | Plaka and Mikri Vigla | Long sandy beaches, then sunset at the Portara.
 - Day 6 | A boat day | The Small Cyclades, or a slow day at the beach. Your call.

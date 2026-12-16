@@ -16,7 +16,7 @@ title: Around mainland Greece by car
 meta: 14 days · 13 nights · Delphi, Meteora, Zagori, Parga, Olympia, Nafplio
 == Days 1–2 | Athens to Delphi | The oracle, <em>first</em>
 - Day 1 | Arrive in Athens | One night in the city. Keep the car for tomorrow.
-- Day 2 | Drive to Delphi | About 2.5 hours. The Sanctuary of Apollo late in the afternoon, when the light is soft.
+- Day 2 | Drive to Delphi | About 2.5 hours. The Sanctuary of Apollo in the afternoon, once the tour groups have gone.
 note: Stay in Arachova if you'd like a livelier mountain village with better tavernas.
 == Days 3–4 | Meteora | Monasteries <em>in the sky</em>
 - Day 3 | Delphi museum, then north | About 3 to 3.5 hours. Sunset from the viewpoints above Kastraki.
@@ -25,9 +25,9 @@ planb: A monastery closed that day? Each closes one or two days a week, so your 
 == Days 5–7 | Zagori and Ioannina | Stone villages <em>and a gorge</em>
 - Day 5 | Over the Pindus to Zagori | About 2.5 to 3 hours. Stone bridges on the way into Papingo or Monodendri.
 - Day 6 | The Vikos Gorge | Walk into it, or watch it from the Oxya and Beloi viewpoints.
-- Day 7 | Ioannina | The old town, the castle and lunch by the lake, then on to the coast.
+- Day 7 | Ioannina, then Parga | The old town, the castle and lunch by the lake, then about 1.5 hours down to the coast.
 == Days 8–9 | Parga | The Ionian, <em>at last</em>
-- Day 8 | Parga | About 1.5 hours from Ioannina. A swim at Valtos, sunset at the castle.
+- Day 8 | Parga | A swim at Valtos, a boat to the sea caves, sunset at the castle.
 - Day 9 | The river Acheron | Wade upstream at the springs of Glyki, then a slow afternoon by the sea.
 == Day 10 | Olympia | Where the Games <em>began</em>
 - 09:00 | South over the Rio–Antirrio bridge | About 4 hours, with lunch by the harbour in Nafpaktos.
@@ -42,7 +42,7 @@ planb: A monastery closed that day? Each closes one or two days a week, so your 
 
 ## Days 1 and 2: Athens and Delphi
 
-Spend your first night in Athens and pick up the car when you leave. Athens traffic is a contact sport and you don't need to play it. Drive north-west, about two and a half hours, to Delphi, the place the ancient Greeks considered the centre of the world. Visit the Sanctuary of Apollo late in the afternoon, when the tour groups have gone and the light turns gold over the olive groves running down to the sea. Stay in Delphi itself, or in Arachova, a mountain village ten minutes away.
+Spend your first night in Athens and pick up the car when you leave. Athens traffic is a contact sport and you don't need to play it. Drive north-west, about two and a half hours, to Delphi, the place the ancient Greeks considered the centre of the world. Visit the Sanctuary of Apollo in the afternoon, when the tour groups have gone (in winter the site closes mid-afternoon, so go straight there) and the light turns gold over the olive groves running down to the sea. Stay in Delphi itself, or in Arachova, a mountain village ten minutes away.
 
 ## Days 3 and 4: Meteora
 
@@ -52,11 +52,11 @@ See the excellent Delphi museum in the morning, then drive north to Meteora, abo
 
 ## Days 5 to 7: Zagori, the Vikos Gorge and Ioannina
 
-This is the part of the trip people talk about afterwards. Cross the Pindus mountains west to Zagori, a cluster of more than forty stone villages linked by old mule paths and arched stone bridges. Stay two nights in Papingo or Monodendri. On day 6, walk part of the Vikos Gorge, one of the deepest in the world, or simply look down into it from the viewpoints at Oxya and Beloi. Then drive down to Ioannina, a lakeside town with an Ottoman castle, silversmiths, and an island in the lake you can visit by boat.
+This is the part of the trip people talk about afterwards. Cross the Pindus mountains west to Zagori, a cluster of more than forty stone villages linked by old mule paths and arched stone bridges. Stay two nights in Papingo or Monodendri. On day 6, walk part of the Vikos Gorge, one of the deepest in the world, or simply look down into it from the viewpoints at Oxya and Beloi. On day 7, drive down to Ioannina, a lakeside town with an Ottoman castle, silversmiths, and an island in the lake you can visit by boat.
 
 ## Days 8 and 9: Parga and the Ionian coast
 
-From Ioannina, it's about an hour and a half to Parga, a little town of colourful houses climbing up from the sea below a Venetian castle. The water here is the famous Ionian turquoise. Swim at Valtos beach, take a boat to the sea caves along the coast, and visit the springs of the river Acheron at Glyki, where you can wade upstream through a cold, clear gorge. According to myth, the Acheron was the river to the underworld. These days the underworld has a snack bar.
+From Ioannina, it's about an hour and a half to Parga, where you'll spend three nights. It's a little town of colourful houses climbing up from the sea below a Venetian castle. The water here is the famous Ionian turquoise. Swim at Valtos beach, take a boat to the sea caves along the coast, and visit the springs of the river Acheron at Glyki, where you can wade upstream through a cold, clear gorge. According to myth, the Acheron was the river to the underworld. These days the underworld has a snack bar.
 
 ## Day 10: Olympia
 

@@ -29,13 +29,13 @@ meta: 4 days · Positano, Amalfi, Ravello, Capri
 - Afternoon | Settle in, then the beach | Spiaggia Grande, or the quieter Fornillo.
 - Evening | Aperitivo with a view | As the lights come on up the cliff.
 == Day 2 | Path of the Gods | High above <em>the sea</em>
-- Morning | Bomerano to Nocelle | About 3 hours, mostly downhill, with the whole coast below you.
+- Morning | Bus or taxi up to Bomerano, then walk to Nocelle | The walk is about 3 hours, mostly downhill, with the whole coast below you.
 - Afternoon | Steps down to Positano | Or the local bus from Nocelle, then a swim.
 note: Start by 8 am in summer. The path has almost no shade.
 == Day 3 | Amalfi and Ravello | Cathedrals and <em>gardens</em>
 - Morning | Ferry to Amalfi | The cathedral and the paper museum.
 - Afternoon | Up to Ravello | Villa Cimbrone's Terrace of Infinity and Villa Rufolo.
-- Evening | Dinner in Ravello | Or a concert, in festival season.
+- Evening | Dinner in Ravello | Or a concert, in festival season. A taxi back to Positano, as the last ferry has gone.
 == Day 4 | Capri, or a boat | Coves and <em>the Faraglioni</em>
 - All day | A private or shared boat | Around Capri or along the coast, swimming in coves no road reaches.
 planb: Sea too rough for boats? A cooking class with a lemon grower instead.

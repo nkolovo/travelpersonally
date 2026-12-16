@@ -61,7 +61,7 @@ With five days, base yourself in the west, fly in and out of Chania, and skip He
 
 [[itinerary]]
 title: Five days in western Crete
-meta: 5 days · Chania 4, Rethymno 1 · fly in and out of Chania
+meta: 5 days · 4 nights · Chania 3, Rethymno 1 · fly in and out of Chania
 == Days 1–2 | Chania | The old town <em>and the White Mountains</em>
 - Day 1 | Arrive in Chania | The harbour, the lighthouse and dinner in the old town.
 - Day 2 | Balos and Gramvousa | A boat day to the lagoon from Kissamos.
@@ -73,7 +73,7 @@ meta: 5 days · Chania 4, Rethymno 1 · fly in and out of Chania
 - Day 5 | Back to Chania | About an hour to the airport, with a swim at a beach on the way.
 [[/itinerary]]
 
-If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklion, one in Rethymno and two in Chania, flying out of Chania.
+If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklion, then two in Chania with a stop in Rethymno on the way, flying out of Chania.
 
 ## Crete itinerary: more time, more Crete
 
