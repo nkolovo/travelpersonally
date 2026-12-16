@@ -7,7 +7,7 @@ keyword: 3 days in rome
 
 Three days in Rome is enough to see the city's greatest sights at a comfortable pace: one day for ancient Rome, one for the Vatican, and one for the piazzas, fountains and neighbourhoods of the historic centre. This plan is the one we give most first-time visitors, with the bookings you need, where to eat, and the little things that make Rome feel less overwhelming.
 
-Rome is big, busy and full of things you'll want to see. The trick to 3 days in Rome is grouping sights that are close together, booking the big three in advance (the Colosseum, the Vatican and the Borghese Gallery), and leaving the evenings free to eat and wander.
+Rome has so much past that the present sometimes has to squeeze in between the ruins. The trick to 3 days in Rome is grouping sights that are close together, booking the big three in advance (the Colosseum, the Vatican and the Borghese Gallery), and leaving the evenings free to eat and wander.
 
 ## 3 days in Rome at a glance
 
@@ -38,7 +38,7 @@ note: Romans eat dinner from about 8.30 pm. Book for 8.30 or 9 and you'll eat wi
 
 ## Day 1: ancient Rome
 
-Start at the **Colosseum** as soon as it opens. The standard ticket also covers the **Roman Forum** and the **Palatine Hill**, so after the arena, walk through the ruins of the Forum, once the centre of the Roman world, and climb the Palatine, where the emperors built their palaces. From the top, you look down on the Circus Maximus, the ancient chariot-racing track.
+The Colosseum is a marvel of Roman engineering, built for an evening's entertainment that modern visitors are relieved to have missed. Start there as soon as it opens. The standard ticket also covers the **Roman Forum** and the **Palatine Hill**, so after the arena, walk through the ruins of the Forum, once the centre of the Roman world, and climb the Palatine, where the emperors built their palaces. From the top, you look down on the Circus Maximus, the ancient chariot-racing track.
 
 Have lunch in **Monti**, a small, lively neighbourhood of wine bars, vintage shops and trattorias just behind the Forum. In the late afternoon, walk up to the **Capitoline Hill**, Michelangelo's elegant square, and look out over the Forum from the terrace behind it as the sun goes down.
 
@@ -48,7 +48,7 @@ For dinner, go to **Testaccio**, a working-class neighbourhood that's the home o
 
 ## Day 2: the Vatican
 
-The **Vatican Museums** hold one of the greatest art collections in the world, ending in the **Sistine Chapel**, with Michelangelo's ceiling and his Last Judgement. Book the first entry slot of the day, and you'll reach the chapel before it fills up.
+The smallest country in the world holds one of its greatest art collections. The tour of the **Vatican Museums** ends in the **Sistine Chapel**, with Michelangelo's ceiling and his Last Judgement. Book the first entry slot of the day, and you'll reach the chapel before it fills up.
 
 Afterwards, walk to **St Peter's Basilica**. See Michelangelo's *Pietà* just inside the door, then climb the dome for a view over the whole city. Dress codes are strict: shoulders and knees covered for everyone.
 
@@ -79,6 +79,6 @@ Stay central, so you can walk everywhere and rest in the afternoon. The best are
 
 ## Making the most of 3 days in Rome
 
-Three days in Rome goes by fast, and the difference between a great trip and an exhausting one is usually the bookings. If you're still choosing what to see, our list of the [things to do in Rome](../things-to-do-in-rome/) has the ten we'd never miss, and if Rome is part of a longer trip, see our [1 week Italy itinerary](../1-week-italy-itinerary/).
+Three days in Rome goes by fast, and the difference between a great trip and an exhausting one is usually the bookings. The other difference is learning to sit down in a piazza and do nothing at all, which Romans consider an essential skill. If you're still choosing what to see, our list of the [things to do in Rome](../things-to-do-in-rome/) has the ten we'd never miss, and if Rome is part of a longer trip, see our [1 week Italy itinerary](../1-week-italy-itinerary/).
 
 Ready to plan your trip? [Tell our Italy planner about your days in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make the Vatican come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.

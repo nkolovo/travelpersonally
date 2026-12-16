@@ -7,7 +7,7 @@ keyword: best time to visit the amalfi coast
 
 The best time to visit the Amalfi Coast is late May to June or September. The sea is warm enough to swim, the ferries and beach clubs are all running, and you avoid the heat, prices and crowds of July and August. Early October is a lovely bonus month, with warm water and calmer villages, as long as you don't mind a few rainy days.
 
-The Amalfi Coast is a seasonal place. From around Easter to the end of October, it's one of the busiest stretches of coast in Europe. From November to March, many hotels and restaurants close, ferries stop, and the villages belong to the people who live there. When you go changes everything about your trip.
+The Amalfi Coast is a seasonal place, and it keeps its seasons with great conviction. From around Easter to the end of October, it is one of the busiest and most glamorous stretches of coast in Europe. From November to March, many hotels and restaurants close, the ferries stop, and the villages quietly return to the people who live there. When you go changes everything about your trip.
 
 ## Best time to visit the Amalfi Coast at a glance
 
@@ -59,7 +59,7 @@ The short version: go in **late May, June or September** for swimming and boats,
 
 The sea on the Amalfi Coast warms slowly. In May it's refreshing, around 18 to 19°C. By late June it's comfortable for most people, and it stays warm until early October, peaking at about 25 to 26°C in August.
 
-**September** is our favourite month for swimming. The water is at its warmest, the August crowds have gone home and the beach clubs are still open. Most beach clubs, called *lidi*, open from May to the end of September or early October.
+**September** is our favourite month for swimming, and the locals' too, which tells you everything. The water is at its warmest, the August crowds have gone home and the beach clubs are still open. Most beach clubs, called *lidi*, open from May to the end of September or early October.
 
 ## Best time to visit the Amalfi Coast for walking
 

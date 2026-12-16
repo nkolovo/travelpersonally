@@ -7,7 +7,7 @@ keyword: 1 week italy itinerary
 
 This 1 week Italy itinerary covers the three cities most first-time visitors want to see: Rome, Florence and Venice. They're connected by fast trains that run from city centre to city centre, so a week is enough to see all three properly, as long as you don't try to add a fourth.
 
-One week in Italy goes quickly. The secret is to pick one direction, book the big sights in advance, and leave the evenings free for what Italy does best: a slow walk, an aperitivo and a long dinner. Below is our day-by-day plan, a shorter version for 5 days in Italy, and two other ways to spend a week.
+One week in Italy is, by any reasonable measure, not enough, and every Italian you meet will tell you so with a sympathetic shrug. But it is enough to fall in love, provided you travel in one direction, book the great sights before you arrive, and leave the evenings free for the things Italy does better than anywhere else: a slow walk, an aperitivo and a dinner that quietly takes up most of the night. Below is our day-by-day plan, a shorter version for 5 days in Italy, and two other ways to spend a week.
 
 ## 1 week Italy itinerary at a glance
 
@@ -32,7 +32,7 @@ Fly into Rome and home from Venice (or the other way round). An open-jaw ticket 
 
 ## Days 1 to 3: Rome
 
-Three days is the minimum for Rome, and the plan we suggest for most first visits.
+Rome has had nearly three thousand years to fill itself with wonders, so three days is less a visit than a polite introduction. It is, however, the plan we suggest for most first trips.
 
 - **Day 1:** Drop your bags and walk. The Pantheon, Piazza Navona, Campo de' Fiori and the Trevi Fountain are all within twenty minutes of each other, and the fountain is at its best after dark.
 - **Day 2:** Ancient Rome. The Colosseum, the Roman Forum and the Palatine Hill share one timed ticket. Go early, then have lunch in Monti, the neighbourhood just behind the Forum.
@@ -42,7 +42,7 @@ In the evenings, cross the river to Trastevere for dinner. Our full plan for [th
 
 ## Days 4 and 5: Florence
 
-The fast train from Rome to Florence takes about an hour and a half. Florence is compact, so two days lets you see the essentials.
+The fast train from Rome to Florence takes about an hour and a half, which is roughly the time it takes to leave the ancient world and arrive in the Renaissance. Florence is compact, so two days lets you see the essentials.
 
 - **Day 4:** Climb Brunelleschi's dome or Giotto's bell tower for the view over the red roofs, then walk across the Ponte Vecchio to the Oltrarno and up to Piazzale Michelangelo for sunset.
 - **Day 5:** The Uffizi Gallery in the morning and Michelangelo's David at the Accademia in the afternoon. Both are closed on Mondays, so plan around that.
@@ -51,7 +51,7 @@ Eat *bistecca alla fiorentina*, the thick Florentine T-bone, at least once, and 
 
 ## Days 6 and 7: Venice
 
-The train from Florence to Venice takes about two hours and arrives at Santa Lucia station, right on the Grand Canal. Take vaporetto line 1 from the station to St Mark's: it's the best introduction to the city there is.
+The train from Florence to Venice takes about two hours and arrives at Santa Lucia station, right on the Grand Canal, in a city that has never accepted that cities belong on land. Take vaporetto line 1 from the station to St Mark's: it's the best introduction to the city there is.
 
 Spend the afternoon at St Mark's Basilica and the Doge's Palace, then lose yourself in the lanes of Cannaregio and Castello, away from the crowds. In the evening, go for *cicchetti*, small Venetian snacks, and a glass of wine in a *bacaro*. On your last morning, walk the city at dawn before heading to the airport.
 
@@ -83,6 +83,6 @@ You don't need a car for this 1 week Italy itinerary. The high-speed trains betw
 
 One week in Italy is enough for two or three places, as long as you travel in one direction and accept that you'll want to come back. If you have more time, our [10 day Italy itinerary](../10-day-italy-itinerary/) adds Tuscany and the Amalfi Coast, and the [2 week Italy itinerary](../2-week-italy-itinerary/) covers the whole classic route from Venice to the south.
 
-The best week in Italy is the one shaped around you, your pace and the season you travel in. Our Italy planner lives in Italy and knows which hotels, guides and trattorias are worth your time, and how to get into the Vatican and the Uffizi without the queues.
+The best week in Italy is the one shaped around you: your pace, your interests and the season you travel in. Our Italy planner lives there, knows which hotels, guides and trattorias are worth your time, and has an almost unreasonable talent for getting into the Vatican and the Uffizi without the queues.
 
 Ready to start planning? [Tell our Italy planner about your week in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your trip. The first conversation is free and there's no commitment.

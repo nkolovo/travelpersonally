@@ -7,13 +7,13 @@ keyword: things to do in rome
 
 The best things to do in Rome start with the Colosseum, the Vatican and the Pantheon, but they don't end there. This is our list of the top 10 things to do in Rome for a first visit, with how to book them and when to go, plus ten more that most visitors miss and Romans love.
 
-Rome has been collecting masterpieces for nearly three thousand years, and it can feel overwhelming. The best way to see it is in clusters: ancient Rome one day, the Vatican another, the baroque centre on foot. Book the big sights in advance, rest in the afternoon heat, and leave your evenings for eating.
+Rome has been collecting masterpieces for nearly three thousand years and shows no sign of stopping, which can feel overwhelming. The best way to see it is in clusters: ancient Rome one day, the Vatican another, the baroque centre on foot. Book the big sights in advance, rest in the afternoon heat, and leave your evenings for eating.
 
 ## Top 10 things to do in Rome
 
 ### 1. The Colosseum
 
-The largest amphitheatre ever built, where up to 50,000 spectators watched gladiators fight. Book a timed ticket in advance, and consider a guided visit to the underground passages or the arena floor, which you can't see on a standard ticket.
+The largest amphitheatre ever built, where the Romans staged a kind of entertainment that has, mercifully, gone out of fashion. Up to 50,000 spectators watched gladiators fight here. Book a timed ticket in advance, and consider a guided visit to the underground passages or the arena floor, which you can't see on a standard ticket.
 
 ### 2. The Roman Forum and the Palatine Hill
 
@@ -29,7 +29,7 @@ The largest church in the world, with Michelangelo's *Pietà* and Bernini's bron
 
 ### 5. The Pantheon
 
-A Roman temple nearly two thousand years old, with the largest unreinforced concrete dome in the world and a hole in the top open to the sky. Entry needs a ticket: book it online and go early, before the queue.
+A Roman temple nearly two thousand years old, whose engineers would be quietly amused that we still haven't built a bigger unreinforced concrete dome. It has the largest in the world, and a hole in the top open to the sky. Entry needs a ticket: book it online and go early, before the queue.
 
 ### 6. The Trevi Fountain
 
@@ -68,7 +68,7 @@ Once you've seen the classics, these are the things we'd do next:
 
 ## Things to do in Rome at night
 
-Rome is at its most beautiful after dark. Walk from the Pantheon to Piazza Navona and the Trevi Fountain, all floodlit. Cross the Ponte Sant'Angelo to the castle, lit up above the river. Have dinner in Trastevere, and finish with a gelato and a walk up to the Capitoline Hill, for the view over the lit-up Forum.
+Rome is at its most beautiful after dark, when the day's crowds have gone home and the city has the floodlit monuments largely to itself. Walk from the Pantheon to Piazza Navona and the Trevi Fountain, all floodlit. Cross the Ponte Sant'Angelo to the castle, lit up above the river. Have dinner in Trastevere, and finish with a gelato and a walk up to the Capitoline Hill, for the view over the lit-up Forum.
 
 ## Things to do in Rome with kids
 
@@ -76,6 +76,6 @@ Children love the Colosseum, especially with a guide who tells gladiator stories
 
 ## Planning your days in Rome
 
-You can see the top 10 things to do in Rome in three busy days, or all twenty in a week. Our [3 days in Rome](../3-days-in-rome/) plan puts the top ten in order, and the [1 week Rome itinerary](../1-week-rome-itinerary/) adds day trips to Tivoli, Orvieto and Pompeii. Still choosing between cities? See our guide to [Rome vs Florence](../rome-vs-florence/).
+You can see the top 10 things to do in Rome in three busy days, or all twenty in a week. Rome, which has been called eternal for good reason, will still be there for the rest. Our [3 days in Rome](../3-days-in-rome/) plan puts the top ten in order, and the [1 week Rome itinerary](../1-week-rome-itinerary/) adds day trips to Tivoli, Orvieto and Pompeii. Still choosing between cities? See our guide to [Rome vs Florence](../rome-vs-florence/).
 
 Ready to start planning? [Tell our Italy planner what you'd like to do in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make ancient Rome come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.

@@ -7,7 +7,7 @@ keyword: amalfi coast itinerary
 
 This Amalfi Coast itinerary is built around four days, which we think is the right amount of time for a first trip to the coast. It gives you a day each for Positano, Amalfi and Ravello, a day on Capri or a boat, and time to swim, walk and eat lemon pasta on a terrace above the sea. If you have less time or more, we've added plans for a 3-day and a 7-day Amalfi Coast trip below.
 
-The Amalfi Coast is a 50-kilometre stretch of cliffs, lemon terraces and villages south of Naples. It's beautiful, but it's also steep, busy in summer and slow to get around by road. A good itinerary comes down to choosing the right base and using the boats.
+The Amalfi Coast is a 50-kilometre stretch of cliffs, lemon terraces and villages south of Naples, arranged as if someone had set out to build the most beautiful coastline in Europe and then forgotten to leave room for the road. It is steep, busy in summer and slow to get around by car. A good itinerary comes down to choosing the right base and using the boats.
 
 ## Where to stay on the Amalfi Coast
 
@@ -43,7 +43,7 @@ planb: Sea too rough for boats? A cooking class with a lemon grower instead.
 
 ## Day 1: Positano
 
-Arrive from Naples by private transfer, or by train to Sorrento and a ferry along the coast in season. The road is narrow and winding, and the first view of Positano, about halfway, is one of the great arrivals in Italy.
+Positano is the postcard, and it knows it. Arrive from Naples by private transfer, or by train to Sorrento and a ferry along the coast in season. The road is narrow and winding, and the first view of Positano, about halfway, is one of the great arrivals in Italy.
 
 Spend your first afternoon at Spiaggia Grande, the main beach, or walk around the headland to Fornillo, which is smaller and calmer. In the evening, have an aperitivo on a terrace and watch the lights come on up the cliff.
 
@@ -57,7 +57,7 @@ From Nocelle, walk down around 1,700 steps to Positano, or take the local bus. S
 
 ## Day 3: Amalfi and Ravello
 
-Take the ferry to Amalfi, the town that gave the coast its name. Climb the steps of the cathedral, see its Cloister of Paradise, and visit the paper museum, where Amalfi's famous handmade paper is still made the old way.
+Take the ferry to Amalfi, the town that gave the coast its name and, for a few centuries, ran one of the great maritime republics of the Mediterranean. Climb the steps of the cathedral, see its Cloister of Paradise, and visit the paper museum, where Amalfi's famous handmade paper is still made the old way.
 
 In the afternoon, take the bus or a taxi up to Ravello. The gardens of Villa Cimbrone end at the Terrace of Infinity, a belvedere of marble busts high above the sea. Villa Rufolo, next to the main square, hosts concerts in summer. Stay for dinner: Ravello is at its most magical in the evening.
 
@@ -98,6 +98,6 @@ The best months are **May, June and September**, when the sea is warm enough to 
 
 ## Planning your Amalfi Coast trip
 
-The Amalfi Coast rewards planning more than most places in Italy. The best hotels book up months ahead, the boats need reserving, and the right base makes the difference between a relaxing trip and a stressful one. It also pairs well with Rome: see our [1 week Italy itinerary](../1-week-italy-itinerary/) for how to combine them, or compare it with Liguria in our guide to [Cinque Terre vs the Amalfi Coast](../cinque-terre-vs-amalfi-coast/).
+The Amalfi Coast rewards planning more than almost anywhere in Italy, largely because everyone else has had the same idea. The best hotels book up months ahead, the boats need reserving, and the right base makes the difference between a relaxing trip and a stressful one. It also pairs well with Rome: see our [1 week Italy itinerary](../1-week-italy-itinerary/) for how to combine them, or compare it with Liguria in our guide to [Cinque Terre vs the Amalfi Coast](../cinque-terre-vs-amalfi-coast/).
 
 Ready to start planning? [Tell our Italy planner about your Amalfi Coast trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your days on the coast. The first conversation is free and there's no commitment.

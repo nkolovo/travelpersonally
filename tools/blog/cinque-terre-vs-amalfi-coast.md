@@ -7,7 +7,7 @@ keyword: cinque terre vs amalfi coast
 
 Cinque Terre vs Amalfi Coast: both are strings of colourful villages on steep cliffs above the sea, and both are on almost every list of Italy's most beautiful places. But they're very different trips. The Cinque Terre, in Liguria in the north-west, is five small fishing villages linked by train and walking paths: simple, rugged and best for hikers. The Amalfi Coast, south of Naples, is longer, grander and more glamorous, with luxury hotels, boat days and Capri on the horizon. Our short answer: choose the Cinque Terre for hiking and a short, simple stay, and the Amalfi Coast for a longer, more relaxing holiday by the sea.
 
-Here's how they compare, from beaches and food to cost and crowds.
+Think of them as two cousins at the same wedding: one has turned up in hiking boots, the other in linen and sunglasses, and both are having a wonderful time. Here's how they compare, from beaches and food to cost and crowds.
 
 ## Cinque Terre vs Amalfi Coast at a glance
 
@@ -43,7 +43,7 @@ The **Amalfi Coast** has the Path of the Gods, one of the most spectacular walks
 
 ## Food and wine
 
-**Liguria** is the home of pesto, focaccia and *trofie* pasta, anchovies from Monterosso and Sciacchetrà, a sweet wine from the terraced vineyards. **Campania**, home of the Amalfi Coast, has lemons everywhere, fresh mozzarella, seafood pasta, pizza in nearby Naples and limoncello. Both are wonderful.
+Ask a Ligurian about pesto and set aside the afternoon. **Liguria** is the home of focaccia and *trofie* pasta, anchovies from Monterosso and Sciacchetrà, a sweet wine from the terraced vineyards. **Campania**, home of the Amalfi Coast, has lemons everywhere, fresh mozzarella, seafood pasta, pizza in nearby Naples and limoncello. Both are wonderful.
 
 ## Getting there and around
 

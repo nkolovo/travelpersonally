@@ -7,7 +7,7 @@ keyword: 1 week rome itinerary
 
 This 1 week Rome itinerary gives you four days in the city and three days out of it. You see the Colosseum, the Vatican and the piazzas at an easy pace, then use Rome as a base for the villas of Tivoli, the ancient port of Ostia, the hill town of Orvieto and the ruins of Pompeii. Seven days in Rome is a luxury, and it lets you see the city the way Romans do: slowly.
 
-Most visitors give Rome three days and leave exhausted. With a week, you can see the great sights in the mornings, rest in the hot afternoons, and spend your evenings in neighbourhoods most tourists never reach. You only unpack once, and every day trip is an easy train ride away.
+Most visitors give Rome three days and leave exhausted, convinced they have seen it. Rome, which has outlasted emperors, popes and several million tourists with sore feet, is unbothered. With a week, you can see the great sights in the mornings, rest in the hot afternoons, and spend your evenings in neighbourhoods most visitors never reach. You only unpack once, and every day trip is an easy train ride away.
 
 ## 1 week Rome itinerary at a glance
 
@@ -49,13 +49,13 @@ These are the same three days as our [3 days in Rome](../3-days-in-rome/) plan, 
 
 ## Day 4: Tivoli
 
-Tivoli is about an hour from Rome by train or car, and it has two UNESCO World Heritage sites. **Villa d'Este** is a Renaissance villa famous for its gardens and hundreds of fountains, cascading down the hillside. **Hadrian's Villa**, just outside town, is the vast country retreat the emperor built for himself in the 2nd century: palaces, baths and pools spread across the countryside.
+When Romans of any century needed a break from Rome, they went to Tivoli. It is about an hour away by train or car, and it has two UNESCO World Heritage sites. **Villa d'Este** is a Renaissance villa famous for its gardens and hundreds of fountains, cascading down the hillside. **Hadrian's Villa**, just outside town, is the vast country retreat the emperor built for himself in the 2nd century: palaces, baths and pools spread across the countryside.
 
 Both in one day is easiest with a driver, because the villas are a few kilometres apart.
 
 ## Day 5: Rome like a local
 
-Spend a slower day in the neighbourhoods. Start at the **Borghese Gallery**, booked in advance, for Bernini's sculptures and Caravaggio's paintings. Then go to **Testaccio**, a working-class district with a covered market full of food stalls, and walk up the **Aventine Hill** to the Orange Garden and the famous keyhole in the gate of the Knights of Malta, which frames a perfect view of St Peter's dome.
+Spend a slower day in the neighbourhoods, which is where Rome stops performing and simply gets on with living. Start at the **Borghese Gallery**, booked in advance, for Bernini's sculptures and Caravaggio's paintings. Then go to **Testaccio**, a working-class district with a covered market full of food stalls, and walk up the **Aventine Hill** to the Orange Garden and the famous keyhole in the gate of the Knights of Malta, which frames a perfect view of St Peter's dome.
 
 Spend the evening in **Trastevere**, with its ivy-covered lanes and busy trattorias.
 
@@ -88,6 +88,6 @@ If you're still choosing what to see, our list of the [things to do in Rome](../
 
 ## Planning your week in Rome
 
-A 1 week Rome itinerary works best when the bookings are done before you land: the Vatican, the Colosseum, the Borghese and a guide for Pompeii. Our Italy planner lives in Italy and can set up the drivers, the guides and the restaurants, so you only have to enjoy it.
+A 1 week Rome itinerary works best when the bookings are done before you land, leaving you free for the far more important business of lunch: the Vatican, the Colosseum, the Borghese and a guide for Pompeii. Our Italy planner lives in Italy and can set up the drivers, the guides and the restaurants, so you only have to enjoy it.
 
 Ready to plan your week? [Tell our Italy planner about your week in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your trip. The first conversation is free and there's no commitment.

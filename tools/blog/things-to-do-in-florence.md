@@ -7,7 +7,7 @@ keyword: things to do in florence
 
 The best things to do in Florence fill a small city with an extraordinary amount of beauty: Brunelleschi's dome, Botticelli's Venus, Michelangelo's David, and the view of it all from the hills at sunset. This is our list of the top 10 things to do in Florence, with how to book them, plus the workshops, food and day trips that make the city feel like more than a museum.
 
-Florence is the cradle of the Renaissance, and the whole historic centre is a UNESCO World Heritage Site. It's also compact: you can walk from one end to the other in half an hour. The challenge isn't distance, it's crowds. Book the big museums in advance, go early, and spend your afternoons on the quieter side of the river.
+Florence is the cradle of the Renaissance. For a couple of remarkable centuries it produced geniuses at a rate other cities found frankly unreasonable, and the whole historic centre is now a UNESCO World Heritage Site. It's also compact: you can walk from one end to the other in half an hour. The challenge isn't distance, it's crowds. Book the big museums in advance, go early, and spend your afternoons on the quieter side of the river.
 
 ## Top 10 things to do in Florence
 
@@ -53,11 +53,11 @@ The covered market of San Lorenzo, with butchers, cheese sellers and food stalls
 
 ## Food and wine in Florence
 
-Florence is a city for meat lovers. Order *bistecca alla fiorentina*, a thick T-bone steak grilled over wood and served rare, for two or more people. Try *ribollita*, a hearty bread and bean soup, and *pappa al pomodoro* in summer. Look for the *buchette del vino*, little wine windows in the walls of old palaces, some of which serve wine again today. And end every day with a gelato.
+Florence is a city for meat lovers, and it does not apologise for it. Order *bistecca alla fiorentina*, a thick T-bone steak grilled over wood and served rare, for two or more people. Try *ribollita*, a hearty bread and bean soup, and *pappa al pomodoro* in summer. Look for the *buchette del vino*, little wine windows in the walls of old palaces, some of which serve wine again today. And end every day with a gelato.
 
 ## Day trips from Florence
 
-Florence is a perfect base for Tuscany. The easiest day trips:
+Florence is a perfect base for Tuscany, and the countryside starts almost the moment the city ends. The easiest day trips:
 
 - **Siena:** the shell-shaped Piazza del Campo and a striped cathedral. About an hour and a quarter by bus or car.
 - **Chianti:** vineyards and wine villages like Greve and Radda, best with a driver so everyone can taste.
@@ -75,6 +75,6 @@ See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/) for 
 
 ## How long to spend in Florence
 
-Two days is enough to see the top 10 things to do in Florence. Three lets you add the Pitti Palace, the Oltrarno workshops and a slower pace, and four or more lets you add day trips into Tuscany. Our [10 day Italy itinerary](../10-day-italy-itinerary/) gives Florence two days, then heads into the countryside. Deciding between cities? Read our guide to [Rome vs Florence](../rome-vs-florence/).
+Two days is enough to see the top 10 things to do in Florence, though rarely enough to stop wanting to. Three lets you add the Pitti Palace, the Oltrarno workshops and a slower pace, and four or more lets you add day trips into Tuscany. Our [10 day Italy itinerary](../10-day-italy-itinerary/) gives Florence two days, then heads into the countryside. Deciding between cities? Read our guide to [Rome vs Florence](../rome-vs-florence/).
 
 Ready to start planning? [Tell our Italy planner about your trip to Florence](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from an art historian for the Uffizi to the workshops worth visiting. The first conversation is free and there's no commitment.

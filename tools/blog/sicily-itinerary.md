@@ -7,7 +7,7 @@ keyword: sicily itinerary
 
 This Sicily itinerary is built around one week, which is the right amount of time for a first visit if you focus on one side of the island. Our 7-day route runs along the east and south-east coast: Taormina, Mount Etna, Syracuse and the baroque towns of the Val di Noto. We've also included a plan for 3 days in Sicily, a 10-day loop of the whole island, and the top things to do in Sicily so you can shape your own.
 
-Sicily is the largest island in the Mediterranean, and it feels like a country of its own. Greek temples, Arab-Norman churches, baroque towns and an active volcano sit alongside some of the best food in Italy. It's also bigger than most people expect: Palermo to Syracuse is more than three hours by car. Choosing one or two bases makes all the difference.
+Sicily is the largest island in the Mediterranean, and it has never been entirely convinced that it belongs to anybody. Greeks, Romans, Arabs, Normans and Spaniards all came, all left something behind, and all ended up eating very well. Greek temples, Arab-Norman churches, baroque towns and an active volcano sit alongside some of the best food in Italy. It's also bigger than most people expect: Palermo to Syracuse is more than three hours by car. Choosing one or two bases makes all the difference.
 
 ## Sicily itinerary at a glance
 
@@ -31,7 +31,7 @@ You'll want a car for this route. Pick it up at Catania airport after a couple o
 
 ## Days 1 to 3: Taormina and Mount Etna
 
-**Taormina** sits on a terrace high above the sea, with the ancient Greek theatre on its edge and Mount Etna in the background. It's the most elegant town in Sicily, and busy in summer, so stay for the evenings, when the day visitors have left.
+Visitors have been falling for Taormina since the Greeks built a theatre with the best view in the ancient world. **Taormina** sits on a terrace high above the sea, with the ancient Greek theatre on its edge and Mount Etna in the background. It's the most elegant town in Sicily, and busy in summer, so stay for the evenings, when the day visitors have left.
 
 On day 2, go up **Mount Etna**, Europe's highest active volcano. A guided walk among the craters is the best way to see it safely, and the black volcanic soil on its slopes produces some of Italy's most exciting wines. Finish with lunch and a tasting at a winery.
 
@@ -39,7 +39,7 @@ Spend day 3 at the sea: a boat trip along the coast to **Isola Bella**, a tiny i
 
 ## Days 4 and 5: Syracuse
 
-**Syracuse** was once one of the greatest cities of the ancient Greek world. In the **Neapolis archaeological park**, you can sit in the Greek theatre and stand inside the Ear of Dionysius, a vast cave with an echo.
+**Syracuse** was once one of the greatest cities of the ancient Greek world, and a rival to Athens, which it has never quite allowed Athens to forget. In the **Neapolis archaeological park**, you can sit in the Greek theatre and stand inside the Ear of Dionysius, a vast cave with an echo.
 
 The heart of the city is **Ortigia**, a small island joined to the mainland by bridges. See the cathedral, built into the columns of a Greek temple, and the white marble Piazza Duomo, then explore the morning market, where you can taste the island's best street food. Swim off the rocks along the seafront in summer.
 
@@ -93,6 +93,6 @@ Rent a car. Trains in Sicily are slow and don't reach many of the best places, a
 
 ## Planning your Sicily trip
 
-A good Sicily itinerary is about choosing where not to go, and finding the farm stays, wineries and family-run trattorias that make the island so special. If you want to combine Sicily with the mainland, our [3 week Italy itinerary](../3-week-italy-itinerary/) ends here, and our list of the [things to do in Italy](../things-to-do-in-italy/) has more ideas for the rest of the country.
+A good Sicily itinerary is about the painful art of choosing where not to go, and finding the farm stays, wineries and family-run trattorias that make the island so special. If you want to combine Sicily with the mainland, our [3 week Italy itinerary](../3-week-italy-itinerary/) ends here, and our list of the [things to do in Italy](../things-to-do-in-italy/) has more ideas for the rest of the country.
 
 Ready to plan your trip? [Tell our Italy planner about your Sicily itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

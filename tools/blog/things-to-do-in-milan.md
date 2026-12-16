@@ -7,13 +7,13 @@ keyword: things to do in milan
 
 The best things to do in Milan are a mix of art, fashion, food and style: walking on the rooftop of the Duomo, seeing Leonardo's Last Supper, an evening aperitivo along the canals and a day trip to Lake Como. Milan is often treated as just an airport on the way to the lakes, but it's one of Italy's most rewarding cities. This is our list of the top 10 things to do in Milan, with how to book them.
 
-Milan is Italy's capital of business, design and fashion, and it moves faster than Rome or Florence. It's also more spread out, with a good metro. Two days is enough to see the highlights and eat very well.
+Milan is Italy's capital of business, design and fashion, and it moves faster than Rome or Florence. The Milanese work hard, dress beautifully and consider aperitivo a perfectly reasonable reason to stop doing either. It's also more spread out, with a good metro. Two days is enough to see the highlights and eat very well.
 
 ## Top 10 things to do in Milan
 
 ### 1. Walk on the roof of the Duomo
 
-Milan's cathedral took nearly six centuries to finish, and it's covered in more than 3,000 statues and a forest of marble spires. Take the lift or the stairs up to the rooftop terraces and walk among them, with views to the Alps on a clear day. Book a timed ticket.
+Milan's cathedral took nearly six centuries to finish, which, by the standards of Italian building projects, is merely thorough. It is covered in more than 3,000 statues and a forest of marble spires. Take the lift or the stairs up to the rooftop terraces and walk among them, with views to the Alps on a clear day. Book a timed ticket.
 
 ### 2. See the Last Supper
 
@@ -49,7 +49,7 @@ See a different side of the city at **Porta Nuova**, with the Bosco Verticale, t
 
 ### 10. Eat like a Milanese
 
-Try *risotto alla milanese*, golden with saffron, *cotoletta alla milanese*, a breaded veal chop, and *ossobuco*. At Christmas, every bakery sells *panettone*, which comes from Milan.
+The Milanese take their food as seriously as their tailoring. Try *risotto alla milanese*, golden with saffron, *cotoletta alla milanese*, a breaded veal chop, and *ossobuco*. At Christmas, every bakery sells *panettone*, which comes from Milan.
 
 ## Day trips from Milan
 

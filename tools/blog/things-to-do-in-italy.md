@@ -7,13 +7,13 @@ keyword: things to do in italy
 
 The best things to do in Italy are a mix of the famous and the everyday: standing under the dome of the Pantheon, yes, but also a long lunch at a farm in Tuscany, a boat on the Amalfi Coast and an evening *passeggiata* with half the town. This is our list of twenty experiences, from the great sights to the small pleasures, that we'd plan a trip around.
 
-Italy has more UNESCO World Heritage Sites than any other country, and you could spend a lifetime seeing them. But the moments people remember are often simpler: a perfect espresso at a bar counter, a plate of pasta in a village trattoria, a swim below a cliff. We've grouped the list so you can pick what suits you.
+Italy has more UNESCO World Heritage Sites than any other country, and hands them out with a generosity that borders on showing off. You could spend a lifetime seeing them, and many people have tried. But the moments people remember are often simpler: a perfect espresso at a bar counter, a plate of pasta in a village trattoria, a swim below a cliff. We've grouped the list so you can pick what suits you.
 
 ## Things to do in Italy: the great sights
 
 ### 1. The Colosseum and the Roman Forum, Rome
 
-Nearly two thousand years old and still astonishing. Book a timed ticket, go at opening time, and walk on through the Forum and up the Palatine Hill. Our list of the [things to do in Rome](../things-to-do-in-rome/) has the rest of the city.
+Nearly two thousand years old and still astonishing, which is more than can be said for most stadiums. Book a timed ticket, go at opening time, and walk on through the Forum and up the Palatine Hill. Our list of the [things to do in Rome](../things-to-do-in-rome/) has the rest of the city.
 
 ### 2. The Vatican Museums and the Sistine Chapel
 
@@ -73,7 +73,7 @@ Taste Brunello in Montalcino, Barolo in the Langhe or Nerello Mascalese on Etna,
 
 ### 15. Eat pizza in Naples
 
-Where it was invented. Soft, blistered and simple, from a wood-fired oven, for a few euros.
+In Naples, pizza is less a meal than a matter of civic pride, and after your first one you'll understand why. Soft, blistered and simple, from a wood-fired oven, for a few euros.
 
 ### 16. Go for aperitivo
 
@@ -91,7 +91,7 @@ Ancient cave homes carved into a ravine, now restored as hotels and restaurants.
 
 ### 19. Join the passeggiata
 
-The evening stroll, when the whole town walks up and down the main street, dressed up, to see and be seen. Every town in Italy has one.
+The evening stroll, when the whole town puts on its good clothes and walks up and down the main street, going nowhere in particular and enjoying it enormously. Every town in Italy has one.
 
 ### 20. Watch a festival
 
@@ -99,6 +99,6 @@ From the Palio horse race in Siena to the Easter processions of Sicily and the l
 
 ## How to fit it all in
 
-You can't do everything on this list in one trip, and you shouldn't try. Most first visits combine two or three regions: see our [1 week Italy itinerary](../1-week-italy-itinerary/), the [10 day Italy itinerary](../10-day-italy-itinerary/) or the [2 week Italy itinerary](../2-week-italy-itinerary/) for routes, and the [best time to visit Italy](../best-time-to-visit-italy/) for when to go.
+You can't do everything on this list in one trip, and you shouldn't try. Italians have made an art of taking their time, and a visitor who rushes has rather missed the lesson. Most first visits combine two or three regions: see our [1 week Italy itinerary](../1-week-italy-itinerary/), the [10 day Italy itinerary](../10-day-italy-itinerary/) or the [2 week Italy itinerary](../2-week-italy-itinerary/) for routes, and the [best time to visit Italy](../best-time-to-visit-italy/) for when to go.
 
 Not sure where to start? [Tell our Italy planner what you'd love to do in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for a trip built around it. The first conversation is free and there's no commitment.

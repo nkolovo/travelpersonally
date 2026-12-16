@@ -7,7 +7,7 @@ keyword: things to do in tuscany
 
 The best things to do in Tuscany happen slowly: a morning in a medieval hill town, a long lunch at a family winery, an afternoon at a hot spring and an evening watching the light turn gold over the Val d'Orcia. This is our list of the things we'd do in Tuscany, from Siena and Chianti to the quieter corners most visitors drive past.
 
-Tuscany is a region, not a single place. Florence is its capital, but most of its magic is in the countryside: rolling hills, cypress-lined roads, vineyards and stone villages on hilltops. You'll want a car, or a driver, and at least three or four days. Base yourself at a farm stay, called an *agriturismo*, and explore from there.
+Tuscany is a region, not a single place, and a remarkably persuasive one. Many visitors arrive for a week and go home browsing farmhouses for sale. Florence is its capital, but most of its magic is in the countryside: rolling hills, cypress-lined roads, vineyards and stone villages on hilltops. You'll want a car, or a driver, and at least three or four days. Base yourself at a farm stay, called an *agriturismo*, and explore from there.
 
 ## Things to do in Tuscany's hill towns
 
@@ -35,11 +35,11 @@ Cortona is a hill town above the Val di Chiana, made famous by *Under the Tuscan
 
 ### Drive the Val d'Orcia
 
-The landscape of Tuscan postcards: rolling hills, lines of cypress trees and lonely farmhouses on hilltops. It's a UNESCO World Heritage Site. Drive between Pienza, San Quirico d'Orcia and Montalcino, and stop at the Cappella della Madonna di Vitaleta, the little chapel among cypresses.
+The landscape of Tuscan postcards, and proof that sometimes the postcard is not exaggerating: rolling hills, lines of cypress trees and lonely farmhouses on hilltops. It's a UNESCO World Heritage Site. Drive between Pienza, San Quirico d'Orcia and Montalcino, and stop at the Cappella della Madonna di Vitaleta, the little chapel among cypresses.
 
 ### Taste Brunello in Montalcino
 
-Brunello di Montalcino is one of Italy's greatest red wines, made from Sangiovese grapes. Visit a family winery, booked ahead, for a tour of the cellars and a tasting with the people who make it.
+Brunello di Montalcino is one of Italy's greatest red wines, made from Sangiovese grapes and discussed locally with the seriousness other places reserve for politics. Visit a family winery, booked ahead, for a tour of the cellars and a tasting with the people who make it.
 
 ### Explore Chianti
 
@@ -71,6 +71,6 @@ The best time to visit Tuscany is **May, June, September and October**. Spring i
 
 ## Planning your Tuscany trip
 
-The best things to do in Tuscany are often the ones you won't find on your own: the winery where the owner pours the wine themselves, the farm with the best dinner, the hidden hot spring. Still deciding where to stay? Read our guide to [Florence vs Tuscany](../florence-vs-tuscany/).
+The best things to do in Tuscany are often the ones you won't find on your own, because the Tuscans, quite sensibly, have not put up signs to them: the winery where the owner pours the wine themselves, the farm with the best dinner, the hidden hot spring. Still deciding where to stay? Read our guide to [Florence vs Tuscany](../florence-vs-tuscany/).
 
 Ready to start planning? [Tell our Italy planner about your trip to Tuscany](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from farm stays to wineries. The first conversation is free and there's no commitment.

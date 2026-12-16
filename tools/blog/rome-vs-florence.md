@@ -5,7 +5,7 @@ description: Rome vs Florence compared: sights, art, food, size, crowds, day tri
 keyword: rome vs florence
 ---
 
-Rome vs Florence is one of the most common questions we get from travellers planning their first trip to Italy. Both are extraordinary, but they're very different cities. Rome is big, loud and layered, with three thousand years of history on every corner. Florence is small, elegant and walkable, a Renaissance city you can see in a few days. The short answer: choose Rome for ancient history and big-city energy, and Florence for Renaissance art, a slower pace and the Tuscan countryside on your doorstep.
+Rome vs Florence is one of the most common questions we get from travellers planning their first trip to Italy. Both are extraordinary, but they're very different cities. Rome has been accumulating masterpieces for nearly three thousand years and shows no sign of stopping. Florence produced most of its own in about two centuries, and has been quietly pleased with itself ever since. The short answer: choose Rome for ancient history and big-city energy, and Florence for Renaissance art, a slower pace and the Tuscan countryside on your doorstep.
 
 The good news is that you rarely have to choose. The fast train between them takes about an hour and a half, so most first trips include both. But if you only have a few days, or you're deciding where to spend the most time, here's how they compare.
 
@@ -25,7 +25,7 @@ Best for Renaissance art, architecture and day trips to Tuscany.
 
 ## Sights and history
 
-**Rome** has more famous sights than almost any city in the world. The Colosseum, the Roman Forum and the Pantheon are reminders of an empire, the Vatican holds the Sistine Chapel and St Peter's, and the baroque piazzas and fountains of the centre, from Piazza Navona to the Trevi Fountain, are a sight in themselves. Rome is layered: a medieval church built over a Roman temple, next to a baroque palace.
+**Rome** has more famous sights than almost any city in the world, and keeps finding more every time someone digs a new metro line. The Colosseum, the Roman Forum and the Pantheon are reminders of an empire, the Vatican holds the Sistine Chapel and St Peter's, and the baroque piazzas and fountains of the centre, from Piazza Navona to the Trevi Fountain, are a sight in themselves. Rome is layered: a medieval church built over a Roman temple, next to a baroque palace.
 
 **Florence** is the city of the Renaissance. Brunelleschi's dome, the Uffizi, Michelangelo's David, the Ponte Vecchio and the Palazzo Vecchio were all made in a remarkable couple of centuries, and the whole centre feels like a single masterpiece. It has less ancient history, but more concentrated beauty.
 
@@ -45,7 +45,7 @@ Both have world-class museums, but they're different. Rome has the **Vatican Mus
 
 ## Food and wine
 
-Both cities eat very well, in different ways. **Rome** is the home of *cacio e pepe*, *carbonara*, *amatriciana* and *gricia*, of fried artichokes in the Jewish Quarter, *supplì* and pizza by the slice. **Florence** is a city for meat lovers, with *bistecca alla fiorentina*, *ribollita* soup, the *lampredotto* sandwich and the wines of Chianti and Montalcino just outside town.
+Both cities eat very well, and both would be mildly offended by the comparison. **Rome** is the home of *cacio e pepe*, *carbonara*, *amatriciana* and *gricia*, of fried artichokes in the Jewish Quarter, *supplì* and pizza by the slice. **Florence** is a city for meat lovers, with *bistecca alla fiorentina*, *ribollita* soup, the *lampredotto* sandwich and the wines of Chianti and Montalcino just outside town.
 
 **Our verdict:** a tie. Rome for pasta, Florence for steak and wine.
 
@@ -69,5 +69,7 @@ If you have five days, spend three in Rome and two in Florence. With a week, add
 - **Choose Rome** if you love ancient history, want a big, lively city, and have at least three days.
 - **Choose Florence** if you love art and architecture, prefer a smaller city you can walk, and want to explore Tuscany.
 - **Choose both** if you can. They're an hour and a half apart, and they make a perfect pair.
+
+The good news is that there's no wrong answer here, only a delicious one.
 
 Still torn between Rome and Florence? [Tell our Italy planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for how to split your time. The first conversation is free and there's no commitment.

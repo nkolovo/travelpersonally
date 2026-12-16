@@ -5,7 +5,7 @@ description: How to plan a Greek islands trip: which islands to combine for frie
 keyword: greek islands trip
 ---
 
-A Greek islands trip is one of the best holidays in the world, and one of the easiest to get wrong. There are more than 200 inhabited islands, dozens of ferry routes and a timetable that changes with the season. Try to see too many and you spend your holiday at ports. Choose well and every few days you wake up somewhere completely new.
+A Greek islands trip is one of the best holidays in the world, and one of the easiest to get wrong. There are more than 200 inhabited islands, dozens of ferry routes and a timetable that changes with the season. Try to see too many and you spend your holiday at ports, getting to know the ferry timetable rather better than any traveller should. Choose well and every few days you wake up somewhere completely new.
 
 This guide covers how to plan your trip, which islands suit friends, families and couples, how the ferries work, and the 10-day island hopping itinerary our Greece team recommends most often for a first visit.
 
@@ -99,6 +99,6 @@ With only a week, drop one stop. Spend one night in Athens, then three nights on
 
 ## Planning your trip
 
-A good Greek islands trip comes down to the details: which ferry to take, which side of the island to stay on, which day to leave room for the wind. Our Greece planner, Christos, is Greek and plans island routes every day, from the classic Cyclades loop to quieter combinations most visitors never think of. If you also want to see the mainland, our two-week Greece itinerary adds Delphi and Meteora.
+The islands have been welcoming sailors for three thousand years and are in no hurry to change their habits for anyone's schedule. A good Greek islands trip comes down to the details: which ferry to take, which side of the island to stay on, which day to leave room for the wind. Our Greece planner, Christos, is Greek and plans island routes every day, from the classic Cyclades loop to quieter combinations most visitors never think of. If you also want to see the mainland, our two-week Greece itinerary adds Delphi and Meteora.
 
 Ready to start? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands and your ferries. The first conversation is free and there's no commitment.

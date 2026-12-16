@@ -7,7 +7,7 @@ keyword: best time to visit italy
 
 The best time to visit Italy, for most travellers, is April to early June or September to October. The weather is warm without the summer heat, the coast is open, the countryside is green or golden, and the crowds and prices are lower than in July and August. But Italy is a long country, from the Alps to Sicily, and the best month depends on where you're going and what you want to do: cities, beaches, hiking or food.
 
-Below, we go through the year month by month, then look at the best time to visit Italy's cities, coasts, countryside and mountains.
+Italy, with characteristic generosity, offers something worth the trip in every month of the year; the question is only which Italy you're after. Below, we go through the year month by month, then look at the best time to visit Italy's cities, coasts, countryside and mountains.
 
 ## Best time to visit Italy at a glance
 
@@ -59,7 +59,7 @@ The short version: go in **May, June or September** for a classic trip that mixe
 
 The best time to visit Rome, Florence and Venice is **spring (April and May)** and **autumn (October)**. Walking all day is a pleasure, and the queues are shorter than in summer. In July and August, Rome and Florence often pass 35°C, and the afternoon heat makes sightseeing hard work.
 
-**Winter** is underrated. From November to February, except at Christmas and New Year, the museums are quiet, the hotels are cheaper and the cities belong to the people who live there. Venice in the winter fog is unforgettable, and the Carnival in February is one of the great festivals of Europe.
+**Winter** is underrated, and Italians would quite like to keep it that way. From November to February, except at Christmas and New Year, the museums are quiet, the hotels are cheaper and the cities belong to the people who live there. Venice in the winter fog is unforgettable, and the Carnival in February is one of the great festivals of Europe.
 
 **A local tip:** Easter week is one of the busiest of the year in Rome, with pilgrims from all over the world. Book well ahead if you're travelling then.
 
@@ -67,7 +67,7 @@ The best time to visit Rome, Florence and Venice is **spring (April and May)** a
 
 For the **Amalfi Coast**, **Sardinia**, **Puglia** and **Sicily**, the best time is **June and September**. The sea is warm, the boats and beach clubs are running, and you miss the August peak. The coast season runs roughly from Easter to the end of October, and many coast hotels close in winter. See our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/) for the details.
 
-**August** is Italy's own holiday month. Around Ferragosto, on 15 August, Italians head to the sea and the mountains, and the coast is at its busiest and most expensive. City restaurants and shops close for a week or two, and the cities can feel empty.
+**August** is Italy's own holiday month, observed with a devotion that would impress the Vatican. Around Ferragosto, on 15 August, Italians head to the sea and the mountains, and the coast is at its busiest and most expensive. City restaurants and shops close for a week or two, and the cities can feel empty.
 
 ## Best time to visit the Italian countryside
 

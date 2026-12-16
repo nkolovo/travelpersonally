@@ -7,7 +7,7 @@ keyword: dolomites itinerary
 
 This Dolomites itinerary covers six days in the most beautiful mountains in Italy: the jagged ridge of Seceda, the high meadows of the Alpe di Siusi, the emerald lake of Lago di Braies, the three great towers of the Tre Cime di Lavaredo and the elegant resort of Cortina d'Ampezzo. It's planned for summer, with two bases, a car, and walks that range from an easy stroll to a full day on the trails.
 
-The Dolomites are a UNESCO World Heritage Site in north-eastern Italy, where pale limestone peaks rise straight out of green valleys. The region has its own character: in the South Tyrol, German is spoken as much as Italian, dinner might be dumplings or pasta, and the mountain huts serve some of the best food you'll eat in the Alps. Below is our day-by-day plan, a shorter version, and how to time your trip.
+The Dolomites are a UNESCO World Heritage Site in north-eastern Italy, where pale limestone peaks rise straight out of green valleys with the theatrical flair of a country that has never seen the point of an understated landscape. The region has its own character: in the South Tyrol, German is spoken as much as Italian, dinner might be dumplings or pasta, and the mountain huts serve some of the best food you'll eat in the Alps. Below is our day-by-day plan, a shorter version, and how to time your trip.
 
 ## Dolomites itinerary at a glance
 
@@ -50,7 +50,7 @@ Drive up from Venice, Verona or Innsbruck, about three hours, and check in at **
 
 ## Day 2: Seceda
 
-Take the cable car from Ortisei to **Seceda**, where a ridge of jagged peaks drops away in a sheer wall on one side and green slopes on the other. It's the most famous view in the Dolomites. Walk along the ridge, then down past the wooden huts and farms of the Odle nature park, stopping for lunch at a *rifugio*, a mountain hut.
+Some views are famous because they're photographed; this one is photographed because it's genuinely astonishing. Take the cable car from Ortisei to **Seceda**, where a ridge of jagged peaks drops away in a sheer wall on one side and green slopes on the other. It's the most famous view in the Dolomites. Walk along the ridge, then down past the wooden huts and farms of the Odle nature park, stopping for lunch at a *rifugio*, a mountain hut.
 
 ## Day 3: Alpe di Siusi
 
@@ -86,6 +86,6 @@ A car gives you the most freedom, but mountain passes can be busy in summer, and
 
 ## Planning your Dolomites trip
 
-A great Dolomites itinerary is all about matching the walks to the weather and your legs, and finding the huts and hotels with the best food. The Dolomites also pair beautifully with Venice and Lake Como: see our [3 week Italy itinerary](../3-week-italy-itinerary/) for how to fit them into a longer trip, or the [best time to visit Italy](../best-time-to-visit-italy/) for the rest of the country.
+A great Dolomites itinerary is all about matching the walks to the weather and your legs, in roughly that order of importance, and finding the huts and hotels with the best food. The Dolomites also pair beautifully with Venice and Lake Como: see our [3 week Italy itinerary](../3-week-italy-itinerary/) for how to fit them into a longer trip, or the [best time to visit Italy](../best-time-to-visit-italy/) for the rest of the country.
 
 Ready to plan your trip? [Tell our Italy planner about your Dolomites itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your walks and where to stay. The first conversation is free and there's no commitment.

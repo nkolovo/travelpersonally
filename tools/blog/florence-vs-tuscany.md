@@ -7,7 +7,7 @@ keyword: florence vs tuscany
 
 Florence vs Tuscany is really a question about where to stay. Florence is a city of museums, churches and Renaissance art. Tuscany is the countryside around it: hill towns, vineyards, farm stays and the cypress-lined roads of the Val d'Orcia. Our short answer: stay in Florence for two or three nights to see the city, then move to the countryside for at least three. If you can only choose one, pick Florence for art and no car, and Tuscany for wine, slow days and scenery.
 
-Many travellers try to see Tuscany on day trips from Florence. It can work, but it means long days on the road and coming back to the city every night. Others stay in the countryside and drive into Florence, which is harder than it sounds. Here's how the two compare.
+Many travellers try to see Tuscany on day trips from Florence. It can work, but it is a little like visiting a great restaurant and only reading the menu: long days on the road, and back to the city every night just as the countryside is getting interesting. Others stay in the countryside and drive into Florence, which is harder than it sounds. Here's how the two compare.
 
 ## Florence vs Tuscany at a glance
 
@@ -33,7 +33,7 @@ In **Tuscany**, you'll see Siena and its shell-shaped piazza, the towers of San 
 
 **Florence** is busy. In high season, the streets between the Duomo and the Uffizi are crowded, and days are full of timed tickets. It's exciting, but it's not relaxing.
 
-**Tuscany** is slow. Days start with breakfast on a terrace, include a long lunch at a winery, and end with dinner at the farm, often cooked by the family. Most travellers find two or three days of Florence enough, and wish they had longer in the countryside.
+**Tuscany** is slow, gloriously and unapologetically so. Days start with breakfast on a terrace, include a long lunch at a winery, and end with dinner at the farm, often cooked by the family. Most travellers find two or three days of Florence enough, and wish they had longer in the countryside.
 
 ## Getting around
 
@@ -49,7 +49,7 @@ In **Tuscany**, stay at an *agriturismo*, a working farm with rooms, or a countr
 
 ## Food and wine
 
-**Florence** has great restaurants, wine bars, the Central Market and the best *bistecca alla fiorentina*. **Tuscany** has the farms and vineyards where the food and wine come from, with dinners of hand-rolled *pici* pasta, wild boar, pecorino from Pienza and Brunello from down the road. For food lovers, the countryside usually wins.
+**Florence** has great restaurants, wine bars, the Central Market and the best *bistecca alla fiorentina*. **Tuscany** has the farms and vineyards where the food and wine come from, with dinners of hand-rolled *pici* pasta, wild boar, pecorino from Pienza and Brunello from down the road. For food lovers, the countryside usually wins, although Florence would like it noted that it has never lost an argument about steak.
 
 ## Cost
 

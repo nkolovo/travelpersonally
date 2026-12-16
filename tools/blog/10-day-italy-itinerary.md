@@ -7,7 +7,7 @@ keyword: 10 day italy itinerary
 
 This 10 day Italy itinerary is the one we'd give a friend on their first trip: Rome, Florence, two nights in the Tuscan countryside and three on the Amalfi Coast. It mixes the great cities with the slower Italy of vineyards and the sea, and it flows in one loop by fast train, with a car only for the Tuscan days.
 
-Ten days is the sweet spot for Italy. It's long enough to see two very different sides of the country without living out of a suitcase, and short enough that you have to choose. We've left out Venice on purpose: it's a long way north of the Amalfi Coast, and adding it means one more hotel and one more travel day. If Venice is a must, we've included a version with it below.
+Ten days is the sweet spot for Italy. It is long enough to see two very different sides of the country without living out of a suitcase, and short enough that you must make the painful but necessary decision to leave something for next time. We've left out Venice on purpose: it's a long way north of the Amalfi Coast, and adding it means one more hotel and one more travel day. If Venice is a must, we've included a version with it below.
 
 ## 10 day Italy itinerary at a glance
 
@@ -36,7 +36,7 @@ Fly into Rome and home from Naples. It saves you a three-hour trip back to Rome 
 
 ## Days 1 to 3: Rome
 
-Start in Rome, because it's the easiest airport to fly into and the city is the best introduction to Italy there is.
+Start in Rome. It is the easiest airport to fly into, and a city that once organised most of the known world is well qualified to organise your first three days.
 
 On day 1, walk the historic centre: the Pantheon, Piazza Navona, Campo de' Fiori and the Trevi Fountain, which is at its most beautiful late in the evening. Day 2 is ancient Rome: the Colosseum, the Roman Forum and the Palatine Hill, with a timed ticket booked in advance. On day 3, go to the Vatican Museums and the Sistine Chapel at opening time, then St Peter's Basilica. Cross the river to Trastevere for dinner.
 
@@ -48,7 +48,7 @@ The fast train from Rome to Florence takes about an hour and a half. Climb the D
 
 ## Days 6 and 7: Tuscany
 
-Pick up a car in Florence and drive south through Chianti to Siena, with its shell-shaped Piazza del Campo. Stay two nights at an *agriturismo*, a working farm with rooms, in the Val d'Orcia, the landscape of cypress-lined roads and rolling hills you've seen in every Tuscan photograph.
+This is the part of the trip where the guidebook goes back in the bag. Pick up a car in Florence and drive south through Chianti to Siena, with its shell-shaped Piazza del Campo. Stay two nights at an *agriturismo*, a working farm with rooms, in the Val d'Orcia, the landscape of cypress-lined roads and rolling hills you've seen in every Tuscan photograph.
 
 Spend day 7 in the hill towns. Pienza is famous for its *pecorino* cheese, Montepulciano for its Vino Nobile, and Montalcino for Brunello, one of Italy's greatest red wines. A family winery visit, booked ahead, is the highlight of many trips.
 
@@ -58,7 +58,7 @@ Spend day 7 in the hill towns. Pienza is famous for its *pecorino* cheese, Monte
 
 Drop the car at Chiusi and take the train to Naples, about two and a half hours with a change. From Naples, a private transfer to the coast takes about an hour and a half, or you can take the train to Sorrento and a ferry from there in season.
 
-Base yourselves in **Positano** for the views, **Amalfi** for the ferries and easy connections, or **Ravello** for peace and gardens high above the sea. Spend a full day on a boat along the coast, swimming in coves no road reaches, and on your last morning walk part of the Path of the Gods before your flight home from Naples. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has more ideas for your days on the coast.
+The coast is a spectacular succession of colourful villages clinging to cliffs, apparently in defiance of both gravity and common sense. Base yourselves in **Positano** for the views, **Amalfi** for the ferries and easy connections, or **Ravello** for peace and gardens high above the sea. Spend a full day on a boat along the coast, swimming in coves no road reaches, and on your last morning walk part of the Path of the Gods before your flight home from Naples. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has more ideas for your days on the coast.
 
 ## A 10 day Italy itinerary with Venice
 
@@ -81,6 +81,6 @@ The best months for this route are **May, June and September**. The Amalfi Coast
 
 ## Planning your 10 days in Italy
 
-A good 10 day Italy itinerary comes down to a few decisions: which regions, how many hotel changes, and where to splurge. If you have a few more days, our [2 week Italy itinerary](../2-week-italy-itinerary/) adds Venice to this route. Our Italy planner lives in Italy and can tell you which farm stay has the best kitchen, which boat captain knows the quiet coves, and how to fit it all around your dates.
+A good 10 day Italy itinerary comes down to a few decisions: which regions, how many hotel changes, and where to splurge. The rest is long lunches. If you have a few more days, our [2 week Italy itinerary](../2-week-italy-itinerary/) adds Venice to this route. Our Italy planner lives in Italy and can tell you which farm stay has the best kitchen, which boat captain knows the quiet coves, and how to fit it all around your dates.
 
 Ready to plan your trip? [Tell our Italy planner about your 10 days in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

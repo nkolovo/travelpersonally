@@ -7,7 +7,7 @@ keyword: 3 week italy itinerary
 
 This 3 week Italy itinerary runs the length of the country, from Venice in the north to Sicily in the south. With three weeks, you can see the great cities, slow down in the Tuscan countryside, spend proper time on the Amalfi Coast and still finish with five days in Sicily. It's the trip many people dream of and few have time for.
 
-Three weeks in Italy is long enough to feel the country change around you: the canals of the north, the hills of the centre, the lemons and the sea of the south. The route below travels in one direction, so you never double back, and it uses fast trains for the long distances and a car only where you need one.
+Three weeks in Italy is long enough to feel the country change around you: the canals of the north, the hills of the centre, the lemons and the sea of the south. It is also long enough to discover that you now have firm opinions about ragù, which is the surest sign that a trip to Italy has worked. The route below travels in one direction, so you never double back, and it uses fast trains for the long distances and a car only where you need one.
 
 ## 3 week Italy itinerary at a glance
 
@@ -48,7 +48,7 @@ Fly into Venice and home from Catania in Sicily. Most airlines sell this as one 
 
 ## Days 1 to 3: Venice
 
-Stay in the city, not on the mainland. Venice is at its best early in the morning and late in the evening, when the day visitors have gone. See St Mark's Basilica and the Doge's Palace with booked tickets, then spend the rest of your time in the quieter districts of Cannaregio, Castello and Dorsoduro. Take a boat to Murano for its glass makers and to Burano for its painted houses.
+Venice is a city that settled the argument between land and sea by refusing to choose. Stay in the city, not on the mainland: it is at its best early in the morning and late in the evening, when the day visitors have gone. See St Mark's Basilica and the Doge's Palace with booked tickets, then spend the rest of your time in the quieter districts of Cannaregio, Castello and Dorsoduro. Take a boat to Murano for its glass makers and to Burano for its painted houses.
 
 ## Days 4 and 5: Lake Como
 
@@ -62,7 +62,7 @@ Three days in Florence gives you time for the Uffizi, the David, the Duomo and t
 
 ## Days 9 to 11: Tuscany
 
-Pick up a car and spend three nights at a farm stay in the Val d'Orcia or Chianti. Visit Siena, the hill towns of Pienza and Montepulciano, and the Brunello wineries of Montalcino. Three nights in one place is the luxury of a three-week trip: you get to know the family who runs the farm, and nobody is checking out the next morning.
+Here the pace slows to the speed of a tractor on a country lane. Pick up a car and spend three nights at a farm stay in the Val d'Orcia or Chianti. Visit Siena, the hill towns of Pienza and Montepulciano, and the Brunello wineries of Montalcino. Three nights in one place is the luxury of a three-week trip: you get to know the family who runs the farm, and nobody is checking out the next morning.
 
 ## Days 12 to 15: Rome
 
@@ -74,7 +74,7 @@ The fast train to Naples takes about an hour and ten minutes. Stop at Pompeii on
 
 ## Days 19 to 21: Sicily
 
-Fly from Naples to Catania, about an hour. Sicily deserves a trip of its own, but three days on the east coast gives you a taste: Taormina's ancient theatre above the sea, a guided walk on Mount Etna, and the island of Ortigia in Syracuse, with its market and baroque piazza. Our [Sicily itinerary](../sicily-itinerary/) has longer versions if you want to add days.
+Fly from Naples to Catania, about an hour. Sicily deserves a trip of its own, and will let you know it, but three days on the east coast gives you a taste: Taormina's ancient theatre above the sea, a guided walk on Mount Etna, and the island of Ortigia in Syracuse, with its market and baroque piazza. Our [Sicily itinerary](../sicily-itinerary/) has longer versions if you want to add days.
 
 ## Another way to spend 3 weeks in Italy
 
