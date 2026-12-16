@@ -85,11 +85,12 @@ def facts(line):
     return '<p class="facts">' + "".join(pills) + "</p>"
 
 
-def itinerary_box(block, photos, planner, prefix, img_src):
+def itinerary_box(block, photos, planner, prefix, img_src, n=0):
     """[[itinerary]] ... [[/itinerary]] -> the same tabbed itinerary card as the homepage's sample
     trip (css .doc, tabs handled by js/site.js). Lines: "title: ", "meta: ", then per tab
     "== tab label | place | heading", "- when | what | why" stops, optional "note: " and "planb: ".
-    photos = one cover photo per tab (the cover swaps when a tab is picked)."""
+    photos = one cover photo per tab (the cover swaps when a tab is picked). n = which box on
+    the page (0 = first): the second box's tab ids get a "b2-" prefix so ids stay unique."""
     title = meta = ""
     tabs = []
     for line in block.strip().split("\n")[1:-1]:
@@ -111,11 +112,12 @@ def itinerary_box(block, photos, planner, prefix, img_src):
     signer = name or "Your planner"
     face = f'<img src="{prefix}{photo}" alt=""/>' if photo else "TP"
     btns, panels = [], []
+    pre = f"b{n + 1}-" if n else ""
     for i, t in enumerate(tabs, 1):
         on = i == 1
         im = photos[i - 1] if i <= len(photos) else None
         data = f' data-photo="{esc(img_src(im, 1200, prefix))}" data-alt="{esc(im["alt"])}"' if im else ""
-        btns.append(f'<button class="tab" role="tab" aria-selected="{str(on).lower()}" aria-controls="d{i}" id="t{i}"'
+        btns.append(f'<button class="tab" role="tab" aria-selected="{str(on).lower()}" aria-controls="{pre}d{i}" id="{pre}t{i}"'
                     f'{"" if on else " tabindex=\"-1\""}>{esc(t["label"])}</button>')
         lis = "\n".join(f'<li><span class="t-time">{esc(w)}</span><div><div class="t-what">{esc(what)}</div>'
                         + (f'<div class="t-why">{esc(why)}</div>' if why else "") + "</div></li>" for w, what, why in t["stops"])
@@ -123,7 +125,7 @@ def itinerary_box(block, photos, planner, prefix, img_src):
         extra += (f'<div class="margin-note"><p>{esc(t["note"])}</p><span>— {esc(signer)}</span></div>' if t["note"] else "")
         # the heading may carry <em> for the terracotta word, like the homepage
         heading = esc(t["heading"]).replace("&lt;em&gt;", "<em>").replace("&lt;/em&gt;", "</em>")
-        panels.append(f'<div class="day{" active" if on else ""}" role="tabpanel" id="d{i}" aria-labelledby="t{i}"{data}{"" if on else " hidden"}>'
+        panels.append(f'<div class="day{" active" if on else ""}" role="tabpanel" id="{pre}d{i}" aria-labelledby="{pre}t{i}"{data}{"" if on else " hidden"}>'
                       f'<div class="day-head"><h3>{heading}</h3><span class="day-place">{esc(t["place"])}</span></div>'
                       f'<ol class="timeline">\n{lis}\n</ol>{extra}</div>')
     cover = photos[0] if photos else None
@@ -146,7 +148,7 @@ def md_to_html(md, figure, itinerary=None):
     boxes = []
     if itinerary:
         def stash(m):
-            boxes.append(itinerary(m.group(0)))
+            boxes.append(itinerary(m.group(0), len(boxes)))
             return f"[[box {len(boxes) - 1}]]"
         md = re.sub(r"\[\[itinerary\]\].*?\[\[/itinerary\]\]", stash, md, flags=re.S)
     for block in re.split(r"\n\s*\n", md.strip()):
@@ -263,7 +265,14 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
                             f'<figcaption>{esc(im["caption"])}. {credit(im, short=True)}</figcaption></figure>')
             return ""
         planner = PLANNERS.get(p["country"], (None, None))
-        body = md_to_html(md, figure, lambda b: itinerary_box(b, p.get("itinerary", []), planner, prefix, img_src)).replace('href="https://travelpersonally.com/', f'href="{prefix}')
+        # "itinerary" lists the cover photos of every box on the page, in order: each box
+        # takes as many as it has tabs
+        it_photos, used = p.get("itinerary", []), [0]
+        def box(b, n):
+            start = used[0]
+            used[0] += sum(1 for l in b.split("\n") if l.startswith("== "))
+            return itinerary_box(b, it_photos[start:used[0]], planner, prefix, img_src, n)
+        body = md_to_html(md, figure, box).replace('href="https://travelpersonally.com/', f'href="{prefix}')
         hero = p["hero"]
         url = f"{site}/blog/{slug}/"
         if p.get("preview"):

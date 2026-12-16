@@ -74,6 +74,17 @@ VENICE = _p("Panorama of Canal Grande and Ponte di Rialto, Venice - September 20
 FLORENCE = _p("Florence Duomo from Michelangelo hill.jpg", "Florence and Brunelleschi's dome seen from Piazzale Michelangelo",
               "Florence from Piazzale Michelangelo", "Petar Milošević", "CC BY-SA 4.0")
 
+NAFPLIO = _p("The castle of Akronaplia and the old town of Nafplio from the fortress of Palamidi on 30 March 2019.jpg",
+             "The red roofs of Nafplio's old town and the Akronafplia headland on the bay, seen from the Palamidi fortress",
+             "Nafplio from the Palamidi fortress", "George E. Koronaios", "CC0")
+MYCENAE = _p("Lions-Gate-Mycenae.jpg", "The Lion Gate, the stone entrance to the citadel of Mycenae", "The Lion Gate, Mycenae", "Andreas Trepte", "CC BY-SA 2.5")
+EPIDAURUS = _p("Theatre of Epidaurus OLC.jpg", "The tiers of stone seats of the ancient theatre of Epidaurus", "The theatre of Epidaurus",
+               "Olecorre", "CC BY-SA 3.0")
+OLYMPIA = _p("The Palaestra in Ancient Olympia on 14 October 2020.jpg", "Rows of ancient columns of the palaestra at Olympia under the trees",
+             "The palaestra, Ancient Olympia", "George E. Koronaios", "CC BY-SA 4.0")
+IMEROVIGLI = _p("Imerovigli and crater rim - Santorini - Greece - 02.jpg", "Imerovigli's white houses on the cliffs of the Santorini caldera above the sea",
+                "Imerovigli on the caldera, Santorini", "Norbert Nagel", "CC BY-SA 3.0")
+
 # Each post: slug (= tools/blog/<slug>.md), country page it sells, hero photo, the date it
 # was written, and "figures": (start of an H2/H3 heading, photo) = the photo goes right
 # under that heading. "links": (exact words in the text, link) = the first time those words
@@ -110,14 +121,16 @@ BLOG_POSTS = [
                  ("Greek island hopping itinerary", OIA)],
      "links": [("best time to visit Greece", "best-time-to-visit-greece"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
                ("best Greek islands for couples", "best-greek-islands-for-couples"), ("Athens itinerary", "athens-itinerary"),
-               ("Naxos vs Paros", "naxos-vs-paros"), ("two-week Greece itinerary", "2-week-greece-itinerary")],
+               ("Naxos vs Paros", "naxos-vs-paros"), ("two-week Greece itinerary", "2-week-greece-itinerary"),
+               ("10 day Greece trip guide", "10-day-greece-trip")],
      "itinerary": [ACROPOLIS_NIGHT, NAOUSSA, PORTARA, OIA],
      "related": ["naxos-vs-paros", "2-week-greece-itinerary", "best-time-to-visit-greece"]},
     {"slug": "2-week-greece-itinerary", "country": "greece", "date": "2026-12-15", "hero": METEORA,
      "figures": [("Days 1 to 3", PLAKA_ATHENS), ("Day 4: Delphi", DELPHI), ("Days 7 to 9", PORTARA), ("Another way", BALOS)],
      "links": [("Athens itinerary", "athens-itinerary"), ("Naxos vs Paros", "naxos-vs-paros"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
                ("10-day island hopping itinerary", "greek-islands-trip"), ("best time to visit Greece", "best-time-to-visit-greece"),
-               ("must-see things in Greece", "must-see-things-in-greece")],
+               ("must-see things in Greece", "must-see-things-in-greece"),
+               ("10 day Greece trip guide", "10-day-greece-trip")],
      "itinerary": [ACROPOLIS_PHILOPAPPOS, DELPHI, METEORA, SOUNION, APEIRANTHOS, OIA],
      "related": ["athens-itinerary", "greek-islands-trip", "must-see-things-in-greece"]},
     {"slug": "must-see-things-in-greece", "country": "greece", "date": "2026-12-15", "hero": ACROPOLIS_PHILOPAPPOS,
@@ -125,8 +138,18 @@ BLOG_POSTS = [
                  ("Must-try experiences", GREEK_TABLE)],
      "links": [("Athens itinerary", "athens-itinerary"), ("Santorini vs Mykonos", "santorini-vs-mykonos"), ("Naxos vs Paros", "naxos-vs-paros"),
                ("Greek islands trip guide", "greek-islands-trip"), ("2 week Greece itinerary", "2-week-greece-itinerary"),
-               ("best time to visit Greece", "best-time-to-visit-greece")],
+               ("best time to visit Greece", "best-time-to-visit-greece"), ("10 day Greece trip guide", "10-day-greece-trip")],
      "related": ["2-week-greece-itinerary", "athens-itinerary", "best-greek-islands-for-couples"]},
+    {"slug": "10-day-greece-trip", "country": "greece", "date": "2026-12-16", "hero": NAFPLIO,
+     "figures": [("Days 3 to 6: Naxos", APEIRANTHOS), ("Days 7 to 10: Santorini", IMEROVIGLI), ("Day 3: the Corinth Canal", MYCENAE),
+                 ("Day 4: Epidaurus", EPIDAURUS), ("Day 5: Olympia", OLYMPIA), ("Days 7 and 8: Meteora", METEORA)],
+     "links": [("two-week Greece itinerary", "2-week-greece-itinerary"), ("Athens itinerary", "athens-itinerary"),
+               ("Naxos vs Paros", "naxos-vs-paros"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
+               ("10-day island hopping itinerary", "greek-islands-trip"), ("best time to visit Greece", "best-time-to-visit-greece"),
+               ("must-see things in Greece", "must-see-things-in-greece")],
+     # two itinerary boxes: islands (3 tabs), then mainland (6 tabs)
+     "itinerary": [ACROPOLIS_PHILOPAPPOS, PORTARA, OIA, PLAKA_ATHENS, NAFPLIO, OLYMPIA, DELPHI, METEORA, ACROPOLIS_NIGHT],
+     "related": ["greek-islands-trip", "2-week-greece-itinerary", "athens-itinerary"]},
     {"slug": "2-week-italy-itinerary", "country": "italy", "date": "2026-12-15", "hero": POSITANO,
      "figures": [("Days 1 and 2: Venice", VENICE), ("Days 3 to 5: Florence", FLORENCE), ("Days 6 and 7: Tuscany", VAL_DORCIA),
                  ("Days 8 to 10: Rome", COLOSSEUM), ("Days 11 to 14", AMALFI)],

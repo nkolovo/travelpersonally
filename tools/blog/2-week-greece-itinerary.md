@@ -92,7 +92,7 @@ If you'd rather spend all your time by the sea, try this version instead:
 - **Days 7 to 9:** Santorini, 3 nights
 - **Days 10 to 14:** Crete (Chania), 4 nights, flying home on day 14
 
-Fast ferries link Santorini and Crete in summer. In Crete, base yourselves in Chania and use a car to reach the lagoon at Balos, the beach at Elafonisi and the Samaria Gorge. If you only have 10 days, our 10-day island hopping itinerary covers Athens, Paros, Naxos and Santorini.
+Fast ferries link Santorini and Crete in summer. In Crete, base yourselves in Chania and use a car to reach the lagoon at Balos, the beach at Elafonisi and the Samaria Gorge. If you only have 10 days, our 10-day island hopping itinerary covers Athens, Paros, Naxos and Santorini, and our 10 day Greece trip guide has a mainland version.
 
 A third option for history lovers swaps the islands for the Peloponnese: Nafplio, Epidaurus, Mycenae and ancient Olympia, followed by a few days on an island.
 
