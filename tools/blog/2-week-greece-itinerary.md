@@ -7,7 +7,7 @@ keyword: 2 week greece itinerary
 
 This 2 week Greece itinerary is the trip we'd plan for a friend visiting for the first time. It starts with Athens, heads into the mountains for two of the most spectacular ancient and spiritual sites in the country, Delphi and Meteora, and finishes with a week on the islands. In two weeks, you see the Greece most visitors miss, and still get plenty of time by the sea.
 
-Below is the day-by-day route, a second version for travellers who want only islands and Crete, and our tips on getting around.
+Two weeks gives Greece just enough time to show you it's far more than an island country. Below is the day-by-day route, a second version for travellers who want only islands and Crete, and our tips on getting around.
 
 ## 2 week Greece itinerary at a glance
 
@@ -105,7 +105,7 @@ A third option for history lovers swaps the islands for the Peloponnese: Nafplio
 
 ## Is 2 weeks in Greece enough?
 
-Two weeks in Greece is enough for a rich first trip: one great city, the mainland highlights and two islands, without rushing. You won't see everything, and that's fine. Our list of must-see things in Greece has plenty of ideas for the next trip.
+Two weeks in Greece is enough for a rich first trip: one great city, the mainland highlights and two islands, without rushing. You won't see everything, and that's fine: Greece has had three thousand years to accumulate its wonders and doesn't expect you to manage them in a fortnight. Our list of must-see things in Greece has plenty of ideas for the next trip.
 
 The best 2 week Greece itinerary is the one built around you, though: how fast you like to travel, what you love, and when you can go. Our Greece planner, Christos, is Greek and plans routes like this every day, from where to stop for lunch between Delphi and Meteora to which ferry is worth the early start.
 
