@@ -50,6 +50,8 @@ Drive or take a taxi to Kanoni, just south of town, for the famous view of the l
 
 Paleokastritsa is the most famous spot on the island: six little coves of green water below wooded cliffs. Take a small boat into the sea caves, visit the monastery on the headland, and have lunch in Lakones, a village on the cliff high above, with one of the great views of the Ionian. In the late afternoon, walk up to Angelokastro, a Byzantine castle on a crag above the sea, for sunset.
 
+**We can arrange this:** a walking tour of Corfu's old town with a local guide, and a private boat to Paxos and Antipaxos, without a crowd of day-trippers.
+
 ### Day 4: the northeast coast
 
 The northeast coast faces Albania across a narrow channel, and its water is the calmest on the island. Drive north to Kalami, where Lawrence Durrell lived in the White House by the water before the war, and to the next cove, Agni, for lunch at a taverna on the beach. Continue to Kassiopi, a harbour village under a ruined Venetian castle. This is the best part of Corfu to rent a small motorboat, which you don't need a licence for, and find a cove of your own.
@@ -81,7 +83,7 @@ Beyond the five days above, here are more of the best things to do in Corfu:
 - **5 days:** the itinerary above, which we think is right for a first visit.
 - **7 days or more:** slow down, add a second boat day and the Corfu Trail, or take the ferry to the mainland for Parga. Our Greece road trip passes nearby.
 
-Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: May, June and September are ideal, warm and green without the August crowds. Our guide to the best time to visit Greece goes through each month.
+Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: June, July and August are ideal, when the island is green, the sea is warm and everything is open. Our guide to the best time to visit Greece goes through each month.
 
 Choosing between islands? Our guide to Corfu vs Crete compares the two.
 

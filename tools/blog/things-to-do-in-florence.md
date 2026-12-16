@@ -55,6 +55,8 @@ The covered market of San Lorenzo, with butchers, cheese sellers and food stalls
 
 Florence is a city for meat lovers, and it does not apologise for it. Order *bistecca alla fiorentina*, a thick T-bone steak grilled over wood and served rare, for two or more people. Try *ribollita*, a hearty bread and bean soup, and *pappa al pomodoro* in summer. Look for the *buchette del vino*, little wine windows in the walls of old palaces, some of which serve wine again today. And end every day with a gelato.
 
+**We can arrange this:** a private guide for the Uffizi and the Accademia with timed entries, a cooking class or market walk, and a driver for Chianti or Siena.
+
 ## Day trips from Florence
 
 Florence is a perfect base for Tuscany, and the countryside starts almost the moment the city ends. The easiest day trips:

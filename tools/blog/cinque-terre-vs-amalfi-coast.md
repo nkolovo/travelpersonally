@@ -41,6 +41,8 @@ The **Amalfi Coast** has the Path of the Gods, one of the most spectacular walks
 
 **Our verdict:** the Cinque Terre for hiking.
 
+**We can arrange this:** a private boat along either coast, a local walking guide for the trails, and a tasting at a small vineyard, from Cinque Terre's sciacchetrà to the Amalfi Coast's lemons.
+
 ## Food and wine
 
 Ask a Ligurian about pesto and set aside the afternoon. **Liguria** is the home of focaccia and *trofie* pasta, anchovies from Monterosso and Sciacchetrà, a sweet wine from the terraced vineyards. **Campania**, home of the Amalfi Coast, has lemons everywhere, fresh mozzarella, seafood pasta, pizza in nearby Naples and limoncello. Both are wonderful.

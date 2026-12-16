@@ -41,6 +41,8 @@ We cover how to fit all of these into two days in Athens in our Athens itinerary
 
 **12. Cape Sounion.** The Temple of Poseidon stands on a cliff at the tip of Attica, about an hour and a half from Athens. Come for sunset, and stop for a swim on the coast road.
 
+**We can arrange this:** a licensed guide for the Acropolis at opening time, a driver-guide for Delphi and Meteora, and cooking classes, sailing days and wine tours with locals.
+
 ## Must-see things in Crete
 
 **13. Knossos.** The palace of King Minos, centre of the Minoan civilisation more than 3,500 years ago and home of the legend of the Minotaur. Pair it with the Heraklion Archaeological Museum, where the original Minoan frescoes and treasures are kept.

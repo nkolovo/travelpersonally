@@ -67,6 +67,8 @@ The oldest Ottoman bathhouse in the city, built in 1444, with beautiful domes an
 - **Mount Olympus and Dion.** The home of the gods and the ancient sacred city at its foot, about an hour and a half away.
 - **Meteora.** Possible as a long day trip, about three hours each way, but much better with a night there.
 
+**We can arrange this:** a private guide for the city's Roman and Byzantine monuments, a food walk through the markets, and a driver-guide for Vergina or Mount Olympus.
+
 ## How many days in Thessaloniki?
 
 Two days is enough for the city's highlights and to eat very well. Three or four lets you add Vergina, Halkidiki or Mount Olympus. Thessaloniki has its own airport with direct flights from much of Europe, and is connected to Athens by train, about four hours, and by short flights. Our guide to Athens vs Thessaloniki compares the two cities if you're choosing between them.

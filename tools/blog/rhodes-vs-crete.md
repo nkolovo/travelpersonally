@@ -53,6 +53,8 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 **Our verdict:** Rhodes for hopping to small islands, Crete for staying put.
 
+**We can arrange this:** a private guide for the Old Town of Rhodes or for Knossos, and a boat day from Rhodes to Symi or from Crete to Balos.
+
 ## Weather
 
 Both are among the sunniest places in Greece, with long seasons from April to October and warm seas into autumn. Rhodes is said to have more than 300 sunny days a year. Crete's south coast is the warmest corner of Greece in spring and autumn.

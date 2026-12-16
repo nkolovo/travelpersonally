@@ -51,6 +51,8 @@ In **Tuscany**, stay at an *agriturismo*, a working farm with rooms, or a countr
 
 **Florence** has great restaurants, wine bars, the Central Market and the best *bistecca alla fiorentina*. **Tuscany** has the farms and vineyards where the food and wine come from, with dinners of hand-rolled *pici* pasta, wild boar, pecorino from Pienza and Brunello from down the road. For food lovers, the countryside usually wins, although Florence would like it noted that it has never lost an argument about steak.
 
+**We can arrange this:** a private guide for the Uffizi and the Accademia, a driver for a day of family wineries, and a cooking class in a Tuscan farmhouse.
+
 ## Cost
 
 Florence hotels are expensive in high season, and rooms are often small. Country farm stays offer more space for the money, often with a pool, breakfast and dinner on site. The cost of a car or driver balances that out a little.

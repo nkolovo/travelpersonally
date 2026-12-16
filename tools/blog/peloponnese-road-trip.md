@@ -49,6 +49,8 @@ The Mani is the middle finger of the Peloponnese, and its people have historical
 
 On day 5, explore the deep Mani: take a boat through the underground lakes of the Diros caves, drive south past stone tower houses to the village of Vathia, and walk out to the lighthouse at Cape Tainaron, the southernmost point of mainland Greece, where the ancient Greeks placed one of the entrances to the underworld. The landscape is bare, the light is extraordinary and the fish tavernas at Gerolimenas are worth the drive alone.
 
+**We can arrange this:** licensed guides at Mycenae, Epidaurus, Ancient Messene and Olympia, and a private driver for any part you'd rather not drive.
+
 ## Days 6 and 7: Kardamyli, Ancient Messene and Voidokilia
 
 Drive north to Kardamyli, an hour away, a stone village between the mountains and the sea, where the writer Patrick Leigh Fermor lived for decades. Walk into the Viros gorge or swim at Foneas, a little pebble cove with a rock in the middle. The next day, visit Ancient Messene, one of the largest and least crowded ancient sites in Greece, where you may have an entire stadium to yourself. Then drive to the coast near Pylos for Voidokilia, a perfect semicircle of sand you'll recognise from every photo of the Peloponnese. Stay in Pylos, on its wide bay.

@@ -54,6 +54,8 @@ When Romans of any century needed a break from Rome, they went to Tivoli. It is 
 
 Both in one day is easiest with a driver, because the villas are a few kilometres apart.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican with the tickets booked, and a driver for the day trips to Tivoli or Pompeii, with a guide waiting when you arrive.
+
 ## Day 5: Rome like a local
 
 Spend a slower day in the neighbourhoods, which is where Rome stops performing and simply gets on with living. Start at the **Borghese Gallery**, booked in advance, for Bernini's sculptures and Caravaggio's paintings. Then go to **Testaccio**, a working-class district with a covered market full of food stalls, and walk up the **Aventine Hill** to the Orange Garden and the famous keyhole in the gate of the Knights of Malta, which frames a perfect view of St Peter's dome.

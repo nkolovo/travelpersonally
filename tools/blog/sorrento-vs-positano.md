@@ -41,6 +41,8 @@ Best for views, honeymoons, the beach and the classic Amalfi Coast feeling.
 
 **Our verdict:** Sorrento, by a long way.
 
+**We can arrange this:** private transfers from Naples, and a private boat or a driver for Capri, Pompeii or Amalfi.
+
 ## Walking and steps
 
 **Positano** is built vertically. Almost everything is up or down steps, and many hotels are reached by long staircases. It's beautiful, but not ideal for travellers with limited mobility, small children in buggies or heavy suitcases. **Sorrento**'s centre is flat and easy to walk, with a pedestrian old town of shops and restaurants.

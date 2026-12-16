@@ -7,7 +7,7 @@ keyword: athens vs thessaloniki
 
 Athens vs Thessaloniki is a rivalry Greeks take personally. Athens is the capital: huge, ancient and a little chaotic, with the Acropolis at its heart. Thessaloniki is the second city: smaller, younger, more relaxed, built along a seafront promenade, and convinced it has the best food in Greece. Ask an Athenian which is better and you'll get a lecture on the Parthenon. Ask a Thessalonian and you'll get a bougatsa and a long, pitying look.
 
-The short answer: for a first trip to Greece, choose Athens, for the ancient sites and the islands on its doorstep. Choose Thessaloniki for food, Byzantine history, a more local city break, and northern Greece. If you have the time, the train between them takes about four hours.
+The short answer: for a first trip to Greece, choose Athens, for the ancient sites and the islands on its doorstep. Choose Thessaloniki for food, Byzantine history, a more local city break, and northern Greece. If you have the time, the drive between them is very scenic, but the flight takes only about an hour.
 
 ## Athens vs Thessaloniki at a glance
 
@@ -48,6 +48,8 @@ Both cities eat superbly. **Thessaloniki** has the stronger food reputation in G
 From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of Hydra and Aegina. From **Thessaloniki**: the royal tombs of Vergina, Pella, Mount Olympus and Dion, and the beaches of Halkidiki.
 
 **Our verdict:** a draw. Athens for ancient sites and islands, Thessaloniki for Macedonia and beaches.
+
+**We can arrange this:** a private guide in either city, and a driver-guide for the day trips: Delphi or Cape Sounion from Athens, Vergina's royal tombs or Mount Olympus from Thessaloniki.
 
 ## Getting there and cost
 

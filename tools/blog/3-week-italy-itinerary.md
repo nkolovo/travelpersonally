@@ -60,6 +60,8 @@ Take the train to Milan and on to Varenna, on the eastern shore of Lake Como. Va
 
 Three days in Florence gives you time for the Uffizi, the David, the Duomo and the Pitti Palace without museum fatigue, and time to wander the Oltrarno, the artisan quarter across the river. Our guide to the [things to do in Florence](../things-to-do-in-florence/) has more ideas.
 
+**We can arrange this:** a private boat on Lake Como and across the Venice lagoon, and guides for the Uffizi with the timed entries booked.
+
 ## Days 9 to 11: Tuscany
 
 Here the pace slows to the speed of a tractor on a country lane. Pick up a car and spend three nights at a farm stay in the Val d'Orcia or Chianti. Visit Siena, the hill towns of Pienza and Montepulciano, and the Brunello wineries of Montalcino. Three nights in one place is the luxury of a three-week trip: you get to know the family who runs the farm, and nobody is checking out the next morning.
@@ -71,6 +73,8 @@ Return the car and take the train to Rome. Four days lets you see ancient Rome, 
 ## Days 16 to 18: the Amalfi Coast
 
 The fast train to Naples takes about an hour and ten minutes. Stop at Pompeii on the way if you like, then continue to Positano, Amalfi or Ravello. Spend a day on a boat, a day on Capri or walking the Path of the Gods, and evenings with lemon pasta and a glass of local white wine.
+
+**We can arrange this:** a driver for the Tuscan wineries, private guides in Rome, and a volcano guide for Mount Etna in Sicily.
 
 ## Days 19 to 21: Sicily
 

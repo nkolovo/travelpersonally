@@ -55,6 +55,8 @@ Mykonos eats well too, just differently. Its signature is *kopanisti*, a peppery
 
 **A local tip:** on Mykonos, Kiki's Tavern above Agios Sostis beach doesn't take reservations, and people happily queue for the grilled meat and salads. Arrive before noon, order a carafe while you wait, and swim afterwards. On Santorini, skip the caldera restaurants for one dinner and eat in an inland village like Pyrgos or Megalochori, where the prices drop and the cooking is more homely.
 
+**We can arrange this:** a private boat on either island, and a wine tour on Santorini or a farm lunch and cooking class on Mykonos.
+
 ## How many days in Santorini?
 
 Three to four nights is the sweet spot for Santorini. Two nights feels rushed, because the island's best moments happen slowly: a morning walk, a long lunch, a sunset you don't have to race to.

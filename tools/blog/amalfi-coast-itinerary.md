@@ -61,6 +61,8 @@ Take the ferry to Amalfi, the town that gave the coast its name and, for a few c
 
 In the afternoon, take the bus or a taxi up to Ravello. The gardens of Villa Cimbrone end at the Terrace of Infinity, a belvedere of marble busts high above the sea. Villa Rufolo, next to the main square, hosts concerts in summer. Stay for dinner: Ravello is at its most magical in the evening.
 
+**We can arrange this:** a private transfer from Naples to your hotel, a local guide and a drop-off for the Path of the Gods, and a private boat with a skipper for Capri or the coast.
+
 ## Day 4: Capri, or a day on a boat
 
 Capri is an hour away by fast ferry from Positano or Amalfi. Take a boat around the island to see the Faraglioni rocks and, if the sea is calm, the Blue Grotto, then go up to Anacapri and take the chairlift to Monte Solaro for the view.

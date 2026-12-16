@@ -48,7 +48,7 @@ Travelling with friends, you want good beaches, lively evenings and plenty to do
 With children, the best islands have shallow sandy beaches, short transfers and space to spread out.
 
 - **Naxos** is our first choice for families: long, shallow beaches, spacious apartments and generous, simple food.
-- **Crete** has everything in one place: beaches, gorges, ancient palaces and plenty of family hotels, with no ferries needed once you arrive.
+- **Crete** has everything in one (enormous) place: beaches, gorges, ancient palaces and plenty of family hotels, with no ferries needed once you arrive.
 - **Paros** is small enough to get around easily, with calm beaches and the short hop to Antiparos.
 - **Corfu**, in the Ionian, is green and varied, with sandy beaches on the north and west coasts and direct flights from many European cities.
 
@@ -78,12 +78,13 @@ note: Book dinner on the water in Naoussa. Ask for a table by the fishing boats.
 - Day 8 | Fira to Oia on foot | The cliff path, early.
 - Day 9 | Wine and a sunset sail | Vineyards in the morning, the volcano by boat at dusk.
 - Day 10 | Fly home | From Santorini, or a short flight to Athens.
-planb: Ferry cancelled by the wind? There's a flight or a later boat already in mind, and no ferry on your last day.
 [[/itinerary]]
 
 For more depth on each stop, our Athens itinerary covers the first two days in detail, and our guide to Naxos vs Paros compares the two middle islands. You can also swap either of them for Milos or Folegandros.
 
-**A local tip:** end your trip on the island with the airport you'll fly home from, and keep the last night free of ferries. Summer winds can delay or cancel boats, and you don't want to risk your flight home.
+**A local tip:** end your trip on the island with the airport you'll fly home from.
+
+**We can arrange this:** every ferry and port transfer, and a private boat day on each island, the part most people remember.
 
 ## A 7-day version
 

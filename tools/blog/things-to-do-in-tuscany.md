@@ -41,6 +41,8 @@ The landscape of Tuscan postcards, and proof that sometimes the postcard is not 
 
 Brunello di Montalcino is one of Italy's greatest red wines, made from Sangiovese grapes and discussed locally with the seriousness other places reserve for politics. Visit a family winery, booked ahead, for a tour of the cellars and a tasting with the people who make it.
 
+**We can arrange this:** a driver for a day of hill towns and family wineries, so everyone can taste, and a farmhouse cooking class or an autumn truffle hunt.
+
 ### Explore Chianti
 
 The hills between Florence and Siena are Chianti country: vineyards, olive groves, castles and villages like Greve, Panzano, Radda and Castellina. Taste Chianti Classico, look for the black rooster on the bottle, and stop at a butcher in Panzano for lunch.

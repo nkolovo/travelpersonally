@@ -64,6 +64,8 @@ Here the guidebook goes back in the bag. Pick up a rental car and head into the 
 
 Return the car in Florence or Chiusi and take the train to Rome.
 
+**We can arrange this:** a water taxi and a private boat to Murano and Burano in Venice, guides for the Uffizi and the Accademia, and a driver for a day of Tuscan wineries.
+
 ## Days 8 to 10: Rome
 
 The train from Florence to Rome takes about an hour and a half.
@@ -79,6 +81,8 @@ The train from Florence to Rome takes about an hour and a half.
 Take the fast train to Naples, about an hour and ten minutes, then continue to the coast by private transfer, or by train and ferry. Base yourselves in Positano for the views, Amalfi for convenience or Ravello for peace and gardens.
 
 Spend your days on a boat along the coast, walking the Path of the Gods high above the sea, and taking a day trip to Capri for the Blue Grotto and the views from Anacapri. Eat lemon everything, and finish with *limoncello*. Fly home from Naples on day 14.
+
+**We can arrange this:** private guides for the Colosseum and the Vatican, a transfer from Rome to the coast, and a private boat day along the coast or to Capri.
 
 ## Other ways to spend 2 weeks in Italy
 

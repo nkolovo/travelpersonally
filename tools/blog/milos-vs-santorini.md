@@ -43,6 +43,8 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 **Our verdict:** Santorini for the spectacle, Milos for the peace.
 
+**We can arrange this:** a private boat to Kleftiko on Milos, a sunset sail on Santorini's caldera, and a guided tour of Santorini's volcanic vineyards.
+
 ## Food, wine and evenings
 
 **Santorini** has more fine-dining restaurants, cocktail bars with caldera views, and excellent wineries. **Milos** is simpler: fish tavernas by the water in Pollonia and Klima, village restaurants in Plaka, and a few relaxed bars. Neither is a party island.

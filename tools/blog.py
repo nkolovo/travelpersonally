@@ -140,10 +140,25 @@ def itinerary_box(block, photos, planner, prefix, img_src, n=0):
 </div>'''
 
 
-def md_to_html(md, figure, itinerary=None):
+ARRANGE = "**We can arrange this:**"
+
+
+def arrange_box(text, ask):
+    """A paragraph starting "**We can arrange this:**" -> a card naming what our planners book for
+    you (private guides, boat days, drivers, tastings), with a link to the country's enquiry form.
+    ask = (href, link text)."""
+    href, label = ask
+    body = text[len(ARRANGE):].strip()
+    return (f'<aside class="arrange"><span class="arrange-label">We can arrange this</span>'
+            f'<p>{inline(body[:1].upper() + body[1:])}</p>'
+            f'<a class="arrange-link" href="{href}">{esc(label)} <span class="arrow">→</span></a></aside>')
+
+
+def md_to_html(md, figure, itinerary=None, ask=None):
     """## / ### headings, paragraphs, - and 1. lists, pipe tables. figure(heading) returns
     the <figure> to put right under a heading, or "". [[months]] ... [[/months]] wraps the
-    ### blocks between them in a grid of month cards; a ":: a | b | c" line is a row of fact pills."""
+    ### blocks between them in a grid of month cards; a ":: a | b | c" line is a row of fact pills.
+    ask = (href, link text) for the "We can arrange this" cards."""
     out, in_grid = [], False
     boxes = []
     if itinerary:
@@ -178,6 +193,8 @@ def md_to_html(md, figure, itinerary=None):
         elif all(re.match(r"\d+\. ", l) or l.startswith("    ") for l in lines):
             items = [re.sub(r"^\d+\. ", "", l) for l in lines if re.match(r"\d+\. ", l)]
             out.append("<ol>\n" + "\n".join(f"  <li>{inline(i)}</li>" for i in items) + "\n</ol>")
+        elif ask and first.startswith(ARRANGE):
+            out.append(arrange_box(" ".join(lines), ask))
         else:
             cls = ' class="tip"' if first.startswith("**A local tip:**") else ""
             out.append(f"<p{cls}>" + inline(" ".join(lines)) + "</p>")
@@ -337,7 +354,9 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
             start = used[0]
             used[0] += sum(1 for l in b.split("\n") if l.startswith("== "))
             return itinerary_box(b, it_photos[start:used[0]], planner, prefix, img_src, n)
-        body = md_to_html(md, figure, box).replace('href="https://travelpersonally.com/', f'href="{prefix}')
+        ask = (f"https://travelpersonally.com/{p['country']}/#start",
+               f"Ask {planner[0]} about it" if planner[0] else "Ask our planner about it")
+        body = md_to_html(md, figure, box, ask).replace('href="https://travelpersonally.com/', f'href="{prefix}')
         hero = p["hero"]
         url = f"{site}/blog/{slug}/"
         if p.get("preview"):

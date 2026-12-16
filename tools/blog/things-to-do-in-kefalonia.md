@@ -47,6 +47,8 @@ The island's capital has a seafront where wild loggerhead turtles come right up 
 
 Kefalonia makes one of Greece's best white wines from the Robola grape, grown high on the slopes of Mount Ainos. Visit a winery in the Omala valley, near the monastery of Saint Gerasimos, the island's patron saint.
 
+**We can arrange this:** a private boat to Ithaca and the coves around Fiskardo, and a family winery visit for Robola, with a driver so everyone can taste.
+
 ### 10. Walk on Mount Ainos
 
 The highest mountain in the Ionian is a national park, covered in a fir species found only in Greece, and home to semi-wild horses. Drive most of the way up and walk to the summit for a view of the whole island.

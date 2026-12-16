@@ -42,6 +42,8 @@ Naxos is also a farming island, so the food is generous. Try the graviera cheese
 
 Paros is all about its waterfront towns. Naoussa is a working fishing harbour lined with tavernas, where the boats come in a few metres from your table. Parikia, the port town, hides the Panagia Ekatontapiliani, one of the oldest churches in Greece. Up in the hills, Lefkes is a quiet white village with views over the island, and an old Byzantine stone path leads down from it to Prodromos.
 
+**We can arrange this:** a private boat day from either island, and a cooking class or a driver-guide for the mountain villages.
+
 ## Nightlife
 
 Paros is the livelier island. Naoussa has stylish cocktail bars along the harbour and a couple of clubs that stay busy until late in summer. Parikia has a seafront strip of bars for sunset. It's lively without the intensity of Mykonos.

@@ -73,6 +73,8 @@ For the **Amalfi Coast**, **Sardinia**, **Puglia** and **Sicily**, the best time
 
 For **Tuscany**, **Umbria** and the hill towns, go in **May, June, September or October**. In spring, the countryside is green and full of poppies. In autumn, it's the harvest: grapes in September and October, truffles and chestnuts in October and November, and the new olive oil in November. See our list of the [things to do in Tuscany](../things-to-do-in-tuscany/).
 
+**We can arrange this:** early-entry guides for the Vatican, the Colosseum and the Uffizi, and harvest-time winery visits and cooking classes, with a driver so nobody has to stay sober.
+
 ## Best time to visit the Dolomites and the lakes
 
 For hiking in the **Dolomites**, go from **mid-June to late September**, when the lifts and mountain huts are open. September is our favourite, with stable weather and fewer people. For skiing, go from December to March. See our [Dolomites itinerary](../dolomites-itinerary/).

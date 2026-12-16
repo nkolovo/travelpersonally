@@ -65,6 +65,8 @@ The sea on the Amalfi Coast warms slowly. In May it's refreshing, around 18 to 1
 
 For the Path of the Gods and the other coastal paths, go in **April, May or October**. The summer sun is intense and the paths have very little shade, so in July and August you need to start at dawn. In spring, the hillsides are green and full of wildflowers, and the lemon terraces are in blossom.
 
+**We can arrange this:** a private boat with a skipper for the coves you can only reach from the sea, and a local walking guide for the Path of the Gods, with a driver to the start.
+
 ## When to avoid the Amalfi Coast
 
 **July and August** are the busiest months. Hotel prices are at their highest, the roads are jammed, and ferries and beaches are crowded. August is also Italy's own holiday month: on and around 15 August, Ferragosto, half of Naples heads for the coast. If summer is your only option, book months ahead, use the boats rather than the road, and plan beach days around a booked sunbed.

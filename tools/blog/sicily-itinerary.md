@@ -43,6 +43,8 @@ Spend day 3 at the sea: a boat trip along the coast to **Isola Bella**, a tiny i
 
 The heart of the city is **Ortigia**, a small island joined to the mainland by bridges. See the cathedral, built into the columns of a Greek temple, and the white marble Piazza Duomo, then explore the morning market, where you can taste the island's best street food. Swim off the rocks along the seafront in summer.
 
+**We can arrange this:** a volcano guide for Mount Etna and a winery on its slopes, a guide for Ortigia, and a private driver between the towns.
+
 ## Days 6 and 7: the Val di Noto
 
 The towns of the **Val di Noto** were rebuilt in golden baroque stone after an earthquake in 1693, and they're now a UNESCO World Heritage Site. **Noto** has the grandest cathedral and the best almond granita. **Modica** is famous for its gritty, cold-worked chocolate. **Ragusa Ibla**, on its own hilltop, is the most beautiful at dusk.

@@ -55,6 +55,8 @@ Most Puglia itineraries start in **Bari**, the region's capital and main airport
 
 **Ostuni**, the White City, rises on a hill above olive groves that run all the way to the sea. Walk up through its whitewashed lanes to the cathedral at the top, then spend the afternoon at the beaches of the coast below. Some of the olive trees between Ostuni and the sea are more than a thousand years old.
 
+**We can arrange this:** a guide for the trulli of Alberobello and the Sassi of Matera, an orecchiette class with a Pugliese family, and an olive oil tasting at a masseria.
+
 ## Days 5 to 7: Lecce and the Salento
 
 **Lecce** is called the Florence of the South, a comparison the people of Lecce accept graciously while privately considering it unfair to Lecce. It earns the name for its baroque churches carved in soft, golden local stone. See the **Basilica of Santa Croce**, the **Piazza del Duomo** and the half-buried Roman amphitheatre in the main square. Try a *pasticciotto*, a custard pastry, with an iced coffee with almond milk, a Lecce speciality.

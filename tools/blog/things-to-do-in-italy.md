@@ -41,6 +41,8 @@ A Roman city buried by Vesuvius in 79 AD and frozen in time: streets, houses, ba
 
 The coast is best seen from the water: a day on a boat, swimming in coves and stopping for lunch at a beach restaurant you can only reach by sea. See our [Amalfi Coast itinerary](../amalfi-coast-itinerary/).
 
+**We can arrange this:** a private guide for the Colosseum and the Vatican, and a private boat with a skipper on the Amalfi Coast.
+
 ### 8. The Val d'Orcia, Tuscany
 
 Cypress-lined roads, golden hills and hilltop towns like Pienza and Montepulciano. Stay at a farm and do nothing at all for a day.
@@ -70,6 +72,8 @@ Make pasta by hand with a local cook, in a farmhouse in Tuscany, a lemon grove o
 ### 14. Visit a family winery
 
 Taste Brunello in Montalcino, Barolo in the Langhe or Nerello Mascalese on Etna, ideally with the family who made it.
+
+**We can arrange this:** the cooking class, in a city kitchen or a country farmhouse, and the family winery to go with it.
 
 ### 15. Eat pizza in Naples
 

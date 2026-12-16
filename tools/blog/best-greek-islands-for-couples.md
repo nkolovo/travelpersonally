@@ -39,6 +39,8 @@ Folegandros is small, quiet and beautiful. Its main village, Chora, sits on the 
 
 Walk up to the Panagia church above Chora at sunset, take a boat to Katergo beach, and spend the rest of your days doing very little. It's the island for couples who want to switch off completely. Folegandros pairs well with Santorini or Milos, both a short ferry ride away.
 
+**We can arrange this:** a sunset sail for two on Santorini, a private boat to Kleftiko on Milos, or a driver-guide for the mountain villages of Naxos.
+
 ## Naxos: for active couples and food lovers
 
 Naxos is the biggest island in the Cyclades, and it suits couples who like a bit of everything. The west coast has long sandy beaches like Plaka and Agios Prokopios. Inland, marble villages like Apiranthos and Halki feel untouched by tourism, and you can hike to the top of Mount Zas in a morning.

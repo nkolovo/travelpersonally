@@ -65,6 +65,8 @@ With a fourth day, drive up the switchbacks to Ancient Thira, the island's ancie
 
 Rent a car or a quad for a day or two to reach Akrotiri, the wineries and the beaches. Buses connect Fira with most villages and beaches. Parking in Oia and Fira is hard in summer. Taxis are few, so book transfers to the port and airport in advance.
 
+**We can arrange this:** a guide for Akrotiri, a wine tour, a sunset sail on the caldera, and transfers and a driver, which save you the crowded buses and scarce parking.
+
 ### Santorini beaches
 
 Santorini is not a beach island, and anyone who tells you otherwise is probably selling sunbeds. Its beaches are black or red volcanic sand and pebbles. **Kamari** and **Perissa** on the east coast are long and organised. **Vlychada** in the south has strange wind-carved cliffs. **Red Beach** is best admired from above, as the cliff is unstable. If beaches are a priority, pair Santorini with Naxos, Paros or Milos.

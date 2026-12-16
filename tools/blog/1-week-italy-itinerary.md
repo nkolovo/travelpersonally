@@ -50,6 +50,8 @@ The fast train from Rome to Florence takes about an hour and a half, which is ro
 
 Eat *bistecca alla fiorentina*, the thick Florentine T-bone, at least once, and have a glass of Chianti at a *vinaio*, one of the tiny wine windows and wine bars of the old centre.
 
+**We can arrange this:** private guides for the Colosseum, the Vatican and the Uffizi with every timed ticket booked, a cooking class in Florence, and a water taxi to your hotel's door in Venice.
+
 ## Days 6 and 7: Venice
 
 The train from Florence to Venice takes about two hours and arrives at Santa Lucia station, right on the Grand Canal, in a city that has never accepted that cities belong on land. Take vaporetto line 1 from the station to St Mark's: it's the best introduction to the city there is.

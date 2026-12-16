@@ -49,6 +49,8 @@ Both cities eat very well, and both would be mildly offended by the comparison. 
 
 **Our verdict:** a tie. Rome for pasta, Florence for steak and wine.
 
+**We can arrange this:** private guides for the Vatican or the Uffizi, a food walk or cooking class in either city, and a driver for the day trips.
+
 ## Day trips
 
 From **Rome**, you can reach Tivoli's villas, ancient Ostia, the hill town of Orvieto and even Pompeii. From **Florence**, the whole of Tuscany is on your doorstep: Siena, Chianti, San Gimignano, Pisa and Lucca. If you want to combine city and countryside, Florence is the better base. See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/).

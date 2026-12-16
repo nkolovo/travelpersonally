@@ -58,6 +58,8 @@ The Milanese take their food as seriously as their tailoring. Try *risotto alla 
 - **Bergamo:** a walled upper town on a hill, about 50 minutes by train.
 - **Verona:** Roman arena, Juliet's balcony and piazzas, just over an hour by fast train.
 
+**We can arrange this:** tickets and a guide for the Last Supper, which sells out weeks ahead, and a driver and private boat for Lake Como.
+
 ## Milan tips
 
 - **Book the Last Supper first:** it's the hardest ticket in Italy.

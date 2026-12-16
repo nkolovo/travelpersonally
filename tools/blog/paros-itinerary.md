@@ -49,6 +49,8 @@ Drive up to Lefkes, the old capital, hidden in the hills to keep it safe from pi
 
 **A local tip:** the Byzantine path is mostly downhill from Lefkes. Arrange a taxi back from Prodromos or have someone drop the car down for you, rather than climbing back up in the midday heat.
 
+**We can arrange this:** a local guide for the Byzantine path, and a private boat around Antiparos with swimming stops and lunch on board.
+
 ### Day 4: Antiparos
 
 Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten minutes away. It's a smaller, sleepier island with a single village, a handful of beaches and the cave of Antiparos, a deep cavern full of stalactites where visitors have been carving their names since antiquity. Swim at one of the beaches near the village, and have dinner on Antiparos before the last ferry back.

@@ -44,6 +44,8 @@ Stay in or near Plaka, the island's main village, high on a hill above the bay. 
 
 The west coast of Milos is almost roadless, and the best of it, Kleftiko, can only be reached by boat. It's a cove of white volcanic rock pierced with arches and caves, once a pirates' hideout, now a place to swim through tunnels in water so clear your shadow is on the seabed. Most boat trips leave from Adamas, the port, and spend the whole day sailing round the coast, with lunch on board. Choose a smaller boat if you can.
 
+**We can arrange this:** a private boat to Kleftiko instead of a shared one, leaving when you like, with lunch on board, and the ferry, car and transfers around it.
+
 ### Day 3: Sarakiniko and the north coast
 
 Sarakiniko is the most famous place on Milos: a cove of smooth, white, wind-carved rock that looks like the surface of the moon, if the moon had excellent swimming. Go at sunrise and you'll have it almost to yourself. Then follow the north coast east: Papafragas, a narrow sea inlet between cliffs, the little fishing village of Mandrakia, and Pollonia for lunch. In the late afternoon, swim in the tiny cove of Firopotamos and end the day in Klima for sunset.

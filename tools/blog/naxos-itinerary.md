@@ -51,6 +51,8 @@ This is the day that makes Naxos different. Drive into the mountains to Halki, t
 
 **A local tip:** if you like walking, climb Mount Zas, the highest peak in the Cyclades, from Filoti. Allow about three hours there and back, and start early.
 
+**We can arrange this:** a driver-guide for the mountain villages, a cooking class or farm visit, and a private boat to Koufonisia and the Small Cyclades.
+
 ### Day 4: the south and Alyko
 
 The south of Naxos is wilder: sand dunes, juniper and cedar forest, and empty coves. Spend the morning at Mikri Vigla, where a granite headland divides a calm beach from a windy one popular with kitesurfers, then drive to Alyko, a protected area of cedars, dunes and little sandy coves. Bring a picnic and plenty of water.

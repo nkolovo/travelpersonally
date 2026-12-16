@@ -19,7 +19,7 @@ Best for ancient history, museums, food, nightlife and day trips.
 
 ### Santorini
 :: Feel Small, romantic island | Stay 3 to 4 days | Peak
-Best for caldera views, sunsets, wine, honeymoons and slow days.
+Best for caldera views, sunsets, wine, honeymoons and slow days, with a little culture.
 
 [[/months]]
 
@@ -39,7 +39,9 @@ Best for caldera views, sunsets, wine, honeymoons and slow days.
 
 **Athens** is the better place to eat: tavernas in every neighbourhood, the Central Market, street food, modern Greek restaurants and rooftop bars. It's also the place for nightlife, from wine bars in Koukaki to clubs in Gazi. **Santorini** has beautiful restaurants with caldera views and excellent wineries, but fewer everyday places, and evenings are mostly about sunset and a long dinner.
 
-**Our verdict:** Athens for food and nightlife, Santorini for wine with a view.
+**Our verdict:** Athens for food and nightlife, Santorini for wine and fine dining with a view.
+
+**We can arrange this:** a licensed guide for the Acropolis or for Akrotiri, a sunset sail around Santorini's caldera, and private transfers at every port and airport.
 
 ## Beaches and the sea
 
@@ -68,7 +70,7 @@ Best for caldera views, sunsets, wine, honeymoons and slow days.
 - **By plane:** about 45 minutes, with many flights a day. The fastest option.
 - **By ferry:** from Piraeus or Rafina, about 5 to 8 hours depending on the boat. Slower, but scenic, and lets you stop at other islands on the way.
 
-**A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back. Your last night before your flight home should be in Athens or close to it, not on an island where the wind can cancel boats.
+**A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back.
 
 ## Which should you choose?
 

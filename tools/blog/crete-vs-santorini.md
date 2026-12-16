@@ -49,6 +49,8 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 
 **Our verdict:** Crete for eating, Santorini for wine with a view.
 
+**We can arrange this:** a licensed guide for Knossos or Akrotiri, a wine tour on Santorini or a cooking class in a Cretan village, and the ferry between the two islands.
+
 ## Crowds and cost
 
 **Santorini** is one of the busiest places in Greece in summer, with cruise ships and day-trippers concentrated in Oia and Fira, and hotel rooms with caldera views are among the most expensive in the country. **Crete** is big enough to absorb its visitors, and away from the main resorts it's easy to find quiet beaches and good-value village hotels.

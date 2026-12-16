@@ -57,6 +57,8 @@ In the afternoon, walk along the river to **Castel Sant'Angelo**, Hadrian's tomb
 
 **A local tip:** the Vatican Museums are closed most Sundays. On the last Sunday of the month entry is free, which makes it the busiest day of the month. Avoid it.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican, with the entry times booked, and an evening food walk through Trastevere with a Roman.
+
 ## Day 3: the centro storico
 
 Your last day is for the historic centre, and it's all on foot. Start at the **Pantheon**, the best-preserved building of ancient Rome, under its great open dome. It has a small entry fee now, so book a ticket online and skip the line at the door. Then walk to **Piazza Navona**, with Bernini's Fountain of the Four Rivers, and on to **Campo de' Fiori**, with its morning market.

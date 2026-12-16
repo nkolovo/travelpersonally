@@ -55,6 +55,8 @@ Spend day 7 in the hill towns. Pienza is famous for its *pecorino* cheese, Monte
 
 **A local tip:** most Tuscan town centres are restricted traffic zones, called ZTL. Park outside the walls and walk in. Driving past the camera brings a fine by post, months later.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican, a driver through the Val d'Orcia with tastings at family wineries, and a private boat with a skipper on the Amalfi Coast.
+
 ## Days 8 to 10: the Amalfi Coast
 
 Drop the car at Chiusi and take the train to Naples, about two and a half hours with a change. From Naples, a private transfer to the coast takes about an hour and a half, or you can take the train to Sorrento and a ferry from there in season.

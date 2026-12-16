@@ -56,6 +56,8 @@ Some views are famous because they're photographed; this one is photographed bec
 
 The **Alpe di Siusi** (Seiser Alm in German) is the largest high-altitude meadow in Europe, a rolling green plateau ringed by peaks. Take the gondola up from Ortisei or Siusi and spend the day on its easy, mostly flat paths, between huts serving lunch on sunny terraces. It's perfect for families and for a rest day between bigger walks.
 
+**We can arrange this:** a private mountain guide for the hikes or a first via ferrata, and a driver between the valleys and the trailheads, so you never fight for parking.
+
 ## Day 4: Val di Funes and Lago di Braies
 
 Drive to the **Val di Funes** for the view of the little church of **St Johann in Ranui** in its meadow, with the Odle peaks behind. Then continue east to **Lago di Braies**, a lake of emerald water under a huge rock wall. Walk the path around the lake, about an hour, or rent one of the wooden rowing boats. Continue to Cortina for the night.

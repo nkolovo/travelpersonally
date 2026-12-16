@@ -41,6 +41,8 @@ Take the morning boat from the old harbour to Delos, the island where Apollo and
 
 **A local tip:** take water and a hat to Delos. There's almost no shade on the island, and the site is big. The boats don't run every day and stop in rough weather, so check before you plan.
 
+**We can arrange this:** a private boat to Delos with a licensed guide on the island, and private transfers, which on Mykonos in summer beat waiting for a taxi.
+
 ### Day 3: Ano Mera and the north coast
 
 Drive inland to Ano Mera, the island's only other village, and sit in its square near the sixteenth-century monastery of Panagia Tourliani. Then head to the north coast, where the beaches are wild and the wind keeps the crowds down: Fokos, with one excellent taverna, or Agios Sostis. Finish at the Armenistis lighthouse on the north-west tip for sunset, away from the crowds in town.

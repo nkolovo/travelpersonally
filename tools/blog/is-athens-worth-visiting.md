@@ -19,6 +19,8 @@ The Parthenon is one of the most famous buildings on earth, and seeing it in per
 
 Athens is a city that takes lunch seriously. Grilled meat and souvlaki in Monastiraki, fish and mezedes in Piraeus, modern Greek cooking in Koukaki and Pangrati, and the Central Market, where you can eat a perfect lunch among the butchers and fishmongers. Eating out is still good value compared with most European capitals.
 
+**We can arrange this:** a licensed private guide for the Acropolis, a food walk through the market with a local, and a driver to Cape Sounion at sunset or to Delphi.
+
 ### The neighbourhoods
 
 Plaka and Anafiotika, under the Acropolis, feel like island villages in the middle of the city. Monastiraki and Psyrri are full of bars, flea markets and street food. Koukaki is local and leafy, Exarchia is rebellious and full of bookshops, Kolonaki is elegant. And everywhere, there are rooftop bars with the Acropolis lit up at night.
