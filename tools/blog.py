@@ -245,6 +245,11 @@ def byline(country, brand, prefix):
     return f"By the <strong>{brand}</strong> {esc(country.title())} team"
 
 
+def iso(d):
+    """YYYY-MM-DD -> a full ISO 8601 time with a zone (Google flags plain dates). Noon Toronto time."""
+    return d + "T12:00:00-05:00"
+
+
 def post_jsonld(p, meta, url, site, brand, img_src):
     """BlogPosting + BreadcrumbList for a post (Google Article and Breadcrumb rich results).
     The author matches the visible byline: the country's named planner, else the company.
@@ -261,7 +266,7 @@ def post_jsonld(p, meta, url, site, brand, img_src):
         "@context": "https://schema.org", "@type": "BlogPosting",
         "headline": meta["title"], "description": meta["description"],
         "image": list(dict.fromkeys(images)),
-        "datePublished": p["date"], "dateModified": p.get("updated", p["date"]),
+        "datePublished": iso(p["date"]), "dateModified": iso(p.get("updated", p["date"])),
         "author": author, "publisher": org,
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "isPartOf": {"@type": "Blog", "@id": site + "/blog/#blog"},
@@ -285,7 +290,7 @@ def index_jsonld(order, site, brand):
         "name": f"{brand} travel guides", "url": site + "/blog/", "inLanguage": "en",
         "publisher": {"@id": site + "/#org"},
         "blogPost": [{"@type": "BlogPosting", "headline": meta["title"], "url": f"{site}/blog/{p['slug']}/",
-                      "datePublished": p["date"]} for p, meta, _ in order],
+                      "datePublished": iso(p["date"])} for p, meta, _ in order],
     }
     crumbs = {
         "@context": "https://schema.org", "@type": "BreadcrumbList",
