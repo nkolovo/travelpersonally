@@ -29,11 +29,11 @@ The largest church in the world, with Michelangelo's *Pietà* and Bernini's bron
 
 ### 5. The Pantheon
 
-A Roman temple nearly two thousand years old, with the largest unreinforced concrete dome in the world and a hole in the top open to the sky. Go early, before the queue.
+A Roman temple nearly two thousand years old, with the largest unreinforced concrete dome in the world and a hole in the top open to the sky. Entry needs a ticket: book it online and go early, before the queue.
 
 ### 6. The Trevi Fountain
 
-The most famous fountain in the world. It's crowded by day, so see it late at night or first thing in the morning, and throw a coin over your shoulder to make sure you return.
+The most famous fountain in the world. It's crowded by day, and since 2026 going down to the edge of the basin needs a small ticket from 9 am to 10 pm. See it late at night, when it's calmer and free, and throw a coin over your shoulder to make sure you return.
 
 ### 7. Piazza Navona
 

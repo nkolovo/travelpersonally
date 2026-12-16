@@ -90,7 +90,7 @@ Split the week between two bases, such as four nights in Positano and three in R
 
 The ferries are the best way to get around from spring to autumn: faster than the road and with better views. The SITA buses are cheap but crowded in summer, and the road gets congested. Private drivers are the easiest option for arrival and departure days.
 
-Driving yourself isn't worth it. Parking is scarce and expensive, the road is narrow, and in recent summers non-resident cars have been limited on the coast road on alternate days by number plate.
+Driving yourself isn't worth it. Parking is scarce and expensive, the road is narrow, and on busy days from Easter to the end of September, non-resident cars, rental cars included, can only use the coast road between 10 am and 6 pm on alternate days, depending on whether the number plate ends in an odd or even number. Hotel guests are only exempt on the days they arrive and leave.
 
 ## When to visit the Amalfi Coast
 

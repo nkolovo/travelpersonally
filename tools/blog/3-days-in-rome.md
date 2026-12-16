@@ -28,7 +28,7 @@ meta: 3 days · Ancient Rome, the Vatican, the centro storico
 - 20:30 | Dinner in Trastevere | Cobbled lanes, ivy and the busiest evening in Rome.
 planb: Vatican sold out? An early-entry guided visit is booked instead.
 == Day 3 | Centro storico | Piazzas, fountains and <em>gelato</em>
-- 09:00 | The Pantheon | Early, before the queue.
+- 09:00 | The Pantheon | A ticket booked online, early, before the queue.
 - 10:30 | Piazza Navona and Campo de' Fiori | Baroque fountains and the morning market.
 - 13:00 | Lunch near the Jewish Quarter | Fried artichokes in season.
 - 15:00 | The Borghese Gallery | A booked two-hour slot, then the gardens.
@@ -58,11 +58,11 @@ In the afternoon, walk along the river to **Castel Sant'Angelo**, Hadrian's tomb
 
 ## Day 3: the centro storico
 
-Your last day is for the historic centre, and it's all on foot. Start at the **Pantheon**, the best-preserved building of ancient Rome, under its great open dome. Then walk to **Piazza Navona**, with Bernini's Fountain of the Four Rivers, and on to **Campo de' Fiori**, with its morning market.
+Your last day is for the historic centre, and it's all on foot. Start at the **Pantheon**, the best-preserved building of ancient Rome, under its great open dome. It has a small entry fee now, so book a ticket online and skip the line at the door. Then walk to **Piazza Navona**, with Bernini's Fountain of the Four Rivers, and on to **Campo de' Fiori**, with its morning market.
 
 Have lunch in the **Jewish Quarter**, where Roman-Jewish cooking gives you *carciofi alla giudia*, crisp fried artichokes, in spring. In the afternoon, see the **Borghese Gallery**, a small museum of Bernini sculptures and Caravaggio paintings that you enter in booked two-hour slots, then walk through the gardens to the Pincio terrace.
 
-Finish at the **Spanish Steps** and the **Trevi Fountain**. Throw a coin over your shoulder: legend says it means you'll return to Rome.
+Finish at the **Spanish Steps** and the **Trevi Fountain**. To go down to the edge of the basin, you need a small ticket from 9 am to 10 pm, so come back after 10 for the quietest, free view. Throw a coin over your shoulder: legend says it means you'll return to Rome.
 
 ## What to skip with 3 days in Rome
 
