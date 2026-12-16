@@ -44,15 +44,21 @@ planb: A monastery closed that day? Each closes one or two days a week, so your 
 
 Spend your first night in Athens and pick up the car when you leave. Athens traffic is a contact sport and you don't need to play it. Drive north-west, about two and a half hours, to Delphi, the place the ancient Greeks considered the centre of the world. Visit the Sanctuary of Apollo in the afternoon, when the tour groups have gone (in winter the site closes mid-afternoon, so go straight there) and the light turns gold over the olive groves running down to the sea. Stay in Delphi itself, or in Arachova, a mountain village ten minutes away.
 
+**We can arrange this:** a licensed private guide at Delphi, and in Athens a guide for the Acropolis at opening time.
+
 ## Days 3 and 4: Meteora
 
 See the excellent Delphi museum in the morning, then drive north to Meteora, about three to three and a half hours. Here, Orthodox monasteries sit on top of enormous sandstone pillars, built by monks who apparently felt that ordinary solitude was not solitary enough. Arrive in time for sunset from the viewpoints, and spend day 4 visiting three or four of the six monasteries open to visitors. Stay in Kastraki, right under the rocks.
 
 **A local tip:** dress for the monasteries. Shoulders and knees covered, and women are usually asked to wear a skirt, though most monasteries lend wraps at the door.
 
+**We can arrange this:** a sunset tour of the monasteries with a local guide, who knows which monasteries are open on your days.
+
 ## Days 5 to 7: Zagori, the Vikos Gorge and Ioannina
 
 This is the part of the trip people talk about afterwards. Cross the Pindus mountains west to Zagori, a cluster of more than forty stone villages linked by old mule paths and arched stone bridges. Stay two nights in Papingo or Monodendri. On day 6, walk part of the Vikos Gorge, one of the deepest in the world, or simply look down into it from the viewpoints at Oxya and Beloi. On day 7, drive down to Ioannina, a lakeside town with an Ottoman castle, silversmiths, and an island in the lake you can visit by boat.
+
+**We can arrange this:** a local hiking guide for the Vikos Gorge, and a driver to bring you back from the far end.
 
 ## Days 8 and 9: Parga and the Ionian coast
 
@@ -83,6 +89,8 @@ Drive back to Athens, about two hours, stopping at the Corinth Canal on the way.
 - **Driving style.** Greeks drive confidently. Keep right, let faster cars pass, and don't be alarmed when someone uses the hard shoulder as a lane. It's tradition.
 - **Parking.** Old towns like Nafplio and Parga have little parking. Choose a hotel with parking, or park at the edge of town and walk in.
 - **When to go.** April to June and September to October. The mountains are green, the ancient sites are pleasant to walk, and Zagori is cool even in summer. Our guide to the best time to visit Greece has the details month by month.
+
+**We can arrange this:** the car hire, or a private driver for the parts you'd rather not drive, such as Athens itself or the mountain roads.
 
 ## Plan your Greece road trip
 

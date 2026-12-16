@@ -48,11 +48,15 @@ The first three days cover the sights every visitor wants to see, at a slower pa
 
 These are the same three days as our [3 days in Rome](../3-days-in-rome/) plan, which has the hour-by-hour version and where to eat.
 
+**We can arrange this:** private guides for the Colosseum, the Forum and the Vatican, with the tickets and entry times booked, so your three big days run without a single queue.
+
 ## Day 4: Tivoli
 
 When Romans of any century needed a break from Rome, they went to Tivoli. It is about an hour away by train or car, and it has two UNESCO World Heritage sites. **Villa d'Este** is a Renaissance villa famous for its gardens and hundreds of fountains, cascading down the hillside. **Hadrian's Villa**, just outside town, is the vast country retreat the emperor built for himself in the 2nd century: palaces, baths and pools spread across the countryside.
 
 Both in one day is easiest with a driver, because the villas are a few kilometres apart.
+
+**We can arrange this:** a private driver to Tivoli and back, with a guide waiting at Villa d'Este and Hadrian's Villa. No trains, no buses, no working out the connections.
 
 ## Day 5: Rome like a local
 
@@ -73,6 +77,8 @@ Pick one, depending on what you love.
 The fast train from Rome to Naples takes about an hour and ten minutes, and the local train from Naples to Pompeii about forty minutes more. Pompeii was buried by the eruption of Mount Vesuvius in 79 AD, and walking its streets, houses and shops is unforgettable. A good guide makes a huge difference: the site is vast and has little shade.
 
 **A local tip:** if you'd rather not spend your last day on trains, swap Pompeii for a free day in Rome, or a lazy afternoon in the Villa Borghese gardens.
+
+**We can arrange this:** a private driver from Rome and a licensed guide waiting for you at Pompeii, so a long day trip becomes an easy one.
 
 ## Where to stay for a week in Rome
 

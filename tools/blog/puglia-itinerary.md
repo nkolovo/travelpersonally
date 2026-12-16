@@ -51,9 +51,13 @@ Most Puglia itineraries start in **Bari**, the region's capital and main airport
 
 **Alberobello** is famous for its *trulli*, white stone houses with cone-shaped roofs, more than a thousand of them in two hilly districts. It's a UNESCO World Heritage Site and very busy in summer, so go early. Then drive to **Locorotondo**, a round white town on a hilltop, for a glass of its crisp local white wine, and to **Martina Franca** for baroque palaces and the best *capocollo*, cured pork, in Puglia.
 
+**We can arrange this:** a local guide for the trulli of Alberobello, and a cooking class where you learn to make orecchiette with a Pugliese family.
+
 ## Day 4: Ostuni and the coast
 
 **Ostuni**, the White City, rises on a hill above olive groves that run all the way to the sea. Walk up through its whitewashed lanes to the cathedral at the top, then spend the afternoon at the beaches of the coast below. Some of the olive trees between Ostuni and the sea are more than a thousand years old.
+
+**We can arrange this:** an olive oil tasting at a masseria among the ancient olive trees.
 
 ## Days 5 to 7: Lecce and the Salento
 
@@ -64,6 +68,8 @@ From Lecce, explore the **Salento**, the very tip of the heel. Drive the cliff r
 ## Adding Matera
 
 **Matera**, just over the border in Basilicata, is an hour from Bari or from Alberobello. Its *Sassi*, ancient cave dwellings carved into a ravine, are one of the oldest continuously inhabited places in the world. Add a night here between Bari and the Itria Valley: Matera is at its most magical after dark, when the lights come on across the ravine.
+
+**We can arrange this:** a local guide for the Sassi of Matera, and a private driver from Puglia.
 
 ## When to visit Puglia
 

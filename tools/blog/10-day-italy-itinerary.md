@@ -43,6 +43,8 @@ On day 1, walk the historic centre: the Pantheon, Piazza Navona, Campo de' Fiori
 
 If you'd like more detail, our [3 days in Rome](../3-days-in-rome/) plan has the full day-by-day, with where to eat.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican, with every timed ticket booked, so you spend your three days in Rome seeing it, not queueing for it.
+
 ## Days 4 and 5: Florence
 
 The fast train from Rome to Florence takes about an hour and a half. Climb the Duomo for the view, walk across the Ponte Vecchio and spend the next day with the Uffizi and Michelangelo's David, both booked ahead. In the evening, walk up to Piazzale Michelangelo and watch the sun go down over the city.
@@ -55,11 +57,15 @@ Spend day 7 in the hill towns. Pienza is famous for its *pecorino* cheese, Monte
 
 **A local tip:** most Tuscan town centres are restricted traffic zones, called ZTL. Park outside the walls and walk in. Driving past the camera brings a fine by post, months later.
 
+**We can arrange this:** a private driver through the Val d'Orcia and Montalcino with tastings at family wineries, so nobody has to stay sober to drive, and a cooking class in a Tuscan farmhouse.
+
 ## Days 8 to 10: the Amalfi Coast
 
 Drop the car at Chiusi and take the train to Naples, about two and a half hours with a change. From Naples, a private transfer to the coast takes about an hour and a half, or you can take the train to Sorrento and a ferry from there in season.
 
 The coast is a spectacular succession of colourful villages clinging to cliffs, apparently in defiance of both gravity and common sense. Base yourselves in **Positano** for the views, **Amalfi** for the ferries and easy connections, or **Ravello** for peace and gardens high above the sea. Spend a full day on a boat along the coast, swimming in coves no road reaches, and on your last morning walk part of the Path of the Gods before your flight home from Naples. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has more ideas for your days on the coast.
+
+**We can arrange this:** a private transfer from Naples to your hotel, and a private boat with a skipper along the coast or out to Capri, stopping to swim wherever the water looks best.
 
 ## A 10 day Italy itinerary with Venice
 

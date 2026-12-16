@@ -19,6 +19,8 @@ Milan's cathedral took nearly six centuries to finish, which, by the standards o
 
 Leonardo da Vinci's *Last Supper* is painted on the wall of the refectory of Santa Maria delle Grazie. Visits are in small groups for about fifteen minutes, to protect the fragile painting, and tickets sell out weeks or months ahead. If they're gone, a guided tour that includes entry is the best way in.
 
+**We can arrange this:** the hard part: tickets for the Last Supper, which sell out weeks ahead, with a private guide for the visit.
+
 ### 3. The Galleria Vittorio Emanuele II
 
 The grand 19th-century glass-roofed arcade between the Duomo and La Scala, full of cafés and luxury shops. Find the mosaic bull on the floor and spin on your heel on it for good luck, as the Milanese do.
@@ -57,6 +59,8 @@ The Milanese take their food as seriously as their tailoring. Try *risotto alla 
 - **Lake Maggiore:** the Borromean Islands and their palace gardens, from Stresa.
 - **Bergamo:** a walled upper town on a hill, about 50 minutes by train.
 - **Verona:** Roman arena, Juliet's balcony and piazzas, just over an hour by fast train.
+
+**We can arrange this:** a private driver to Lake Como and a private boat on the lake, stopping at the villas the ferries rush past.
 
 ## Milan tips
 

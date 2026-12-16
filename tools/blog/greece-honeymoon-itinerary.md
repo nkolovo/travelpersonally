@@ -42,17 +42,23 @@ Most honeymoons in Greece start in Athens, because that's where the internationa
 
 Stay somewhere with a view of the Acropolis, in Koukaki, Makrygianni or Plaka. Spend the first afternoon in the Acropolis Museum and the evening on a rooftop. On day 2, be at the Acropolis when it opens, wander down through the little whitewashed lanes of Anafiotika, then drive an hour down the coast to Cape Sounion for sunset at the Temple of Poseidon. It's one of the most romantic places in Greece, and Poseidon, who was not famous for his restraint, at least picked a very good spot.
 
+**We can arrange this:** a licensed private guide for the Acropolis at opening time, and a private transfer from the airport to your hotel.
+
 ### Days 3 to 6: Santorini
 
 Santorini is the island everyone pictures, and for a honeymoon it deserves its reputation. The trick is where you stay. Oia is the famous one, but Imerovigli and Firostefani have the same caldera views, more privacy and quieter evenings. This is the place to spend more on the room: a cave suite with a terrace or a plunge pool facing the volcano is the whole point.
 
 Walk the cliff path from Fira to Oia early in the morning, taste wine from the island's low, basket-woven vines, and take a sunset cruise around the volcano. Then leave one full day with nothing planned at all. Our Santorini itinerary has more detail, and our guide to Santorini vs Mykonos explains why we usually choose Santorini for couples.
 
+**We can arrange this:** a sunset sail around the caldera for the two of you, and a wine tour of the volcanic vineyards.
+
 ### Days 7 to 10: Milos
 
 From late spring to early autumn, ferries link Santorini and Milos in a few hours, sometimes with a stop or two on the way. Milos is an island of volcanic rock in every colour, with more than seventy beaches and a very relaxed idea of time. Stay in Plaka, the hilltop village, or in a hotel by the sea near Pollonia. Spend one day on a boat to Kleftiko, a cove of white rock arches and caves that you can only reach by sea. See Sarakiniko's moon-white rocks at sunrise, before anyone else arrives, and eat grilled fish by the water in the little fishing harbours of the north coast. Our Milos itinerary has a full four-day plan.
 
 **A local tip:** don't plan a ferry on your last day. Fly from Milos to Athens the day before your flight home, or early on the day if your connection is late. Summer winds can delay boats, and you don't want the first argument of your marriage to be about a cancelled catamaran.
+
+**We can arrange this:** a private boat to Kleftiko and the south coast, with a swim in every cove and lunch on board.
 
 ## A shorter Greece honeymoon: 7 nights
 

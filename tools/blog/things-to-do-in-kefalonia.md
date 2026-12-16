@@ -39,6 +39,8 @@ A bay of white pebbles below green hills near Sami, used as a location in *Capta
 
 Odysseus's island is a short ferry ride from Sami, and very different in mood: smaller, quieter and greener. Drive up to the mountain villages and have lunch in Kioni or Vathy. If you have a boat licence, or a skipper, sail across instead.
 
+**We can arrange this:** a private boat to Ithaca and the coves around Fiskardo, with swimming stops and lunch on board.
+
 ### 8. Look for loggerhead turtles in Argostoli
 
 The island's capital has a seafront where wild loggerhead turtles come right up to the harbour wall in the morning. Walk over the old stone De Bosset bridge, and visit the lighthouse of Agios Theodoros on the point.
@@ -46,6 +48,8 @@ The island's capital has a seafront where wild loggerhead turtles come right up 
 ### 9. Taste Robola wine
 
 Kefalonia makes one of Greece's best white wines from the Robola grape, grown high on the slopes of Mount Ainos. Visit a winery in the Omala valley, near the monastery of Saint Gerasimos, the island's patron saint.
+
+**We can arrange this:** a visit to a family winery for Robola, with a driver so everyone can taste.
 
 ### 10. Walk on Mount Ainos
 

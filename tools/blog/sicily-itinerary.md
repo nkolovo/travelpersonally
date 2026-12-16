@@ -37,11 +37,15 @@ On day 2, go up **Mount Etna**, Europe's highest active volcano. A guided walk a
 
 Spend day 3 at the sea: a boat trip along the coast to **Isola Bella**, a tiny island nature reserve, or a swim in the cold water of the **Alcantara gorge**.
 
+**We can arrange this:** a guided trip up Mount Etna with a volcano guide, and a tasting at a winery on its slopes.
+
 ## Days 4 and 5: Syracuse
 
 **Syracuse** was once one of the greatest cities of the ancient Greek world, and a rival to Athens, which it has never quite allowed Athens to forget. In the **Neapolis archaeological park**, you can sit in the Greek theatre and stand inside the Ear of Dionysius, a vast cave with an echo.
 
 The heart of the city is **Ortigia**, a small island joined to the mainland by bridges. See the cathedral, built into the columns of a Greek temple, and the white marble Piazza Duomo, then explore the morning market, where you can taste the island's best street food. Swim off the rocks along the seafront in summer.
+
+**We can arrange this:** a private guide for Ortigia and the Greek theatre of Syracuse.
 
 ## Days 6 and 7: the Val di Noto
 
@@ -90,6 +94,8 @@ The best time to visit Sicily is **May, June, September and October**. The weath
 ## Getting around Sicily
 
 Rent a car. Trains in Sicily are slow and don't reach many of the best places, and buses are better between the big cities. The exceptions are Palermo to Cefalù and Catania to Taormina, which are easy by train. Avoid driving in central Palermo and Catania: park and walk.
+
+**We can arrange this:** the car hire, or a private driver, which is the relaxed way to see Sicily without its city traffic.
 
 ## Planning your Sicily trip
 

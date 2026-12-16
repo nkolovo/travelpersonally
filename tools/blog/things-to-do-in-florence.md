@@ -23,6 +23,8 @@ Next to the cathedral, Giotto's Campanile is a slightly easier climb, with a vie
 
 The greatest collection of Renaissance painting in the world: Botticelli's *Birth of Venus* and *Primavera*, Leonardo, Raphael, Titian and Caravaggio. Book ahead, go at opening time, and allow three hours. It's closed on Mondays.
 
+**We can arrange this:** a private guide for the Uffizi and the Accademia, with the timed entries booked, so you see the best rooms with someone who can explain them.
+
 ### 4. Michelangelo's David at the Accademia
 
 More than five metres tall, carved from a single block of marble, and even more powerful in person than in photographs. Book a timed ticket. It's also closed on Mondays.
@@ -55,6 +57,8 @@ The covered market of San Lorenzo, with butchers, cheese sellers and food stalls
 
 Florence is a city for meat lovers, and it does not apologise for it. Order *bistecca alla fiorentina*, a thick T-bone steak grilled over wood and served rare, for two or more people. Try *ribollita*, a hearty bread and bean soup, and *pappa al pomodoro* in summer. Look for the *buchette del vino*, little wine windows in the walls of old palaces, some of which serve wine again today. And end every day with a gelato.
 
+**We can arrange this:** a cooking class or a food walk through the markets with a Florentine.
+
 ## Day trips from Florence
 
 Florence is a perfect base for Tuscany, and the countryside starts almost the moment the city ends. The easiest day trips:
@@ -65,6 +69,8 @@ Florence is a perfect base for Tuscany, and the countryside starts almost the mo
 - **Pisa and Lucca:** the Leaning Tower, then a bike ride on Lucca's Renaissance walls.
 
 See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/) for more, or our comparison of [Florence vs Tuscany](../florence-vs-tuscany/) if you're deciding where to stay.
+
+**We can arrange this:** a private driver for Chianti, Siena or San Gimignano, with tastings at family wineries.
 
 ## Florence tips
 

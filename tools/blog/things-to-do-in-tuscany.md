@@ -15,6 +15,8 @@ Tuscany is a region, not a single place, and a remarkably persuasive one. Many v
 
 Siena's Piazza del Campo is one of the most beautiful squares in Italy, shaped like a shell and sloping down to the town hall and its tall bell tower. Twice each summer, on 2 July and 16 August, it hosts the Palio, a bareback horse race between the city's districts. See the striped cathedral, with its marble floor, and climb the tower for the view.
 
+**We can arrange this:** a private guide for Siena, and a driver for a day of hill towns, so you see more than one in a day.
+
 ### San Gimignano
 
 The town of towers. In the Middle Ages, rich families built tall stone towers to show off their wealth, and fourteen of them still stand. Come early or late to avoid the coach tours, and taste Vernaccia, the local white wine.
@@ -41,6 +43,8 @@ The landscape of Tuscan postcards, and proof that sometimes the postcard is not 
 
 Brunello di Montalcino is one of Italy's greatest red wines, made from Sangiovese grapes and discussed locally with the seriousness other places reserve for politics. Visit a family winery, booked ahead, for a tour of the cellars and a tasting with the people who make it.
 
+**We can arrange this:** visits to family wineries in Montalcino and Montepulciano, with a driver so everyone can taste.
+
 ### Explore Chianti
 
 The hills between Florence and Siena are Chianti country: vineyards, olive groves, castles and villages like Greve, Panzano, Radda and Castellina. Taste Chianti Classico, look for the black rooster on the bottle, and stop at a butcher in Panzano for lunch.
@@ -56,6 +60,8 @@ Tuscany is full of thermal springs. **Bagno Vignoni** has a hot pool in place of
 - **Eat at a village festival**, called a *sagra*, celebrating one local food: wild boar, chestnuts, porcini.
 - **Watch the olive harvest** and taste the new oil in November.
 - **Take a hot-air balloon flight** over the Val d'Orcia or Chianti at dawn.
+
+**We can arrange this:** a cooking class in a farmhouse kitchen, and a truffle hunt in the autumn.
 
 ## The Tuscan coast
 

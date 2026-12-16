@@ -42,6 +42,8 @@ planb: Too windy for the boat? Swap with day 3 and keep Paxos for a calmer morni
 
 The old town is a UNESCO World Heritage Site, and the most Italian-looking town in Greece. Start at the Old Fortress, on its own rocky headland, and climb to the lighthouse for the view. Then sit under the arcades of the Liston, built by the French to look like the Rue de Rivoli, facing the Spianada, the largest square in Greece. Spend the afternoon getting lost in the lanes behind it, where the churches are Orthodox, the houses Venetian and the street names often in Italian too. In the evening, eat Corfiot dishes you won't find elsewhere in Greece: *pastitsada*, beef or rooster braised with spices and served on pasta, and *sofrito*, veal in garlic and white wine.
 
+**We can arrange this:** a walking tour of Corfu's old town with a local guide, through the Venetian lanes and the two fortresses.
+
 ### Day 2: Kanoni, the Achilleion and the south
 
 Drive or take a taxi to Kanoni, just south of town, for the famous view of the little Vlacherna monastery on its causeway and the island of Pontikonisi behind it. Then visit the Achilleion, the palace Empress Elisabeth of Austria, Sisi, built in the 1890s and dedicated to Achilles, who would probably have found it a bit much. Spend the afternoon on a beach on the south-west coast.
@@ -59,6 +61,8 @@ The northeast coast faces Albania across a narrow channel, and its water is the 
 Spend the last day at sea. Boat trips leave Corfu Town and the south of the island for Paxos, a small island of olive groves and harbour villages, and Antipaxos, whose beaches have some of the clearest water in Greece. Swim at Voutoumi and you'll understand why.
 
 **A local tip:** stay in two places rather than one. Two nights in Corfu Town, then three on the northeast coast or at Paleokastritsa. Corfu is bigger than it looks, and the roads are slow.
+
+**We can arrange this:** a private boat to Paxos and Antipaxos, stopping at the sea caves and the clearest bays without a crowd of day-trippers.
 
 ## Things to do in Corfu
 

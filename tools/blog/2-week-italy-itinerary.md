@@ -48,6 +48,8 @@ On day 2, take a boat to the glass-making island of Murano and the colourful fis
 
 **A local tip:** on busy days in spring and early summer, Venice charges day visitors an entry fee. Hotel guests don't pay it, which is one more reason to stay the night.
 
+**We can arrange this:** a private water taxi to your hotel, a local guide for St Mark's and the quiet lanes behind it, and a private boat across the lagoon to Murano and Burano.
+
 ## Days 3 to 5: Florence
 
 The fast train to Florence takes about two hours. Florence is the cradle of the Renaissance, and three days lets you see the highlights without museum fatigue.
@@ -58,11 +60,15 @@ The fast train to Florence takes about two hours. Florence is the cradle of the 
 
 Eat *bistecca alla fiorentina*, a thick T-bone steak grilled over coals, at least once, and try a *lampredotto* sandwich from a street stall if you're brave.
 
+**We can arrange this:** a private guide for the Uffizi and the Accademia, with timed entries booked, and a cooking class where you make your own lunch.
+
 ## Days 6 and 7: Tuscany
 
 Here the guidebook goes back in the bag. Pick up a rental car and head into the countryside. Stay at an *agriturismo*, a farm stay, or a small hotel in the Val d'Orcia, the landscape of cypress-lined roads and golden hills you've seen on postcards. Visit Siena's shell-shaped Piazza del Campo, the hill towns of Montepulciano and Pienza, and taste Brunello and Vino Nobile at a family winery.
 
 Return the car in Florence or Chiusi and take the train to Rome.
+
+**We can arrange this:** a private driver for a day of hill towns and family wineries, so everyone can enjoy the tastings.
 
 ## Days 8 to 10: Rome
 
@@ -74,11 +80,15 @@ The train from Florence to Rome takes about an hour and a half.
 
 **A local tip:** Romans eat dinner late, from around 8.30 pm. Try the four classic Roman pastas: *cacio e pepe*, *carbonara*, *amatriciana* and *gricia*.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican, with every ticket and entry time booked.
+
 ## Days 11 to 14: the Amalfi Coast
 
 Take the fast train to Naples, about an hour and ten minutes, then continue to the coast by private transfer, or by train and ferry. Base yourselves in Positano for the views, Amalfi for convenience or Ravello for peace and gardens.
 
 Spend your days on a boat along the coast, walking the Path of the Gods high above the sea, and taking a day trip to Capri for the Blue Grotto and the views from Anacapri. Eat lemon everything, and finish with *limoncello*. Fly home from Naples on day 14.
+
+**We can arrange this:** a private transfer from Rome or Naples, and a private boat day along the coast or to Capri.
 
 ## Other ways to spend 2 weeks in Italy
 

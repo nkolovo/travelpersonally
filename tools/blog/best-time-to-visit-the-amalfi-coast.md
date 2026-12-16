@@ -61,9 +61,13 @@ The sea on the Amalfi Coast warms slowly. In May it's refreshing, around 18 to 1
 
 **September** is our favourite month for swimming, and the locals' too, which tells you everything. The water is at its warmest, the August crowds have gone home and the beach clubs are still open. Most beach clubs, called *lidi*, open from May to the end of September or early October.
 
+**We can arrange this:** a private boat with a skipper for a day of swimming in coves you can only reach from the sea.
+
 ## Best time to visit the Amalfi Coast for walking
 
 For the Path of the Gods and the other coastal paths, go in **April, May or October**. The summer sun is intense and the paths have very little shade, so in July and August you need to start at dawn. In spring, the hillsides are green and full of wildflowers, and the lemon terraces are in blossom.
+
+**We can arrange this:** a local walking guide for the Path of the Gods or the trails above Amalfi, and a driver to the start.
 
 ## When to avoid the Amalfi Coast
 

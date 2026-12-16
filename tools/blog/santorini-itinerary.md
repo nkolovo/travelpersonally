@@ -47,6 +47,8 @@ The walk along the caldera rim from Fira to Oia is the best thing to do on Santo
 
 Visit Akrotiri, a Bronze Age town buried in volcanic ash during the eruption and now excavated under a roof. It's sometimes called the Minoan Pompeii, which is unfair to Akrotiri, since it's older. Look at the Red Beach from the viewpoint above. Then taste the island's wine: Santorini's Assyrtiko grapes grow on vines trained into low baskets to protect them from the wind, in volcanic soil the phylloxera insect never reached, so some roots are centuries old. End the day on a boat around the caldera at sunset.
 
+**We can arrange this:** a guide for Akrotiri, a wine tour of the volcanic vineyards, and a sunset sail around the caldera on a catamaran, private or shared.
+
 ### Day 4: Ancient Thira and the black-sand beaches
 
 With a fourth day, drive up the switchbacks to Ancient Thira, the island's ancient city on top of Mesa Vouno, then spend the afternoon on the black-sand beaches of Kamari or Perissa below. Finish in Pyrgos, the highest village, whose castle lanes are among the prettiest on the island.
@@ -65,6 +67,8 @@ With a fourth day, drive up the switchbacks to Ancient Thira, the island's ancie
 
 Rent a car or a quad for a day or two to reach Akrotiri, the wineries and the beaches. Buses connect Fira with most villages and beaches. Parking in Oia and Fira is hard in summer. Taxis are few, so book transfers to the port and airport in advance.
 
+**We can arrange this:** private transfers from the port or airport, and a driver for the day, which saves you the island's crowded buses and its scarce parking.
+
 ### Santorini beaches
 
 Santorini is not a beach island, and anyone who tells you otherwise is probably selling sunbeds. Its beaches are black or red volcanic sand and pebbles. **Kamari** and **Perissa** on the east coast are long and organised. **Vlychada** in the south has strange wind-carved cliffs. **Red Beach** is best admired from above, as the cliff is unstable. If beaches are a priority, pair Santorini with Naxos, Paros or Milos.
@@ -72,6 +76,8 @@ Santorini is not a beach island, and anyone who tells you otherwise is probably 
 ### Avoiding the crowds on Santorini
 
 Santorini has many visitors, and on busy summer days several cruise ships anchor in the caldera at once. Walk the caldera path early, see Oia in the morning, and plan your Fira visits for the evening, after the ships have left. Avoid the cable car and the donkey path to the old port at midday.
+
+**We can arrange this:** a private boat or a guide at opening time, which are the two simplest ways to have Santorini to yourself for a while.
 
 ### How many days in Santorini?
 

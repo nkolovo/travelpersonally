@@ -51,6 +51,8 @@ This is the day that makes Naxos different. Drive into the mountains to Halki, t
 
 **A local tip:** if you like walking, climb Mount Zas, the highest peak in the Cyclades, from Filoti. Allow about three hours there and back, and start early.
 
+**We can arrange this:** a private driver-guide for the mountain villages, with stops at the kitron distillery and a village taverna.
+
 ### Day 4: the south and Alyko
 
 The south of Naxos is wilder: sand dunes, juniper and cedar forest, and empty coves. Spend the morning at Mikri Vigla, where a granite headland divides a calm beach from a windy one popular with kitesurfers, then drive to Alyko, a protected area of cedars, dunes and little sandy coves. Bring a picnic and plenty of water.
@@ -58,6 +60,8 @@ The south of Naxos is wilder: sand dunes, juniper and cedar forest, and empty co
 ### Day 5: a boat to Koufonisia
 
 From Naxos, boats run to the Small Cyclades, a group of tiny islands to the south-east. Koufonisia is the favourite: flat, white, and surrounded by water so clear it looks like a swimming pool. Go for the day, swim at Pori, and have lunch by the harbour. If the wind is up, choose a calmer day.
+
+**We can arrange this:** a private boat to Koufonisia and the Small Cyclades, which lets you swim in the coves the ferries pass by.
 
 ## Naxos travel guide
 
@@ -75,6 +79,8 @@ From Naxos, boats run to the Small Cyclades, a group of tiny islands to the sout
 ### What to eat on Naxos
 
 Naxos has its own food culture: **graviera** and **arseniko** cheeses, the island's famous **potatoes**, slow-cooked **goat** and **rooster** in the mountain villages, and **kitron** liqueur to finish. Have lunch at least once in a village taverna in the mountains.
+
+**We can arrange this:** a cooking class or a farm visit, where you taste the island's cheese, potatoes and kitron at the source.
 
 ### Getting around Naxos
 

@@ -27,11 +27,15 @@ There's a reason Santorini tops every list of romantic Greek islands. Its villag
 
 The catch is the crowds, especially in Oia at sunset and on cruise ship days. Stay in Imerovigli or Firostefani for the same views with more calm, and visit the busy spots early in the morning. If you're torn between Santorini and its party neighbour, our guide to Santorini vs Mykonos compares the two in detail.
 
+**We can arrange this:** a sunset sail around the caldera for the two of you, and a wine tour of the volcanic vineyards.
+
 ## Milos: for couples who like to explore
 
 Milos is the island we recommend most to couples who have "done" Santorini or want something wilder. It has around 70 beaches, shaped by volcanoes into white rock, coloured cliffs and sea caves. Sarakiniko looks like the surface of the moon. Kleftiko, a group of sea arches and caves once used by pirates, is reachable only by boat, and a day sailing there is often the highlight of the trip.
 
 In the evenings, watch the sunset from the castle above Plaka, then eat by the water in the fishing village of Klima, where the colourful boathouses sit right on the sea. Rent a car or an ATV: half the fun of Milos is finding your own cove.
+
+**We can arrange this:** a private boat to Kleftiko and the coves of the south coast, with lunch on board and nobody else on the deck.
 
 ## Folegandros: for slowing right down
 
@@ -44,6 +48,8 @@ Walk up to the Panagia church above Chora at sunset, take a boat to Katergo beac
 Naxos is the biggest island in the Cyclades, and it suits couples who like a bit of everything. The west coast has long sandy beaches like Plaka and Agios Prokopios. Inland, marble villages like Apiranthos and Halki feel untouched by tourism, and you can hike to the top of Mount Zas in a morning.
 
 The food is some of the best in the islands: local cheese, potatoes, slow-cooked meat and kitron liqueur. End the day at the Portara, the giant marble gateway in Naxos Town, at sunset.
+
+**We can arrange this:** a driver-guide for the mountain villages, and a private boat day to Koufonisia.
 
 ## Paros: for couples who like an evening out
 

@@ -44,11 +44,15 @@ planb: Ferry cancelled by the wind? There's a flight or a later boat already in 
 
 Arrive, check in somewhere central like Plaka, Koukaki or Makrygianni, and spend your first afternoon in the Acropolis Museum. On day 2, be at the Acropolis when it opens, before the heat and the tour groups. Then walk down through the Ancient Agora to the Central Market, and finish the day on Lycabettus Hill as the city lights come on. Our Athens itinerary has the full two-day plan, with where to eat.
 
+**We can arrange this:** a licensed private guide for the Acropolis at opening time, before the heat and the cruise groups, and an evening food walk through the old town with a local.
+
 ### Days 3 to 6: Naxos
 
 Take the morning ferry from Piraeus. Naxos is the biggest island in the Cyclades, and it has the easy confidence of an island that grows its own food and doesn't much mind who notices. It is also one of the most generous: long sandy beaches on the west coast, a mountainous interior full of marble villages, and some of the best food in the islands, because Naxos actually grows it. With four nights, you have time for a beach day, a day in the mountain villages of Halki, Filoti and Apiranthos, and a boat trip or a lazy day without guilt.
 
 Rather have a livelier island? Paros is the closest swap, with a busier harbour town and more bars. Our guide to Naxos vs Paros explains the difference.
+
+**We can arrange this:** a private boat day to Koufonisia and the Small Cyclades, and a driver-guide for the mountain villages, with stops at the kitron distillery and a village taverna.
 
 ### Days 7 to 10: Santorini
 
@@ -57,6 +61,8 @@ The fast ferry to Santorini takes about one and a half to two hours, and deliver
 Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two. And if you'd rather see three islands in your ten days, our 10-day island hopping itinerary adds Paros to the route.
 
 **A local tip:** don't plan a ferry on your last day. Summer winds can delay or cancel boats, so always end your trip on the island you're flying home from.
+
+**We can arrange this:** a sunset sail around the caldera on a catamaran, a wine tour of Santorini's volcanic vineyards, and a guide for prehistoric Akrotiri.
 
 ## 10 day Greece itinerary 2: Athens and the mainland
 
@@ -98,6 +104,8 @@ As in the first route: the Acropolis Museum on arrival, the Acropolis at opening
 
 Drive west from Athens and stop after about an hour at the Corinth Canal, a narrow channel cut straight through the rock, far below the bridge. Continue to Mycenae, the citadel of King Agamemnon, where you walk in through the Lion Gate, built more than 3,000 years ago. From there, it's half an hour to Nafplio, Greece's first capital, for two nights in its old town of Venetian houses, bougainvillea and seafront cafés.
 
+**We can arrange this:** a private driver-guide for the whole mainland loop, if you'd rather not drive, and licensed guides at Mycenae, Epidaurus, Olympia and Delphi, where the stories are half the visit.
+
 ### Day 4: Epidaurus and Nafplio
 
 Spend the morning at Epidaurus, the best-preserved ancient theatre in Greece. Its acoustics are famous: stand in the centre of the stage, drop a coin, and someone in the top row will hear it. Back in Nafplio, climb (or drive) up to the Palamidi fortress for the view over the town and the bay, then have a swim at Arvanitia beach and dinner in the old town.
@@ -115,6 +123,8 @@ Head north to the coast and cross the Gulf of Corinth on the Rio–Antirrio brid
 Drive north, about three to three and a half hours, to Meteora, where Orthodox monasteries sit on top of huge sandstone pillars, as if the monks had decided that ordinary solitude was not nearly solitary enough. Arrive in time for sunset from the viewpoints along the road. On day 8, visit three or four of the six monasteries open to visitors. Each one closes on one or two days a week, so check before you plan. Stay in Kalambaka or the village of Kastraki, right under the rocks.
 
 **A local tip:** dress for the monasteries. Shoulders and knees should be covered, and women are usually asked to wear a skirt. Most monasteries lend wraps at the door.
+
+**We can arrange this:** a sunset tour of the Meteora monasteries with a local guide, who knows which viewpoints and which monasteries are open on your days.
 
 ### Days 9 and 10: back to Athens
 

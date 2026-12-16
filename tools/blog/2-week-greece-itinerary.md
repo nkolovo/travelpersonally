@@ -53,11 +53,15 @@ On day 3, visit the National Archaeological Museum in the morning, then drive do
 
 **A local tip:** pick up your rental car on day 4 rather than at the airport. You won't need it in Athens, where traffic and parking are hard work.
 
+**We can arrange this:** a licensed private guide for the Acropolis at opening time, and a food walk through the markets and the old town with a local.
+
 ## Day 4: Delphi
 
 Drive about two and a half hours north-west to Delphi, which the ancient Greeks believed was the centre of the world. The Sanctuary of Apollo, where the oracle gave her prophecies, climbs the slope of Mount Parnassus above a valley of olive trees that runs down to the sea. Start at the museum, walk up through the Treasury of the Athenians and the theatre to the stadium, then see the round Tholos a short walk down the road.
 
 Stay the night in Delphi or in Arachova, a mountain village nearby with stone houses and great tavernas.
+
+**We can arrange this:** a private driver-guide for Delphi and Meteora, so you see both without renting a car, and a guide at each site who brings the stones to life.
 
 ## Day 5: Meteora
 
@@ -77,11 +81,15 @@ Take the morning ferry to Naxos. Spend the first day on the long sandy beaches s
 
 Prefer something a bit livelier? Swap Naxos for Paros. Our guide to Naxos vs Paros explains the difference.
 
+**We can arrange this:** a private boat day to Koufonisia, and a driver-guide for the marble villages in the mountains.
+
 ## Days 10 to 14: Santorini
 
 The fast ferry from Naxos to Santorini takes about one and a half to two hours. With four nights, you can take Santorini slowly: walk the caldera path from Fira to Oia, spend a morning tasting wine around Pyrgos and Megalochori, swim at the black-sand beaches of the south, and sail around the volcano at sunset. Fly home from Santorini on day 14, or take a short flight to Athens for your connection.
 
 If you'd rather end the trip with beaches and nightlife, our guide to Santorini vs Mykonos compares the two.
+
+**We can arrange this:** a sunset sail around the caldera, a wine tour of the volcanic vineyards, and a guide for Akrotiri, the Bronze Age town buried by the eruption.
 
 ## Another way to spend 2 weeks in Greece: islands and Crete
 

@@ -37,17 +37,23 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 **Our verdict:** Milos, easily.
 
+**We can arrange this:** a private boat to Kleftiko and the south coast of Milos, where the best beaches can only be reached from the sea.
+
 ## Sunsets
 
 **Santorini** is the sunset island. Watching the sun drop behind the caldera from Oia or Imerovigli is one of the classic experiences of Greece, though in Oia you'll share it with a few thousand people. **Milos** has lovely sunsets from the Kastro above Plaka and from the fishing village of Klima, with a few dozen people at most.
 
 **Our verdict:** Santorini for the spectacle, Milos for the peace.
 
+**We can arrange this:** a sunset sail around Santorini's caldera, which beats fighting for a spot in Oia.
+
 ## Food, wine and evenings
 
 **Santorini** has more fine-dining restaurants, cocktail bars with caldera views, and excellent wineries. **Milos** is simpler: fish tavernas by the water in Pollonia and Klima, village restaurants in Plaka, and a few relaxed bars. Neither is a party island.
 
 **Our verdict:** Santorini for a special night out, Milos for long, easy dinners.
+
+**We can arrange this:** a wine tour of Santorini's volcanic vineyards with a guide, and dinner tables at the right places on either island.
 
 ## Crowds and atmosphere
 

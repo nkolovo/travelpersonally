@@ -35,6 +35,8 @@ Santorini's beaches are dramatic rather than idyllic. Kamari, Perissa and Perivo
 
 **A local tip:** in July and August the meltemi, a strong northerly summer wind, can blow for days. On Mykonos, stick to the south-facing beaches on those days. Agios Sostis and the north coast are lovely when it's calm but rough when the wind is up. And bring water shoes for Santorini: black sand gets hot enough by early afternoon to make the walk to the sea a sprint.
 
+**We can arrange this:** a private boat on either island: around Santorini's caldera to the hot springs, or along the south coast of Mykonos.
+
 ## Nightlife
 
 Mykonos has the reputation, and it has spent several decades cheerfully earning it. The evening starts at sunset with a drink in Little Venice, where the bars sit right on the water below the windmills. From there, Mykonos Town's lanes fill with cocktail bars and small clubs that stay busy until the early hours. In high season, the big beach clubs and open-air venues bring in international DJs, and parties regularly run until sunrise. If that's your scene, few places in Europe do it better.
@@ -54,6 +56,8 @@ The island's dry soil also produces intensely flavoured food. Look for Santorini
 Mykonos eats well too, just differently. Its signature is *kopanisti*, a peppery, spreadable, protected cheese best eaten with rusks and a cold glass of white. Add *louza*, cured pork fillet seasoned with pepper and herbs, onion pie, and the island's almond sweets (*amygdalota*). Above all, Mykonos is a place for long fish lunches with your feet almost in the sea.
 
 **A local tip:** on Mykonos, Kiki's Tavern above Agios Sostis beach doesn't take reservations, and people happily queue for the grilled meat and salads. Arrive before noon, order a carafe while you wait, and swim afterwards. On Santorini, skip the caldera restaurants for one dinner and eat in an inland village like Pyrgos or Megalochori, where the prices drop and the cooking is more homely.
+
+**We can arrange this:** a wine tour of Santorini's volcanic vineyards, or a farm lunch and cooking class on Mykonos.
 
 ## How many days in Santorini?
 

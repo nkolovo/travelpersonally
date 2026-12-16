@@ -21,6 +21,8 @@ This is our Greece team's list of 15 places we'd never let a first-time visitor 
 
 We cover how to fit all of these into two days in Athens in our Athens itinerary.
 
+**We can arrange this:** a licensed private guide for the Acropolis at opening time, before the heat and the crowds.
+
 ## Must-see Greek islands
 
 **5. The Santorini caldera.** Villages cling to the rim of a flooded volcano, 300 metres above the sea. Walk the cliff path from Fira to Oia, and sail around the volcano at sunset. Deciding between Santorini and its neighbour? See our guide to Santorini vs Mykonos.
@@ -41,6 +43,8 @@ We cover how to fit all of these into two days in Athens in our Athens itinerary
 
 **12. Cape Sounion.** The Temple of Poseidon stands on a cliff at the tip of Attica, about an hour and a half from Athens. Come for sunset, and stop for a swim on the coast road.
 
+**We can arrange this:** a private driver-guide for Delphi, Meteora and the Peloponnese, with licensed guides at each site.
+
 ## Must-see things in Crete
 
 **13. Knossos.** The palace of King Minos, centre of the Minoan civilisation more than 3,500 years ago and home of the legend of the Minotaur. Pair it with the Heraklion Archaeological Museum, where the original Minoan frescoes and treasures are kept.
@@ -58,6 +62,8 @@ Some of the best things to see in Greece aren't places at all:
 - **A village festival**, or *panigyri*, with music, dancing and food long into the night. Most happen in July and August.
 - **Greek Easter**, the biggest celebration of the year, with candlelit processions and fireworks at midnight.
 - **Island hopping by ferry**, watching the next island appear on the horizon.
+
+**We can arrange this:** a cooking class in a village kitchen, a sailing day, a wine tour or a sunset cruise, all with locals who do it every day.
 
 ## How to see Greece's must-sees without rushing
 

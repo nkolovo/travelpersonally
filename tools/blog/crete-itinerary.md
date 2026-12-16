@@ -43,6 +43,8 @@ note: Samaria is a full day and a long walk. If you'd rather swim, choose Elafon
 
 Heraklion is Crete's capital and main airport. It's a busy, working city rather than a pretty one, but it has two of the most important sights in Greece. Visit Knossos at opening time: the great Minoan palace, with its red columns, frescoes and labyrinth of rooms, the probable origin of the myth of the Minotaur. Then see its treasures in the excellent Heraklion Archaeological Museum, including the famous frescoes and the bull's-head drinking vessel. In the evening, walk along the Venetian harbour to the Koules fortress.
 
+**We can arrange this:** a licensed private guide for Knossos and the Heraklion Archaeological Museum, early, before the coaches arrive.
+
 ### Day 3: Arkadi and Rethymno
 
 Drive west, stopping at Arkadi Monastery, a symbol of Cretan resistance against Ottoman rule. Spend the afternoon in Rethymno, a small, beautiful town of Venetian mansions, Ottoman minarets and wooden balconies, with a huge Venetian fortress, the Fortezza, above the sea. Have dinner by the lighthouse in the little old harbour.
@@ -54,6 +56,8 @@ Chania is the most beautiful town on Crete, built around a Venetian harbour with
 On day 5, take a boat from Kissamos to the islet of Gramvousa, with its Venetian fortress, and the lagoon of Balos, an impossibly turquoise shallow bay. On day 6, choose: walk the Samaria Gorge, 16 kilometres down between rock walls hundreds of metres high, ending at the Libyan Sea, where a ferry takes you to the bus back; or drive to Elafonisi, a lagoon of shallow water and pink-tinged sand at the island's south-west corner. On day 7, enjoy a last morning in Chania and fly home from Chania airport.
 
 **A local tip:** the Samaria Gorge is open from about May to October, and closes on days of heavy rain or high wind. Organised day trips from Chania handle the buses and the boat, which makes it much easier.
+
+**We can arrange this:** a driver to the top of the Samaria Gorge at dawn and a pick-up after the boat at the other end, and a boat to Balos and Gramvousa.
 
 ## 5 day Crete itinerary
 
@@ -79,6 +83,8 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 
 - **10 days:** add the east. Spend three nights near Elounda or Agios Nikolaos, with a boat to Spinalonga, the Venetian island fortress that was once a leper colony, and visits to the mountain plateau of Lasithi.
 - **2 weeks:** add the south coast, with its quiet villages like Loutro, reached only by boat or on foot, and Plakias or Matala.
+
+**We can arrange this:** a cooking class in a Cretan village, an olive oil tasting and a visit to a family winery in the hills.
 
 ## Tips for planning a Crete itinerary
 

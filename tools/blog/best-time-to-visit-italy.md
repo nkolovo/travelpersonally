@@ -63,6 +63,8 @@ The best time to visit Rome, Florence and Venice is **spring (April and May)** a
 
 **A local tip:** Easter week is one of the busiest of the year in Rome, with pilgrims from all over the world. Book well ahead if you're travelling then.
 
+**We can arrange this:** private guides with early entry times for the Vatican, the Colosseum and the Uffizi, which matter most in the busy months.
+
 ## Best time to visit the Italian coast
 
 For the **Amalfi Coast**, **Sardinia**, **Puglia** and **Sicily**, the best time is **June and September**. The sea is warm, the boats and beach clubs are running, and you miss the August peak. The coast season runs roughly from Easter to the end of October, and many coast hotels close in winter. See our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/) for the details.
@@ -72,6 +74,8 @@ For the **Amalfi Coast**, **Sardinia**, **Puglia** and **Sicily**, the best time
 ## Best time to visit the Italian countryside
 
 For **Tuscany**, **Umbria** and the hill towns, go in **May, June, September or October**. In spring, the countryside is green and full of poppies. In autumn, it's the harvest: grapes in September and October, truffles and chestnuts in October and November, and the new olive oil in November. See our list of the [things to do in Tuscany](../things-to-do-in-tuscany/).
+
+**We can arrange this:** harvest-time visits to family wineries, olive oil tastings and cooking classes in the countryside, with a driver so nobody has to stay sober.
 
 ## Best time to visit the Dolomites and the lakes
 
