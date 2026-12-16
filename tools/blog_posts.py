@@ -196,6 +196,9 @@ VOIDOKILIA = _p("Voidokilia beach.jpg", "The perfect sandy curve of Voidokilia b
 ZAGORI = _p("Zagori - Kipi bridge.JPG", "The old three-arched stone bridge of Kipi in Zagori", "The stone bridge of Kipi, Zagori", "Erik1980", "CC BY-SA 3.0")
 VIKOS = _p("Vikos Gorge seen from Beloi Viewpoint, September 2022 03.jpg", "The deep Vikos Gorge seen from the Beloi viewpoint", "The Vikos Gorge from Beloi", "Calistemon", "CC BY-SA 4.0")
 IOANNINA = _p("Lake Pamvotida, Ioannina Greece.jpg", "Sunrise over Lake Pamvotida at Ioannina", "Lake Pamvotida, Ioannina", "Chris.rof", "CC BY-SA 4.0")
+METEORA_MONASTERIES = _p("1022 Monasteries of St. Nicholas Anapausas, Rousanou, Great Meteoron and Varlaam in Meteora Photo by Giles Laurent.jpg",
+                         "Four monasteries perched on top of huge sandstone pillars at Meteora, with green valleys below",
+                         "The monasteries of Meteora", "Giles Laurent", "CC BY-SA 4.0")
 PARGA = _p("Blick auf Parga.jpg", "The colourful houses of Parga around its bay and castle", "Parga", "Chrisi1964", "CC BY-SA 4.0")
 LITTLE_VENICE = _p("Little Venice, Mykonos, 2024.jpg", "Little Venice on Mykonos, with balconies hanging over the sea", "Little Venice, Mykonos", "Julian Lupyan", "CC0")
 PARAPORTIANI = _p("Church of Panagia Paraportiani, Chora of Mykonos, 247697.jpg", "The white church of Panagia Paraportiani in Mykonos Town",
@@ -317,7 +320,7 @@ BLOG_POSTS = [
      "itinerary": [ACROPOLIS_NIGHT, IMEROVIGLI, SARAKINIKO, KLIMA],
      "related": ["best-greek-islands-for-couples", "milos-vs-santorini", "santorini-itinerary"]},
     {"slug": "greece-road-trip", "country": "greece", "date": "2026-12-16", "hero": METEORA,
-     "figures": [("Days 1 and 2", DELPHI), ("Days 5 to 7", VIKOS), ("Days 8 and 9", PARGA), ("Days 11 to 13", EPIDAURUS)],
+     "figures": [("Days 1 and 2", DELPHI), ("Days 3 and 4", METEORA_MONASTERIES), ("Days 5 to 7", VIKOS), ("Days 8 and 9", PARGA), ("Days 11 to 13", EPIDAURUS)],
      "links": [("Peloponnese road trip", "peloponnese-road-trip"), ("10 day Greece trip guide", "10-day-greece-trip"),
                ("two-week Greece itinerary", "2-week-greece-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece")],
      "itinerary": [DELPHI, METEORA, ZAGORI, PARGA, OLYMPIA, NAFPLIO, ACROPOLIS_PHILOPAPPOS],
