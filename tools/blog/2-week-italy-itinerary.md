@@ -7,7 +7,7 @@ keyword: 2 week italy itinerary
 
 This 2 week Italy itinerary is the route we recommend most for a first visit: Venice, Florence, the Tuscan countryside, Rome and the Amalfi Coast. It covers the places most people dream about, in an order that flows from north to south by fast train, with enough time in each to enjoy it rather than just tick it off.
 
-Two weeks sounds like a lot, but Italy has more than enough to fill it. The trick is choosing a route that doesn't double back, and leaving room for long lunches, evening walks and the moments that make a trip to Italy what it is. Below is the day-by-day plan, other ways to spend two weeks in Italy, and our tips for getting around.
+Two weeks sounds like a lot, but Italy, which has never seen any reason to choose between history, beauty and a superb lunch, has more than enough to fill it. The trick is choosing a route that doesn't double back, and leaving room for long lunches, evening walks and the moments that make a trip to Italy what it is. Below is the day-by-day plan, other ways to spend two weeks in Italy, and our tips for getting around.
 
 ## 2 week Italy itinerary at a glance
 
@@ -41,7 +41,7 @@ Fly into Venice and home from Naples, so you never retrace your steps.
 
 ## Days 1 and 2: Venice
 
-Venice is best in the early morning and late evening, after the day visitors have left. Spend your first day getting lost in the lanes away from St Mark's Square, then see the basilica and the Doge's Palace with booked tickets. Ride vaporetto line 1 down the Grand Canal at sunset.
+Venice has spent fifteen centuries politely declining to have roads, and is all the lovelier for it. It is best in the early morning and late evening, after the day visitors have left. Spend your first day getting lost in the lanes away from St Mark's Square, then see the basilica and the Doge's Palace with booked tickets. Ride vaporetto line 1 down the Grand Canal at sunset.
 
 On day 2, take a boat to the glass-making island of Murano and the colourful fishing village of Burano. In the evening, go for *cicchetti*, small Venetian snacks, with a glass of wine in a *bacaro*, a traditional wine bar.
 
@@ -59,7 +59,7 @@ Eat *bistecca alla fiorentina*, a thick T-bone steak grilled over coals, at leas
 
 ## Days 6 and 7: Tuscany
 
-Pick up a rental car and head into the countryside. Stay at an *agriturismo*, a farm stay, or a small hotel in the Val d'Orcia, the landscape of cypress-lined roads and golden hills you've seen on postcards. Visit Siena's shell-shaped Piazza del Campo, the hill towns of Montepulciano and Pienza, and taste Brunello and Vino Nobile at a family winery.
+Here the guidebook goes back in the bag. Pick up a rental car and head into the countryside. Stay at an *agriturismo*, a farm stay, or a small hotel in the Val d'Orcia, the landscape of cypress-lined roads and golden hills you've seen on postcards. Visit Siena's shell-shaped Piazza del Campo, the hill towns of Montepulciano and Pienza, and taste Brunello and Vino Nobile at a family winery.
 
 Return the car in Florence or Chiusi and take the train to Rome.
 
@@ -94,7 +94,7 @@ Italy's high-speed trains are fast, comfortable and right in the city centres. V
 
 ## Is 2 weeks in Italy enough?
 
-Two weeks in Italy is enough to see the highlights of the classic route at a comfortable pace, or to explore one region in depth. You won't see everything, and that's the best excuse to come back.
+Two weeks in Italy is enough to see the highlights of the classic route at a comfortable pace, or to explore one region in depth. You won't see everything, and you may leave with a weakness for fresh pasta, several bottles of wine and a sudden interest in Tuscan property listings. That's the best excuse to come back.
 
 The best 2 week Italy itinerary is the one shaped around you: your pace, your interests and when you travel. Our Italy planner lives in Italy and knows which hotels, guides and trattorias are worth your time, and how to avoid the queues.
 

@@ -5,7 +5,7 @@ description: The must-see things in Greece, chosen by our Greek planner: the Acr
 keyword: must see things in greece
 ---
 
-The must-see things in Greece go far beyond the Acropolis and a Santorini sunset, though both deserve their place on the list. Greece packs 3,000 years of history, mountains, gorges and thousands of kilometres of coastline into a country you can cross in a day's drive. The hard part isn't finding things to see. It's choosing.
+The must-see things in Greece go far beyond the Acropolis and a Santorini sunset, though both deserve their place on the list. Greece packs 3,000 years of history, mountains, gorges and thousands of kilometres of coastline into a country you can cross in a day's drive. The hard part isn't finding things to see. It's choosing, and accepting that the Greeks have left you rather a lot of homework.
 
 This is our Greece team's list of 15 places we'd never let a first-time visitor miss, grouped by region so you can see what fits together. At the end, we explain how to fit the best of them into one trip without rushing.
 
@@ -67,6 +67,6 @@ You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow tra
 - **With two weeks,** add Delphi and Meteora, as in our 2 week Greece itinerary.
 - **With three weeks or more,** add Crete or the Peloponnese.
 
-When you go matters too. Spring and autumn are ideal for the ancient sites, while June and September are best for the islands. Our guide to the best time to visit Greece covers it month by month.
+When you go matters too, because even the gods, the ancient Greeks believed, preferred to visit in good weather. Spring and autumn are ideal for the ancient sites, while June and September are best for the islands. Our guide to the best time to visit Greece covers it month by month.
 
 The right list for you depends on what you love, whether that's history, beaches, food or hiking. Our Greece planner, Christos, is Greek and builds trips around the places that matter most to each traveller. [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the must-sees that suit you. The first conversation is free and there's no commitment.

@@ -7,7 +7,7 @@ keyword: naxos vs paros
 
 Naxos vs Paros is the question we hear from travellers who want the Cyclades without the crowds and prices of Santorini and Mykonos. They're neighbours, only about half an hour apart by fast ferry, and both have whitewashed towns, sandy beaches and excellent food. But they suit different trips.
 
-Naxos is the biggest and greenest island in the Cyclades. It has long sandy beaches, marble mountain villages and a farming tradition that feeds half the island group. Paros is smaller and more polished, with two of the prettiest harbour towns in the Aegean and a livelier evening scene.
+Naxos is the biggest and greenest island in the Cyclades, and it has the quiet self-confidence of an island that grows its own food and doesn't much mind who notices. It has long sandy beaches, marble mountain villages and a farming tradition that feeds half the island group. Paros is smaller and more polished, with two of the prettiest harbour towns in the Aegean and a livelier evening scene.
 
 If you've already read our guide to Santorini vs Mykonos, think of this as the calmer next step. Below, our Greece team compares the beaches, villages, food and nightlife, how many days you need on each, and which island fits which kind of traveller.
 
@@ -68,6 +68,6 @@ Choose **Paros** if you want pretty harbour towns, a bit of evening buzz and a s
 
 Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands.
 
-The right answer also depends on where you stay. A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows both islands well, and knows which tavernas and family-run hotels are worth your time.
+Neither island will disappoint you; at worst, one will make you plan a return trip to the other. The right answer also depends on where you stay. A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows both islands well, and knows which tavernas and family-run hotels are worth your time.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Naxos, your Paros, or both. The first conversation is free and there's no commitment.

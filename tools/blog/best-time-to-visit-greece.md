@@ -7,7 +7,7 @@ keyword: best time to visit greece
 
 Greece is amazing all year round for cultural and historical exploration. The best time to visit Greece, for most travellers, is late May to mid-June or September to early October. The sea is warm enough to swim, the ferries and island tavernas are all open, and you avoid the heat and crowds of July and August. But "best" depends on what you want from the trip. A week of beaches, a few days walking around ancient sites and a winter city break in Athens each have a different answer.
 
-Below, our Greece team goes through the year month by month: the weather, the sea, the crowds and prices, and what each season is best for.
+Greece doesn't really have an off season, only seasons when it shows off different talents. Below, our Greece team goes through the year month by month: the weather, the sea, the crowds and prices, and what each season is best for.
 
 ## Best time to visit Greece at a glance
 
@@ -71,7 +71,7 @@ For Athens and the ancient sites, the best time to visit Greece is spring (April
 
 Summer in Athens is hot. Temperatures above 35°C are common in July and August, and during heatwaves the Acropolis has closed in the early afternoon for safety. If you're in Athens in summer, visit the big sites when they open in the morning and save the afternoon for the air-conditioned museums, like the Acropolis Museum and the National Archaeological Museum.
 
-Winter is underrated in Athens. The city is lived in rather than visited, the sites are quiet, and the tavernas are full of Athenians rather than tourists. For a city break, two days in Athens in November or March can be the most relaxed version of the city you'll ever see.
+Winter is underrated in Athens, and Athenians are in no particular hurry to tell anyone. The city is lived in rather than visited, the sites are quiet, and the tavernas are full of Athenians rather than tourists. For a city break, two days in Athens in November or March can be the most relaxed version of the city you'll ever see.
 
 **A local tip:** state archaeological sites and museums usually have free entry on the first Sunday of each month from November to March, and on a few national days. They get busy, so arrive early.
 
@@ -101,6 +101,6 @@ For a first trip with Athens and two or three islands, we usually recommend **th
 
 If you're planning a longer trip, like a two-week trip around the mainland and the islands, start in the cooler places and finish by the sea. In June, for example, spend the first days in Athens and Delphi, then head to the islands as the water warms up. If you'd like to go island hopping, our guide to planning a Greek islands trip has a full 10-day route.
 
-The right month also depends on where you'll stay and what you love doing. A quiet bay on Naxos and a cave suite in Santorini feel very different in August. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows when each island is at its best, and can tell you when a quieter week is worth a small change of plans.
+Every month in Greece has its admirers, and most of them are Greek. The right month also depends on where you'll stay and what you love doing. A quiet bay on Naxos and a cave suite in Santorini feel very different in August. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows when each island is at its best, and can tell you when a quieter week is worth a small change of plans.
 
 Still deciding when to go? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the right time and the right places. The first conversation is free and there's no commitment.

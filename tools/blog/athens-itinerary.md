@@ -7,7 +7,7 @@ keyword: athens itinerary
 
 This Athens itinerary is built around two days, because that's how long most travellers spend in the city before heading to the islands. Two days is enough to see the Acropolis, the ancient Agora and the best museums, and to eat very well, without rushing. If you have less time or more, we've added plans for one day, a weekend, three days and five days with day trips.
 
-Athens surprises people. Many arrive expecting a quick stop on the way to Santorini and leave wishing they'd stayed longer. The ancient sites are extraordinary, but so are the neighbourhoods, the food markets, the rooftop bars with Acropolis views and the tavernas where Athenians actually eat.
+Athens surprises people. Many arrive expecting a quick stop on the way to Santorini and leave wishing they'd stayed longer, which Athens, having been the centre of the known world once already, takes entirely in its stride. The ancient sites are extraordinary, but so are the neighbourhoods, the food markets, the rooftop bars with Acropolis views and the tavernas where Athenians actually eat.
 
 ## Athens itinerary at a glance
 
@@ -93,7 +93,7 @@ With 5 days in Athens, use the city as a base and add two day trips:
 
 ## Fitting Athens into your Greece itinerary
 
-Most Athens Greece itineraries put the city at the start or end of the trip. We usually suggest two nights at the start, to get over the flight and see the sites while you have energy, and one more night at the end if your flight home leaves early. From Athens, the islands are a ferry from Piraeus or Rafina, or a short flight.
+Most Athens Greece itineraries put the city at the start or end of the trip, as though it were a doorway rather than a destination. Athens has opinions about this. We usually suggest two nights at the start, to get over the flight and see the sites while you have energy, and one more night at the end if your flight home leaves early. From Athens, the islands are a ferry from Piraeus or Rafina, or a short flight.
 
 If you're combining Athens with island hopping or the mainland, our two-week Greece itinerary shows how it all fits together. Check our guide to the best time to visit Greece too: Athens is at its best in spring and autumn, when it's warm but not too hot.
 

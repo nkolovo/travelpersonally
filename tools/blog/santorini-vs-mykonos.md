@@ -7,7 +7,7 @@ keyword: santorini vs mykonos
 
 Santorini vs Mykonos is the question almost every first-time Greece traveller asks us, and it deserves a better answer than "sunsets or parties." Both are Cycladic islands, both are whitewashed and blue-shuttered, and they sit only about two hours apart by fast ferry. But they feel completely different once you arrive.
 
-Santorini is a volcano that collapsed into the sea. Its towns cling to cliffs 300 metres above a flooded caldera, its beaches are black and red, and its vineyards grow some of the most distinctive white wine in Europe. Mykonos is low, golden and breezy, with soft sand coves, a lively harbour town and a social scene that runs from long lunches straight into sunrise.
+Santorini is a volcano that collapsed into the sea, which, as origin stories go, is hard to beat. Its towns cling to cliffs 300 metres above a flooded caldera, its beaches are black and red, and its vineyards grow some of the most distinctive white wine in Europe. Mykonos is low, golden and breezy, with soft sand coves, a lively harbour town and a social scene that runs from long lunches straight into sunrise.
 
 Below, our Greece team breaks down the differences that actually matter when you plan: the beaches, the nightlife, the food and wine, how long to stay, and which island works best for couples.
 
@@ -37,7 +37,7 @@ Santorini's beaches are dramatic rather than idyllic. Kamari, Perissa and Perivo
 
 ## Nightlife
 
-Mykonos has the reputation, and it earns it. The evening starts at sunset with a drink in Little Venice, where the bars sit right on the water below the windmills. From there, Mykonos Town's lanes fill with cocktail bars and small clubs that stay busy until the early hours. In high season, the big beach clubs and open-air venues bring in international DJs, and parties regularly run until sunrise. If that's your scene, few places in Europe do it better.
+Mykonos has the reputation, and it has spent several decades cheerfully earning it. The evening starts at sunset with a drink in Little Venice, where the bars sit right on the water below the windmills. From there, Mykonos Town's lanes fill with cocktail bars and small clubs that stay busy until the early hours. In high season, the big beach clubs and open-air venues bring in international DJs, and parties regularly run until sunrise. If that's your scene, few places in Europe do it better.
 
 It's worth knowing that Mykonos also does a gentler evening well. Many visitors never go near a club. They book a late dinner in town, wander the harbour, and have a nightcap at a quiet bar in Little Venice. That works too.
 
@@ -88,6 +88,6 @@ Choose **Mykonos** if beaches come first. Its sandy coves and clear water beat S
 
 Choose **both** if you have a week or more. The two islands are about two hours apart by fast ferry, and three or four nights on each gives you the best of the Cyclades. If you want something calmer still, the quieter islands are worth a look too. Our guide to Naxos vs Paros covers two of our favourites.
 
-The right answer also depends on when you travel, where you stay and how you like to spend your days. A cave suite in Oia and a family-run guesthouse in Pyrgos make for two very different Santorinis, and the same is true of Mykonos Town versus a quiet bay on the south coast. That's exactly the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, grew up with these islands, and knows which hotels, tables and boat captains are worth your time.
+Whichever you choose, neither island has ever been accused of being ordinary. The right answer also depends on when you travel, where you stay and how you like to spend your days. A cave suite in Oia and a family-run guesthouse in Pyrgos make for two very different Santorinis, and the same is true of Mykonos Town versus a quiet bay on the south coast. That's exactly the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, grew up with these islands, and knows which hotels, tables and boat captains are worth your time.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Santorini, your Mykonos, or both. The first conversation is free and there's no commitment.

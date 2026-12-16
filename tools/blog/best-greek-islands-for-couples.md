@@ -7,7 +7,7 @@ keyword: best greek islands for couples
 
 The best Greek islands for couples aren't always the famous ones. Santorini earns its reputation, but some of the most romantic trips we plan are on islands with no airport, one main village and a sunset you share with a few dozen people rather than a few thousand.
 
-Greece has more than 200 inhabited islands, and the right one depends on what kind of couple you are. Some want a cave suite and a bottle of wine. Others want empty beaches, a rental car and a different taverna every night. Below are the seven islands our Greece team recommends most often to couples, and who each one suits.
+Greece has more than 200 inhabited islands, which is generous of it, and the right one depends on what kind of couple you are. Some want a cave suite and a bottle of wine. Others want empty beaches, a rental car and a different taverna every night. Below are the seven islands our Greece team recommends most often to couples, and who each one suits.
 
 ## Best Greek islands for couples at a glance
 
@@ -73,6 +73,6 @@ Timing matters too. June and September are the most romantic months on the islan
 
 ## Planning a trip as a couple
 
-The right island depends on how you like to spend your days together, and on details that are hard to judge from home: which hotel has the quiet terrace, which beach is sheltered from the wind that week, which taverna is worth the drive. That's what our Greece planner, Christos, helps with every day. Christos is Greek, knows these islands well, and plans trips around the couple rather than the guidebook.
+Romance, the Greeks will tell you, is mostly a matter of good light, good food and nowhere in particular to be. The right island depends on how you like to spend your days together, and on details that are hard to judge from home: which hotel has the quiet terrace, which beach is sheltered from the wind that week, which taverna is worth the drive. That's what our Greece planner, Christos, helps with every day. Christos is Greek, knows these islands well, and plans trips around the couple rather than the guidebook.
 
 Ready to plan? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the islands that suit you both. The first conversation is free and there's no commitment.
