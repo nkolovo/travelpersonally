@@ -35,8 +35,6 @@ Best for Renaissance art, architecture and day trips to Tuscany.
 
 Both have world-class museums, but they're different. Rome has the **Vatican Museums**, one of the largest collections in the world, plus the **Borghese Gallery** and Caravaggio paintings in its churches. Florence has the **Uffizi**, the greatest collection of Renaissance painting anywhere, plus the **Accademia** and the **Bargello** for sculpture. If art is the main reason for your trip, Florence packs more into a smaller space.
 
-**We can arrange this:** private guides for the Vatican Museums in Rome, or the Uffizi and the Accademia in Florence, with the timed tickets booked.
-
 ## Size, pace and crowds
 
 **Rome** is a big capital city of nearly three million people. Sights are spread out, and you'll walk a lot, take taxis and use the metro. It's busy and energetic, and it can be tiring in summer.
@@ -51,13 +49,11 @@ Both cities eat very well, and both would be mildly offended by the comparison. 
 
 **Our verdict:** a tie. Rome for pasta, Florence for steak and wine.
 
-**We can arrange this:** a food walk with a local or a cooking class, in either city.
+**We can arrange this:** private guides for the Vatican or the Uffizi, a food walk or cooking class in either city, and a driver for the day trips.
 
 ## Day trips
 
 From **Rome**, you can reach Tivoli's villas, ancient Ostia, the hill town of Orvieto and even Pompeii. From **Florence**, the whole of Tuscany is on your doorstep: Siena, Chianti, San Gimignano, Pisa and Lucca. If you want to combine city and countryside, Florence is the better base. See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/).
-
-**We can arrange this:** a private driver for the day trips: Tuscany's hill towns and wineries from Florence, or Tivoli and Orvieto from Rome.
 
 ## Cost
 

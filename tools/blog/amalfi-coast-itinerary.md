@@ -19,8 +19,6 @@ Your base makes more difference than anything else on this trip:
 - **Praiano:** between Positano and Amalfi, quieter and a little cheaper, with lovely sunsets.
 - **Sorrento:** not on the Amalfi Coast itself, but a good base for families and travellers without a car, with fast boats to Capri and the coast. Torn between the two most popular bases? Our guide to [Sorrento vs Positano](../sorrento-vs-positano/) compares them.
 
-**We can arrange this:** a private transfer from Naples airport or station straight to your hotel, which on this road is worth every minute of the drive you don't have to do yourself.
-
 ## Amalfi Coast itinerary at a glance
 
 [[itinerary]]
@@ -57,21 +55,19 @@ From Nocelle, walk down around 1,700 steps to Positano, or take the local bus. S
 
 **A local tip:** wear proper walking shoes and take plenty of water. The path is rocky, and there's very little shade.
 
-**We can arrange this:** the walk with a local guide, and a driver who drops you at the start in Bomerano, so you only walk the beautiful part.
-
 ## Day 3: Amalfi and Ravello
 
 Take the ferry to Amalfi, the town that gave the coast its name and, for a few centuries, ran one of the great maritime republics of the Mediterranean. Climb the steps of the cathedral, see its Cloister of Paradise, and visit the paper museum, where Amalfi's famous handmade paper is still made the old way.
 
 In the afternoon, take the bus or a taxi up to Ravello. The gardens of Villa Cimbrone end at the Terrace of Infinity, a belvedere of marble busts high above the sea. Villa Rufolo, next to the main square, hosts concerts in summer. Stay for dinner: Ravello is at its most magical in the evening.
 
+**We can arrange this:** a private transfer from Naples to your hotel, a local guide and a drop-off for the Path of the Gods, and a private boat with a skipper for Capri or the coast.
+
 ## Day 4: Capri, or a day on a boat
 
 Capri is an hour away by fast ferry from Positano or Amalfi. Take a boat around the island to see the Faraglioni rocks and, if the sea is calm, the Blue Grotto, then go up to Anacapri and take the chairlift to Monte Solaro for the view.
 
 If Capri sounds too busy, hire a boat along the Amalfi Coast instead. A day on the water, swimming in coves and stopping for lunch at a beach restaurant you can only reach by sea, is the highlight of many trips.
-
-**We can arrange this:** a private boat with a skipper, for Capri or the coast, leaving when you like and stopping to swim in coves the ferries can't reach.
 
 ## 3 days on the Amalfi Coast
 

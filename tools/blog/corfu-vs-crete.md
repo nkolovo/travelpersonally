@@ -41,15 +41,13 @@ Best for beaches, lively seaside towns, Minoan history, gorges and hiking, food,
 
 **Our verdict:** Corfu for its old town, Crete for history in depth.
 
-**We can arrange this:** a private guide for Corfu's old town, or for Knossos and the Heraklion museum on Crete.
-
 ## Food
 
 **Crete** is one of the great food regions of Greece: dakos, wild greens, lamb, snails, graviera cheese, olive oil and raki. **Corfu** has its own Venetian-influenced dishes found nowhere else in Greece: pastitsada, sofrito, bourdeto fish stew and kumquat liqueur.
 
 **Our verdict:** Crete, though Corfu's pastitsada puts up a good fight.
 
-**We can arrange this:** a cooking class in a village kitchen, an olive oil tasting or a visit to a family winery, on either island.
+**We can arrange this:** a private guide for Corfu's old town or for Knossos on Crete, and a cooking class, olive oil tasting or family winery visit on either island.
 
 ## Weather and season
 

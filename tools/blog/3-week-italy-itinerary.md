@@ -50,41 +50,35 @@ Fly into Venice and home from Catania in Sicily. Most airlines sell this as one 
 
 Venice is a city that settled the argument between land and sea by refusing to choose. Stay in the city, not on the mainland: it is at its best early in the morning and late in the evening, when the day visitors have gone. See St Mark's Basilica and the Doge's Palace with booked tickets, then spend the rest of your time in the quieter districts of Cannaregio, Castello and Dorsoduro. Take a boat to Murano for its glass makers and to Burano for its painted houses.
 
-**We can arrange this:** a private water taxi to your hotel and a private boat to Murano and Burano.
-
 ## Days 4 and 5: Lake Como
 
 Take the train to Milan and on to Varenna, on the eastern shore of Lake Como. Varenna is small, pretty and right on the ferry line, which makes it the easiest base without a car. Spend a day hopping between Bellagio, Villa del Balbianello and Villa Carlotta by boat.
 
 **Prefer mountains to lakes?** Swap Lake Como for two or three days in the Dolomites, between June and September. See our [Dolomites itinerary](../dolomites-itinerary/) for how.
 
-**We can arrange this:** a private boat on Lake Como, stopping at the villas and villages that the ferries rush past.
-
 ## Days 6 to 8: Florence
 
 Three days in Florence gives you time for the Uffizi, the David, the Duomo and the Pitti Palace without museum fatigue, and time to wander the Oltrarno, the artisan quarter across the river. Our guide to the [things to do in Florence](../things-to-do-in-florence/) has more ideas.
+
+**We can arrange this:** a private boat on Lake Como and across the Venice lagoon, and guides for the Uffizi with the timed entries booked.
 
 ## Days 9 to 11: Tuscany
 
 Here the pace slows to the speed of a tractor on a country lane. Pick up a car and spend three nights at a farm stay in the Val d'Orcia or Chianti. Visit Siena, the hill towns of Pienza and Montepulciano, and the Brunello wineries of Montalcino. Three nights in one place is the luxury of a three-week trip: you get to know the family who runs the farm, and nobody is checking out the next morning.
 
-**We can arrange this:** a private driver for a day of family wineries, and a cooking class in a farmhouse kitchen.
-
 ## Days 12 to 15: Rome
 
 Return the car and take the train to Rome. Four days lets you see ancient Rome, the Vatican and the Borghese Gallery, and still have a slow day for markets, churches and long lunches. See our [1 week Rome itinerary](../1-week-rome-itinerary/) for ideas if you'd like to stay longer, with day trips.
-
-**We can arrange this:** private guides for the Colosseum and the Vatican, with all the timed tickets booked.
 
 ## Days 16 to 18: the Amalfi Coast
 
 The fast train to Naples takes about an hour and ten minutes. Stop at Pompeii on the way if you like, then continue to Positano, Amalfi or Ravello. Spend a day on a boat, a day on Capri or walking the Path of the Gods, and evenings with lemon pasta and a glass of local white wine.
 
+**We can arrange this:** a driver for the Tuscan wineries, private guides in Rome, and a volcano guide for Mount Etna in Sicily.
+
 ## Days 19 to 21: Sicily
 
 Fly from Naples to Catania, about an hour. Sicily deserves a trip of its own, and will let you know it, but three days on the east coast gives you a taste. Stay on the island of Ortigia in Syracuse, with its market and baroque piazza, and spend a day on a guided walk on Mount Etna. With a fourth day, add Taormina's ancient theatre above the sea. Our [Sicily itinerary](../sicily-itinerary/) has longer versions if you want to add days.
-
-**We can arrange this:** a guided trip up Mount Etna with a volcano guide, and a private driver between Taormina, Syracuse and the baroque towns.
 
 ## Another way to spend 3 weeks in Italy
 

@@ -43,8 +43,6 @@ note: Samaria is a full day and a long walk. If you'd rather swim, choose Elafon
 
 Heraklion is Crete's capital and main airport. It's a busy, working city rather than a pretty one, but it has two of the most important sights in Greece. Visit Knossos at opening time: the great Minoan palace, with its red columns, frescoes and labyrinth of rooms, the probable origin of the myth of the Minotaur. Then see its treasures in the excellent Heraklion Archaeological Museum, including the famous frescoes and the bull's-head drinking vessel. In the evening, walk along the Venetian harbour to the Koules fortress.
 
-**We can arrange this:** a licensed private guide for Knossos and the Heraklion Archaeological Museum, early, before the coaches arrive.
-
 ### Day 3: Arkadi and Rethymno
 
 Drive west, stopping at Arkadi Monastery, a symbol of Cretan resistance against Ottoman rule. Spend the afternoon in Rethymno, a small, beautiful town of Venetian mansions, Ottoman minarets and wooden balconies, with a huge Venetian fortress, the Fortezza, above the sea. Have dinner by the lighthouse in the little old harbour.
@@ -59,7 +57,7 @@ On day 5, take a boat from Kissamos to the islet of Gramvousa, with its Venetian
 
 Plan private guided tours for the most important sites: Knossos, the museum in Heraklion and the old town of Chania. And make time on your trip for Crete's wonderful wines and olive oils. Many wineries and mills offer tastings and tours, so ask your planner to fit them in.
 
-**We can arrange this:** a driver to the top of the Samaria Gorge at dawn and a pick-up after the boat at the other end, and a boat to Balos and Gramvousa.
+**We can arrange this:** a licensed guide for Knossos, a driver to the top of the Samaria Gorge at dawn, a boat to Balos, and a cooking class with winery and olive mill visits.
 
 ## 5 day Crete itinerary
 
@@ -85,8 +83,6 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 
 - **10 days:** add the east. Spend three nights near Elounda or Agios Nikolaos, with a boat to Spinalonga, the Venetian island fortress that was once a leper colony, and visits to the mountain plateau of Lasithi.
 - **2 weeks:** add the south coast, with its quiet villages like Loutro, reached only by boat or on foot, and Plakias or Matala.
-
-**We can arrange this:** a cooking class in a Cretan village kitchen, and the winery and olive mill visits to go with it.
 
 ## Tips for planning a Crete itinerary
 

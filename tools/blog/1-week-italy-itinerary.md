@@ -41,8 +41,6 @@ Rome has had nearly three thousand years to fill itself with wonders, so three d
 
 In the evenings, cross the river to Trastevere for dinner. Our full plan for [three days in Rome](../3-days-in-rome/) goes into more detail, including where to eat.
 
-**We can arrange this:** a private guide for the Colosseum and the Roman Forum, and a private tour of the Vatican Museums at the start of the day, before the big groups arrive. We book the timed tickets too, so you never stand in a ticket queue.
-
 ## Days 4 and 5: Florence
 
 The fast train from Rome to Florence takes about an hour and a half, which is roughly the time it takes to leave the ancient world and arrive in the Renaissance. Florence is compact, so two days lets you see the essentials.
@@ -52,7 +50,7 @@ The fast train from Rome to Florence takes about an hour and a half, which is ro
 
 Eat *bistecca alla fiorentina*, the thick Florentine T-bone, at least once, and have a glass of Chianti at a *vinaio*, one of the tiny wine windows and wine bars of the old centre.
 
-**We can arrange this:** a private guide for the Uffizi and Michelangelo's David, with the timed entries booked, or a cooking class in a Florentine kitchen where you make fresh pasta and eat it for lunch.
+**We can arrange this:** private guides for the Colosseum, the Vatican and the Uffizi with every timed ticket booked, a cooking class in Florence, and a water taxi to your hotel's door in Venice.
 
 ## Days 6 and 7: Venice
 
@@ -61,8 +59,6 @@ The train from Florence to Venice takes about two hours and arrives at Santa Luc
 Spend the afternoon at St Mark's Basilica and the Doge's Palace, then lose yourself in the lanes of Cannaregio and Castello, away from the crowds. In the evening, go for *cicchetti*, small Venetian snacks, and a glass of wine in a *bacaro*. On your last morning, walk the city at dawn before heading to the airport.
 
 **A local tip:** on busy days in spring and summer, Venice charges day visitors an access fee. Overnight hotel guests are exempt, which is one more reason to sleep in the city rather than visit from the mainland.
-
-**We can arrange this:** a private water taxi from the station to your hotel's door, a local guide for St Mark's and the quiet back lanes, and a private boat out to Murano and Burano.
 
 ## 5 days in Italy
 

@@ -23,8 +23,6 @@ A Roman emperor's monuments in the middle of the modern city. The Arch of Galeri
 
 Fifteen of Thessaloniki's early Christian and Byzantine monuments are a UNESCO World Heritage Site. Don't miss Agios Dimitrios, the great church of the city's patron saint, with a crypt underneath, or Hagia Sophia, older than most churches in Europe, with a golden mosaic of the Ascension in its dome.
 
-**We can arrange this:** a private guide for Thessaloniki's Roman and Byzantine monuments, who'll put the city's 2,300 years in order for you.
-
 ### 4. Climb to Ano Poli
 
 The upper town is the old quarter that survived the great fire of 1917: steep lanes, wooden Ottoman houses, cats and little tavernas. Walk up to the Byzantine walls and the Heptapyrgio fortress at the top, then watch the sunset over the whole city and the bay from the walls.
@@ -49,8 +47,6 @@ One of the best museums in Greece, with the gold of the ancient Macedonians, inc
 
 The old warehouse district near the port, once full of olive oil merchants, is now full of tavernas and ouzeri. Order mezedes to share, plates of grilled vegetables, seafood, cheese and meat, with ouzo or tsipouro, and let the evening go on.
 
-**We can arrange this:** a food walk through the markets and Ladadika with a local, tasting as you go.
-
 ### 10. See the Bey Hamam
 
 The oldest Ottoman bathhouse in the city, built in 1444, with beautiful domes and star-shaped skylights. It's now used for exhibitions, so check what's on.
@@ -71,7 +67,7 @@ The oldest Ottoman bathhouse in the city, built in 1444, with beautiful domes an
 - **Mount Olympus and Dion.** The home of the gods and the ancient sacred city at its foot, about an hour and a half away.
 - **Meteora.** Possible as a long day trip, about three hours each way, but much better with a night there.
 
-**We can arrange this:** a private driver-guide for the day trips, such as Vergina's royal tombs or Mount Olympus.
+**We can arrange this:** a private guide for the city's Roman and Byzantine monuments, a food walk through the markets, and a driver-guide for Vergina or Mount Olympus.
 
 ## How many days in Thessaloniki?
 

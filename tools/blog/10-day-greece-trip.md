@@ -43,23 +43,19 @@ note: Order the local potatoes, graviera cheese and a glass of kitron. Naxos fee
 
 Arrive, check in somewhere central like Plaka, Koukaki or Makrygianni, and spend your first afternoon strolling the walkways of central Athens, then have dinner with a view of the moonlit Parthenon. On day 2, be at the Acropolis when it opens, before the heat and the large tour groups. Then walk down through the Ancient Agora to the Central Market, and finish the day on Lycabettus Hill as the city lights come on. Our Athens itinerary has the full two-day plan, with where to eat.
 
-**We can arrange this:** your private Acropolis guide at opening time, an evening food walk through Plaka with a local, and a dinner table with a view of the Parthenon.
-
 ### Days 3 to 6: Naxos
 
 Take the morning flight or ferry from Athens. Naxos is the biggest island in the Cyclades, and it has the easy confidence of an island that grows its own food, perhaps the best food in all of Greece. It is also one of the most generous: long sandy beaches on the west coast, and a mountainous interior full of marble villages with spectacular views. With four nights, you have time for a beach day, a day exploring the mountain villages of Halki, Filoti and Apiranthos, and a boat trip, a hop to a nearby island, or a lazy day without guilt.
 
 Rather have a livelier island? Paros is the closest swap, with a busier harbour town and more bars. Our guide to Naxos vs Paros explains the difference.
 
-**We can arrange this:** a private boat day to Koufonisia and the Small Cyclades, and a driver-guide for the mountain villages, with stops at the kitron distillery and a village taverna.
+**We can arrange this:** your private Acropolis guide at opening time, a private boat day to Koufonisia from Naxos, and a guided day around Santorini, from Akrotiri to the vineyards, ending with a sunset sail.
 
 ### Days 7 to 10: Santorini
 
 The fast ferry to Santorini takes about one and a half to two hours, and delivers you to a volcano that collapsed into the sea and has been enjoying the attention ever since. Stay on the caldera in Imerovigli or Firostefani: the views are just as good as Oia's, and the evenings are calmer. Walk the cliff path from Fira to Oia early in the morning, spend a morning tasting wine from the island's low, basket-woven vines, and sail around the volcano at sunset. On day 10, fly home from Santorini, or take the short flight to Athens.
 
 Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two. And if you'd rather see three islands in your ten days, our 10-day island hopping itinerary adds Paros to the route.
-
-**We can arrange this:** a guided day around the island, from Akrotiri to the vineyards of Pyrgos, and a sunset sail on the caldera, shared or just for you.
 
 ## 10 day Greece itinerary 2: Athens and the mainland
 
@@ -103,8 +99,6 @@ As in the first route: the Acropolis Museum on arrival, the Acropolis at opening
 
 Drive west from Athens and stop after about an hour at the Corinth Canal, a narrow channel cut straight through the rock, far below the bridge. Continue to Mycenae, the citadel of King Agamemnon, where you walk in through the Lion Gate, built more than 3,000 years ago. From there, it's half an hour to Nafplio, Greece's first capital, for two nights in its old town of Venetian houses, bougainvillea and seafront cafés.
 
-**We can arrange this:** a private driver for the whole mainland loop, if you'd rather not drive, the guides at Mycenae, Epidaurus, Olympia and Delphi, and the tasting in Nemea.
-
 ### Day 4: Epidaurus and Nafplio
 
 Spend the morning at Epidaurus, the best-preserved ancient theatre in Greece. Its acoustics are famous: stand in the centre of the stage, drop a coin, and someone in the top row will hear it. Back in Nafplio, climb (or drive) up to the Palamidi fortress for the view over the town and the bay, then have a swim at Arvanitia beach and dinner in the old town. If you love wine, plan a tasting and lunch in Nemea on your way back to Nafplio.
@@ -117,13 +111,13 @@ Drive west across the mountains of Arcadia, about three hours, to Ancient Olympi
 
 Head north to the coast and cross the Gulf of Corinth on the Rio–Antirrio bridge, one of the longest cable-stayed bridges in the world. Stop for lunch by the little Venetian harbour of Nafpaktos, then continue to Delphi, about three and a half hours in total. In the afternoon, visit the Sanctuary of Apollo, where the oracle gave her prophecies, on the slopes of Mount Parnassus. Stay in Delphi or in the mountain village of Arachova nearby. Or stay in the colourful seaside town of Galaxidi, and visit Delphi the next morning on your way to Meteora.
 
+**We can arrange this:** a private driver for the whole mainland loop if you'd rather not drive, the guides at Mycenae, Epidaurus, Olympia and Delphi, the tasting in Nemea, and a sunset tour of Meteora.
+
 ### Days 7 and 8: Meteora
 
 Drive north, about three to three and a half hours, to Meteora, where Orthodox monasteries sit on top of huge sandstone pillars, as if the monks had decided that ordinary solitude was not nearly solitary enough. Arrive in time for sunset from the viewpoints along the road. On day 8, visit three or four of the six monasteries open to visitors. Each one closes on one or two days a week, so check before you plan. Stay in Kalambaka or the village of Kastraki, right under the rocks.
 
 **A local tip:** dress for the monasteries. Shoulders and knees should be covered, and women are usually asked to wear a skirt. Most monasteries lend wraps at the door.
-
-**We can arrange this:** a sunset tour of the Meteora monasteries with a local guide, who knows which viewpoints and which monasteries are open on your days.
 
 ### Days 9 and 10: back to Athens
 

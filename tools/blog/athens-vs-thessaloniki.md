@@ -31,8 +31,6 @@ Best for food, Roman and Byzantine history, a seafront city break and northern G
 
 **Our verdict:** Athens for ancient Greece, Thessaloniki for Byzantium.
 
-**We can arrange this:** a private guide in either city: the Acropolis and the Agora in Athens, or Thessaloniki's Roman and Byzantine monuments.
-
 ## Food
 
 Both cities eat superbly. **Thessaloniki** has the stronger food reputation in Greece, shaped by its Ottoman, Jewish and refugee past: bougatsa for breakfast, the Kapani market, mezedes and ouzo in Ladadika, and sweets you won't find elsewhere. **Athens** has a wider range: classic tavernas, the Central Market, souvlaki in Monastiraki, seafood in Piraeus and the best modern Greek restaurants in the country.
@@ -51,7 +49,7 @@ From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of H
 
 **Our verdict:** a draw. Athens for ancient sites and islands, Thessaloniki for Macedonia and beaches.
 
-**We can arrange this:** a private driver-guide for the day trips: Delphi or Cape Sounion from Athens, Vergina's royal tombs or Mount Olympus from Thessaloniki.
+**We can arrange this:** a private guide in either city, and a driver-guide for the day trips: Delphi or Cape Sounion from Athens, Vergina's royal tombs or Mount Olympus from Thessaloniki.
 
 ## Getting there and cost
 

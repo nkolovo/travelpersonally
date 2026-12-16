@@ -65,7 +65,7 @@ The best time to visit the Greek islands is from late May to early October, when
 
 **A local tip:** the meltemi, a strong northerly wind, blows across the Aegean from June to August, sometimes for several days. It cools the heat, but it can make the sea rough and delay small ferries. If you're prone to seasickness, book the larger conventional ferries rather than the fast catamarans, and stay on the south-facing side of the island.
 
-**We can arrange this:** the ferries, boat days and island transfers for your dates, including the right islands for the shoulder months, when some places haven't opened yet.
+**We can arrange this:** the ferries and boat days for your dates, the right islands for the shoulder months, and a private guide at the Acropolis or Delphi at opening time, before the summer heat.
 
 ## Best time to visit Athens and the ancient sites
 
@@ -76,8 +76,6 @@ Summer in Athens is hot. Temperatures above 35°C are common in July and August,
 Winter is underrated in Athens, and Athenians are in no particular hurry to tell anyone. The city is lived in rather than visited, the sites are quiet, and the tavernas are full of Athenians rather than tourists. For a city break, two days in Athens in November or March can be the most relaxed version of the city you'll ever see.
 
 **A local tip:** state archaeological sites and museums usually have free entry on the first Sunday of each month from November to March, and on a few national days. They get busy, so arrive early.
-
-**We can arrange this:** a licensed private guide for the Acropolis or Delphi at opening time, which in summer is the difference between an easy morning and a hot, crowded one.
 
 ## Greece in spring, summer, autumn and winter
 

@@ -52,11 +52,11 @@ Drive up from Venice, Verona or Innsbruck, about three hours, and check in at **
 
 Some views are famous because they're photographed; this one is photographed because it's genuinely astonishing. Take the cable car from Ortisei to **Seceda**, where a ridge of jagged peaks drops away in a sheer wall on one side and green slopes on the other. It's the most famous view in the Dolomites. Walk along the ridge, then down past the wooden huts and farms of the Odle nature park, stopping for lunch at a *rifugio*, a mountain hut.
 
-**We can arrange this:** a private mountain guide for the hikes, or for a first via ferrata, who'll pick the route for the weather that day.
-
 ## Day 3: Alpe di Siusi
 
 The **Alpe di Siusi** (Seiser Alm in German) is the largest high-altitude meadow in Europe, a rolling green plateau ringed by peaks. Take the gondola up from Ortisei or Siusi and spend the day on its easy, mostly flat paths, between huts serving lunch on sunny terraces. It's perfect for families and for a rest day between bigger walks.
+
+**We can arrange this:** a private mountain guide for the hikes or a first via ferrata, and a driver between the valleys and the trailheads, so you never fight for parking.
 
 ## Day 4: Val di Funes and Lago di Braies
 
@@ -85,8 +85,6 @@ Winter, from December to March, is ski season, with the Sella Ronda circuit and 
 ## Getting around the Dolomites
 
 A car gives you the most freedom, but mountain passes can be busy in summer, and some are closed to cars at certain hours. Local buses and cable cars connect most of the main sights, and many hotels give you a mobility card for free public transport. Book your lifts as early in the day as you can.
-
-**We can arrange this:** a private driver between the valleys and the trailheads, so you never have to fight for parking at Braies or the Tre Cime.
 
 ## Planning your Dolomites trip
 

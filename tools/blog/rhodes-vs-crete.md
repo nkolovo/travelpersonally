@@ -29,8 +29,6 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 **Our verdict:** Rhodes for medieval history, Crete for ancient. Both are excellent.
 
-**We can arrange this:** a private guide for the Old Town of Rhodes, or for Knossos and the Heraklion museum on Crete.
-
 ## Beaches
 
 **Rhodes** has long sandy and pebble beaches on the east coast, sheltered from the wind: Tsambika, Anthony Quinn Bay, the bays around Lindos, and Prasonisi in the far south, where two seas meet and windsurfers gather. The west coast is windier. **Crete** has more famous and more varied beaches: Balos, Elafonisi, Vai, and endless coves on the quiet south coast.
@@ -55,7 +53,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 **Our verdict:** Rhodes for hopping to small islands, Crete for staying put.
 
-**We can arrange this:** the ferries, and a private boat day from Rhodes to Symi or from Crete to Balos.
+**We can arrange this:** a private guide for the Old Town of Rhodes or for Knossos, and a boat day from Rhodes to Symi or from Crete to Balos.
 
 ## Weather
 

@@ -15,8 +15,6 @@ Rome has been collecting masterpieces for nearly three thousand years and shows 
 
 The largest amphitheatre ever built, where the Romans staged a kind of entertainment that has, mercifully, gone out of fashion. Up to 50,000 spectators watched gladiators fight here. Book a timed ticket in advance, and consider a guided visit to the underground passages or the arena floor, which you can't see on a standard ticket.
 
-**We can arrange this:** a private guide for the Colosseum, the Forum and the Palatine, with the entry time booked.
-
 ### 2. The Roman Forum and the Palatine Hill
 
 The same ticket as the Colosseum. The Forum was the centre of public life in ancient Rome: temples, law courts and the Senate house. Climb the Palatine, where the emperors lived, for the view over the Forum and the Circus Maximus.
@@ -24,8 +22,6 @@ The same ticket as the Colosseum. The Forum was the centre of public life in anc
 ### 3. The Vatican Museums and the Sistine Chapel
 
 One of the greatest museums in the world, ending in Michelangelo's ceiling. Book the first slot of the day. The museums are closed on most Sundays, except the last Sunday of the month, when they're free and packed.
-
-**We can arrange this:** a private tour of the Vatican Museums at the start of the day, with a guide who knows how to get you through the crowds.
 
 ### 4. St Peter's Basilica
 
@@ -38,6 +34,8 @@ A Roman temple nearly two thousand years old, whose engineers would be quietly a
 ### 6. The Trevi Fountain
 
 The most famous fountain in the world. It's crowded by day, and since 2026 going down to the edge of the basin needs a small ticket from 9 am to 10 pm. See it late at night, when it's calmer and free, and throw a coin over your shoulder to make sure you return.
+
+**We can arrange this:** private guides for the Colosseum and the Vatican with the entry times booked, and a food walk through Trastevere or a pasta class.
 
 ### 7. Piazza Navona
 
@@ -54,8 +52,6 @@ The neighbourhood across the river, with cobbled lanes, ivy-covered houses and t
 ### 10. Eat the four Roman pastas
 
 *Cacio e pepe*, *carbonara*, *amatriciana* and *gricia*: Rome's four classic pastas, at a trattoria in Testaccio, Trastevere or the Jewish Quarter. Add *supplì*, fried rice balls with mozzarella, as a starter.
-
-**We can arrange this:** a food walk through Trastevere or Testaccio with a Roman, or a cooking class where you make the pasta yourself.
 
 ## 10 more things to do in Rome
 

@@ -29,21 +29,19 @@ Best for caldera views, sunsets, wine, honeymoons and slow days, with a little c
 
 **Our verdict:** Athens, without question.
 
-**We can arrange this:** a licensed private guide for the Acropolis in Athens, or for Akrotiri on Santorini. In both places the right guide turns old stones into a story.
-
 ## Views and scenery
 
 **Santorini** is one of the most beautiful places in Greece, and that's saying something. The caldera, the clifftop villages and the sunsets are why people come. **Athens** has its own great views, the Acropolis lit up at night from a rooftop bar, or the whole city from Lycabettus Hill, but it's a city of concrete and character, not of postcards.
 
 **Our verdict:** Santorini.
 
-**We can arrange this:** a sunset sail around Santorini's caldera on a catamaran, with dinner on board, which is the calmest way to see the famous sunset.
-
 ## Food and nightlife
 
 **Athens** is the better place to eat: tavernas in every neighbourhood, the Central Market, street food, modern Greek restaurants and rooftop bars. It's also the place for nightlife, from wine bars in Koukaki to clubs in Gazi. **Santorini** has beautiful restaurants with caldera views and excellent wineries, but fewer everyday places, and evenings are mostly about sunset and a long dinner.
 
 **Our verdict:** Athens for food and nightlife, Santorini for wine and fine dining with a view.
+
+**We can arrange this:** a licensed guide for the Acropolis or for Akrotiri, a sunset sail around Santorini's caldera, and private transfers at every port and airport.
 
 ## Beaches and the sea
 
@@ -73,8 +71,6 @@ Best for caldera views, sunsets, wine, honeymoons and slow days, with a little c
 - **By ferry:** from Piraeus or Rafina, about 5 to 8 hours depending on the boat. Slower, but scenic, and lets you stop at other islands on the way.
 
 **A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back.
-
-**We can arrange this:** the ferry or flight that suits your days, and private transfers at both ends, so you're never hunting for a taxi with your luggage.
 
 ## Which should you choose?
 

@@ -15,13 +15,11 @@ What it also has is the Acropolis, which is worth crossing the world for on its 
 
 The Parthenon is one of the most famous buildings on earth, and seeing it in person, on its rock above the city, is still astonishing after 2,400 years. Around it is a whole ancient city you can walk through: the Ancient Agora where Socrates argued with anyone who'd stand still, the Temple of Olympian Zeus, Hadrian's Library, the Roman Agora and the theatre of Dionysus, where Western theatre was born. The Acropolis Museum, at the foot of the hill, is one of the best museums in the world.
 
-**We can arrange this:** a licensed private guide for the Acropolis at opening time, with the timed ticket booked, and the Acropolis Museum afterwards.
-
 ### The food
 
 Athens is a city that takes lunch seriously. Grilled meat and souvlaki in Monastiraki, fish and mezedes in Piraeus, modern Greek cooking in Koukaki and Pangrati, and the Central Market, where you can eat a perfect lunch among the butchers and fishmongers. Eating out is still good value compared with most European capitals.
 
-**We can arrange this:** a food walk through the central market and the old town with a local, tasting as you go.
+**We can arrange this:** a licensed private guide for the Acropolis, a food walk through the market with a local, and a driver to Cape Sounion at sunset or to Delphi.
 
 ### The neighbourhoods
 
@@ -30,8 +28,6 @@ Plaka and Anafiotika, under the Acropolis, feel like island villages in the midd
 ### The sea, and the day trips
 
 Athens is a coastal city, which many visitors forget. The Athens Riviera, with its beaches and seaside tavernas, is half an hour south. Cape Sounion and its Temple of Poseidon are an hour along the coast, and Delphi, Nafplio and the island of Hydra are all possible as day trips.
-
-**We can arrange this:** a private driver to Cape Sounion for sunset, or to Delphi, or a day on a boat to the Saronic islands.
 
 ## What's not so good about Athens
 

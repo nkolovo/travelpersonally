@@ -34,8 +34,6 @@ Paros has more variety in a smaller space. Kolymbithres, near Naoussa, is famous
 
 **A local tip:** from Paros, take the tiny ferry from Pounta to Antiparos, about 10 minutes across. Antiparos has a relaxed village, a famous cave and calm beaches, and it makes an easy day trip or a quiet extra night.
 
-**We can arrange this:** a private boat day from either island: to Koufonisia from Naxos, or around Antiparos from Paros.
-
 ## Villages and food
 
 This is where Naxos really pulls ahead. Its interior is a mountain world that most visitors never see. Halki has old Venetian towers and the distillery that makes kitron, a liqueur from citron leaves. Apiranthos is built almost entirely from marble, with streets paved in it. Filoti sits under Mount Zas, the highest peak in the Cyclades, and the walk to the summit takes about three hours there and back. In Naxos Town, the Portara, a giant marble doorway from an unfinished temple of Apollo, is the place for sunset.
@@ -44,7 +42,7 @@ Naxos is also a farming island, so the food is generous. Try the graviera cheese
 
 Paros is all about its waterfront towns. Naoussa is a working fishing harbour lined with tavernas, where the boats come in a few metres from your table. Parikia, the port town, hides the Panagia Ekatontapiliani, one of the oldest churches in Greece. Up in the hills, Lefkes is a quiet white village with views over the island, and an old Byzantine stone path leads down from it to Prodromos.
 
-**We can arrange this:** a cooking class in a village, or a driver-guide for the mountain villages of Naxos or the inland villages of Paros.
+**We can arrange this:** a private boat day from either island, and a cooking class or a driver-guide for the mountain villages.
 
 ## Nightlife
 

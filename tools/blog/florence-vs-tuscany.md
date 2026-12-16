@@ -29,8 +29,6 @@ In **Florence**, you'll see the Duomo and Brunelleschi's dome, the Uffizi, Miche
 
 In **Tuscany**, you'll see Siena and its shell-shaped piazza, the towers of San Gimignano, the Val d'Orcia, the Brunello wineries of Montalcino, the hot springs of Bagno Vignoni and Saturnia, and dozens of hill towns. See our [things to do in Tuscany](../things-to-do-in-tuscany/).
 
-**We can arrange this:** a private guide for the Uffizi and Michelangelo's David in Florence, with the timed entries booked.
-
 ## Pace
 
 **Florence** is busy. In high season, the streets between the Duomo and the Uffizi are crowded, and days are full of timed tickets. It's exciting, but it's not relaxing.
@@ -53,7 +51,7 @@ In **Tuscany**, stay at an *agriturismo*, a working farm with rooms, or a countr
 
 **Florence** has great restaurants, wine bars, the Central Market and the best *bistecca alla fiorentina*. **Tuscany** has the farms and vineyards where the food and wine come from, with dinners of hand-rolled *pici* pasta, wild boar, pecorino from Pienza and Brunello from down the road. For food lovers, the countryside usually wins, although Florence would like it noted that it has never lost an argument about steak.
 
-**We can arrange this:** a cooking class in Florence or in a Tuscan farmhouse, where you cook your own lunch with a local family.
+**We can arrange this:** a private guide for the Uffizi and the Accademia, a driver for a day of family wineries, and a cooking class in a Tuscan farmhouse.
 
 ## Cost
 
@@ -62,8 +60,6 @@ Florence hotels are expensive in high season, and rooms are often small. Country
 ## Can you see Tuscany from Florence?
 
 Yes, on day trips. Siena, Chianti, San Gimignano, Pisa and Lucca are all within about an hour or so, by car or with a tour. But the Val d'Orcia, Montalcino and Montepulciano are two hours away, and you'll miss the best part of Tuscany: the evenings, when the day visitors leave and the light turns gold over the hills.
-
-**We can arrange this:** a private driver for a day in Chianti or the Val d'Orcia, with tastings at family wineries and lunch in a hill town.
 
 ## Florence vs Tuscany: our verdict
 

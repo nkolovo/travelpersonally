@@ -41,7 +41,7 @@ Take the morning boat from the old harbour to Delos, the island where Apollo and
 
 **A local tip:** take water and a hat to Delos. There's almost no shade on the island, and the site is big. The boats don't run every day and stop in rough weather, so check before you plan.
 
-**We can arrange this:** a private boat to Delos and a licensed guide on the island, then the south-coast beaches by boat.
+**We can arrange this:** a private boat to Delos with a licensed guide on the island, and private transfers, which on Mykonos in summer beat waiting for a taxi.
 
 ### Day 3: Ano Mera and the north coast
 
@@ -63,8 +63,6 @@ The **south coast** is sheltered from the summer wind and has the famous beaches
 ### Getting around Mykonos
 
 Mykonos is small, but taxis are few and in high demand in summer. Book transfers in advance, or rent a car or a small buggy for a day or two. Buses connect town to the main beaches, and water taxis run along the south coast from Platis Gialos. In town, walk: cars can't get into the old town.
-
-**We can arrange this:** private transfers and a driver, which on Mykonos in summer are much easier than finding a taxi.
 
 ### How many days in Mykonos?
 

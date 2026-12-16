@@ -39,8 +39,6 @@ Leave Athens in the morning and stop after about an hour at the Corinth Canal, a
 
 On day 2, drive to Epidaurus, the best-preserved ancient theatre in Greece. Its acoustics are famous: drop a coin on the stage and someone in the top row will hear it. Back in Nafplio, climb the steps up to the Palamidi fortress (or drive, nobody's judging), swim at Arvanitia beach, and have dinner in the old town.
 
-**We can arrange this:** a licensed private guide for Mycenae and Epidaurus, who makes the Bronze Age kings and the theatre's acoustics come alive.
-
 ## Day 3: Monemvasia
 
 Drive south, about two and a half hours, to Monemvasia, a Byzantine town hidden on the far side of a huge rock in the sea, joined to the mainland by a single causeway. From the land you can't see it at all, which was exactly the idea. Inside the walls there are no cars, only stone lanes, little churches and a handful of beautiful hotels in old mansions. Sleep inside if you can, and climb to the upper town for sunset.
@@ -51,19 +49,17 @@ The Mani is the middle finger of the Peloponnese, and its people have historical
 
 On day 5, explore the deep Mani: take a boat through the underground lakes of the Diros caves, drive south past stone tower houses to the village of Vathia, and walk out to the lighthouse at Cape Tainaron, the southernmost point of mainland Greece, where the ancient Greeks placed one of the entrances to the underworld. The landscape is bare, the light is extraordinary and the fish tavernas at Gerolimenas are worth the drive alone.
 
+**We can arrange this:** licensed guides at Mycenae, Epidaurus, Ancient Messene and Olympia, and a private driver for any part you'd rather not drive.
+
 ## Days 6 and 7: Kardamyli, Ancient Messene and Voidokilia
 
 Drive north to Kardamyli, an hour away, a stone village between the mountains and the sea, where the writer Patrick Leigh Fermor lived for decades. Walk into the Viros gorge or swim at Foneas, a little pebble cove with a rock in the middle. The next day, visit Ancient Messene, one of the largest and least crowded ancient sites in Greece, where you may have an entire stadium to yourself. Then drive to the coast near Pylos for Voidokilia, a perfect semicircle of sand you'll recognise from every photo of the Peloponnese. Stay in Pylos, on its wide bay.
 
 **A local tip:** at Voidokilia, climb the path at the north end of the beach to Nestor's Cave and the old Frankish castle above. The view down over the bay is the one in the photos.
 
-**We can arrange this:** a guide for Ancient Messene, one of the best-preserved ancient cities in Greece and still mostly empty.
-
 ## Days 8 and 9: Olympia and back to Athens
 
 Drive north, about two hours, to Ancient Olympia. Walk through the stone tunnel into the stadium where the first Olympic Games were held, see the Temple of Zeus and leave time for the museum. On day 9, drive back to Athens, about three and a half hours on the motorway, or break the journey with a last night in Nafplio.
-
-**We can arrange this:** a licensed guide for Olympia, and a private driver for any part of the trip you'd rather not drive.
 
 ## Shorter or longer Peloponnese road trips
 

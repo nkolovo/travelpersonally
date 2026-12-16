@@ -48,8 +48,6 @@ note: Sit on the rocks just below the temple. Same sunset, half the people.
 
 **Evening.** Watch the sunset from Filopappou Hill or the Areopagus rock, both facing the Parthenon. Then have dinner in Psiri or Koukaki, where the tavernas are more local and the prices lower than in Plaka.
 
-**We can arrange this:** a licensed private guide for the Acropolis at opening time, with the ticket booked, then the Acropolis Museum with the same guide.
-
 ### Day 2: ancient Agora, markets and the modern city
 
 **Morning.** Visit the Ancient Agora, the heart of ancient Athens, where Socrates once walked. The Temple of Hephaestus there is one of the best-preserved Greek temples anywhere. From there it's a short walk to Monastiraki Square and its flea market.
@@ -62,7 +60,7 @@ note: Sit on the rocks just below the temple. Same sunset, half the people.
 
 **A local tip:** in summer, Athens is very hot from late morning to about 5 pm. Do the outdoor sites first thing, save the museums for the afternoon, and have a long lunch somewhere shady, like an Athenian would.
 
-**We can arrange this:** a food walk through the central market and the old town with a local, tasting as you go.
+**We can arrange this:** a licensed private guide for the Acropolis and its museum, a food walk through the market with a local, and a driver for Delphi or Cape Sounion at sunset.
 
 ## 1 day in Athens
 
@@ -87,8 +85,6 @@ With 5 days in Athens, use the city as a base and add two day trips:
 1. **Delphi.** The ancient sanctuary of the oracle sits high on the slopes of Mount Parnassus, about two and a half hours' drive from Athens. It's a long day, but one of the most memorable in Greece. You can also stay a night and continue to the monasteries of Meteora.
 2. **An island day.** Hydra, with no cars and a beautiful stone harbour, is about two hours away by fast ferry. Aegina is closer, about 40 minutes, and known for its pistachios and the Temple of Aphaia.
 3. **The Peloponnese.** Alternatively, drive to Nafplio, a lovely Venetian harbour town, and see the ancient theatre of Epidaurus and the ruins of Mycenae on the way.
-
-**We can arrange this:** a private driver for Delphi, or for Cape Sounion at sunset, or a day on a boat to the islands of the Saronic Gulf.
 
 ## Where to stay in Athens
 

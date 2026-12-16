@@ -33,8 +33,6 @@ The **Amalfi Coast** runs for about 50 kilometres from Positano to Vietri sul Ma
 
 Neither coast is known for long, sandy beaches. The **Cinque Terre** has one real sandy beach, at Monterosso, and otherwise you swim from rocks and harbour walls. The **Amalfi Coast** has small pebble beaches in most villages, beach clubs with sunbeds, and coves you reach by boat. For a beach holiday, the Amalfi Coast is the better choice.
 
-**We can arrange this:** a private boat along either coast: the five villages from the water, or the Amalfi Coast and Capri with a skipper.
-
 ## Hiking
 
 The **Cinque Terre** is one of the great walking areas of Italy. The Sentiero Azzurro, the blue path, links the five villages along the coast, and higher paths climb through vineyards and to hilltop sanctuaries. Some sections close after storms, so check before you go. The most famous section, the Via dell'Amore between Riomaggiore and Manarola, has reopened after years of repairs, with booked, one-way access.
@@ -43,13 +41,11 @@ The **Amalfi Coast** has the Path of the Gods, one of the most spectacular walks
 
 **Our verdict:** the Cinque Terre for hiking.
 
-**We can arrange this:** a local walking guide for the Cinque Terre trails or the Path of the Gods, with a driver or a boat to bring you back.
+**We can arrange this:** a private boat along either coast, a local walking guide for the trails, and a tasting at a small vineyard, from Cinque Terre's sciacchetrà to the Amalfi Coast's lemons.
 
 ## Food and wine
 
 Ask a Ligurian about pesto and set aside the afternoon. **Liguria** is the home of focaccia and *trofie* pasta, anchovies from Monterosso and Sciacchetrà, a sweet wine from the terraced vineyards. **Campania**, home of the Amalfi Coast, has lemons everywhere, fresh mozzarella, seafood pasta, pizza in nearby Naples and limoncello. Both are wonderful.
-
-**We can arrange this:** a cooking class or a tasting at a small vineyard on either coast, from Cinque Terre's sciacchetrà to the Amalfi Coast's lemons.
 
 ## Getting there and around
 

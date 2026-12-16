@@ -52,8 +52,6 @@ With children, the best islands have shallow sandy beaches, short transfers and 
 - **Paros** is small enough to get around easily, with calm beaches and the short hop to Antiparos.
 - **Corfu**, in the Ionian, is green and varied, with sandy beaches on the north and west coasts and direct flights from many European cities.
 
-**We can arrange this:** family-friendly guides for the ancient sites, and a private boat day with swimming stops chosen for children.
-
 ## Greek islands for couples
 
 For couples, we love Santorini for the views and the hotels, and Milos and Folegandros for something quieter. Our guide to the best Greek islands for couples compares seven romantic islands and who each one suits.
@@ -86,7 +84,7 @@ For more depth on each stop, our Athens itinerary covers the first two days in d
 
 **A local tip:** end your trip on the island with the airport you'll fly home from.
 
-**We can arrange this:** the ferries between islands, the transfers at every port, and a private boat day on each island, which is the part most people remember.
+**We can arrange this:** every ferry and port transfer, and a private boat day on each island, the part most people remember.
 
 ## A 7-day version
 
@@ -99,8 +97,6 @@ With only a week, drop one stop. Spend one night in Athens, then three nights on
 - **Booking.** Book online in advance for summer. In spring and autumn, timetables thin out, so check them before you fix your hotels.
 - **Flights.** Santorini, Mykonos, Paros, Naxos, Milos and Crete all have airports with flights to Athens. A short flight can save half a day on longer routes.
 - **On the islands.** On the bigger islands, a rental car makes a huge difference. On the smaller ones, local buses, taxis and boats are enough.
-
-**We can arrange this:** all the ferries and transfers, timed so you're never waiting at a port with your luggage.
 
 ## Planning your trip
 

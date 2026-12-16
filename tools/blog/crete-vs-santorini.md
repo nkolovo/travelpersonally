@@ -43,15 +43,13 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 
 **Our verdict:** Crete for depth, Santorini for one remarkable site.
 
-**We can arrange this:** a licensed private guide for Knossos on Crete or Akrotiri on Santorini, the two great Bronze Age sites.
-
 ## Food and wine
 
 **Crete** has its own cuisine, and Greeks travel there to eat it: dakos, wild greens, snails, slow-cooked lamb, graviera cheese, excellent olive oil and raki offered at the end of every meal. **Santorini** is famous for its wine, especially crisp white Assyrtiko from ancient basket-shaped vines, and for fava, cherry tomatoes and white aubergines grown in volcanic soil. Santorini's restaurants have better views. Crete's tavernas have better food.
 
 **Our verdict:** Crete for eating, Santorini for wine with a view.
 
-**We can arrange this:** a wine tour of Santorini's volcanic vineyards, or a cooking class and olive oil tasting in a Cretan village.
+**We can arrange this:** a licensed guide for Knossos or Akrotiri, a wine tour on Santorini or a cooking class in a Cretan village, and the ferry between the two islands.
 
 ## Crowds and cost
 
@@ -70,8 +68,6 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 Start with three nights on Santorini, then take the fast ferry to Heraklion and spend five to seven nights on Crete, ending in Chania and flying home from there. Our Crete itinerary has a full week, and our Santorini itinerary covers three or four days on the caldera. If you're still weighing islands, our guides to Santorini vs Mykonos and Milos vs Santorini compare Santorini with its neighbours.
 
 **A local tip:** do Santorini first and Crete second. If wind cancels the ferry, Crete has two international airports and many more flights out.
-
-**We can arrange this:** the ferry between the two islands, and private transfers at both ends.
 
 ## Which should you choose?
 

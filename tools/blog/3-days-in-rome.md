@@ -47,8 +47,6 @@ For dinner, go to **Testaccio**, a working-class neighbourhood that's the home o
 
 **A local tip:** Colosseum tickets are named and timed, and they sell out weeks ahead in season. Buy them on the official site, not from resellers outside.
 
-**We can arrange this:** a private guide for the Colosseum, the Forum and the Palatine, with the entry time booked, so the morning starts at the gate instead of in a queue.
-
 ## Day 2: the Vatican
 
 The smallest country in the world holds one of its greatest art collections. The tour of the **Vatican Museums** ends in the **Sistine Chapel**, with Michelangelo's ceiling and his Last Judgement. Book the first entry slot of the day, and you'll reach the chapel before it fills up.
@@ -59,7 +57,7 @@ In the afternoon, walk along the river to **Castel Sant'Angelo**, Hadrian's tomb
 
 **A local tip:** the Vatican Museums are closed most Sundays. On the last Sunday of the month entry is free, which makes it the busiest day of the month. Avoid it.
 
-**We can arrange this:** a private tour of the Vatican Museums and the Sistine Chapel at the start of the day, then St Peter's, with a guide who knows the way around the crowds.
+**We can arrange this:** private guides for the Colosseum and the Vatican, with the entry times booked, and an evening food walk through Trastevere with a Roman.
 
 ## Day 3: the centro storico
 
@@ -68,8 +66,6 @@ Your last day is for the historic centre, and it's all on foot. Start at the **P
 Have lunch in the **Jewish Quarter**, where Roman-Jewish cooking gives you *carciofi alla giudia*, crisp fried artichokes, in spring. In the afternoon, see the **Borghese Gallery**, a small museum of Bernini sculptures and Caravaggio paintings that you enter in booked two-hour slots, then walk through the gardens to the Pincio terrace.
 
 Finish at the **Spanish Steps** and the **Trevi Fountain**. To go down to the edge of the basin, you need a small ticket from 9 am to 10 pm, so come back after 10 for the quietest, free view. Throw a coin over your shoulder: legend says it means you'll return to Rome.
-
-**We can arrange this:** an evening food walk through the centro storico or Trastevere with a Roman, who'll show you where locals actually eat.
 
 ## What to skip with 3 days in Rome
 

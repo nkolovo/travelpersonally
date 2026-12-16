@@ -15,8 +15,6 @@ Italy has more UNESCO World Heritage Sites than any other country, and hands the
 
 Nearly two thousand years old and still astonishing, which is more than can be said for most stadiums. Book a timed ticket, go at opening time, and walk on through the Forum and up the Palatine Hill. Our list of the [things to do in Rome](../things-to-do-in-rome/) has the rest of the city.
 
-**We can arrange this:** a private guide for the Colosseum, the Forum and the Vatican, with every timed ticket booked.
-
 ### 2. The Vatican Museums and the Sistine Chapel
 
 Michelangelo's ceiling at the end of one of the greatest art collections on earth. Book the first slot of the day.
@@ -43,7 +41,7 @@ A Roman city buried by Vesuvius in 79 AD and frozen in time: streets, houses, ba
 
 The coast is best seen from the water: a day on a boat, swimming in coves and stopping for lunch at a beach restaurant you can only reach by sea. See our [Amalfi Coast itinerary](../amalfi-coast-itinerary/).
 
-**We can arrange this:** a private boat with a skipper, along the coast or to Capri, stopping to swim wherever you like.
+**We can arrange this:** a private guide for the Colosseum and the Vatican, and a private boat with a skipper on the Amalfi Coast.
 
 ### 8. The Val d'Orcia, Tuscany
 
@@ -71,11 +69,11 @@ Europe's highest active volcano. Walk among the craters with a guide, then taste
 
 Make pasta by hand with a local cook, in a farmhouse in Tuscany, a lemon grove on the Amalfi Coast or a home in Bologna, then eat what you made.
 
-**We can arrange this:** the cooking class, in a city kitchen or a country farmhouse, and the visit to a family winery to go with it.
-
 ### 14. Visit a family winery
 
 Taste Brunello in Montalcino, Barolo in the Langhe or Nerello Mascalese on Etna, ideally with the family who made it.
+
+**We can arrange this:** the cooking class, in a city kitchen or a country farmhouse, and the family winery to go with it.
 
 ### 15. Eat pizza in Naples
 

@@ -35,8 +35,6 @@ Best for views, honeymoons, the beach and the classic Amalfi Coast feeling.
 
 **Our verdict:** Positano.
 
-**We can arrange this:** a private boat with a skipper from Sorrento or Positano, for the coves and beaches you can only reach by sea.
-
 ## Getting around and day trips
 
 **Sorrento** is the transport hub of the area. The Circumvesuviana train runs to Pompeii and Herculaneum, about half an hour away, and on to Naples. Ferries leave the harbour for Capri, Naples and, in season, Positano and Amalfi. Buses run along the coast. It's the easiest base for day trips. **Positano** is on the coast road between Sorrento and Amalfi, with buses and, in season, ferries to Amalfi and Capri, but no train, and getting in and out takes more time.
