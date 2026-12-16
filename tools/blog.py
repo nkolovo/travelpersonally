@@ -224,7 +224,7 @@ def nice_date(d):
 
 def card(p, meta, href_prefix, img_src, img_prefix):
     im = p["hero"]
-    return f'''      <a class="blog-card" href="{href_prefix}{p["slug"]}/" data-country="{p["country"]}">
+    return f'''      <a class="blog-card" href="{href_prefix}{p["slug"]}/" data-country="{p["country"]}" data-search="{esc((meta["title"] + " " + meta["description"] + " " + p["country"]).lower())}">
         <img src="{img_src(im, 800, img_prefix)}" alt="{esc(im["alt"])}" loading="lazy"/>
         <div>
           <span class="eyebrow">{esc(p["country"].title())}</span>
@@ -384,31 +384,70 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 
 <main class="blog-index">
   <div class="wrap">
-    <span class="eyebrow">The blog</span>
     <h1 class="h2">Travel guides from <em>our local planners</em></h1>
     <p class="lede">Itineraries, island comparisons and when-to-go advice, written by the people who plan these trips every day.</p>
-    <div class="blog-filter" role="group" aria-label="Filter guides by country">
+    <div class="blog-tools">
+      <div class="blog-filter" role="group" aria-label="Filter guides by country">
 {chips}
+      </div>
+      <div class="blog-search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="blogSearch" placeholder="Search guides, e.g. Crete" aria-label="Search the travel guides" autocomplete="off"/>
+      </div>
     </div>
+    <p class="blog-status" id="blogStatus" aria-live="polite"></p>
     <div class="blog-grid" id="blogGrid" data-per-page="{PER_PAGE}">
 {cards}
+    </div>
+    <div class="blog-empty" id="blogEmpty" hidden>
+      <p>No guides match <strong id="blogEmptyQ"></strong> yet.</p>
+      <p>Try another place or a shorter word, or <a href="../#start">ask our planners</a> directly.</p>
+      <button type="button" class="blog-clear" id="blogClear">Clear search</button>
     </div>
     <div class="blog-pages" id="blogPages" role="navigation" aria-label="Blog pages" hidden></div>
   </div>
 </main>
 <script>
-/* Country filter + pagination. All cards are in the HTML (crawlable); this only hides some.
-   State lives in the URL (?country=greece&page=2) so a filtered page can be linked and shared. */
+/* Country filter + search + pagination. All cards are in the HTML (crawlable); this only hides some.
+   State lives in the URL (?country=greece&q=crete&page=2) so a filtered page can be linked and shared.
+   Search matches every word typed against each card's title, description and country, ignoring accents. */
 (function () {{
   var grid = document.getElementById("blogGrid"), pager = document.getElementById("blogPages");
   var cards = [].slice.call(grid.querySelectorAll(".blog-card"));
   var chips = [].slice.call(document.querySelectorAll(".blog-filter .chip"));
   var per = +grid.dataset.perPage || 9;
+  var search = document.getElementById("blogSearch"), empty = document.getElementById("blogEmpty");
+  var status = document.getElementById("blogStatus");
+  function fold(t) {{ return t.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, ""); }}
+  cards.forEach(function (c, i) {{
+    c._text = fold(c.dataset.search || c.textContent); c._title = fold(c.querySelector("h3").textContent); c._i = i;
+  }});
   var q = new URLSearchParams(location.search);
   var country = q.get("country") || "all", page = Math.max(1, +q.get("page") || 1);
+  var query = q.get("q") || "";
+  search.value = query;
+  function matches(c) {{
+    var words = fold(query).split(/\\s+/).filter(Boolean);
+    return words.every(function (w) {{ return c._text.indexOf(w) > -1; }});
+  }}
   if (!chips.some(function (c) {{ return c.dataset.filter === country; }})) country = "all";
   function render(scroll) {{
-    var shown = cards.filter(function (c) {{ return country === "all" || c.dataset.country === country; }});
+    var words = fold(query).split(/\\s+/).filter(Boolean);
+    // guides with the search words in their title come first, otherwise the usual order
+    var found = cards.filter(matches).sort(function (a, b) {{
+      var ta = words.every(function (w) {{ return a._title.indexOf(w) > -1; }}) ? 0 : 1;
+      var tb = words.every(function (w) {{ return b._title.indexOf(w) > -1; }}) ? 0 : 1;
+      return ta - tb || a._i - b._i;
+    }});
+    found.concat(cards.filter(function (c) {{ return found.indexOf(c) < 0; }})).forEach(function (c) {{ grid.appendChild(c); }});
+    var shown = found.filter(function (c) {{ return country === "all" || c.dataset.country === country; }});
+    chips.forEach(function (c) {{
+      var n = found.filter(function (x) {{ return c.dataset.filter === "all" || x.dataset.country === c.dataset.filter; }}).length;
+      c.querySelector("span").textContent = n;
+    }});
+    empty.hidden = shown.length > 0;
+    document.getElementById("blogEmptyQ").textContent = "\\u201c" + query.trim() + "\\u201d";
+    status.textContent = query.trim() ? shown.length + (shown.length === 1 ? " guide" : " guides") + " found" : "";
     var pages = Math.max(1, Math.ceil(shown.length / per));
     if (page > pages) page = pages;
     cards.forEach(function (c) {{ c.hidden = true; }});
@@ -434,13 +473,18 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
     }}
     var u = new URLSearchParams();
     if (country !== "all") u.set("country", country);
+    if (query.trim()) u.set("q", query.trim());
     if (page > 1) u.set("page", page);
     var qs = u.toString();
     history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
-    if (scroll) document.querySelector(".blog-filter").scrollIntoView({{ behavior: "smooth", block: "start" }});
+    if (scroll) document.querySelector(".blog-tools").scrollIntoView({{ behavior: "smooth", block: "start" }});
   }}
   chips.forEach(function (c) {{
     c.addEventListener("click", function () {{ country = c.dataset.filter; page = 1; render(false); }});
+  }});
+  search.addEventListener("input", function () {{ query = search.value; page = 1; render(false); }});
+  document.getElementById("blogClear").addEventListener("click", function () {{
+    query = search.value = ""; page = 1; render(false); search.focus();
   }});
   render(false);
 }})();
