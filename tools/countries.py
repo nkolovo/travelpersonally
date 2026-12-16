@@ -256,7 +256,7 @@ COUNTRIES = [
     "slug": "croatia", "name": "Croatia", "adjective": "Croatian",
     "hero_video": True,
     "title": "Croatia Tailor-Made Trips & Island Hopping | Travel Personally",
-    "description": "Bespoke Croatia itineraries from a local planner: Dubrovnik, Split, Hvar, Vis and Plitvice Lakes. See an example trip and start planning yours.",
+    "description": "Tailor-made Croatia vacations from a local planner: Dubrovnik, Split, Hvar, Vis and Plitvice Lakes. See an example trip and start planning yours.",
     "h1": "Croatia, <em>island by island</em>",
     "lede": "Medieval walls, a thousand islands and coves you can only reach by boat. The Dalmatian Coast, planned by someone who sails it every season.",
     "intro": [

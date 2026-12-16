@@ -246,6 +246,43 @@ SORRENTO_TASSO = _p("Piazza Tasso - Sorrento BW 2013-05-12.jpg", "Piazza Tasso, 
 SORRENTO_CLIFFS = _p("2014 Cliffs Sorrento 6.JPG", "Hotels on top of the sheer cliffs of Sorrento above the sea", "The cliffs of Sorrento", "Klaus Bärwinkel", "CC BY 3.0")
 POSITANO_BEACH = _p("Spiaggia Grande (Positano) - 1.jpg", "The Spiaggia Grande beach in Positano", "Spiaggia Grande, Positano", "Rudolfo Kithera", "CC0")
 
+# Croatia, Spain and Portugal (tailor-made / custom trip posts, Dec 16). Subject, photographer and
+# licence read from Commons on 2026-12-16; the rest are the country pages' photos.
+DUBROVNIK_OLD = _p("Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07.JPG", "The red roofs and walls of Dubrovnik's old town above the Adriatic",
+                   "Dubrovnik's old town", "Diego Delso", "CC BY-SA 3.0")
+DUBROVNIK_WALLS = _p("Forteresse de Dubrovnik.jpg", "Dubrovnik's city walls and the Minčeta Tower", "Dubrovnik's walls and Minčeta Tower", "Romanceor", "CC BY-SA 3.0")
+SPLIT_PERISTYLE = _p("Peristyle of Diocletian's Palace - Split - 51387487617.jpg", "The columned Peristyle of Diocletian's Palace in Split", "Diocletian's Palace, Split", "TimeTravelRome", "CC BY 2.0")
+HVAR = _p("Hvar grad.JPG", "Hvar town and its harbour, with the Pakleni islands offshore", "Hvar town and the Pakleni islands", "Andres rus", "CC BY-SA 3.0")
+STINIVA = _p("Stiniva beach, island of Vis, Croatia (2).jpg", "The narrow rock gateway into Stiniva cove on Vis", "Stiniva, Vis", "Ante Perkovic", "CC BY-SA 3.0")
+STON = _p("City walls with Mali Ston in the background, Ston, Croatia (PPL1-Enhanced) julesvernex2.jpg", "The medieval walls of Ston climbing the hill, with Mali Ston behind",
+          "The walls of Ston, Pelješac", "Jules Verne Times Two", "CC BY-SA 4.0")
+SCAMPI = _p("Skampi Na Zaru - Konoba Ivan (14929244641).jpg", "Grilled Adriatic scampi served in a Croatian konoba", "Grilled scampi in a konoba", "Haydn Blackey", "CC BY-SA 2.0")
+ROVINJ = _p("Rovinj.jpg", "The red rooftops and harbour of Rovinj in Istria", "Rovinj, Istria")
+VEJER = _p("Vista de Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 22.JPG", "The white hill town of Vejer de la Frontera above the countryside",
+           "Vejer de la Frontera", "Diego Delso", "CC BY-SA 4.0")
+VEJER_STREET = _p("Calle en Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 07.JPG", "A whitewashed street in the old town of Vejer de la Frontera",
+                  "A street in Vejer de la Frontera", "Diego Delso", "CC BY-SA 4.0")
+CADIZ = _p("Catedral de Cádiz, España, 2015-12-08, DD 69-71 HDR.JPG", "Cádiz Cathedral and its golden dome above the old town",
+           "Cádiz Cathedral", "Diego Delso", "CC BY-SA 4.0")
+TARIFA = _p("Kitesurfer Tarifa Beach.jpg", "A kitesurfer on the beach at Tarifa", "Kitesurfing at Tarifa", "Kmtextor", "CC BY-SA 4.0")
+NERJA = _p("View from Balcón de Europa in Nerja 2014.jpg", "The coves and cliffs of Nerja seen from the Balcón de Europa",
+           "The view from the Balcón de Europa, Nerja", "Tuxyso", "CC BY-SA 3.0")
+FRIGILIANA = _p("Frigiliana 20230910.jpg", "The white village of Frigiliana on its hillside above the coast", "Frigiliana", "Jorge Saturno", "CC BY 4.0")
+FLAMENCO = _p("Flamenco dancer.jpg", "A flamenco dancer in a white dress lit on a dark stage", "Flamenco", "Karnivoros", "CC BY 4.0")
+PORTO_RIBEIRA = _p("Rabelo boats and Ribeira seen from Cais de Gaia, 20250605 1623 9879.jpg", "Rabelo boats on the Douro in front of Porto's Ribeira waterfront",
+                   "Rabelo boats and the Ribeira, Porto", "Jakub Hałun", "CC BY 4.0")
+PORTO_RABELOS = _p("Rabelos en el río Duero, Vila Nova de Gaia, Portugal, 2012-05-09, DD 14.JPG", "Traditional rabelo boats on the Douro River with Porto behind",
+                   "Rabelo boats on the Douro, Porto", "Diego Delso", "CC BY-SA 3.0")
+DOURO = _p("Terraced vineyards of the Douro.jpg", "Terraced vineyards along the Douro river", "The Douro Valley", "Rosino", "CC BY-SA 2.0")
+ALFAMA = _p("Alfama lisboa.jpg", "Rooftops of the Alfama quarter running down to the Tagus", "Alfama, Lisbon", "Morgan Sand", "CC BY-SA 3.0")
+PENA = _p("Sintra Portugal Palácio da Pena-01.jpg", "The colourful Pena Palace on a hilltop in Sintra", "Pena Palace, Sintra", "Uwe Aranas", "CC BY-SA 3.0")
+TRAM_28 = _p("Tram 28 (5833810313).jpg", "A yellow number 28 tram climbing a narrow street in Lisbon", "Tram 28, Lisbon", "Ewan Munro", "CC BY-SA 2.0")
+CABO_ESPICHEL = _p("Cabo Espichel, Portugal, 2012-08-18, DD 08.JPG", "Sea cliffs at Cabo Espichel on Portugal's Atlantic coast", "Cabo Espichel, Atlantic coast", "Diego Delso", "CC BY-SA 3.0")
+MONSARAZ = _p("Monsaraz January 2020-2.jpg", "The walled hilltop village of Monsaraz above the Alentejo plain", "Monsaraz, the Alentejo", "Alvesgaspar", "CC BY-SA 4.0")
+MARINHA = _p("Praia da Marinha.jpg", "Golden cliffs and sea stacks above Praia da Marinha in the Algarve", "Praia da Marinha, the Algarve", "Had01", "Public domain")
+OBIDOS = _p("Castillo de Óbidos, Óbidos, Portugal, 2021-09-09, DD 33.jpg", "The castle and walls of Óbidos above the town", "The castle of Óbidos", "Diego Delso", "CC BY-SA 4.0")
+PASTEL_NATA = _p("Pastel de nata.jpg", "A pastel de nata held up on a Lisbon street", "Pastel de nata, Lisbon", "Fitri Penyalai", "CC BY-SA 4.0")
+
 # Each post: slug (= tools/blog/<slug>.md), country page it sells, hero photo, the date it
 # was written, and "figures": (start of an H2/H3 heading, photo) = the photo goes right
 # under that heading. "links": (exact words in the text, link) = the first time those words
@@ -523,4 +560,21 @@ BLOG_POSTS = [
                  ("Best time to visit the Italian countryside", CHIANTI), ("Best time to visit the Dolomites", BRAIES)],
      "links": [],
      "related": ["best-time-to-visit-the-amalfi-coast", "10-day-italy-itinerary", "things-to-do-in-italy"]},
+    {"slug": "tailor-made-dalmatian-coast-holidays", "country": "croatia", "date": "2026-12-16", "hero": DUBROVNIK_OLD,
+     "figures": [("Choosing your base", HVAR), ("Days 7 and 8", STON), ("For food and wine lovers", SCAMPI), ("Beyond the coast", ROVINJ)],
+     "links": [],
+     "itinerary": [SPLIT_PERISTYLE, HVAR, STINIVA, STON, DUBROVNIK_WALLS],
+     "related": ["tailor-made-holidays-coastal-andalucia", "portugal-custom-itinerary", "10-day-greece-trip"]},
+    {"slug": "tailor-made-holidays-coastal-andalucia", "country": "spain", "date": "2026-12-16", "hero": VEJER,
+     "figures": [("Coastal Andalucía at a glance", CADIZ), ("Days 5 to 7", TARIFA), ("Days 9 and 10", FRIGILIANA)],
+     "links": [],
+     "itinerary": [FLAMENCO, CADIZ, VEJER_STREET, NERJA],
+     "related": ["portugal-custom-itinerary", "tailor-made-dalmatian-coast-holidays", "sorrento-vs-positano"]},
+    {"slug": "portugal-custom-itinerary", "country": "portugal", "date": "2026-12-16", "hero": PORTO_RIBEIRA,
+     "figures": [("Days 1 to 3: Lisbon", PENA), ("Days 4 to 6", MONSARAZ), ("Days 7 to 10: the Algarve", MARINHA),
+                 ("Days 6 and 7", OBIDOS), ("For food and wine lovers", PASTEL_NATA)],
+     "links": [],
+     # two itinerary boxes: the south (4 tabs), then Porto to Lisbon (4 tabs)
+     "itinerary": [ALFAMA, CABO_ESPICHEL, MONSARAZ, MARINHA, PORTO_RABELOS, DOURO, OBIDOS, TRAM_28],
+     "related": ["tailor-made-holidays-coastal-andalucia", "tailor-made-dalmatian-coast-holidays", "10-day-italy-itinerary"]},
 ]
