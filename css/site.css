@@ -711,6 +711,8 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .blog-card div{padding:1.1rem 1.3rem 1.4rem}
 .blog-card .eyebrow{font-size:.66rem}
 .blog-card h3{font-size:1.3rem;line-height:1.2;margin:.5rem 0 .5rem}
+/* Small serif headings: use Fraunces' text optical size (not the hairline 144 display cut), a sturdier weight and normal tracking, so 3/5 and 1/I are easy to tell apart */
+.blog-card h3,.post-body h2,.post-body h3{font-variation-settings:normal;font-optical-sizing:auto;font-weight:500;letter-spacing:0}
 .blog-card p{font-size:.9rem;color:var(--ink-soft);line-height:1.55}
 .blog-index{padding:8.5rem 0 6rem}
 .blog-index .lede{margin-bottom:2.6rem;max-width:620px}
