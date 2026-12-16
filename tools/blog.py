@@ -306,6 +306,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <meta property="og:url" content="{url}"/>
 <meta property="og:image" content="{esc(ld["image"])}"/>
 <link rel="icon" href="{prefix}images/favicon.png"/>
+<link rel="apple-touch-icon" href="{prefix}images/apple-touch-icon.png"/>
 {fonts}
 <link rel="stylesheet" href="{prefix}css/site.css?v={asset_v}"/>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -374,6 +375,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <meta name="description" content="Itineraries, island comparisons and when-to-go guides for Greece and Italy, written by our local trip planners."/>
 <link rel="canonical" href="{site}/blog/"/>
 <link rel="icon" href="../images/favicon.png"/>
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
 {fonts}
 <link rel="stylesheet" href="../css/site.css?v={asset_v}"/>
 </head>

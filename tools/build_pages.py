@@ -386,6 +386,7 @@ def page(c, start, footer):
 <meta property="og:image" content="{esc(hero_abs)}"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="icon" href="../images/favicon.png"/>
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,300..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet"/>
@@ -536,6 +537,7 @@ def credits_page(footer):
 <meta name="robots" content="noindex, follow"/>
 <link rel="canonical" href="{SITE}/credits/"/>
 <link rel="icon" href="../images/favicon.png"/>
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,300..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet"/>
@@ -615,6 +617,7 @@ def legal_page(slug, title, description, footer):
 <meta name="description" content="{esc(description)}"/>
 <link rel="canonical" href="{SITE}/{slug}/"/>
 <link rel="icon" href="../images/favicon.png"/>
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,300..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet"/>
