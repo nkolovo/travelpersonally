@@ -746,7 +746,20 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .post-doc .margin-note{margin:1.4rem -34px -2.6rem auto}
 @media (max-width:1079px){.post-body .post-doc{margin-left:0;margin-right:0}.post-doc .margin-note{margin-right:0}}
 /* Blog index: country filter chips + pagination */
-.blog-filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem;scroll-margin-top:110px}
+.blog-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin:0 0 1rem;scroll-margin-top:110px}
+.blog-filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:0}
+.blog-search{position:relative;flex:0 1 300px}
+.blog-search svg{position:absolute;left:1rem;top:50%;width:18px;height:18px;transform:translateY(-50%);fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;opacity:.5;pointer-events:none}
+.blog-search input{width:100%;font:inherit;font-size:.92rem;padding:.62rem 1rem .62rem 2.6rem;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--ink);transition:border-color .2s}
+.blog-search input:focus{outline:none;border-color:var(--ink)}
+.blog-search input::placeholder{color:var(--ink);opacity:.45}
+.blog-status{min-height:1.2em;margin:0 0 1rem;font-size:.86rem;opacity:.6}
+.blog-empty{text-align:center;padding:3rem 1rem;border:1px dashed var(--line);border-radius:18px;background:var(--white)}
+.blog-empty[hidden]{display:none}
+.blog-empty p{margin:0 0 .5rem}
+.blog-empty a{color:var(--terracotta)}
+.blog-clear{margin-top:.8rem;font:inherit;font-size:.88rem;font-weight:600;padding:.55rem 1.2rem;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--white);cursor:pointer}
+@media(max-width:640px){.blog-search{flex:1 1 100%;order:-1}}
 .blog-filter .chip{font:inherit;font-size:.86rem;font-weight:600;letter-spacing:.02em;padding:.55rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .blog-filter .chip span{font-weight:500;opacity:.55;margin-left:.25rem}
 .blog-filter .chip:hover{border-color:var(--ink)}
