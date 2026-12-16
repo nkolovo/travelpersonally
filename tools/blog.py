@@ -384,7 +384,6 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 
 <main class="blog-index">
   <div class="wrap">
-    <span class="eyebrow">The blog</span>
     <h1 class="h2">Travel guides from <em>our local planners</em></h1>
     <p class="lede">Itineraries, island comparisons and when-to-go advice, written by the people who plan these trips every day.</p>
     <div class="blog-filter" role="group" aria-label="Filter guides by country">
