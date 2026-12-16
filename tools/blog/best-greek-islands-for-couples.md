@@ -69,7 +69,7 @@ If it's your honeymoon and you can only choose one, we usually recommend **Santo
 
 For the best honeymoon, though, combine two islands with different moods. Santorini and Milos, Santorini and Folegandros, or Paros and Naxos all work well. Spend the first few days exploring, and finish somewhere slow, so the last days of the trip set the mood you take home.
 
-Timing matters too. June and September are the most romantic months on the islands: the sea is warm, the evenings are long and the crowds are lighter. Our guide to the best time to visit Greece goes through it month by month.
+Timing matters too. June and September are the most romantic months on the islands: the sea is warm, the evenings are long and the crowds are lighter. Our guide to the best time to visit Greece goes through it month by month. Planning a honeymoon? Our Greece honeymoon itinerary combines Santorini and Milos in ten nights, and our Milos itinerary has four days on the island.
 
 ## Planning a trip as a couple
 

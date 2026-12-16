@@ -65,7 +65,7 @@ You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow tra
 
 - **With 10 days,** combine Athens with three islands, as in our Greek islands trip guide, or follow the mainland road trip in our 10 day Greece trip guide.
 - **With two weeks,** add Delphi and Meteora, as in our 2 week Greece itinerary.
-- **With three weeks or more,** add Crete or the Peloponnese.
+- **With three weeks or more,** add Crete or the Peloponnese. Our Crete itinerary and Peloponnese road trip have the details.
 
 When you go matters too, because even the gods, the ancient Greeks believed, preferred to visit in good weather. Spring and autumn are ideal for the ancient sites, while June and September are best for the islands. Our guide to the best time to visit Greece covers it month by month.
 

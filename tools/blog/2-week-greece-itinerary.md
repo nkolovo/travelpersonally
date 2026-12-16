@@ -94,7 +94,7 @@ If you'd rather spend all your time by the sea, try this version instead:
 
 Fast ferries link Santorini and Crete in summer. In Crete, base yourselves in Chania and use a car to reach the lagoon at Balos, the beach at Elafonisi and the Samaria Gorge. If you only have 10 days, our 10-day island hopping itinerary covers Athens, Paros, Naxos and Santorini, and our 10 day Greece trip guide has a mainland version.
 
-A third option for history lovers swaps the islands for the Peloponnese: Nafplio, Epidaurus, Mycenae and ancient Olympia, followed by a few days on an island.
+A third option for history lovers swaps the islands for the Peloponnese: Nafplio, Epidaurus, Mycenae and ancient Olympia, followed by a few days on an island. Our Peloponnese road trip has that route in full.
 
 ## Getting around in two weeks
 

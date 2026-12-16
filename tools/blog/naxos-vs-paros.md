@@ -66,7 +66,7 @@ Choose **Naxos** if you want long sandy beaches, real village life and great foo
 
 Choose **Paros** if you want pretty harbour towns, a bit of evening buzz and a smaller island that's easy to get around. It's a great first island for anyone new to the Cyclades.
 
-Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands.
+Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands. Our Naxos itinerary and Paros itinerary have a day-by-day plan for each.
 
 Neither island will disappoint you; at worst, one will make you plan a return trip to the other. The right answer also depends on where you stay. A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows both islands well, and knows which tavernas and family-run hotels are worth your time.
 

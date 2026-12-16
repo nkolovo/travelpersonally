@@ -32,7 +32,7 @@ These are the island groups we plan trips around most often:
 | Dodecanese | Rhodes, Kos, Symi, Patmos | Medieval towns, history, easy links to Turkey |
 | Saronic | Hydra, Aegina, Poros, Spetses | Short trips from Athens, weekends |
 
-For a first trip, the Cyclades are hard to beat. If you have more time, Santorini to Crete is a good combination: fast ferries run between them in summer.
+For a first trip, the Cyclades are hard to beat. If you have more time, Santorini to Crete is a good combination: fast ferries run between them in summer. Our guide to Crete vs Santorini compares the two.
 
 ## Best Greek islands for friends
 

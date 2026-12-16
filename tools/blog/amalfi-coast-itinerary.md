@@ -17,7 +17,7 @@ Your base makes more difference than anything else on this trip:
 - **Amalfi:** the most convenient base. The main ferry hub, buses in every direction, and a beautiful cathedral. Busy by day, calm at night.
 - **Ravello:** high above the sea, with gardens, villas and a summer music festival. The quietest and most romantic base, but you'll need a bus or driver down to the water.
 - **Praiano:** between Positano and Amalfi, quieter and a little cheaper, with lovely sunsets.
-- **Sorrento:** not on the Amalfi Coast itself, but a good base for families and travellers without a car, with fast boats to Capri and the coast.
+- **Sorrento:** not on the Amalfi Coast itself, but a good base for families and travellers without a car, with fast boats to Capri and the coast. Torn between the two most popular bases? Our guide to [Sorrento vs Positano](../sorrento-vs-positano/) compares them.
 
 ## Amalfi Coast itinerary at a glance
 

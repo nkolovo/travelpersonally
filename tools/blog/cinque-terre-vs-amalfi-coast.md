@@ -55,7 +55,7 @@ The **Amalfi Coast** is harder to reach. From Naples, it's an hour and a half by
 
 The **Cinque Terre** has mostly small guesthouses and apartments, with few big hotels. Many travellers stay in Monterosso for the beach, Vernazza for the charm, or La Spezia or Levanto for more choice and lower prices.
 
-The **Amalfi Coast** has a huge range, from family-run guesthouses to some of the most famous luxury hotels in Europe, in Positano and Ravello.
+The **Amalfi Coast** has a huge range, from family-run guesthouses to some of the most famous luxury hotels in Europe, in Positano and Ravello. If you're choosing a base there, see our guide to [Sorrento vs Positano](../sorrento-vs-positano/).
 
 ## Cost
 

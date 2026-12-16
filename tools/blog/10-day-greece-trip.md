@@ -60,7 +60,7 @@ Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two.
 
 ## 10 day Greece itinerary 2: Athens and the mainland
 
-The second route is a road trip, and the one we wish more people knew about. The ancient Greeks put their greatest sanctuaries on the mainland, and they were not people who did things by halves. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese.
+The second route is a road trip, and the one we wish more people knew about. With more time, our two-week Greece road trip adds the mountains of Zagori and the Ionian coast. The ancient Greeks put their greatest sanctuaries on the mainland, and they were not people who did things by halves. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese.
 
 [[itinerary]]
 title: Athens and the mainland by car
