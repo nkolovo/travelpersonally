@@ -5,9 +5,9 @@ description: Two 10 day Greece itineraries from our Greek planner: Athens plus N
 keyword: 10 day greece trip
 ---
 
-A 10 day Greece trip is long enough to fall for the country properly, but only if you choose one direction and don't try to see everything. Ten days gives you Athens plus either the islands or the mainland at an easy pace. Try to squeeze in both and you'll spend half your holiday on ferries and highways.
+A 10 day Greece trip is long enough to fall for the country properly, but only if you choose one direction and don't try to see everything. Ten days gives you Athens plus either the islands or the mainland at an easy pace. Try to squeeze in both and you'll spend half your holiday on ferries and highways, getting to know Greece mostly through a window.
 
-So below are two complete 10 day Greece itineraries, the two our Greece planner, Christos, builds most often. The first is Athens and two Cycladic islands, for sea, sunsets and slow lunches. The second is a road trip through the mainland's great ancient sites, for history, mountains and very few crowds. Both start and end in Athens.
+So below are two complete 10 day Greece itineraries, the two our Greece planner, Christos, builds most often. The first is Athens and two Cycladic islands, for sea, sunsets and slow lunches. The second is a road trip through the mainland's great ancient sites, for history, mountains and very few crowds, in the company of gods who, it must be said, chose their real estate extremely well. Both start and end in Athens.
 
 ## Which 10 day Greece trip is right for you?
 
@@ -46,13 +46,13 @@ Arrive, check in somewhere central like Plaka, Koukaki or Makrygianni, and spend
 
 ### Days 3 to 6: Naxos
 
-Take the morning ferry from Piraeus. Naxos is the biggest island in the Cyclades and one of the most generous: long sandy beaches on the west coast, a mountainous interior full of marble villages, and some of the best food in the islands, because Naxos actually grows it. With four nights, you have time for a beach day, a day in the mountain villages of Halki, Filoti and Apiranthos, and a boat trip or a lazy day without guilt.
+Take the morning ferry from Piraeus. Naxos is the biggest island in the Cyclades, and it has the easy confidence of an island that grows its own food and doesn't much mind who notices. It is also one of the most generous: long sandy beaches on the west coast, a mountainous interior full of marble villages, and some of the best food in the islands, because Naxos actually grows it. With four nights, you have time for a beach day, a day in the mountain villages of Halki, Filoti and Apiranthos, and a boat trip or a lazy day without guilt.
 
 Rather have a livelier island? Paros is the closest swap, with a busier harbour town and more bars. Our guide to Naxos vs Paros explains the difference.
 
 ### Days 7 to 10: Santorini
 
-The fast ferry to Santorini takes about one and a half to two hours. Stay on the caldera in Imerovigli or Firostefani: the views are just as good as Oia's, and the evenings are calmer. Walk the cliff path from Fira to Oia early in the morning, spend a morning tasting wine from the island's low, basket-woven vines, and sail around the volcano at sunset. On day 10, fly home from Santorini, or take the short flight to Athens.
+The fast ferry to Santorini takes about one and a half to two hours, and delivers you to a volcano that collapsed into the sea and has been enjoying the attention ever since. Stay on the caldera in Imerovigli or Firostefani: the views are just as good as Oia's, and the evenings are calmer. Walk the cliff path from Fira to Oia early in the morning, spend a morning tasting wine from the island's low, basket-woven vines, and sail around the volcano at sunset. On day 10, fly home from Santorini, or take the short flight to Athens.
 
 Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two. And if you'd rather see three islands in your ten days, our 10-day island hopping itinerary adds Paros to the route.
 
@@ -60,7 +60,7 @@ Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two.
 
 ## 10 day Greece itinerary 2: Athens and the mainland
 
-The second route is a road trip, and the one we wish more people knew about. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese.
+The second route is a road trip, and the one we wish more people knew about. The ancient Greeks put their greatest sanctuaries on the mainland, and they were not people who did things by halves. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese.
 
 [[itinerary]]
 title: Athens and the mainland by car
@@ -112,7 +112,7 @@ Head north to the coast and cross the Gulf of Corinth on the Rio–Antirrio brid
 
 ### Days 7 and 8: Meteora
 
-Drive north, about three to three and a half hours, to Meteora, where Orthodox monasteries sit on top of huge sandstone pillars. Arrive in time for sunset from the viewpoints along the road. On day 8, visit three or four of the six monasteries open to visitors. Each one closes on one or two days a week, so check before you plan. Stay in Kalambaka or the village of Kastraki, right under the rocks.
+Drive north, about three to three and a half hours, to Meteora, where Orthodox monasteries sit on top of huge sandstone pillars, as if the monks had decided that ordinary solitude was not nearly solitary enough. Arrive in time for sunset from the viewpoints along the road. On day 8, visit three or four of the six monasteries open to visitors. Each one closes on one or two days a week, so check before you plan. Stay in Kalambaka or the village of Kastraki, right under the rocks.
 
 **A local tip:** dress for the monasteries. Shoulders and knees should be covered, and women are usually asked to wear a skirt. Most monasteries lend wraps at the door.
 
@@ -135,7 +135,7 @@ You can, as long as you keep it simple. Spend two nights in Athens, then two nig
 
 ## Is 10 days in Greece enough?
 
-Yes. Ten days in Greece is enough for a rich first trip, as long as you choose islands or mainland and don't try to rush both. You'll see Athens properly and either two islands or the mainland's greatest ancient sites, with time left over for long lunches and late swims. You won't see everything, and that's fine. Our list of must-see things in Greece has plenty of ideas for the next trip.
+Yes. Ten days in Greece is enough for a rich first trip, as long as you choose islands or mainland and don't try to rush both. You'll see Athens properly and either two islands or the mainland's greatest ancient sites, with time left over for long lunches and late swims. You won't see everything, and that's fine: Greece rather likes to leave a few things for next time, so that you'll come back. Our list of must-see things in Greece has plenty of ideas for the next trip.
 
 The best 10 day Greece trip is the one built around you, though: how fast you like to travel, what you love, and when you can go. Christos is Greek and plans trips like these every day, from which ferry is worth the early start to which village taverna is worth the detour between Olympia and Delphi.
 
