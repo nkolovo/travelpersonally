@@ -85,7 +85,7 @@ Beyond the five days above, here are more of the best things to do in Corfu:
 - **5 days:** the itinerary above, which we think is right for a first visit.
 - **7 days or more:** slow down, add a second boat day and the Corfu Trail, or take the ferry to the mainland for Parga. Our Greece road trip passes nearby.
 
-Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: May, June and September are ideal, warm and green without the August crowds. Our guide to the best time to visit Greece goes through each month.
+Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: June, July and August are ideal, when the island is green, the sea is warm and everything is open. Our guide to the best time to visit Greece goes through each month.
 
 Choosing between islands? Our guide to Corfu vs Crete compares the two.
 

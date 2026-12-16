@@ -5,50 +5,49 @@ description: Two 10 day Greece itineraries from our Greek planner: Athens plus N
 keyword: 10 day greece trip
 ---
 
-A 10 day Greece trip is long enough to fall for the country properly, but only if you choose one direction and don't try to see everything. Ten days gives you Athens plus either the islands or the mainland at an easy pace. Try to squeeze in both and you'll spend half your holiday on ferries and highways, getting to know Greece mostly through a window.
+A 10 day Greece trip is long enough to fall for the country properly, but only if you choose one direction and don't try to see everything. Ten days gives you Athens plus either a couple of islands or the mainland at an easy pace. Try to squeeze in both and you'll spend half your holiday on ferries and highways, getting to know Greece mostly through a window.
 
 So below are two complete 10 day Greece itineraries, the two our Greece planner, Christos, builds most often. The first is Athens and two Cycladic islands, for sea, sunsets and slow lunches. The second is a road trip through the mainland's great ancient sites, for history, mountains and very few crowds, in the company of gods who, it must be said, chose their real estate extremely well. Both start and end in Athens.
 
 ## Which 10 day Greece trip is right for you?
 
 - **Choose Athens and the islands** if you picture swimming every day, whitewashed villages and dinner by the water. It works best from late May to early October, when the sea is warm and the ferries run often.
-- **Choose the mainland road trip** if you love history, landscapes and driving, or if you're travelling in spring or autumn, when the islands are quieter but the mainland is at its best. It's also the route for anyone who has already done the classic islands.
+- **Choose the mainland road trip** if you love history, landscapes and driving, with a little time in the sea, or if you're travelling in spring or autumn, when the islands are quieter but the mainland is at its best. It's also the route for anyone who has already done the classic islands.
 - **Not sure?** Further down there's a way to add a taste of the other half, and our two-week Greece itinerary combines both.
 
 ## 10 day Greece itinerary 1: Athens and the islands
 
-This first route spends two days in Athens, then four nights on Naxos and three on Santorini. Two islands rather than three means only two ferry days, and long enough on each one to unpack properly.
+This first route spends two nights in Athens, then four nights on Naxos and three on Santorini. Two islands rather than three means only two travel days, and long enough on each one to unpack properly.
 
 [[itinerary]]
 title: Athens, Naxos and Santorini
 meta: 10 days · 9 nights · Athens 2, Naxos 4, Santorini 3
 == Days 1–2 | Athens | Ancient Athens, <em>then the sea</em>
-- Day 1 | Arrive, then the Acropolis Museum | Evening walk through Plaka and Anafiotika.
-- Day 2 | The Acropolis at opening time | Then the Ancient Agora, the Central Market and sunset on Lycabettus Hill.
-note: Book your Acropolis time slot before you fly. The first slot of the day is the one to get.
+- Day 1 | Arrive, then a slow walk | An afternoon or evening stroll through Plaka and Anafiotika.
+- Day 2 | The Acropolis at opening time | Then the Ancient Agora, the Acropolis Museum, the Central Market and sunset on Lycabettus Hill.
+note: A private tour of the Acropolis, with the tickets arranged in advance, is the way to go.
 == Days 3–6 | Naxos | Beaches and <em>marble villages</em>
-- Day 3 | Morning ferry from Piraeus | About 3.5 to 6 hours, fast boat or conventional. Afternoon on Agios Prokopios beach.
+- Day 3 | Morning flight from Athens | Early afternoon on Agios Prokopios beach, then an evening stroll in town. Even better, a late-afternoon walking food tour, the best way to get to know the tastes of Naxos.
 - Day 4 | Mountain villages | Halki, Filoti and the marble lanes of Apiranthos, with lunch in a village taverna.
 - Day 5 | Plaka and Mikri Vigla | Long sandy beaches, then sunset at the Portara.
 - Day 6 | A boat day | The Small Cyclades, or a slow day at the beach. Your call.
-note: Order the local potatoes, graviera cheese and a glass of kitron. Naxos feeds you well.
+note: Order the local potatoes, graviera cheese and a glass of kitron. Naxos feeds you well. With an extra day, Paros and Mykonos are short ferry hops away for a day of exploring.
 == Days 7–10 | Santorini | The caldera, <em>to finish</em>
-- Day 7 | Fast ferry to Santorini | About 1.5 to 2 hours. Check in on the caldera in Imerovigli.
-- Day 8 | Fira to Oia on foot | The cliff path, early, before the heat and the cruise crowds.
-- Day 9 | Wine and a sunset sail | Vineyards around Pyrgos in the morning, the volcano by boat at dusk.
+- Day 7 | Fast ferry to Santorini | About 1.5 to 2 hours. Check in on the caldera in Imerovigli or Firostefani, then a free afternoon to settle in, enjoy the view and explore Fira.
+- Day 8 | The island's highlights | Akrotiri, the red and black beaches, the village of Pyrgos and a wine tasting in the vineyards. If you're up to it, an afternoon walk from Fira to Oia along the cliff trail.
+- Day 9 | A slow morning, then a sunset sail | The hot tub on your balcony, then an afternoon sail around the volcanic lagoon.
 - Day 10 | Fly home | From Santorini, or a short flight to Athens for your connection.
-planb: Ferry cancelled by the wind? There's a flight or a later boat already in mind, and no ferry on your last day.
 [[/itinerary]]
 
 ### Days 1 and 2: Athens
 
-Arrive, check in somewhere central like Plaka, Koukaki or Makrygianni, and spend your first afternoon in the Acropolis Museum. On day 2, be at the Acropolis when it opens, before the heat and the tour groups. Then walk down through the Ancient Agora to the Central Market, and finish the day on Lycabettus Hill as the city lights come on. Our Athens itinerary has the full two-day plan, with where to eat.
+Arrive, check in somewhere central like Plaka, Koukaki or Makrygianni, and spend your first afternoon strolling the walkways of central Athens, then have dinner with a view of the moonlit Parthenon. On day 2, be at the Acropolis when it opens, before the heat and the large tour groups. Then walk down through the Ancient Agora to the Central Market, and finish the day on Lycabettus Hill as the city lights come on. Our Athens itinerary has the full two-day plan, with where to eat.
 
 **We can arrange this:** a licensed private guide for the Acropolis at opening time, before the heat and the cruise groups, and an evening food walk through the old town with a local.
 
 ### Days 3 to 6: Naxos
 
-Take the morning ferry from Piraeus. Naxos is the biggest island in the Cyclades, and it has the easy confidence of an island that grows its own food and doesn't much mind who notices. It is also one of the most generous: long sandy beaches on the west coast, a mountainous interior full of marble villages, and some of the best food in the islands, because Naxos actually grows it. With four nights, you have time for a beach day, a day in the mountain villages of Halki, Filoti and Apiranthos, and a boat trip or a lazy day without guilt.
+Take the morning flight or ferry from Athens. Naxos is the biggest island in the Cyclades, and it has the easy confidence of an island that grows its own food, perhaps the best food in all of Greece. It is also one of the most generous: long sandy beaches on the west coast, and a mountainous interior full of marble villages with spectacular views. With four nights, you have time for a beach day, a day exploring the mountain villages of Halki, Filoti and Apiranthos, and a boat trip, a hop to a nearby island, or a lazy day without guilt.
 
 Rather have a livelier island? Paros is the closest swap, with a busier harbour town and more bars. Our guide to Naxos vs Paros explains the difference.
 
@@ -59,8 +58,6 @@ Rather have a livelier island? Paros is the closest swap, with a busier harbour 
 The fast ferry to Santorini takes about one and a half to two hours, and delivers you to a volcano that collapsed into the sea and has been enjoying the attention ever since. Stay on the caldera in Imerovigli or Firostefani: the views are just as good as Oia's, and the evenings are calmer. Walk the cliff path from Fira to Oia early in the morning, spend a morning tasting wine from the island's low, basket-woven vines, and sail around the volcano at sunset. On day 10, fly home from Santorini, or take the short flight to Athens.
 
 Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two. And if you'd rather see three islands in your ten days, our 10-day island hopping itinerary adds Paros to the route.
-
-**A local tip:** don't plan a ferry on your last day. Summer winds can delay or cancel boats, so always end your trip on the island you're flying home from.
 
 **We can arrange this:** a sunset sail around the caldera on a catamaran, a wine tour of Santorini's volcanic vineyards, and a guide for prehistoric Akrotiri.
 
@@ -77,7 +74,7 @@ meta: 10 days · 9 nights · Athens 2, Nafplio 2, Olympia 1, Delphi 1, Meteora 2
 note: Pick up the car on day 3, not at the airport. You won't want it in Athens.
 == Days 3–4 | Nafplio | Mycenae, Epidaurus <em>and the sea</em>
 - Day 3 | The Corinth Canal and Mycenae | A stop on the canal bridge, then the Lion Gate and the Treasury of Atreus.
-- Day 4 | Epidaurus, then Nafplio | The 2,400-year-old theatre in the morning, Palamidi fortress before sunset.
+- Day 4 | Epidaurus, then Nafplio | The 2,400-year-old theatre in the morning, Palamidi fortress before sunset. In between, a wine tasting in Nemea.
 note: In July and August, try to catch a play at Epidaurus. Sitting in that theatre after dark is something else.
 == Day 5 | Olympia | Where the Games <em>began</em>
 - 10:00 | Drive west through Arcadia | About 3 hours, through mountains and olive country.
@@ -86,15 +83,17 @@ note: In July and August, try to catch a play at Epidaurus. Sitting in that thea
 == Day 6 | Delphi | The centre of <em>the ancient world</em>
 - 09:00 | Cross the Rio–Antirrio bridge | About 3.5 hours to Delphi, with a stop in Nafpaktos.
 - 14:00 | The Sanctuary of Apollo | Museum first, then up past the theatre to the stadium.
-- 19:00 | Dinner with a view | Over the olive groves down to the Gulf of Corinth.
+- 19:00 | Dinner and an olive oil tasting with a view | Over the olive groves down to the Gulf of Corinth.
 == Days 7–8 | Meteora | Monasteries <em>in the sky</em>
 - Day 7 | Drive north to Meteora | About 3 to 3.5 hours. Sunset from the viewpoints.
 - Day 8 | Three or four monasteries | Check which are open that day. Shoulders and knees covered.
 planb: A monastery closed that day? Your route switches to the ones that are open.
 == Days 9–10 | Back to Athens | One more monastery, <em>then home</em>
-- Day 9 | Early monastery, then Athens | About 4.5 hours by car, or the train from Kalambaka.
+- Day 9 | Early monastery, then Athens | About 4.5 hours by car.
 - Day 10 | Fly home | From Athens airport.
 [[/itinerary]]
+
+**A local tip:** group tours don't run at most of these sites. Plan private tours to get the most out of your visits.
 
 ### Days 1 and 2: Athens
 
@@ -108,7 +107,7 @@ Drive west from Athens and stop after about an hour at the Corinth Canal, a narr
 
 ### Day 4: Epidaurus and Nafplio
 
-Spend the morning at Epidaurus, the best-preserved ancient theatre in Greece. Its acoustics are famous: stand in the centre of the stage, drop a coin, and someone in the top row will hear it. Back in Nafplio, climb (or drive) up to the Palamidi fortress for the view over the town and the bay, then have a swim at Arvanitia beach and dinner in the old town.
+Spend the morning at Epidaurus, the best-preserved ancient theatre in Greece. Its acoustics are famous: stand in the centre of the stage, drop a coin, and someone in the top row will hear it. Back in Nafplio, climb (or drive) up to the Palamidi fortress for the view over the town and the bay, then have a swim at Arvanitia beach and dinner in the old town. If you love wine, plan a tasting and lunch in Nemea on your way back to Nafplio.
 
 ### Day 5: Olympia
 
@@ -116,7 +115,7 @@ Drive west across the mountains of Arcadia, about three hours, to Ancient Olympi
 
 ### Day 6: Delphi
 
-Head north to the coast and cross the Gulf of Corinth on the Rio–Antirrio bridge, one of the longest cable-stayed bridges in the world. Stop for lunch by the little Venetian harbour of Nafpaktos, then continue to Delphi, about three and a half hours in total. In the afternoon, visit the Sanctuary of Apollo, where the oracle gave her prophecies, on the slopes of Mount Parnassus. Stay in Delphi or in the mountain village of Arachova nearby.
+Head north to the coast and cross the Gulf of Corinth on the Rio–Antirrio bridge, one of the longest cable-stayed bridges in the world. Stop for lunch by the little Venetian harbour of Nafpaktos, then continue to Delphi, about three and a half hours in total. In the afternoon, visit the Sanctuary of Apollo, where the oracle gave her prophecies, on the slopes of Mount Parnassus. Stay in Delphi or in the mountain village of Arachova nearby. Or stay in the colourful seaside town of Galaxidi, and visit Delphi the next morning on your way to Meteora.
 
 ### Days 7 and 8: Meteora
 
@@ -128,7 +127,7 @@ Drive north, about three to three and a half hours, to Meteora, where Orthodox m
 
 ### Days 9 and 10: back to Athens
 
-Visit one last monastery early, before the tour buses arrive, then drive back to Athens, about four and a half hours. Alternatively, return the car in Kalambaka and take the train. Spend your last night in the city, or near the airport if you have an early flight.
+Visit one last monastery early, before the tour buses arrive, then drive back to Athens, about four and a half hours. On the way, stop at Thermopylae, where King Leonidas made his last stand against the Persian invaders. Spend your last night in the city, or near the airport if you have an early flight.
 
 **Short on driving energy?** Skip Olympia, spend a third night in Nafplio, and drive from Nafplio to Delphi in about three hours. You'll lose a site but gain a slow day by the sea.
 
@@ -139,8 +138,8 @@ You can, as long as you keep it simple. Spend two nights in Athens, then two nig
 ## Getting around Greece in 10 days
 
 - **On the islands, ferries.** Book in advance for June to September. The big conventional ferries are cheaper and steadier in the wind, the fast catamarans are quicker.
-- **On the mainland, a car.** It's the only practical way to do the road trip. Roads are good, the national highways have tolls, and you'll drive on the right.
-- **Domestic flights.** Santorini, Naxos and many other islands have flights to Athens. On your last day, a short flight is much safer than a ferry.
+- **On the mainland, a rented car or a private driver.** A car is the only practical way to do the road trip on your own. Roads are good, the national highways have tolls, and you'll drive on the right.
+- **Domestic flights.** Santorini, Naxos and many other islands have flights to Athens.
 - **When to go.** For the islands route, late May to early October. For the mainland, April to June and September to October, when it's warm but not too hot for ancient sites. Our guide to the best time to visit Greece goes through it month by month.
 
 ## Is 10 days in Greece enough?

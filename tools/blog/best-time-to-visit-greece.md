@@ -63,7 +63,7 @@ The best time to visit the Greek islands is from late May to early October, when
 
 **July and August** are the peak. Expect the busiest ferries, the highest hotel prices and the liveliest nightlife. August is also Greece's own holiday month: on and around 15 August, the Feast of the Assumption, half of Athens heads to the islands. Book ferries and rooms early if you travel then.
 
-**A local tip:** the meltemi, a strong northerly wind, blows across the Aegean in July and August, sometimes for several days. It cools the heat, but it can make the sea rough and delay small ferries. If you're prone to seasickness, book the larger conventional ferries rather than the fast catamarans, and stay on the south-facing side of the island.
+**A local tip:** the meltemi, a strong northerly wind, blows across the Aegean from June to August, sometimes for several days. It cools the heat, but it can make the sea rough and delay small ferries. If you're prone to seasickness, book the larger conventional ferries rather than the fast catamarans, and stay on the south-facing side of the island.
 
 **We can arrange this:** the ferries, boat days and island transfers for your dates, including the right islands for the shoulder months, when some places haven't opened yet.
 
@@ -97,7 +97,7 @@ September is the insider's summer: the sea is at its warmest, the crowds thin ou
 
 ### Winter: December to February
 
-Winter is for Athens, Thessaloniki, the mainland and Crete, not for island beaches. It can be rainy and cool, but it's rarely cold in the south, and there's snow and even skiing in the mountains. Prices are at their lowest, and you'll have museums and many sites almost to yourself.
+Winter is for Athens, Thessaloniki, the mainland and Crete, not for island beaches. It can be rainy and cool, but it's rarely cold in the south, and there's snow and even skiing in the mountains. Prices are at their lowest, and you'll have museums and many sites almost to yourself. Santorini is the exception to the rule: the views are spectacular, the mood is cloudy and romantic, and the crowds are... well, gone. It makes a serene and unusual winter getaway.
 
 ## When we recommend you go
 

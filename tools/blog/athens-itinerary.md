@@ -7,7 +7,7 @@ keyword: athens itinerary
 
 This Athens itinerary is built around two days, because that's how long most travellers spend in the city before heading to the islands. Two days is enough to see the Acropolis, the ancient Agora and the best museums, and to eat very well, without rushing. If you have less time or more, we've added plans for one day, a weekend, three days and five days with day trips.
 
-Athens surprises people. Many arrive expecting a quick stop on the way to Santorini and leave wishing they'd stayed longer, which Athens, having been the centre of the known world once already, takes entirely in its stride. The ancient sites are extraordinary, but so are the neighbourhoods, the food markets, the rooftop bars with Acropolis views and the tavernas where Athenians actually eat.
+Athens surprises the visitor. Many arrive expecting a quick stop on the way to Santorini and leave wishing they'd stayed longer. Athens, having been the centre of the known world once already, takes entirely in its stride. The ancient sites are extraordinary, but so are the neighbourhoods, the food markets, the rooftop bars with Acropolis views and the tavernas where Athenians actually eat.
 
 ## Athens itinerary at a glance
 
@@ -15,24 +15,24 @@ Athens surprises people. Many arrive expecting a quick stop on the way to Santor
 title: Athens, the way we'd plan it
 meta: 1 to 5 days · Acropolis, Plaka, the Agora, Sounion, Delphi
 == Day 1 | Acropolis and old town | The Acropolis, <em>before the crowds</em>
-- 08:00 | The Acropolis at opening time | Timed ticket booked; the Parthenon in the cool, quiet first hour.
+- 08:00 | The Acropolis at opening time | Private tour and timed ticket booked; the Parthenon in the cool, quiet first hour.
 - 11:00 | The Acropolis Museum | The Parthenon sculptures on the glass top floor, the real temple right outside.
 - 15:00 | Plaka and Anafiotika | Whitewashed lanes that feel like an island village under the rock.
 - 19:30 | Sunset on Filopappou Hill | The Parthenon turns gold, then dinner in Koukaki.
-note: Do the Acropolis first thing. By 11 the queues and the heat both arrive.
+note: Do the Acropolis tour first thing. By 11 the queues and the heat both arrive. Not too keen on history? Pair a shorter Acropolis tour with a guided walk through the noisy, lively food market.
 == Day 2 | Agora, markets, Lycabettus | Markets, ruins and <em>the best view</em>
 - 09:00 | The Ancient Agora | Where Socrates walked, and the best-preserved temple in Athens.
 - 12:30 | The Central Market | Butchers, fishmongers, spice shops and a cheap, perfect lunch.
 - 16:00 | Syntagma and the National Garden | The changing of the guard, then a shady walk to the marble stadium.
-- 20:00 | Lycabettus Hill | The whole city lit up below you, then dinner in Pangrati.
-planb: Too hot to walk? Swap the afternoon for the air-conditioned Benaki Museum and come back out at 6.
+- 20:00 | Lycabettus Hill | The whole city lit up below you, then dinner in Plaka.
+planb: Too hot to walk? Swap the afternoon for the air-conditioned Benaki Museum or the Museum of Cycladic Art and come back out at 6.
 == Day 3 | Museum and Sounion | Treasures and <em>a temple by the sea</em>
 - 09:30 | National Archaeological Museum | The gold of Mycenae and bronzes pulled from the sea.
 - 15:00 | The Athens Riviera | A swim and a fish lunch on the coast road.
 - 19:30 | Sunset at Cape Sounion | The Temple of Poseidon on its cliff, the sun dropping into the Aegean.
 note: Sit on the rocks just below the temple. Same sunset, half the people.
 == Days 4–5 | Day trips | Delphi, or <em>an island day</em>
-- Day 4 | Delphi | The oracle's sanctuary on Mount Parnassus, about 2.5 hours' drive.
+- Day 4 | Delphi | The oracle's sanctuary on Mount Parnassus, about 2.5 hours' drive. A guided tour of the site, and an olive oil tasting above the largest olive grove in Greece.
 - Day 5 | Hydra or Aegina | No cars on Hydra, pistachios and a temple on Aegina. Back for dinner.
 [[/itinerary]]
 
@@ -40,7 +40,7 @@ note: Sit on the rocks just below the temple. Same sunset, half the people.
 
 ### Day 1: the Acropolis and the old town
 
-**Morning.** Start at the Acropolis as early as you can. It opens at 8 am, and the first hours are the coolest and calmest. Entry is by a timed ticket, so book your slot online in advance. Allow about two hours for the Parthenon, the Erechtheion with its famous Caryatids, and the views over the city.
+**Morning.** Start at the Acropolis as early as you can. It opens at 8 am, and the first hours are the coolest and calmest. Entry is by a timed ticket, so book your private tour for a morning slot. Allow about two hours for the Parthenon, the Erechtheion with its famous Caryatids, and the views over the city.
 
 **Midday.** Walk down to the Acropolis Museum, a few minutes from the south slope. The top floor displays the Parthenon sculptures in the same layout as the temple, with the real building visible through the glass walls. The museum café terrace is a good spot for lunch.
 
@@ -58,7 +58,7 @@ note: Sit on the rocks just below the temple. Same sunset, half the people.
 
 **Afternoon.** Walk to Syntagma Square to see the changing of the guard at the Tomb of the Unknown Soldier, which happens every hour. Then cross the National Garden to the Panathenaic Stadium, the marble stadium of the first modern Olympics in 1896.
 
-**Evening.** Take the funicular or walk up Lycabettus Hill for the highest view in the city, with the Acropolis lit up below you. Finish with dinner in Pangrati or Kolonaki.
+**Evening.** Take the funicular or walk up Lycabettus Hill for the highest view in the city, with the Acropolis lit up below you. Finish with dinner in Kolonaki.
 
 **A local tip:** in summer, Athens is very hot from late morning to about 5 pm. Do the outdoor sites first thing, save the museums for the afternoon, and have a long lunch somewhere shady, like an Athenian would.
 
@@ -93,7 +93,7 @@ With 5 days in Athens, use the city as a base and add two day trips:
 ## Where to stay in Athens
 
 - **Plaka and Monastiraki:** right under the Acropolis, perfect for a first visit and for walking everywhere.
-- **Koukaki:** quieter and more local, close to the Acropolis Museum, with good tavernas and cafés.
+- **Koukaki and Thisio:** quieter and more local, close to the Acropolis Museum, with good tavernas and cafés.
 - **Syntagma:** central and well connected, with direct metro to the airport.
 - **Kolonaki:** elegant and residential, with boutiques and smart restaurants, a short walk uphill from Syntagma.
 
