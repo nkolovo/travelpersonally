@@ -63,7 +63,7 @@ Some of the best things to see in Greece aren't places at all:
 
 You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow travel. A good first trip combines one region of the mainland with two or three islands.
 
-- **With 10 days,** combine Athens with three islands, as in our Greek islands trip guide.
+- **With 10 days,** combine Athens with three islands, as in our Greek islands trip guide, or follow the mainland road trip in our 10 day Greece trip guide.
 - **With two weeks,** add Delphi and Meteora, as in our 2 week Greece itinerary.
 - **With three weeks or more,** add Crete or the Peloponnese.
 
