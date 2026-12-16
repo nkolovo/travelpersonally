@@ -23,14 +23,14 @@ meta: 21 days · Venice, Lake Como, Florence, Tuscany, Rome, Amalfi, Sicily
 - Day 5 | Bellagio and the villas | Villa del Balbianello and Villa Carlotta by ferry.
 == Days 6–8 | Florence | The Renaissance, <em>up close</em>
 - Day 6 | Train to Florence | About 3 hours via Milan. The Ponte Vecchio at dusk.
-- Day 7 | The Uffizi and the Duomo | Both booked ahead.
+- Day 7 | The Uffizi and the Duomo | Both booked ahead. The Uffizi and the David close on Mondays.
 - Day 8 | The David and the Oltrarno | Artisan workshops and Piazzale Michelangelo.
 == Days 9–11 | Tuscany | Cypress roads and <em>wine country</em>
 - Day 9 | Car to Siena and the Val d'Orcia | A farm stay for three nights.
 - Day 10 | Pienza and Montepulciano | Pecorino and Vino Nobile.
 - Day 11 | Montalcino | Brunello at a family winery.
 == Days 12–15 | Rome | Ancient Rome and <em>long dinners</em>
-- Day 12 | Train to Rome | The Pantheon and Trevi at night.
+- Day 12 | Return the car, train to Rome | About 2 hours from Chiusi. The Pantheon and Trevi at night.
 - Day 13 | The Colosseum and the Forum | A timed morning ticket.
 - Day 14 | The Vatican | The museums at opening time, then St Peter's.
 - Day 15 | The Borghese and Trastevere | A booked slot at the gallery, dinner across the river.
@@ -39,9 +39,9 @@ meta: 21 days · Venice, Lake Como, Florence, Tuscany, Rome, Amalfi, Sicily
 - Day 17 | A day on a boat | Coves, swimming and lunch by the water.
 - Day 18 | Capri or the Path of the Gods | 
 == Days 19–21 | Sicily | Baroque towns and <em>Etna</em>
-- Day 19 | Fly from Naples to Catania | Drive to Taormina or Ortigia.
-- Day 20 | Mount Etna | A guided walk and lunch at a winery on the slopes.
-- Day 21 | Syracuse, then home | The Ortigia market, then fly home from Catania.
+- Day 19 | Fly from Naples to Catania | About an hour, then an hour's drive to Ortigia, your base in Syracuse.
+- Day 20 | Mount Etna | About 1.5 hours north. A guided walk and lunch at a winery on the slopes.
+- Day 21 | Ortigia, then home | The morning market, then fly home from Catania, about an hour away.
 [[/itinerary]]
 
 Fly into Venice and home from Catania in Sicily. Most airlines sell this as one open-jaw ticket.
@@ -74,7 +74,7 @@ The fast train to Naples takes about an hour and ten minutes. Stop at Pompeii on
 
 ## Days 19 to 21: Sicily
 
-Fly from Naples to Catania, about an hour. Sicily deserves a trip of its own, and will let you know it, but three days on the east coast gives you a taste: Taormina's ancient theatre above the sea, a guided walk on Mount Etna, and the island of Ortigia in Syracuse, with its market and baroque piazza. Our [Sicily itinerary](../sicily-itinerary/) has longer versions if you want to add days.
+Fly from Naples to Catania, about an hour. Sicily deserves a trip of its own, and will let you know it, but three days on the east coast gives you a taste. Stay on the island of Ortigia in Syracuse, with its market and baroque piazza, and spend a day on a guided walk on Mount Etna. With a fourth day, add Taormina's ancient theatre above the sea. Our [Sicily itinerary](../sicily-itinerary/) has longer versions if you want to add days.
 
 ## Another way to spend 3 weeks in Italy
 

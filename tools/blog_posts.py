@@ -152,6 +152,100 @@ HADRIANS_VILLA = _p("Hadrian's Villa - Canopus and Serapeum.jpg", "The long pool
 TAGLIATELLE = _p("Tagliatelle al ragù.jpg", "A plate of tagliatelle with a rich meat ragù", "Tagliatelle al ragù", "Catia Giaccherini", "CC BY-SA 3.0")
 MONTALCINO = _p("Fortezza-Montalcino-SI-IT.jpg", "The medieval fortress of Montalcino", "The fortress, Montalcino", "Type17", "CC BY 2.5")
 
+# Photos for the Dec 16 Greece batch (subject, photographer and licence checked on Commons on 2026-12-16)
+CORFU_FORTRESS = _p("The Old Fortress and the Old Town of Corfu - September 2017.jpg", "The Old Fortress of Corfu on its headland beside the old town and the sea",
+                    "The Old Fortress and the old town, Corfu", "Martin Falbisoner", "CC BY-SA 4.0")
+CORFU_TOWN = _p("Old Corfu town aerial 01.jpg", "The tiled roofs and bell towers of Corfu's old town, seen from the Venetian fortress",
+                "Corfu old town from the fortress", "Anton Zelenov", "CC BY-SA 4.0")
+PONTIKONISI = _p("Pontikonisi (Corfu) 01.jpg", "The little wooded islet of Pontikonisi off the coast of Corfu", "Pontikonisi, Corfu", "GualdimG", "CC BY-SA 4.0")
+LISTON = _p("Liston (Corfu), 2008 (01).jpg", "The arcaded cafés of the Liston in Corfu Town", "The Liston, Corfu Town", "Bahnfrend", "CC BY-SA 4.0")
+PALEOKASTRITSA = _p("Korfu (GR), Paleokastritsa -- 2018 -- 1254.jpg", "Green headlands and clear turquoise coves at Paleokastritsa on Corfu",
+                    "Paleokastritsa, Corfu", "Dietmar Rabich", "CC BY-SA 4.0")
+KASSIOPI = _p("Corfu Kassiopi R05.jpg", "Fishing boats in the little harbour of Kassiopi in northeast Corfu", "Kassiopi harbour, Corfu", "Marc Ryckaert", "CC BY 3.0")
+MYRTOS = _p("Myrtos Beach, Kefalonia.jpg", "The white pebbles and bright blue water of Myrtos beach below steep cliffs on Kefalonia",
+            "Myrtos beach, Kefalonia", "Matt Sims", "CC BY 2.0")
+MELISSANI = _p("Melissani Cave, Kefalonia 1.jpg", "A rowing boat on the turquoise underground lake of Melissani cave", "Melissani cave, Kefalonia", "Matt Sims", "CC BY 2.0")
+ASSOS = _p("Assos Greece Kefalonia.jpg", "The village of Assos on its narrow isthmus below a Venetian castle on Kefalonia",
+           "Assos, Kefalonia", "Tom Corser", "CC BY-SA 3.0")
+FISKARDO = _p("Center of Fiskardo Greece 2022.jpg", "Pastel houses and bougainvillea on the harbour front of Fiskardo", "Fiskardo, Kefalonia", "DominikCK1999", "CC BY 4.0")
+ANTISAMOS = _p("Antisamos - panoramio.jpg", "The green hills around Antisamos bay on Kefalonia", "Antisamos bay, Kefalonia", "Sztudva Gyöngyi", "CC BY-SA 3.0")
+WHITE_TOWER = _p("The White Tower of Thessaloniki - 2.jpg", "The White Tower on the waterfront of Thessaloniki", "The White Tower, Thessaloniki", "Annatsach", "CC BY-SA 4.0")
+WHITE_TOWER_NIGHT = _p("Aerial night view of the White Tower of Thessaloniki 10.jpg", "The White Tower and the seafront of Thessaloniki lit up at night",
+                       "The White Tower at night, Thessaloniki", "Geraki", "CC BY-SA 4.0")
+ROTUNDA = _p("Thessaloniki Saint George Rotunda from the Arch of Galerius.jpg", "The brick Rotunda of Thessaloniki seen from the Arch of Galerius",
+             "The Rotunda, Thessaloniki", "Ymblanter", "CC BY-SA 4.0")
+ARISTOTELOUS = _p("Thessaloniki Aristotelous Square with Electra Palace hotel.jpg", "The wide Aristotelous Square in Thessaloniki under a blue sky",
+                  "Aristotelous Square, Thessaloniki", "Ymblanter", "CC BY-SA 4.0")
+LADADIKA = _p("Λαδάδικα 1942.jpg", "Café tables along a street of old warehouses in the Ladadika district of Thessaloniki",
+              "Ladadika, Thessaloniki", "C messier", "CC BY-SA 4.0")
+BEY_HAMAM = _p("Thessaloniki Bey Hamam interior 1.jpg", "The domed ceiling of the Bey Hamam, an Ottoman bathhouse in Thessaloniki",
+               "Inside the Bey Hamam, Thessaloniki", "Ymblanter", "CC BY-SA 4.0")
+LINDOS = _p("Lindos Λίνδος Rhodes Ρόδος 2024-12-28 06.jpg", "The white village of Lindos below its acropolis on Rhodes", "Lindos, Rhodes", "Tsui", "CC BY-SA 4.0")
+LINDOS_VIEW = _p("View of Lindos from the Acropolis. Rhodes, Greece.jpg", "The white houses of Lindos seen from the acropolis above",
+                 "Lindos from the acropolis, Rhodes", "Ввласенко", "CC BY-SA 3.0")
+KNIGHTS_STREET = _p("Street of the Knights, Medieval City of Rhodes, Greece.jpg", "The stone Street of the Knights in the medieval town of Rhodes",
+                    "The Street of the Knights, Rhodes", "Julian Lupyan", "CC0")
+GRAND_MASTER = _p("Palace of the Grand Master of the Knights of Rhodes, Greece.jpg", "The towers of the Palace of the Grand Master in Rhodes old town",
+                  "The Palace of the Grand Master, Rhodes", "Julian Lupyan", "CC0")
+SYMI = _p("2023-09-19 Symi Hafenviertel Gialos 9.jpg", "Neoclassical houses in many colours above the harbour of Symi", "Symi harbour", "Burkhard Mücke", "CC BY-SA 4.0")
+MONEMVASIA = _p("Monemvasia (photo 5).jpg", "The great rock of Monemvasia rising from the sea", "Monemvasia", "DimitrisP67", "CC BY-SA 4.0")
+MONEMVASIA_TOWN = _p("Monemvasia (photo 4).jpg", "Stone houses and a church inside the walled town of Monemvasia", "Inside Monemvasia", "DimitrisP67", "CC BY-SA 4.0")
+LIMENI = _p("Limeni from above.JPG", "Stone tower houses around the clear blue bay of Limeni in the Mani", "Limeni, Mani", "Zigomitros Athanasios", "CC BY-SA 4.0")
+VATHIA = _p("Vathia - panoramio.jpg", "The stone tower houses of Vathia on a hill in the Mani", "Vathia, Mani", "macrolepis", "CC BY 3.0")
+VOIDOKILIA = _p("Voidokilia beach.jpg", "The perfect sandy curve of Voidokilia beach in Messinia", "Voidokilia beach, Messinia", "Fotis Bougas", "CC BY-SA 4.0")
+ZAGORI = _p("Zagori - Kipi bridge.JPG", "The old three-arched stone bridge of Kipi in Zagori", "The stone bridge of Kipi, Zagori", "Erik1980", "CC BY-SA 3.0")
+VIKOS = _p("Vikos Gorge seen from Beloi Viewpoint, September 2022 03.jpg", "The deep Vikos Gorge seen from the Beloi viewpoint", "The Vikos Gorge from Beloi", "Calistemon", "CC BY-SA 4.0")
+IOANNINA = _p("Lake Pamvotida, Ioannina Greece.jpg", "Sunrise over Lake Pamvotida at Ioannina", "Lake Pamvotida, Ioannina", "Chris.rof", "CC BY-SA 4.0")
+METEORA_MONASTERIES = _p("1022 Monasteries of St. Nicholas Anapausas, Rousanou, Great Meteoron and Varlaam in Meteora Photo by Giles Laurent.jpg",
+                         "Four monasteries perched on top of huge sandstone pillars at Meteora, with green valleys below",
+                         "The monasteries of Meteora", "Giles Laurent", "CC BY-SA 4.0")
+PARGA = _p("Blick auf Parga.jpg", "The colourful houses of Parga around its bay and castle", "Parga", "Chrisi1964", "CC BY-SA 4.0")
+LITTLE_VENICE = _p("Little Venice, Mykonos, 2024.jpg", "Little Venice on Mykonos, with balconies hanging over the sea", "Little Venice, Mykonos", "Julian Lupyan", "CC0")
+PARAPORTIANI = _p("Church of Panagia Paraportiani, Chora of Mykonos, 247697.jpg", "The white church of Panagia Paraportiani in Mykonos Town",
+                  "Panagia Paraportiani, Mykonos", "Zde", "CC BY-SA 4.0")
+DELOS = _p("20100706 Terrace of the Lions Delos Cyclades Greece.jpg", "The ancient marble lions on the Terrace of the Lions on Delos",
+           "The Terrace of the Lions, Delos", "Ggia", "CC BY-SA 3.0")
+ORNOS = _p("Mykonos Ornos Luftbild 01.jpg", "Ornos bay on Mykonos seen from the air", "Ornos bay, Mykonos", "Olaf Tausch", "CC BY 3.0")
+KLIMA = _p("Klima, Milos (4680430806).jpg", "The colourful boathouses of Klima on the water's edge on Milos", "The syrmata of Klima, Milos",
+           "Klearchos Kapoutsis", "CC BY 2.0")
+FIROPOTAMOS = _p("Firopotamos Φυροπόταμος Milos Μήλος 2021-11-12 2528.jpg", "The little fishing cove of Firopotamos on Milos", "Firopotamos, Milos",
+                 "Manfred Werner (Tsui)", "CC BY-SA 4.0")
+TSIGRADO = _p("Tsigrado Beach on Milos Island, Greece.jpg", "The tiny cove of Tsigrado between pale cliffs on Milos", "Tsigrado, Milos", "dronepicr", "CC BY 2.0")
+PAPAFRAGAS = _p("Papafragas Beach between cliffs on Milos Island, Greece.jpg", "The narrow sea inlet of Papafragas between rock walls on Milos",
+                "Papafragas, Milos", "dronepicr", "CC BY 2.0")
+PLAKA_MILOS = _p("Street in Plaka on Milos.152624.jpg", "A whitewashed lane in Plaka, the hilltop village of Milos", "Plaka, Milos", "Zde", "CC BY-SA 4.0")
+LEFKES = _p("Lefkes (Paros) Village View.jpg", "The white houses of Lefkes in the hills of Paros", "Lefkes, Paros", "Kondephy", "CC BY-SA 4.0")
+PARIKIA = _p("Paros Parikia 02.jpg", "The seafront of Parikia on Paros with the church of Agios Konstantinos", "Parikia, Paros", "Olaf Tausch", "CC BY 3.0")
+HALKI_NAXOS = _p("Halki, Naxos and Lesser Cyclades, South Aegean.jpg", "Tables under a vine in the village of Halki on Naxos", "Halki, Naxos",
+                 "Jocelyn Erskine-Kellie", "CC BY-SA 2.0")
+MIKRI_VIGLA = _p("Naxos Mikri Vigla 2025-06-27 1586.jpg", "Kiradhes bay and the long beaches near Mikri Vigla on Naxos", "Mikri Vigla, Naxos", "Tsui", "CC BY-SA 4.0")
+NAXOS_CHORA = _p("Chora of Naxos from Harbour, 060450.jpg", "Naxos Town and its Venetian Kastro seen from the harbour", "Naxos Town from the harbour", "Zde", "CC BY-SA 4.0")
+OIA_DOMES = _p("1000 Three domes of Oia in Santorini Photo by Giles Laurent.jpg", "Three blue-domed churches above the caldera in Oia, Santorini",
+               "Blue domes in Oia, Santorini", "Giles Laurent", "CC BY-SA 4.0")
+RED_BEACH = _p("Red Beach, Santorini.jpg", "The red volcanic cliffs above Red Beach on Santorini", "Red Beach, Santorini", "Bernard Gagnon", "CC BY-SA 3.0")
+FIRA_SUNSET = _p("Restaurant at sunset, Fira, Santorini, Greece (approx. GPS location) julesvernex2.jpg", "A terrace restaurant on the caldera edge in Fira at sunset",
+                 "Sunset dinner in Fira, Santorini", "Jules Verne Times Two", "CC BY-SA 4.0")
+FIRA = _p("Thira (Santorini) - Fira-01.jpg", "Fira's white houses spilling down the caldera cliffs of Santorini", "Fira, Santorini", "Taxiarchos228", "FAL")
+KOULES = _p("Venetian Fortress in Heraklion Crete NE side.jpg", "The Venetian fortress of Koules at the entrance to Heraklion harbour",
+            "The Koules fortress, Heraklion", "Wolfgang Moroder", "CC BY-SA 3.0")
+SAMARIA = _p("Samaria Gorge 09.jpg", "Walkers on the path between the high rock walls of the Samaria Gorge", "The Samaria Gorge, Crete", "Lapplaender", "CC BY-SA 3.0 de")
+RETHYMNO = _p("Rethymno old harbour lighthouse 1.jpg", "The lighthouse of Rethymno's old harbour at sunrise", "Rethymno's old harbour, Crete", "Anton Zelenov", "CC BY-SA 4.0")
+SPINALONGA = _p("Spinalonga fortress from East, 2019.jpg", "The Venetian fortress walls of Spinalonga island above the sea", "Spinalonga, Crete", "Cayambe", "CC BY-SA 4.0")
+CHANIA_HARBOUR = _p("Chania, old harbour 2019b.jpg", "Boats and Venetian houses around the old harbour of Chania", "Chania's old harbour, Crete", "Cayambe", "CC BY-SA 4.0")
+ELOUNDA = _p("Elounda panoramic view from the nearby mountains.jpg", "Elounda and the Gulf of Mirabello seen from the hills above", "Elounda, Crete", "Alexey laa", "CC BY-SA 4.0")
+MONASTIRAKI = _p("Church of the Virgin Mary Pantanassa - Monastiraki Square, Athens, 20240531 1631 9845.jpg", "Monastiraki Square and its little Byzantine church, with the Acropolis behind",
+                 "Monastiraki Square, Athens", "Jakub Hałun", "CC BY 4.0")
+ANTIPAROS = _p("Antiparos 02.jpg", "The white village of Antiparos along the shore, seen from the sea", "Antiparos", "Olaf Tausch", "CC BY 3.0")
+KOUFONISIA = _p("Koufonissia.jpg", "Clear turquoise water below pale rocks on Koufonisia", "Koufonisia, Small Cyclades", "Yanni Haviaras", "CC BY 2.0")
+PAXOS = _p("Paxos-Gaios-Agios Nikolaos.jpg", "Boats moored in the green channel at Gaios, the harbour of Paxos", "Gaios, Paxos", "Philippe Teuwen", "CC BY-SA 2.0")
+# Italy (Sorrento vs Positano)
+SORRENTO_MARINA = _p("View of Marina Grande from SS145 at golden hour, Sorrento, 2010.jpg", "Sorrento's Marina Grande fishing harbour at golden hour",
+                     "Marina Grande, Sorrento", "DimiTalen", "CC0")
+SORRENTO_HARBOUR = _p("Marina Grande, Sorrento.jpg", "Colourful houses and boats at Marina Grande in Sorrento", "Marina Grande from above, Sorrento", "Davidhermanns", "CC BY-SA 4.0")
+SORRENTO_TASSO = _p("Piazza Tasso - Sorrento BW 2013-05-12.jpg", "Piazza Tasso, the main square of Sorrento", "Piazza Tasso, Sorrento", "Berthold Werner", "CC BY-SA 3.0")
+SORRENTO_CLIFFS = _p("2014 Cliffs Sorrento 6.JPG", "Hotels on top of the sheer cliffs of Sorrento above the sea", "The cliffs of Sorrento", "Klaus Bärwinkel", "CC BY 3.0")
+POSITANO_BEACH = _p("Spiaggia Grande (Positano) - 1.jpg", "The Spiaggia Grande beach in Positano", "Spiaggia Grande, Positano", "Rudolfo Kithera", "CC0")
+
 # Each post: slug (= tools/blog/<slug>.md), country page it sells, hero photo, the date it
 # was written, and "figures": (start of an H2/H3 heading, photo) = the photo goes right
 # under that heading. "links": (exact words in the text, link) = the first time those words
@@ -160,8 +254,8 @@ MONTALCINO = _p("Fortezza-Montalcino-SI-IT.jpg", "The medieval fortress of Monta
 BLOG_POSTS = [
     {"slug": "santorini-vs-mykonos", "country": "greece", "date": "2026-12-14", "hero": OIA,
      "figures": [("Nightlife", MYKONOS_WINDMILLS), ("Food and wine", SIGALAS)],
-     "links": [("best time to visit Greece", "best-time-to-visit-greece"), ("Naxos vs Paros", "naxos-vs-paros")],
-     "related": ["naxos-vs-paros", "best-greek-islands-for-couples", "greek-islands-trip"]},
+     "links": [("Santorini itinerary", "santorini-itinerary"), ("Mykonos itinerary", "mykonos-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece"), ("Naxos vs Paros", "naxos-vs-paros")],
+     "related": ["santorini-itinerary", "mykonos-itinerary", "naxos-vs-paros"]},
     {"slug": "best-time-to-visit-greece", "country": "greece", "date": "2026-12-15", "hero": PLAKA_NAXOS_SUNSET,
      "figures": [("Best time to visit the Greek islands", KLEFTIKO), ("Best time to visit Athens", ACROPOLIS_PHILOPAPPOS),
                  ("Spring: March to May", POPPIES_PELLA)],
@@ -170,23 +264,23 @@ BLOG_POSTS = [
      "related": ["greek-islands-trip", "2-week-greece-itinerary", "athens-itinerary"]},
     {"slug": "naxos-vs-paros", "country": "greece", "date": "2026-12-15", "hero": KOLYMBITHRES,
      "figures": [("Villages and food", APEIRANTHOS), ("Nightlife", NAOUSSA)],
-     "links": [("our guide to Santorini vs Mykonos", "santorini-vs-mykonos"), ("best time to visit Greece", "best-time-to-visit-greece"),
+     "links": [("Naxos itinerary", "naxos-itinerary"), ("Paros itinerary", "paros-itinerary"), ("our guide to Santorini vs Mykonos", "santorini-vs-mykonos"), ("best time to visit Greece", "best-time-to-visit-greece"),
                ("10-day island hopping route", "greek-islands-trip"), ("best Greek islands for couples", "best-greek-islands-for-couples")],
-     "related": ["santorini-vs-mykonos", "greek-islands-trip", "best-greek-islands-for-couples"]},
+     "related": ["naxos-itinerary", "paros-itinerary", "santorini-vs-mykonos"]},
     {"slug": "best-greek-islands-for-couples", "country": "greece", "date": "2026-12-15", "hero": SARAKINIKO,
      "figures": [("Santorini:", OIA), ("Folegandros:", FOLEGANDROS), ("Paros:", NAOUSSA), ("Crete:", CHANIA), ("Hydra:", HYDRA)],
-     "links": [("our guide to Santorini vs Mykonos", "santorini-vs-mykonos"), ("Naxos vs Paros", "naxos-vs-paros"),
+     "links": [("Greece honeymoon itinerary", "greece-honeymoon-itinerary"), ("Milos itinerary", "milos-itinerary"), ("our guide to Santorini vs Mykonos", "santorini-vs-mykonos"), ("Naxos vs Paros", "naxos-vs-paros"),
                ("two days in Athens", "athens-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece")],
-     "related": ["santorini-vs-mykonos", "naxos-vs-paros", "greek-islands-trip"]},
+     "related": ["greece-honeymoon-itinerary", "milos-vs-santorini", "santorini-vs-mykonos"]},
     {"slug": "athens-itinerary", "country": "greece", "date": "2026-12-15", "hero": ACROPOLIS_NIGHT,
      "figures": [("Day 1:", ANAFIOTIKA), ("1 day in Athens", PLAKA_ATHENS), ("5 days in Athens", SOUNION)],
-     "links": [("two-week Greece itinerary", "2-week-greece-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece")],
+     "links": [("whether Athens is worth visiting", "is-athens-worth-visiting"), ("Athens vs Santorini", "athens-vs-santorini"), ("two-week Greece itinerary", "2-week-greece-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece")],
      "itinerary": [ACROPOLIS_PHILOPAPPOS, ANAFIOTIKA, SOUNION, DELPHI],
      "related": ["2-week-greece-itinerary", "must-see-things-in-greece", "greek-islands-trip"]},
     {"slug": "greek-islands-trip", "country": "greece", "date": "2026-12-15", "hero": FERRY,
      "figures": [("Best Greek islands for friends", MYKONOS_WINDMILLS), ("Best Greek islands for families", ELAFONISI),
                  ("Greek island hopping itinerary", OIA)],
-     "links": [("best time to visit Greece", "best-time-to-visit-greece"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
+     "links": [("Crete vs Santorini", "crete-vs-santorini"), ("best time to visit Greece", "best-time-to-visit-greece"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
                ("best Greek islands for couples", "best-greek-islands-for-couples"), ("Athens itinerary", "athens-itinerary"),
                ("Naxos vs Paros", "naxos-vs-paros"), ("two-week Greece itinerary", "2-week-greece-itinerary"),
                ("10 day Greece trip guide", "10-day-greece-trip")],
@@ -194,7 +288,7 @@ BLOG_POSTS = [
      "related": ["naxos-vs-paros", "2-week-greece-itinerary", "best-time-to-visit-greece"]},
     {"slug": "2-week-greece-itinerary", "country": "greece", "date": "2026-12-15", "hero": METEORA,
      "figures": [("Days 1 to 3", PLAKA_ATHENS), ("Day 4: Delphi", DELPHI), ("Days 7 to 9", PORTARA), ("Another way", BALOS)],
-     "links": [("Athens itinerary", "athens-itinerary"), ("Naxos vs Paros", "naxos-vs-paros"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
+     "links": [("Peloponnese road trip", "peloponnese-road-trip"), ("Athens itinerary", "athens-itinerary"), ("Naxos vs Paros", "naxos-vs-paros"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
                ("10-day island hopping itinerary", "greek-islands-trip"), ("best time to visit Greece", "best-time-to-visit-greece"),
                ("must-see things in Greece", "must-see-things-in-greece"),
                ("10 day Greece trip guide", "10-day-greece-trip")],
@@ -203,20 +297,131 @@ BLOG_POSTS = [
     {"slug": "must-see-things-in-greece", "country": "greece", "date": "2026-12-15", "hero": ACROPOLIS_PHILOPAPPOS,
      "figures": [("Must-see Greek islands", KLEFTIKO), ("Must-see places on the mainland", METEORA), ("Must-see things in Crete", KNOSSOS),
                  ("Must-try experiences", GREEK_TABLE)],
-     "links": [("Athens itinerary", "athens-itinerary"), ("Santorini vs Mykonos", "santorini-vs-mykonos"), ("Naxos vs Paros", "naxos-vs-paros"),
+     "links": [("Crete itinerary", "crete-itinerary"), ("Peloponnese road trip", "peloponnese-road-trip"), ("Athens itinerary", "athens-itinerary"), ("Santorini vs Mykonos", "santorini-vs-mykonos"), ("Naxos vs Paros", "naxos-vs-paros"),
                ("Greek islands trip guide", "greek-islands-trip"), ("2 week Greece itinerary", "2-week-greece-itinerary"),
                ("best time to visit Greece", "best-time-to-visit-greece"), ("10 day Greece trip guide", "10-day-greece-trip")],
      "related": ["2-week-greece-itinerary", "athens-itinerary", "best-greek-islands-for-couples"]},
     {"slug": "10-day-greece-trip", "country": "greece", "date": "2026-12-16", "hero": NAFPLIO,
      "figures": [("Days 3 to 6: Naxos", APEIRANTHOS), ("Days 7 to 10: Santorini", IMEROVIGLI), ("Day 3: the Corinth Canal", MYCENAE),
                  ("Day 4: Epidaurus", EPIDAURUS), ("Day 5: Olympia", OLYMPIA), ("Days 7 and 8: Meteora", METEORA)],
-     "links": [("two-week Greece itinerary", "2-week-greece-itinerary"), ("Athens itinerary", "athens-itinerary"),
+     "links": [("two-week Greece road trip", "greece-road-trip"), ("two-week Greece itinerary", "2-week-greece-itinerary"), ("Athens itinerary", "athens-itinerary"),
                ("Naxos vs Paros", "naxos-vs-paros"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
                ("10-day island hopping itinerary", "greek-islands-trip"), ("best time to visit Greece", "best-time-to-visit-greece"),
                ("must-see things in Greece", "must-see-things-in-greece")],
      # two itinerary boxes: islands (3 tabs), then mainland (6 tabs)
      "itinerary": [ACROPOLIS_PHILOPAPPOS, PORTARA, OIA, PLAKA_ATHENS, NAFPLIO, OLYMPIA, DELPHI, METEORA, ACROPOLIS_NIGHT],
      "related": ["greek-islands-trip", "2-week-greece-itinerary", "athens-itinerary"]},
+    # Dec 16 Greece batch
+    {"slug": "greece-honeymoon-itinerary", "country": "greece", "date": "2026-12-16", "hero": OIA_DOMES,
+     "figures": [("Days 3 to 6", FIRA_SUNSET), ("Days 7 to 10", KLEFTIKO), ("A slower Greece honeymoon", FOLEGANDROS), ("How to make", SIGALAS)],
+     "links": [("Athens itinerary", "athens-itinerary"), ("Santorini itinerary", "santorini-itinerary"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
+               ("Milos itinerary", "milos-itinerary"), ("best Greek islands for couples", "best-greek-islands-for-couples"),
+               ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [ACROPOLIS_NIGHT, IMEROVIGLI, SARAKINIKO, KLIMA],
+     "related": ["best-greek-islands-for-couples", "milos-vs-santorini", "santorini-itinerary"]},
+    {"slug": "greece-road-trip", "country": "greece", "date": "2026-12-16", "hero": METEORA,
+     "figures": [("Days 1 and 2", DELPHI), ("Days 3 and 4", METEORA_MONASTERIES), ("Days 5 to 7", VIKOS), ("Days 8 and 9", PARGA), ("Days 11 to 13", EPIDAURUS)],
+     "links": [("Peloponnese road trip", "peloponnese-road-trip"), ("10 day Greece trip guide", "10-day-greece-trip"),
+               ("two-week Greece itinerary", "2-week-greece-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [DELPHI, METEORA, ZAGORI, PARGA, OLYMPIA, NAFPLIO, ACROPOLIS_PHILOPAPPOS],
+     "related": ["peloponnese-road-trip", "10-day-greece-trip", "2-week-greece-itinerary"]},
+    {"slug": "peloponnese-road-trip", "country": "greece", "date": "2026-12-16", "hero": MONEMVASIA,
+     "figures": [("Days 1 and 2", MYCENAE), ("Day 3", MONEMVASIA_TOWN), ("Days 4 and 5", VATHIA), ("Days 6 and 7", VOIDOKILIA), ("Days 8 and 9", OLYMPIA)],
+     "links": [("Greece road trip", "greece-road-trip"), ("10 day Greece trip guide", "10-day-greece-trip"),
+               ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [NAFPLIO, MONEMVASIA, LIMENI, VOIDOKILIA, OLYMPIA],
+     "related": ["greece-road-trip", "10-day-greece-trip", "must-see-things-in-greece"]},
+    {"slug": "corfu-itinerary", "country": "greece", "date": "2026-12-16", "hero": CORFU_FORTRESS,
+     "figures": [("Day 1", CORFU_TOWN), ("Day 2", PONTIKONISI), ("Day 3", PALEOKASTRITSA), ("Day 4", KASSIOPI), ("Day 5", PAXOS), ("Things to do in Corfu", LISTON)],
+     "links": [("Greece road trip", "greece-road-trip"), ("best time to visit Greece", "best-time-to-visit-greece"), ("Corfu vs Crete", "corfu-vs-crete")],
+     "itinerary": [CORFU_TOWN, PONTIKONISI, PALEOKASTRITSA, KASSIOPI, PAXOS],
+     "related": ["corfu-vs-crete", "things-to-do-in-kefalonia", "greece-road-trip"]},
+    {"slug": "things-to-do-in-kefalonia", "country": "greece", "date": "2026-12-16", "hero": MYRTOS,
+     "figures": [("2. Row across", MELISSANI), ("4. See Assos", ASSOS), ("5. Spend an evening", FISKARDO), ("6. Swim at Antisamos", ANTISAMOS)],
+     "links": [("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [MYRTOS, MELISSANI, ANTISAMOS],
+     "related": ["corfu-itinerary", "corfu-vs-crete", "best-time-to-visit-greece"]},
+    {"slug": "mykonos-itinerary", "country": "greece", "date": "2026-12-16", "hero": LITTLE_VENICE,
+     "figures": [("Day 1", MYKONOS_WINDMILLS), ("Day 2", DELOS), ("The best beaches on Mykonos", ORNOS), ("When to go", MYKONOS_SUNSET)],
+     "links": [("Santorini vs Mykonos", "santorini-vs-mykonos"), ("10-day island hopping itinerary", "greek-islands-trip"),
+               ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [PARAPORTIANI, DELOS, ORNOS],
+     "related": ["santorini-vs-mykonos", "naxos-itinerary", "greek-islands-trip"]},
+    {"slug": "santorini-itinerary", "country": "greece", "date": "2026-12-16", "hero": FIRA,
+     "figures": [("Day 2", OIA), ("Day 3", RED_BEACH), ("Where to stay on Santorini", IMEROVIGLI), ("Santorini beaches", FERRY)],
+     "links": [("Santorini vs Mykonos", "santorini-vs-mykonos"), ("Milos vs Santorini", "milos-vs-santorini"),
+               ("10-day island hopping itinerary", "greek-islands-trip"), ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [IMEROVIGLI, OIA_DOMES, SIGALAS, FIRA_SUNSET],
+     "related": ["santorini-vs-mykonos", "milos-vs-santorini", "crete-vs-santorini"]},
+    {"slug": "naxos-itinerary", "country": "greece", "date": "2026-12-16", "hero": PORTARA,
+     "figures": [("Day 2", PLAKA_NAXOS_SUNSET), ("Day 3", APEIRANTHOS), ("Day 4", MIKRI_VIGLA), ("Day 5", KOUFONISIA), ("What to eat on Naxos", MONI_NAXOS)],
+     "links": [("Naxos vs Paros", "naxos-vs-paros"), ("10-day island hopping itinerary", "greek-islands-trip"),
+               ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [NAXOS_CHORA, PLAKA_NAXOS_SUNSET, HALKI_NAXOS, MIKRI_VIGLA, KOUFONISIA],
+     "related": ["naxos-vs-paros", "paros-itinerary", "greek-islands-trip"]},
+    {"slug": "milos-itinerary", "country": "greece", "date": "2026-12-16", "hero": SARAKINIKO,
+     "figures": [("Day 1", KLIMA), ("Day 2", KLEFTIKO), ("Day 3", PAPAFRAGAS), ("Day 4", TSIGRADO)],
+     "links": [("best time to visit Greece", "best-time-to-visit-greece"), ("Milos vs Santorini", "milos-vs-santorini"),
+               ("best Greek islands for couples", "best-greek-islands-for-couples")],
+     "itinerary": [PLAKA_MILOS, KLEFTIKO, FIROPOTAMOS, TSIGRADO],
+     "related": ["milos-vs-santorini", "greece-honeymoon-itinerary", "best-greek-islands-for-couples"]},
+    {"slug": "paros-itinerary", "country": "greece", "date": "2026-12-16", "hero": NAOUSSA,
+     "figures": [("Day 1", PARIKIA), ("Day 2", KOLYMBITHRES), ("Day 3", LEFKES), ("Day 4", ANTIPAROS)],
+     "links": [("Naxos vs Paros", "naxos-vs-paros"), ("10-day island hopping itinerary", "greek-islands-trip"),
+               ("best time to visit Greece", "best-time-to-visit-greece")],
+     "itinerary": [PARIKIA, KOLYMBITHRES, LEFKES, ANTIPAROS],
+     "related": ["naxos-vs-paros", "naxos-itinerary", "greek-islands-trip"]},
+    {"slug": "crete-itinerary", "country": "greece", "date": "2026-12-16", "hero": CHANIA_HARBOUR,
+     "figures": [("Days 1 and 2", KNOSSOS), ("Day 3", RETHYMNO), ("Days 4 to 7", SAMARIA), ("5 day Crete itinerary", ELAFONISI), ("Crete itinerary: more time", SPINALONGA)],
+     "links": [("best time to visit Greece", "best-time-to-visit-greece"), ("Crete vs Santorini", "crete-vs-santorini"),
+               ("Corfu vs Crete", "corfu-vs-crete"), ("Rhodes vs Crete", "rhodes-vs-crete")],
+     # two itinerary boxes: one week (6 tabs), then 5 days (3 tabs)
+     "itinerary": [KOULES, RETHYMNO, CHANIA, BALOS, SAMARIA, CHANIA_HARBOUR, CHANIA, ELAFONISI, RETHYMNO],
+     "related": ["crete-vs-santorini", "rhodes-vs-crete", "corfu-vs-crete"]},
+    {"slug": "things-to-do-in-thessaloniki", "country": "greece", "date": "2026-12-16", "hero": WHITE_TOWER_NIGHT,
+     "figures": [("1. Walk the waterfront", WHITE_TOWER), ("2. See the Rotunda", ROTUNDA), ("7. Stand in", ARISTOTELOUS), ("9. Eat mezedes", LADADIKA),
+                 ("10. See the Bey Hamam", BEY_HAMAM), ("Day trips from Thessaloniki", POPPIES_PELLA)],
+     "links": [("Athens vs Thessaloniki", "athens-vs-thessaloniki"), ("best time to visit Greece", "best-time-to-visit-greece")],
+     "related": ["athens-vs-thessaloniki", "greece-road-trip", "is-athens-worth-visiting"]},
+    {"slug": "is-athens-worth-visiting", "country": "greece", "date": "2026-12-16", "hero": ACROPOLIS_PHILOPAPPOS,
+     "figures": [("The Acropolis, and everything", ACROPOLIS_NIGHT), ("The neighbourhoods", ANAFIOTIKA), ("The food", MONASTIRAKI), ("The sea, and the day trips", SOUNION)],
+     "links": [("Athens itinerary", "athens-itinerary"), ("Athens vs Santorini", "athens-vs-santorini"), ("Athens vs Thessaloniki", "athens-vs-thessaloniki")],
+     "related": ["athens-itinerary", "athens-vs-santorini", "athens-vs-thessaloniki"]},
+    {"slug": "crete-vs-santorini", "country": "greece", "date": "2026-12-16", "hero": BALOS,
+     "figures": [("Views and scenery", OIA_DOMES), ("Beaches", ELAFONISI), ("History and culture", KNOSSOS), ("Food and wine", SIGALAS), ("How to visit", CHANIA_HARBOUR)],
+     "links": [("Crete itinerary", "crete-itinerary"), ("Santorini itinerary", "santorini-itinerary"), ("Santorini vs Mykonos", "santorini-vs-mykonos"),
+               ("Milos vs Santorini", "milos-vs-santorini")],
+     "related": ["crete-itinerary", "santorini-itinerary", "milos-vs-santorini"]},
+    {"slug": "milos-vs-santorini", "country": "greece", "date": "2026-12-16", "hero": KLEFTIKO,
+     "figures": [("Views and landscape", IMEROVIGLI), ("Beaches and swimming", SARAKINIKO), ("Sunsets", FIRA_SUNSET), ("Food, wine and evenings", KLIMA)],
+     "links": [("Milos itinerary", "milos-itinerary"), ("Santorini itinerary", "santorini-itinerary"), ("Greece honeymoon itinerary", "greece-honeymoon-itinerary"),
+               ("Crete vs Santorini", "crete-vs-santorini")],
+     "related": ["milos-itinerary", "santorini-itinerary", "greece-honeymoon-itinerary"]},
+    {"slug": "athens-vs-santorini", "country": "greece", "date": "2026-12-16", "hero": OIA,
+     "figures": [("Sights and history", ACROPOLIS_PHILOPAPPOS), ("Views and scenery", IMEROVIGLI), ("Food and nightlife", MONASTIRAKI), ("Getting from Athens", FERRY)],
+     "links": [("10 day Greece trip guide", "10-day-greece-trip"), ("Athens itinerary", "athens-itinerary"), ("Santorini itinerary", "santorini-itinerary"),
+               ("whether Athens is worth visiting", "is-athens-worth-visiting")],
+     "related": ["is-athens-worth-visiting", "santorini-itinerary", "athens-itinerary"]},
+    {"slug": "athens-vs-thessaloniki", "country": "greece", "date": "2026-12-16", "hero": WHITE_TOWER,
+     "figures": [("Ancient and historic sights", ROTUNDA), ("Food", LADADIKA), ("Atmosphere and nightlife", ANAFIOTIKA), ("Day trips", SOUNION)],
+     "links": [("Greece road trip", "greece-road-trip"), ("things to do in Thessaloniki", "things-to-do-in-thessaloniki"),
+               ("Athens itinerary", "athens-itinerary"), ("whether Athens is worth visiting", "is-athens-worth-visiting")],
+     "related": ["things-to-do-in-thessaloniki", "is-athens-worth-visiting", "athens-itinerary"]},
+    {"slug": "corfu-vs-crete", "country": "greece", "date": "2026-12-16", "hero": PALEOKASTRITSA,
+     "figures": [("Landscape and feel", PONTIKONISI), ("Beaches", BALOS), ("Towns and history", CORFU_TOWN), ("Food", GREEK_TABLE), ("Weather and season", RETHYMNO)],
+     "links": [("Corfu itinerary", "corfu-itinerary"), ("Crete itinerary", "crete-itinerary"), ("Crete vs Santorini", "crete-vs-santorini"),
+               ("Rhodes vs Crete", "rhodes-vs-crete")],
+     "related": ["corfu-itinerary", "crete-itinerary", "rhodes-vs-crete"]},
+    {"slug": "rhodes-vs-crete", "country": "greece", "date": "2026-12-16", "hero": LINDOS,
+     "figures": [("History and towns", KNIGHTS_STREET), ("Beaches", ELAFONISI), ("Landscape and activities", SAMARIA), ("Island hopping", SYMI), ("Weather", LINDOS_VIEW)],
+     "links": [("Crete itinerary", "crete-itinerary"), ("Crete vs Santorini", "crete-vs-santorini"), ("Corfu vs Crete", "corfu-vs-crete")],
+     "related": ["crete-itinerary", "corfu-vs-crete", "crete-vs-santorini"]},
+    {"slug": "sorrento-vs-positano", "country": "italy", "date": "2026-12-16", "hero": POSITANO_TOWN,
+     "figures": [("Views and atmosphere", SORRENTO_CLIFFS), ("Beaches", POSITANO_BEACH), ("Getting around", SORRENTO_MARINA), ("Food and evenings", SORRENTO_TASSO),
+                 ("Which should you choose", SORRENTO_HARBOUR)],
+     "links": [("Amalfi Coast itinerary", "amalfi-coast-itinerary"), ("best time to visit the Amalfi Coast", "best-time-to-visit-the-amalfi-coast"),
+               ("Cinque Terre vs Amalfi Coast", "cinque-terre-vs-amalfi-coast")],
+     "related": ["amalfi-coast-itinerary", "best-time-to-visit-the-amalfi-coast", "cinque-terre-vs-amalfi-coast"]},
     {"slug": "2-week-italy-itinerary", "country": "italy", "date": "2026-12-15", "hero": POSITANO,
      "figures": [("Days 1 and 2: Venice", VENICE), ("Days 3 to 5: Florence", FLORENCE), ("Days 6 and 7: Tuscany", VAL_DORCIA),
                  ("Days 8 to 10: Rome", COLOSSEUM), ("Days 11 to 14", AMALFI)],

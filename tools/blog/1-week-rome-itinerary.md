@@ -23,11 +23,12 @@ meta: 7 days · Rome, Tivoli, Ostia, Orvieto, Pompeii
 == Day 3 | The Vatican | Michelangelo, <em>in person</em>
 - Morning | The museums and the Sistine Chapel | The first entry of the day.
 - Afternoon | St Peter's and the dome | Then Castel Sant'Angelo at sunset.
+note: Not on a Sunday: the Vatican Museums are closed most Sundays.
 planb: Vatican sold out? An early-entry guided visit is booked instead.
 == Day 4 | Tivoli | Villas and <em>fountains</em>
 - All day | Villa d'Este and Hadrian's Villa | About 1 hour by train or driver.
 == Day 5 | Rome like a local | Markets and <em>Trastevere</em>
-- Morning | The Borghese Gallery | A booked two-hour slot.
+- Morning | The Borghese Gallery | A booked two-hour slot. Closed on Mondays.
 - Afternoon | Testaccio market and the Aventine | The keyhole view of St Peter's.
 - Evening | Trastevere | A long dinner across the river.
 == Day 6 | Ostia Antica or Orvieto | Ruins or <em>a hill town</em>

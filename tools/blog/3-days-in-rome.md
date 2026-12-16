@@ -26,12 +26,13 @@ meta: 3 days · Ancient Rome, the Vatican, the centro storico
 - 14:00 | Lunch in Prati | Pizza by the slice or a trattoria near the Vatican.
 - 17:00 | Castel Sant'Angelo | Then the walk across the bridge of angels.
 - 20:30 | Dinner in Trastevere | Cobbled lanes, ivy and the busiest evening in Rome.
+note: Not on a Sunday: the Vatican Museums are closed most Sundays.
 planb: Vatican sold out? An early-entry guided visit is booked instead.
 == Day 3 | Centro storico | Piazzas, fountains and <em>gelato</em>
 - 09:00 | The Pantheon | A ticket booked online, early, before the queue.
 - 10:30 | Piazza Navona and Campo de' Fiori | Baroque fountains and the morning market.
 - 13:00 | Lunch near the Jewish Quarter | Fried artichokes in season.
-- 15:00 | The Borghese Gallery | A booked two-hour slot, then the gardens.
+- 15:00 | The Borghese Gallery | A booked two-hour slot, then the gardens. It closes on Mondays, so swap days if you need to.
 - 19:00 | The Spanish Steps and Trevi | The fountain is most beautiful after dark.
 note: Romans eat dinner from about 8.30 pm. Book for 8.30 or 9 and you'll eat with locals.
 [[/itinerary]]

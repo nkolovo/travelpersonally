@@ -18,11 +18,12 @@ meta: 7 days · Rome, Florence, Venice
 - Day 1 | Arrive, then Rome on foot | The Pantheon, Piazza Navona and the Trevi Fountain at dusk.
 - Day 2 | The Colosseum and the Forum | A timed morning ticket, then lunch in Monti and dinner in Trastevere.
 - Day 3 | The Vatican | The museums and the Sistine Chapel at opening time, then St Peter's.
+note: Plan the Vatican for any day but Sunday, when it's closed most weeks.
 planb: Vatican sold out? An early-entry guided visit is booked instead.
 == Days 4–5 | Florence | The Renaissance, <em>up close</em>
 - Day 4 | Fast train to Florence | About 1.5 hours. The Duomo, then the Ponte Vecchio at sunset.
 - Day 5 | The Uffizi and the David | Both booked ahead, with a long lunch in the Oltrarno in between.
-note: Book the Duomo climb as soon as your dates are fixed. It sells out first.
+note: Book the Duomo climb as soon as your dates are fixed, and keep the Uffizi and the David off a Monday, when both are closed.
 == Days 6–7 | Venice | Canals, <em>early and late</em>
 - Day 6 | Fast train to Venice | About 2 hours. St Mark's, then vaporetto 1 down the Grand Canal.
 - Day 7 | Venice at dawn, fly home | A last walk before the day visitors arrive.

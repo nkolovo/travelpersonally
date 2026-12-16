@@ -18,16 +18,17 @@ meta: 10 days · Rome, Florence, Val d'Orcia, Amalfi Coast
 - Day 1 | Arrive and walk | The Pantheon, Piazza Navona and the Trevi Fountain after dark.
 - Day 2 | Ancient Rome | The Colosseum, the Forum and the Palatine on one timed ticket.
 - Day 3 | The Vatican | Museums at opening time, St Peter's, dinner in Trastevere.
+note: Plan the Vatican for any day but Sunday, when it's closed most weeks.
 planb: Vatican sold out? An early-entry guided visit is booked instead.
 == Days 4–5 | Florence | The Renaissance, <em>up close</em>
 - Day 4 | Fast train to Florence | About 1.5 hours. The Duomo and the Ponte Vecchio.
-- Day 5 | The Uffizi and the David | Both booked ahead. Sunset at Piazzale Michelangelo.
+- Day 5 | The Uffizi and the David | Both booked ahead, and both closed on Mondays. Sunset at Piazzale Michelangelo.
 == Days 6–7 | Tuscany | Cypress roads and <em>wine country</em>
 - Day 6 | Pick up a car | Siena's Piazza del Campo, then a farm stay in the Val d'Orcia.
 - Day 7 | Hill towns and Brunello | Pienza, Montepulciano and a family winery in Montalcino.
 note: Return the car at Chiusi or Florence and take the train south. Never drive into Rome.
 == Days 8–10 | Amalfi Coast | Lemons, cliffs and <em>the sea</em>
-- Day 8 | Train to Naples, transfer to the coast | Check in at Positano, Amalfi or Ravello.
+- Day 8 | Train to Naples, transfer to the coast | A long travel day: car back at Chiusi, about 2.5 hours by train, then 1.5 hours to Positano, Amalfi or Ravello.
 - Day 9 | A day on a boat | Swimming in the coves, lunch at a beach restaurant.
 - Day 10 | The Path of the Gods, then home | A morning walk, then fly home from Naples.
 [[/itinerary]]
