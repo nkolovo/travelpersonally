@@ -237,6 +237,66 @@ def card(p, meta, href_prefix, img_src, img_prefix):
 PER_PAGE = 9  # cards per blog index page (per filter)
 
 
+def byline(country, brand, prefix):
+    """The visible author line. Must name the same author as post_jsonld."""
+    name = PLANNERS.get(country, (None, None))[0]
+    if name:
+        return f'By <a href="{prefix}{country}/#planners"><strong>{esc(name)}</strong></a>, our {esc(country.title())} planner'
+    return f"By the <strong>{brand}</strong> {esc(country.title())} team"
+
+
+def post_jsonld(p, meta, url, site, brand, img_src):
+    """BlogPosting + BreadcrumbList for a post (Google Article and Breadcrumb rich results).
+    The author matches the visible byline: the country's named planner, else the company.
+    "updated" in blog_posts.py (YYYY-MM-DD) sets dateModified; it defaults to "date"."""
+    org = {"@type": "Organization", "@id": site + "/#org", "name": brand, "url": site + "/",
+           "logo": {"@type": "ImageObject", "url": site + "/images/logo-512.png", "width": 512, "height": 512}}
+    name = PLANNERS.get(p["country"], (None, None))[0]
+    author = ({"@type": "Person", "name": name, "url": f"{site}/{p['country']}/#planners",
+               "jobTitle": f"{p['country'].title()} trip planner", "worksFor": {"@id": site + "/#org"}}
+              if name else org)
+    images = [absolute(img_src(p["hero"], 1920, ""), site)]
+    images += [absolute(img_src(im, 1200, ""), site) for im in dict(p["figures"]).values()]
+    post = {
+        "@context": "https://schema.org", "@type": "BlogPosting",
+        "headline": meta["title"], "description": meta["description"],
+        "image": list(dict.fromkeys(images)),
+        "datePublished": p["date"], "dateModified": p.get("updated", p["date"]),
+        "author": author, "publisher": org,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "isPartOf": {"@type": "Blog", "@id": site + "/blog/#blog"},
+        "articleSection": p["country"].title(), "inLanguage": "en",
+    }
+    crumbs = {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": site + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": site + "/blog/"},
+            {"@type": "ListItem", "position": 3, "name": meta["title"], "item": url},
+        ],
+    }
+    return [post, crumbs]
+
+
+def index_jsonld(order, site, brand):
+    """Blog + BreadcrumbList for blog/index.html."""
+    blog = {
+        "@context": "https://schema.org", "@type": "Blog", "@id": site + "/blog/#blog",
+        "name": f"{brand} travel guides", "url": site + "/blog/", "inLanguage": "en",
+        "publisher": {"@id": site + "/#org"},
+        "blogPost": [{"@type": "BlogPosting", "headline": meta["title"], "url": f"{site}/blog/{p['slug']}/",
+                      "datePublished": p["date"]} for p, meta, _ in order],
+    }
+    crumbs = {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": site + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": site + "/blog/"},
+        ],
+    }
+    return "\n".join(f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>' for d in (blog, crumbs))
+
+
 def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asset_v):
     """Write blog/<slug>/index.html for every post and blog/index.html. Returns the URLs for the sitemap."""
     posts = {p["slug"]: (p, *read_post(p["slug"], root)) for p in BLOG_POSTS}
@@ -283,14 +343,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
             urls.append(url)
         country = p["country"].title()
         related = "\n".join(card(posts[r][0], posts[r][1], "../", img_src, prefix) for r in p["related"])
-        ld = {
-            "@context": "https://schema.org", "@type": "BlogPosting", "headline": meta["title"],
-            "description": meta["description"], "datePublished": p["date"], "dateModified": p["date"],
-            "mainEntityOfPage": url, "image": absolute(img_src(hero, 1920, ""), site),
-            "author": {"@type": "Organization", "name": brand, "url": site + "/"},
-            "publisher": {"@type": "Organization", "name": brand, "url": site + "/",
-                          "logo": {"@type": "ImageObject", "url": site + "/images/favicon.png"}},
-        }
+        ld = post_jsonld(p, meta, url, site, brand, img_src)
         page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -304,12 +357,12 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <meta property="og:title" content="{esc(meta["meta_title"])}"/>
 <meta property="og:description" content="{esc(meta["description"])}"/>
 <meta property="og:url" content="{url}"/>
-<meta property="og:image" content="{esc(ld["image"])}"/>
+<meta property="og:image" content="{esc(ld[0]["image"][0])}"/>
 <link rel="icon" href="{prefix}images/favicon.png"/>
 <link rel="apple-touch-icon" href="{prefix}images/apple-touch-icon.png"/>
 {fonts}
 <link rel="stylesheet" href="{prefix}css/site.css?v={asset_v}"/>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+{"".join(f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>' + chr(10) for d in ld).rstrip()}
 </head>
 <body>
 <!-- Generated by tools/build_pages.py from tools/blog/{slug}.md and tools/blog_posts.py. Edit those, not this file. -->
@@ -322,7 +375,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
     <p class="post-crumbs"><a href="../">Blog</a> · <a href="{prefix}{p["country"]}/">{country}</a></p>
     <span class="eyebrow">{country} travel guide</span>
     <h1>{esc(meta["title"])}</h1>
-    <p class="post-meta"><span>By the <strong>{brand}</strong> {country} team</span><span>{nice_date(p["date"])}</span><span>{read_minutes(md)} min read</span></p>
+    <p class="post-meta"><span>{byline(p["country"], brand, prefix)}</span><span>{nice_date(p["date"])}</span><span>{read_minutes(md)} min read</span></p>
   </div>
 </header>
 <figure class="post-hero">
@@ -378,6 +431,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
 {fonts}
 <link rel="stylesheet" href="../css/site.css?v={asset_v}"/>
+{index_jsonld(order, site, brand)}
 </head>
 <body>
 <!-- Generated by tools/build_pages.py from tools/blog/*.md. Edit those, not this file. -->
