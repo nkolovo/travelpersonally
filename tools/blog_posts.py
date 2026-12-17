@@ -379,7 +379,7 @@ BLOG_POSTS = [
      "itinerary": [KOULES, RETHYMNO, CHANIA, BALOS, SAMARIA, CHANIA_HARBOUR, CHANIA, ELAFONISI, RETHYMNO],
      "related": ["crete-vs-santorini", "rhodes-vs-crete", "corfu-vs-crete"]},
     {"slug": "things-to-do-in-thessaloniki", "country": "greece", "date": "2026-12-16", "hero": WHITE_TOWER_NIGHT,
-     "figures": [("1. Walk the waterfront", WHITE_TOWER), ("2. See the Rotunda", ROTUNDA), ("7. Stand in", ARISTOTELOUS), ("9. Eat mezedes", LADADIKA),
+     "figures": [("1. Walk the waterfront", WHITE_TOWER), ("2. See the Rotunda", ROTUNDA), ("7. Stroll in", ARISTOTELOUS), ("9. Eat mezedes", LADADIKA),
                  ("10. See the Bey Hamam", BEY_HAMAM), ("Day trips from Thessaloniki", POPPIES_PELLA)],
      "links": [("Athens vs Thessaloniki", "athens-vs-thessaloniki"), ("best time to visit Greece", "best-time-to-visit-greece")],
      "related": ["athens-vs-thessaloniki", "greece-road-trip", "is-athens-worth-visiting"]},

@@ -60,7 +60,7 @@ The south coast has Milos's best sandy beaches: **Tsigrado**, a tiny cove reache
 
 - **3 days:** Plaka, the Kleftiko boat, and one day for Sarakiniko and the beaches.
 - **4 days:** the itinerary above, our favourite for a first visit.
-- **5 to 7 days:** slow down, add a day trip to the nearby island of Kimolos, or a second boat day.
+- **5 to 7 days:** slow down, add a day trip to the nearby island of Kimolos, or a second boat or sea kayaking day.
 
 ## Getting to and around Milos
 
@@ -68,7 +68,7 @@ Milos has a small airport with short flights from Athens, and ferries from Pirae
 
 **Where to stay:** Plaka and Trypiti for views and village life, Adamas for convenience, Pollonia for a quiet fishing-village feel and good restaurants.
 
-**When to go:** June and September are ideal. July and August are busiest. Many places close from late October to April. Our guide to the best time to visit Greece has all the details.
+**When to go:** June and September are ideal. July and August are busiest, though that matters less here because the island isn't overdeveloped. Many places close from late October to April. Our guide to the best time to visit Greece has all the details.
 
 Torn between islands? Our guide to Milos vs Santorini compares the two, and Milos is one of our best Greek islands for couples.
 

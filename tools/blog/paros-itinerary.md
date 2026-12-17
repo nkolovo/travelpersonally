@@ -7,7 +7,7 @@ keyword: paros itinerary
 
 This Paros itinerary gives you four days on the island at the centre of the Cyclades: a day in the old port town of Parikia, a day in the fishing harbour of Naoussa and its granite-boulder beaches, a day in the mountain village of Lefkes and along the east coast, and a day on Antiparos, the little island next door. Paros has the whitewashed lanes and blue doors of the postcards, good beaches, excellent food and lively evenings, without the prices or the crowds of its famous neighbours. It's the island that does almost everything well and is far too polite to brag about it.
 
-Paros is also the easiest island to reach in the Cyclades. Almost every ferry from Athens stops here, which makes it a perfect first or second stop on an island-hopping trip. Here's the four-day plan our Greece planner, Christos, builds most often.
+Paros is an easy island to reach in the Cyclades. Almost every ferry from Athens stops here, which makes it a perfect first or second stop on an island-hopping trip. Here's the four-day plan our Greece planner, Christos, builds most often.
 
 ## Paros itinerary at a glance
 
@@ -49,11 +49,11 @@ Drive up to Lefkes, the old capital, hidden in the hills to keep it safe from pi
 
 **A local tip:** the Byzantine path is mostly downhill from Lefkes. Arrange a taxi back from Prodromos or have someone drop the car down for you, rather than climbing back up in the midday heat.
 
-**We can arrange this:** a local guide for the Byzantine path, and a private boat around Antiparos with swimming stops and lunch on board.
+**We can arrange this:** a local guide for the Byzantine path, with a driver waiting for you in Prodromos, and transfers to and from the port.
 
 ### Day 4: Antiparos
 
-Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten minutes away. It's a smaller, sleepier island with a single village, a handful of beaches and the cave of Antiparos, a deep cavern full of stalactites where visitors have been carving their names since antiquity. Swim at one of the beaches near the village, and have dinner on Antiparos before the last ferry back.
+Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten minutes away. It's a smaller, sleepier island with a single village, a handful of beaches and the cave of Antiparos, a deep cavern full of stalactites where visitors have been carving their names since antiquity. Swim at one of the beaches near the village, and have dinner on Antiparos before the last ferry back. For the most memorable day, book a private sail or a rib boat cruise.
 
 ## How many days in Paros?
 
@@ -64,7 +64,7 @@ Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten
 ## Paros travel tips
 
 - **Where to stay:** Naoussa for restaurants and evenings, Parikia for convenience and the port, Lefkes for a quiet village, the east coast for beaches.
-- **Getting around:** rent a car or a scooter. Buses link Parikia and Naoussa with the main beaches and villages.
+- **Getting around:** rent a car or a scooter. Buses link Parikia and Naoussa with the main beaches and villages. A private island tour lets you see the most in a day, and leaves more time for the beaches and towns.
 - **Getting there:** ferries from Piraeus and Rafina, and from almost every island in the Cyclades. There are also short flights to Athens.
 - **When to go:** late May to June and September for warm water and fewer crowds. July and August are busy, lively and windy. Our guide to the best time to visit Greece goes through every month.
 

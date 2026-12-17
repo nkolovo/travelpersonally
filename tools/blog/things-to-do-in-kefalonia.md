@@ -5,7 +5,7 @@ description: The best things to do in Kefalonia, from Myrtos beach and Melissani
 keyword: things to do in kefalonia
 ---
 
-The best things to do in Kefalonia are mostly outdoors: swimming at Myrtos, rowing across the underground lake of Melissani, walking through fir forests on Mount Ainos and eating slowly in the harbour of Fiskardo. Kefalonia is the largest of the Ionian islands, mountainous and green, with beaches of white pebbles that turn the sea an almost unreasonable shade of blue. It's an island for people who like a little space. Even in August, you can drive for half an hour and meet nobody but goats, who regard the roads as theirs and are, legally speaking, not wrong.
+The best things to do in Kefalonia are mostly outdoors: swimming at Myrtos, rowing across the underground lake of Melissani, walking through fir forests on Mount Ainos and eating slowly in the harbour of Fiskardo. Kefalonia is the largest of the Ionian islands, mountainous and green, with beaches of white pebbles that turn the sea an almost unreasonable shade of blue. It's an island for people who like a little space. Even in August, you can drive for half an hour and meet nobody but goats, who regard the roads as theirs and are, legally speaking, correct.
 
 Most of the island was rebuilt after the great earthquake of 1953, so its villages are newer than on other islands. Fiskardo, in the north, survived and still has its old Venetian houses. What Kefalonia lacks in old towns, it makes up for in landscape. Here are the twelve things our Greece planner, Christos, sends every first-time visitor to do, followed by a three-day plan.
 
@@ -63,7 +63,7 @@ On the Paliki peninsula near Lixouri, a long beach of red-gold sand below white 
 
 ## 3 days in Kefalonia
 
-Three days is enough for a first taste of the island. Stay in the centre, near Sami or Agia Efimia, so that the north and south are both within reach.
+Three days is enough for a first taste of the island, just about. Stay in the centre, near Sami or Agia Efimia, so that the north and south are both within reach.
 
 [[itinerary]]
 title: Three days on Kefalonia
@@ -88,7 +88,7 @@ With five days or more, add a full day on Ithaca, a day on the Paliki peninsula 
 ## When to visit Kefalonia
 
 - **May, June and September** are ideal: warm, green and quiet.
-- **July and August** are hot and busy, especially at Myrtos and Melissani. Go early or late in the day.
+- **July and August** are warmer and busier, but the Ionian sea is at its most inviting.
 - **October** is still warm enough to swim, but many hotels and tavernas begin to close.
 
 Kefalonia has an airport with direct flights from much of Europe in summer, and flights to Athens all year. There are also ferries to Kyllini in the Peloponnese, and to Ithaca and Lefkada. You'll need a car: the island is big, the roads are mountainous and the buses are few. Our guide to the best time to visit Greece covers each month in detail.

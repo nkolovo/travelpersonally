@@ -14,8 +14,8 @@ Mykonos has a reputation, and it has worked hard for it. Yes, there are beach cl
 [[itinerary]]
 title: Three days on Mykonos
 meta: 3 days · Mykonos Town, Delos and the south coast, Ano Mera and the north
-== Day 1 | Mykonos Town | Lanes, windmills <em>and Little Venice</em>
-- 09:00 | The old town before the crowds | Lose yourself in the lanes of Chora, find Panagia Paraportiani.
+== Day 1 | Mykonos Town | Narrow alleys, windmills <em>and Little Venice</em>
+- 09:00 | The old town before the crowds | Lose yourself in the whitewashed alleys of Chora, find Panagia Paraportiani.
 - 13:00 | Lunch and a siesta | Somewhere shady, then back to the hotel through the midday heat.
 - 18:30 | The windmills and Little Venice | Sunset from the windmills, then a drink on the water's edge.
 - 21:30 | Dinner in town | Late, the way Mykonos does it.
@@ -24,6 +24,7 @@ note: Little Venice is packed at sunset. Watch it from the windmills instead and
 - 09:00 | Boat to Delos | Birthplace of Apollo, and one of the great ancient sites of Greece.
 - 13:30 | South-coast beach | Lunch and a swim at Ornos or Agios Ioannis.
 - 18:00 | Beach club or quiet sunset | Your call. The south coast has both.
+note: A small-group sailing cruise can combine Delos with a swim in the clear blue water.
 planb: Rough sea and no boats to Delos? It moves to day 3 and the beach day comes forward.
 == Day 3 | Ano Mera and the north | The Mykonos <em>most people miss</em>
 - 10:00 | Ano Mera | The village square and the monastery of Panagia Tourliani.
@@ -33,7 +34,7 @@ planb: Rough sea and no boats to Delos? It moves to day 3 and the beach day come
 
 ### Day 1: Mykonos Town
 
-Start early, before the cruise ships unload, and wander through the lanes of Chora, the old town, a whitewashed maze designed to confuse pirates and now equally effective on tourists. Find Panagia Paraportiani, a church made of five chapels piled together that looks like it was sculpted rather than built. Rest in the afternoon, then walk up to the windmills for sunset over Little Venice, where the old captains' houses hang right over the sea. Have dinner late. On Mykonos, a 10 pm table is early.
+Start early, before the cruise ships unload, and wander through the lanes of Chora, the old town, a whitewashed maze designed to confuse pirates and now equally effective on tourists. Find Panagia Paraportiani, a church made of five chapels piled together that looks like it was sculpted rather than built. Rest in the afternoon, then walk up to the windmills for sunset over Little Venice, where the old captains' houses hang right over the sea. Have dinner late.
 
 ### Day 2: Delos and the south-coast beaches
 
@@ -45,7 +46,7 @@ Take the morning boat from the old harbour to Delos, the island where Apollo and
 
 ### Day 3: Ano Mera and the north coast
 
-Drive inland to Ano Mera, the island's only other village, and sit in its square near the sixteenth-century monastery of Panagia Tourliani. Then head to the north coast, where the beaches are wild and the wind keeps the crowds down: Fokos, with one excellent taverna, or Agios Sostis. Finish at the Armenistis lighthouse on the north-west tip for sunset, away from the crowds in town.
+Head inland to Ano Mera, the island's only other village, and sit in its square near the sixteenth-century monastery of Panagia Tourliani. Then head to the north coast, where the beaches are wild and the wind keeps the crowds down: Fokos, with one excellent taverna, or Agios Sostis. Finish at the Armenistis lighthouse on the north-west tip for sunset, away from the crowds in town.
 
 ## Mykonos travel guide
 
@@ -62,7 +63,7 @@ The **south coast** is sheltered from the summer wind and has the famous beaches
 
 ### Getting around Mykonos
 
-Mykonos is small, but taxis are few and in high demand in summer. Book transfers in advance, or rent a car or a small buggy for a day or two. Buses connect town to the main beaches, and water taxis run along the south coast from Platis Gialos. In town, walk: cars can't get into the old town.
+Mykonos is small, but taxis are few and in high demand in summer. Book transfers in advance. Buses connect town to the main beaches, and water taxis run along the south coast from Platis Gialos. In town, walk: cars can't get into the old town. We wouldn't rent a car here: parking is too much hassle.
 
 ### How many days in Mykonos?
 
@@ -71,9 +72,9 @@ Two to three days is right for most travellers, and it's usually one stop on a l
 ### When to go to Mykonos
 
 - **Late May to June** and **September** are the best: warm sea, lively evenings, fewer crowds.
-- **July and August** are the peak: hottest, busiest, most expensive, and the windiest.
+- **July and August** are the peak: hottest, busiest, most expensive, wildest and windiest.
 - **October** is quiet and pleasant, and many places close by the end of the month.
-- **November to April**, most hotels, restaurants and beach clubs are closed.
+- **November to April**, most hotels, restaurants and beach clubs are closed, but some people like it that way.
 
 Our guide to the best time to visit Greece goes through each month.
 

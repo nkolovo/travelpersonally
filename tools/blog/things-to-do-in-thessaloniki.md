@@ -5,7 +5,7 @@ description: The best things to do in Thessaloniki: the White Tower, the Rotunda
 keyword: things to do in thessaloniki
 ---
 
-The best things to do in Thessaloniki are a mix of 2,300 years of history and a great deal of eating: Roman arches and Byzantine churches, an Ottoman bathhouse and a fortress on the hill, morning bougatsa, long lunches of mezedes and a seafront walk at sunset with half the city. Greece's second city is younger than Athens, more relaxed, a little cheaper and, if you ask anyone who lives there, the place where Greeks really know how to eat. People in Athens will dispute this. They will dispute it at length, and then come to Thessaloniki for the weekend.
+The best things to do in Thessaloniki are a mix of 2,300 years of history and a great deal of eating: Roman arches and Byzantine churches, an Ottoman bathhouse and a fortress on the hill, morning bougatsa, long lunches of mezedes and a seafront walk at sunset with half the city. Greece's second city is younger than Athens, more relaxed, a little less expensive and, if you ask anyone who lives there, the place where Greeks really know how to eat. People in Athens will dispute this. They will dispute it at length, and then come to Thessaloniki for the weekend.
 
 Thessaloniki was founded in 315 BC and named after Alexander the Great's half-sister. It was the second city of the Byzantine Empire, a great Ottoman port and, for centuries, one of the largest Jewish cities in Europe. All of it is layered into one compact, walkable city on a bay, with Mount Olympus visible across the water on clear days. Here's what our Greece planner, Christos, tells every first-time visitor to do.
 
@@ -31,11 +31,11 @@ The upper town is the old quarter that survived the great fire of 1917: steep la
 
 Thessaloniki's signature breakfast is bougatsa, filo pastry filled with custard cream and dusted with icing sugar and cinnamon, or filled with cheese or minced meat. Eat it hot from a bougatsa shop in the morning, with a coffee. Then have a koulouri, the sesame bread ring, for later.
 
-### 6. Shop at the Kapani and Modiano markets
+### 6. Shop and have a morning coffee at the Kapani and Modiano markets
 
 The city's old markets are noisy, colourful and delicious: fishmongers, butchers, spices, olives, cheese and little eateries. Have a mid-morning snack in Kapani, then look into the restored Modiano covered market nearby.
 
-### 7. Stand in Aristotelous Square
+### 7. Stroll in Aristotelous Square
 
 The grand square that opens onto the sea, designed after the 1917 fire, lined with arcaded buildings and cafés. It's the heart of the city for protests, celebrations, New Year and simply meeting friends.
 
@@ -67,13 +67,13 @@ The oldest Ottoman bathhouse in the city, built in 1444, with beautiful domes an
 - **Mount Olympus and Dion.** The home of the gods and the ancient sacred city at its foot, about an hour and a half away.
 - **Meteora.** Possible as a long day trip, about three hours each way, but much better with a night there.
 
-**We can arrange this:** a private guide for the city's Roman and Byzantine monuments, a food walk through the markets, and a driver-guide for Vergina or Mount Olympus.
+**We can arrange this:** a private guide for the city's Roman and Byzantine monuments, and a driver-guide for Vergina or Mount Olympus.
 
 ## How many days in Thessaloniki?
 
-Two days is enough for the city's highlights and to eat very well. Three or four lets you add Vergina, Halkidiki or Mount Olympus. Thessaloniki has its own airport with direct flights from much of Europe, and is connected to Athens by train, about four hours, and by short flights. Our guide to Athens vs Thessaloniki compares the two cities if you're choosing between them.
+Two days is barely enough for the city's highlights and to eat very well. Three or four lets you add Vergina, Halkidiki or Mount Olympus. Thessaloniki has its own airport with direct flights from much of Europe, and is connected to Athens by train, about four hours, and by short flights. Our guide to Athens vs Thessaloniki compares the two cities if you're choosing between them.
 
-**A local tip:** Thessaloniki is a city of late dinners and long evenings. Do as the locals do: lunch late, rest, walk the seafront at sunset, and don't sit down to dinner before 9 pm.
+**A local tip:** Thessaloniki is a city of late dinners and long evenings. Do as the locals do: lunch late, rest, walk the seafront at sunset, and don't sit down to dinner before 9 pm. And plan a private walking tour of the traditional food markets: you won't regret it.
 
 **When to go:** spring and autumn are perfect. Summers are hot and many locals head for Halkidiki at weekends. Winter is mild and the city is at its most local, with cosy tavernas and Christmas lights. Our guide to the best time to visit Greece goes through each month.
 
