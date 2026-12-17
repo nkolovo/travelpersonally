@@ -1,119 +1,112 @@
 ---
 title: Things to do in Italy: 20 experiences worth planning a trip around
 meta_title: Things to Do in Italy: 20 Experiences Worth the Trip
-description: The best things to do in Italy, from the Colosseum and the Uffizi to boat days on the Amalfi Coast, Etna's vineyards, cooking classes and the Dolomites.
+description: The best things to do in Italy, from the Colosseum and the Uffizi to boat days on the Amalfi Coast, family wineries, pasta classes and the Dolomites.
 keyword: things to do in italy
 ---
 
-The best things to do in Italy are a mix of the famous and the everyday: standing under the dome of the Pantheon, yes, but also a long lunch at a farm in Tuscany, a boat on the Amalfi Coast and an evening *passeggiata* with half the town. This is our list of twenty experiences, from the great sights to the small pleasures, that we'd plan a trip around.
+The best things to do in Italy are a mixture of the famous and the everyday: standing beneath the dome of the Pantheon, taking a boat along the Amalfi Coast, enjoying lunch at a farmhouse in Tuscany and joining the evening *passeggiata* in a town square.
 
-Italy has more UNESCO World Heritage Sites than any other country, and hands them out with a generosity that borders on showing off. You could spend a lifetime seeing them, and many people have tried. But the moments people remember are often simpler: a perfect espresso at a bar counter, a plate of pasta in a village trattoria, a swim below a cliff. We've grouped the list so you can pick what suits you.
+Italy has more UNESCO World Heritage Sites than any other country, and hands them out with a generosity that borders on showing off. You could spend a lifetime seeing them, and many people have tried. But the moments travellers remember are often simpler: a perfect espresso at a bar counter, a plate of pasta in a village trattoria or a swim below a cliff.
 
-## Things to do in Italy: the great sights
+Here are twenty experiences worth planning a trip around.
 
-### 1. The Colosseum and the Roman Forum, Rome
+## Things to do in Italy: the great cultural experiences
 
-Nearly two thousand years old and still astonishing, which is more than can be said for most stadiums. Book a timed ticket, go at opening time, and walk on through the Forum and up the Palatine Hill. Our list of the [things to do in Rome](../things-to-do-in-rome/) has the rest of the city.
+### 1. Explore the Colosseum in Rome
 
-### 2. The Vatican Museums and the Sistine Chapel
+The great amphitheatre is one of the most extraordinary monuments of the ancient world. Visit with a private archaeological guide who can explain the spectacles, engineering and social history behind the stones.
 
-Michelangelo's ceiling at the end of one of the greatest art collections on earth. Book the first slot of the day.
+### 2. Discover the Vatican Museums
 
-### 3. The Uffizi and Michelangelo's David, Florence
+The collections are immense, but the Sistine Chapel alone is worth the visit. A knowledgeable guide can arrange tickets and select a suitable visiting time, making the experience much more rewarding.
 
-The Renaissance in two museums: Botticelli's *Birth of Venus* and *Primavera* in the Uffizi, and the David in the Accademia. See our guide to the [things to do in Florence](../things-to-do-in-florence/).
+### 3. See Florence through its Renaissance masterpieces
 
-### 4. The Grand Canal, Venice
+The Uffizi Gallery, Michelangelo's David and Brunelleschi's dome are essential experiences. A private art guide can help you understand the extraordinary concentration of artistic genius in this small city.
 
-Ride vaporetto line 1 from the station to St Mark's, past the palaces of the Grand Canal. Then get lost in the lanes, which is the whole point of Venice. Our [1 week Italy itinerary](../1-week-italy-itinerary/) pairs Venice with Rome and Florence.
+### 4. Visit the Doge's Palace in Venice
 
-### 5. The Last Supper, Milan
+The palace tells the story of the Venetian Republic, its wealth, its political power and its complicated relationship with the sea. Combine it with St Mark's Basilica and a walk through the quieter districts.
 
-Leonardo's masterpiece, on the wall of a convent refectory, seen in small groups for fifteen minutes. Tickets sell out weeks ahead. Our list of the [things to do in Milan](../things-to-do-in-milan/) has more.
+### 5. Explore Pompeii
 
-### 6. Pompeii
+The ancient city offers an astonishing glimpse of Roman life interrupted by the eruption of Vesuvius. A private archaeological guide brings its houses, streets and public buildings to life.
 
-A Roman city buried by Vesuvius in 79 AD and frozen in time: streets, houses, bakeries and frescoes. Bring a guide and water.
+### 6. Stand before the Greek temples at Agrigento
 
-## The landscapes
+The Valley of the Temples in Sicily is one of the most impressive archaeological sites in the Mediterranean. The scale and preservation of the ancient buildings are remarkable.
 
-### 7. The Amalfi Coast by boat
+## Landscapes and the outdoors
 
-The coast is best seen from the water: a day on a boat, swimming in coves and stopping for lunch at a beach restaurant you can only reach by sea. See our [Amalfi Coast itinerary](../amalfi-coast-itinerary/), and go in June or September if you can: the [best time to visit Italy](../best-time-to-visit-italy/) explains why.
+### 7. Take a private boat along the Amalfi Coast
 
-**We can arrange this:** a private guide for the Colosseum and the Vatican, and a private boat with a skipper on the Amalfi Coast.
+See Positano, Amalfi and the dramatic coastline from the water. Stop for swimming, explore hidden coves and enjoy lunch beside the sea.
 
-### 8. The Val d'Orcia, Tuscany
+### 8. Walk the Path of the Gods
 
-Cypress-lined roads, golden hills and hilltop towns like Pienza and Montepulciano. Stay at a farm and do nothing at all for a day. Our [10 day Italy itinerary](../10-day-italy-itinerary/) gives the Tuscan countryside two nights.
+This famous trail high above the Amalfi Coast offers extraordinary views. A local guide can help with the route and a private transfer can coordinate the start and finish.
 
-### 9. The Cinque Terre
+### 9. Hike in the Dolomites
 
-Five fishing villages clinging to the cliffs of the Ligurian coast, linked by trains, boats and walking paths.
+From Seceda to Tre Cime di Lavaredo, the mountains offer some of Europe's most spectacular walking. Choose a guide and route suited to your fitness and the season.
 
-### 10. The Dolomites
+### 10. Explore the Cinque Terre by train and on foot
 
-Jagged limestone peaks, green meadows and mountain huts serving strudel. Walk around the Tre Cime di Lavaredo or along the ridge at Seceda. See our [Dolomites itinerary](../dolomites-itinerary/).
+The five villages of Liguria are linked by local railway services and walking paths. Spend time in each village, enjoy the sea views and stop for focaccia and pesto.
 
-### 11. Lake Como
+### 11. Discover Lake Como by boat
 
-Villas, gardens and old wooden boats, under the mountains. Stay in Bellagio or Varenna and travel by ferry.
+Visit Bellagio, Varenna and the great lakeside villas by ferry or private boat. The landscape is particularly beautiful from the water.
 
-### 12. Mount Etna, Sicily
+### 12. Spend a day in the Tuscan countryside
 
-Europe's highest active volcano. Walk among the craters with a guide, then taste the wines grown in its black soil. Our [Sicily itinerary](../sicily-itinerary/) has more of the island.
+Explore the rolling hills, vineyards and medieval villages of the Val d'Orcia or Chianti. A private driver makes it easy to combine several stops and enjoy a winery tasting.
 
-## Food and wine
+**We can arrange this:** private archaeological and art guides with the tickets booked, a private boat with a skipper on the Amalfi Coast or Lake Como, and a driver for a day of family wineries.
 
-### 13. Take a cooking class
+## Food, wine and local life
 
-Make pasta by hand with a local cook, in a farmhouse in Tuscany, a lemon grove on the Amalfi Coast or a home in Bologna, then eat what you made.
+### 13. Take a pasta-making class
+
+Learn to prepare fresh pasta with a local cook, perhaps in a Tuscan farmhouse or a family home in Bologna. It is an enjoyable way to understand regional food traditions.
 
 ### 14. Visit a family winery
 
-Taste Brunello in Montalcino, Barolo in the Langhe or Nerello Mascalese on Etna, ideally with the family who made it.
-
-**We can arrange this:** the cooking class, in a city kitchen or a country farmhouse, and the family winery to go with it.
+Choose an estate in Montalcino, the Langhe, Chianti or on the slopes of Etna. Arrange a tasting and, if possible, lunch with the people who make the wine.
 
 ### 15. Eat pizza in Naples
 
-In Naples, pizza is less a meal than a matter of civic pride, and after your first one you'll understand why. Soft, blistered and simple, from a wood-fired oven, for a few euros.
+Pizza is not merely a meal here; it is a matter of civic identity. Try a traditional pizzeria and decide for yourself whether the Neapolitans have a point.
 
-### 16. Go for aperitivo
+### 16. Taste Parmigiano Reggiano and traditional balsamic vinegar
 
-In the early evening, Italians meet for a spritz or a glass of wine with snacks. In Milan, Venice and Turin, aperitivo is practically a religion.
+Emilia-Romagna is the home of some of Italy's most celebrated food products. A guided visit to a producer reveals the care and time involved in making them.
 
-## Small towns and slow travel
+### 17. Explore a local food market
 
-### 17. Sleep in a trullo in Puglia
+Markets are a wonderful way to understand what is in season and how people actually eat. Visit with a local food guide and sample regional specialities.
 
-The cone-roofed stone houses of Alberobello and the Itria Valley, among olive groves. See our [Puglia itinerary](../puglia-itinerary/).
+### 18. Enjoy aperitivo in Milan
 
-### 18. Walk the Sassi of Matera
+The early evening ritual of a drink and small plates is part of Milanese life. The Navigli district is particularly atmospheric.
 
-Ancient cave homes carved into a ravine, now restored as hotels and restaurants. Magical at night.
+### 19. Discover Sicily's street food
 
-### 19. Join the passeggiata
+Try *arancini*, *panelle*, *sfincione* and *cannoli* in Palermo or Catania. The island's food reflects centuries of Greek, Arab, Norman and Spanish influence.
 
-The evening stroll, when the whole town puts on its good clothes and walks up and down the main street, going nowhere in particular and enjoying it enormously. Every town in Italy has one.
+### 20. Spend an evening in a neighbourhood trattoria
 
-### 20. Watch a festival
+Choose a restaurant away from the busiest tourist streets, order a few local dishes and allow dinner to take its time. This is often the experience that stays with you longest.
 
-From the Palio horse race in Siena to the Easter processions of Sicily and the lemon festivals of the south, Italy's calendar is full of local festivals. Ask your planner what's on during your dates.
+## Making it all work
 
+These experiences are spread across a large country, so the best itinerary groups them geographically. High-speed trains connect major cities, while private transfers link airports and railway stations with hotels. Private drivers are useful for countryside days, winery visits and places that are difficult to reach by public transport.
 
-## Why a local planner makes such a difference in Italy
-
-Italy has too many things to do for one trip. Choosing the right ones, and doing them well, is where a local planner helps.
-
-- **The right hotels, not just available ones.** A city hotel you can walk home to, a farm stay with a great kitchen, a sea-view room on the coast: chosen for your trip.
-- **The best local drivers and guides.** Guides who bring Rome's ruins to life, drivers for the wine country, skippers who know every cove.
-- **Experiences beyond the standard tour.** A cooking class in a farmhouse, a family winery, a local festival on your dates.
-- **A trip designed around you.** Art, food, landscapes or slow travel: we plan the route around you.
-- **Help while you're travelling.** If plans change, you'll have someone in Italy to call.
+Local guides can arrange attraction tickets and choose suitable visiting times. Your travel planner can also recommend hotels in the right locations and coordinate special experiences such as cooking classes, private boats and winery visits.
 
 ## How to fit it all in
 
-You can't do everything on this list in one trip, and you shouldn't try. Italians have made an art of taking their time, and a visitor who rushes has rather missed the lesson. Most first visits combine two or three regions, and our [2 week Italy itinerary](../2-week-italy-itinerary/) shows how to fit the classics together.
+The best Italian holiday is not the one with the most stops. It is the one that leaves enough time to enjoy them. Most first visits combine two or three regions, and our [2 week Italy itinerary](../2-week-italy-itinerary/) shows how to fit the classics together.
 
 Not sure where to start? [Tell our Italy planner what you'd love to do in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for a trip built around it. The first conversation is free and there's no commitment.
