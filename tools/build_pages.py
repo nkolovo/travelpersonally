@@ -134,7 +134,7 @@ def face_of(p):
 
 
 def bio_html(bio, indent="          "):
-    return "\n".join(f'{indent}<p class="planner-bio">{esc(t.strip())}</p>' for t in bio.split("\n\n"))
+    return "\n".join(f'{indent}<p class="planner-bio">{esc(t.strip())}</p>' for t in bio.split("\n\n") if t.strip())
 
 
 def planner_cards(c):
@@ -148,8 +148,7 @@ def planner_cards(c):
         <div>
           <h3>{esc(p["name"])}</h3>
           <div class="planner-region">{esc(p["region"])}</div>
-{bio_html(p["bio"])}
-          <a href="#start" class="btn">Plan with {esc(p["name"])} <span class="arrow">→</span></a>
+{bio_html(p.get("bio", "")) + chr(10) if p.get("bio") else ""}          <a href="#start" class="btn">Plan with {esc(p["name"])} <span class="arrow">→</span></a>
         </div>
       </article>''')
     if not out:

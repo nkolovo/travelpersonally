@@ -38,9 +38,6 @@ CHRIS = {"name": "Christos", "short": "Christos", "initials": "C", "color": "p1"
                 "I specialize in all things Greek! Whether it is for a romantic honeymoon, culinary delights, outdoor adventure, "
                 "some lazy fun in the sun, and especially for those who want to dig beneath the surface, and uncover the many "
                 "layers of this timeless and beautiful country, I will be delighted to show you Greece!"}
-MARCO = {"name": "Marco", "initials": "MR", "color": "p2", "region": "Amalfi Coast & Sicily",
-         "bio": "A Neapolitan who knows which lemon grove serves lunch and which boatman to call at dawn.",
-         "secret": "Skip Positano's beach — take the path to Fornillo."}
 # Real planners. "photo" lives in images/planners/. "card_bio" is the one line shown
 # when a visitor hovers the country's card on the homepage ("card_photo" optionally
 # replaces "photo" there); a country card shows
@@ -63,6 +60,15 @@ CLEMENS = {"name": "Clemens", "initials": "C", "color": "p3", "region": "Austria
                   "interests and style. He specializes in Austria, Hungary, and Slovakia.\n\n"
                   "Everything from multi-destination trips and cultural tours to culinary journeys, winter magic and luxury "
                   "travel with private drivers and insider access."}
+MARIA = {"name": "Maria", "initials": "M", "color": "p2", "region": "Italy · based just outside Rome",
+         "photo": "images/planners/maria.jpg", "face": "images/planners/maria-face.jpg",
+         "card_bio": "Lives just outside Rome. Over 30 years in travel, planning tailor-made trips in Italy.",
+         # Maria's own words as sent by Nik (Dec 17; light punctuation fixes only). Blank lines split paragraphs.
+         "bio": "Hi, I’m Maria. I live just outside of Rome and I’ve been in the travel industry for over 30 years!\n\n"
+                "I tailor every trip to my traveler’s interests, but somehow culture, food, romance and fun seem to be "
+                "part of every trip I’ve planned! Of course, offering 24/7 concierge assistance to all my travelers is "
+                "very important.\n\n"
+                "I’ll make your long awaited trip to Italy come true!"}
 INES = {"name": "Inês", "initials": "IS", "color": "p4", "region": "Portugal & Andalusia",
         "bio": "Lisbon-born, Alentejo at heart — wine country, cork forests and the Atlantic wild coast.",
         "secret": "Comporta's rice fields at golden hour, then fish on the grill."}
@@ -164,7 +170,7 @@ COUNTRIES = [
       ("Sicily", "Taormina, Etna's vineyards and the baroque towns of the south-east."),
       ("The Lakes", "Como and Garda: villas, gardens and slow boat rides."),
     ],
-    "experts": [MARCO],
+    "experts": [MARIA],
     "itinerary": {
       "title": "Amalfi to the Val d'Orcia", "meta": "Example · 9 days · Amalfi Coast, Tuscany",
       "days": [
