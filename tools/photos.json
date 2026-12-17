@@ -12,16 +12,44 @@
   "restrictions": "",
   "width": 5929
  },
+ "1000 Three domes of Oia in Santorini Photo by Giles Laurent.jpg": {
+  "attribution_required": true,
+  "author": "Giles Laurent",
+  "credit": "Own work",
+  "file": "1000 Three domes of Oia in Santorini Photo by Giles Laurent.jpg",
+  "height": 5760,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/1000-three-domes-of-oia-in-santorini-photo-by-giles-laurent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+  "restrictions": "",
+  "width": 8640
+ },
  "1008 Chapel of Agios Ioannis in Skopelos Photo by Giles Laurent.jpg": {
   "attribution_required": true,
   "author": "Giles Laurent",
   "credit": "Own work",
   "file": "1008 Chapel of Agios Ioannis in Skopelos Photo by Giles Laurent.jpg",
+  "height": 3024,
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "local": "images/photos/1008-chapel-of-agios-ioannis-in-skopelos-photo-by-giles-laurent.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1008_Chapel_of_Agios_Ioannis_in_Skopelos_Photo_by_Giles_Laurent.jpg",
-  "restrictions": ""
+  "restrictions": "",
+  "width": 4032
+ },
+ "1022 Monasteries of St. Nicholas Anapausas, Rousanou, Great Meteoron and Varlaam in Meteora Photo by Giles Laurent.jpg": {
+  "attribution_required": true,
+  "author": "Giles Laurent",
+  "credit": "Own work",
+  "file": "1022 Monasteries of St. Nicholas Anapausas, Rousanou, Great Meteoron and Varlaam in Meteora Photo by Giles Laurent.jpg",
+  "height": 5080,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/1022-monasteries-of-st-nicholas-anapausas-rousanou-great-meteoron-and-varlaam-in.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1022_Monasteries_of_St._Nicholas_Anapausas,_Rousanou,_Great_Meteoron_and_Varlaam_in_Meteora_Photo_by_Giles_Laurent.jpg",
+  "restrictions": "",
+  "width": 7620
  },
  "1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg": {
   "attribution_required": true,
@@ -35,6 +63,71 @@
   "page": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
   "restrictions": "",
   "width": 8640
+ },
+ "20100706 Terrace of the Lions Delos Cyclades Greece.jpg": {
+  "attribution_required": true,
+  "author": "User:Ggia",
+  "credit": "Own work",
+  "file": "20100706 Terrace of the Lions Delos Cyclades Greece.jpg",
+  "height": 2832,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/20100706-terrace-of-the-lions-delos-cyclades-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20100706_Terrace_of_the_Lions_Delos_Cyclades_Greece.jpg",
+  "restrictions": "",
+  "width": 4256
+ },
+ "2014 Cliffs Sorrento 6.JPG": {
+  "attribution_required": true,
+  "author": "Bärwinkel,Klaus",
+  "credit": "Own work",
+  "file": "2014 Cliffs Sorrento 6.JPG",
+  "height": 1817,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/2014-cliffs-sorrento-6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2014_Cliffs_Sorrento_6.JPG",
+  "restrictions": "",
+  "width": 2592
+ },
+ "2023-09-19 Symi Hafenviertel Gialos 9.jpg": {
+  "attribution_required": true,
+  "author": "Burkhard Mücke",
+  "credit": "Own work",
+  "file": "2023-09-19 Symi Hafenviertel Gialos 9.jpg",
+  "height": 2902,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/2023-09-19-symi-hafenviertel-gialos-9.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-09-19_Symi_Hafenviertel_Gialos_9.jpg",
+  "restrictions": "",
+  "width": 5100
+ },
+ "A closer view of the windmills in Little Venice in Mykonos, Greece.jpg": {
+  "attribution_required": true,
+  "author": "dronepicr",
+  "credit": "https://www.flickr.com/photos/132646954@N02/50661526733/",
+  "file": "A closer view of the windmills in Little Venice in Mykonos, Greece.jpg",
+  "height": 3324,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/a-closer-view-of-the-windmills-in-little-venice-in-mykonos-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_closer_view_of_the_windmills_in_Little_Venice_in_Mykonos,_Greece.jpg",
+  "restrictions": "",
+  "width": 4990
+ },
+ "A view from above to the Sea Organ in Zadar, Croatia (48607627926).jpg": {
+  "attribution_required": true,
+  "author": "dronepicr",
+  "credit": "A view from above to the Sea Organ in Zadar, Croatia",
+  "file": "A view from above to the Sea Organ in Zadar, Croatia (48607627926).jpg",
+  "height": 3640,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/a-view-from-above-to-the-sea-organ-in-zadar-croatia-48607627926.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_view_from_above_to_the_Sea_Organ_in_Zadar,_Croatia_(48607627926).jpg",
+  "restrictions": "",
+  "width": 5464
  },
  "Abbaye de Sénanque.jpg": {
   "attribution_required": false,
@@ -61,6 +154,45 @@
   "page": "https://commons.wikimedia.org/wiki/File:Acetaia_di_Novellara_1.jpg",
   "restrictions": "",
   "width": 3543
+ },
+ "Aerial night view of the White Tower of Thessaloniki 10.jpg": {
+  "attribution_required": true,
+  "author": "Geraki",
+  "credit": "Own work",
+  "file": "Aerial night view of the White Tower of Thessaloniki 10.jpg",
+  "height": 3000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/aerial-night-view-of-the-white-tower-of-thessaloniki-10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_night_view_of_the_White_Tower_of_Thessaloniki_10.jpg",
+  "restrictions": "",
+  "width": 4000
+ },
+ "Aerial view of Elafonisi beach separating Crete and Elafonisi Island in Greece.jpg": {
+  "attribution_required": true,
+  "author": "dronepicr",
+  "credit": "https://www.flickr.com/photos/132646954@N02/50661347033/",
+  "file": "Aerial view of Elafonisi beach separating Crete and Elafonisi Island in Greece.jpg",
+  "height": 3627,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/aerial-view-of-elafonisi-beach-separating-crete-and-elafonisi-island-in-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Elafonisi_beach_separating_Crete_and_Elafonisi_Island_in_Greece.jpg",
+  "restrictions": "",
+  "width": 5444
+ },
+ "Aerial view of Zlatni rat (Golden Horn) Beach in Bol, Croatia (48608813081).jpg": {
+  "attribution_required": true,
+  "author": "dronepicr",
+  "credit": "Aerial view of Zlatni rat (Golden Horn) Beach in Bol, Croatia",
+  "file": "Aerial view of Zlatni rat (Golden Horn) Beach in Bol, Croatia (48608813081).jpg",
+  "height": 3640,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/aerial-view-of-zlatni-rat-golden-horn-beach-in-bol-croatia-48608813081.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Zlatni_rat_(Golden_Horn)_Beach_in_Bol,_Croatia_(48608813081).jpg",
+  "restrictions": "",
+  "width": 5464
  },
  "Aletsch Glacier from Jungfraujoch (2).jpg": {
   "attribution_required": true,
@@ -127,6 +259,58 @@
   "restrictions": "",
   "width": 11509
  },
+ "Antiparos 02.jpg": {
+  "attribution_required": true,
+  "author": "Olaf Tausch",
+  "credit": "Own work",
+  "file": "Antiparos 02.jpg",
+  "height": 3435,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/antiparos-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antiparos_02.jpg",
+  "restrictions": "",
+  "width": 4578
+ },
+ "Antisamos - panoramio.jpg": {
+  "attribution_required": true,
+  "author": "Sztudva Gyöngyi",
+  "credit": "https://web.archive.org/web/20161102073123/http://www.panoramio.com/photo/111470991",
+  "file": "Antisamos - panoramio.jpg",
+  "height": 2592,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/antisamos-panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antisamos_-_panoramio.jpg",
+  "restrictions": "",
+  "width": 3872
+ },
+ "Aperol Spritz 2014a.jpg": {
+  "attribution_required": true,
+  "author": "Geolina163",
+  "credit": "Own work",
+  "file": "Aperol Spritz 2014a.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/aperol-spritz-2014a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aperol_Spritz_2014a.jpg",
+  "restrictions": "",
+  "width": 3000
+ },
+ "Appian Way.jpg": {
+  "attribution_required": true,
+  "author": "Livioandronico2013",
+  "credit": "Own work",
+  "file": "Appian Way.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/appian-way.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg",
+  "restrictions": "",
+  "width": 6016
+ },
  "Apse mosaic - Basilica of San Vitale (Ravenna).jpg": {
   "attribution_required": true,
   "author": "Petar Milošević",
@@ -139,6 +323,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Apse_mosaic_-_Basilica_of_San_Vitale_(Ravenna).jpg",
   "restrictions": "",
   "width": 4545
+ },
+ "Assos Greece Kefalonia.jpg": {
+  "attribution_required": true,
+  "author": "Tom Corser",
+  "credit": "Tom Corser",
+  "file": "Assos Greece Kefalonia.jpg",
+  "height": 2252,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/assos-greece-kefalonia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Assos_Greece_Kefalonia.jpg",
+  "restrictions": "",
+  "width": 4000
+ },
+ "Athens, Anafiotika 11.JPG": {
+  "attribution_required": true,
+  "author": "Palickap",
+  "credit": "Own work",
+  "file": "Athens, Anafiotika 11.JPG",
+  "height": 2976,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/athens-anafiotika-11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Athens,_Anafiotika_11.JPG",
+  "restrictions": "",
+  "width": 3968
  },
  "Atrani (Costiera Amalfitana, 23-8-2011).jpg": {
   "attribution_required": true,
@@ -166,6 +376,19 @@
   "restrictions": "",
   "width": 5000
  },
+ "Bagno Vignoni Piazza delle Sorgenti 01.jpg": {
+  "attribution_required": true,
+  "author": "Spike",
+  "credit": "Own work",
+  "file": "Bagno Vignoni Piazza delle Sorgenti 01.jpg",
+  "height": 4837,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/bagno-vignoni-piazza-delle-sorgenti-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bagno_Vignoni_Piazza_delle_Sorgenti_01.jpg",
+  "restrictions": "",
+  "width": 14408
+ },
  "Balos Lagoon seen from Gramvousa.jpg": {
   "attribution_required": true,
   "author": "Przemek Pietrak",
@@ -191,6 +414,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Barolo_-_chiesa_di_San_Donato_-_vista_dall%27alto_della_chiesa_e_dei_vigneti.JPG",
   "restrictions": "",
   "width": 5184
+ },
+ "Basilica di San Pietro in Vaticano September 2015-1a.jpg": {
+  "attribution_required": true,
+  "author": "Alvesgaspar",
+  "credit": "Own work",
+  "file": "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+  "height": 6823,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/basilica-di-san-pietro-in-vaticano-september-2015-1a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+  "restrictions": "",
+  "width": 13066
+ },
+ "Basilica of Santa Croce, Lecce 03.jpg": {
+  "attribution_required": false,
+  "author": "Bernard Gagnon",
+  "credit": "Own work",
+  "file": "Basilica of Santa Croce, Lecce 03.jpg",
+  "height": 5184,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/basilica-of-santa-croce-lecce-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_Santa_Croce,_Lecce_03.jpg",
+  "restrictions": "",
+  "width": 3456
  },
  "Bastioni di Alghero e il campanile di Santa Maria.jpg": {
   "attribution_required": true,
@@ -231,6 +480,19 @@
   "restrictions": "",
   "width": 2000
  },
+ "Blick auf Parga.jpg": {
+  "attribution_required": true,
+  "author": "Chrisi1964",
+  "credit": "Own work",
+  "file": "Blick auf Parga.jpg",
+  "height": 3447,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/blick-auf-parga.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_Parga.jpg",
+  "restrictions": "",
+  "width": 5339
+ },
  "Bologna Palazzo d'Accursio Vista su la Piazza Maggiore 5.jpg": {
   "attribution_required": true,
   "author": "Zairon",
@@ -256,6 +518,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bruegge_View_from_Rozenhoedkaai.jpg",
   "restrictions": "",
   "width": 2738
+ },
+ "Burano Venice 17.jpg": {
+  "attribution_required": true,
+  "author": "kallerna",
+  "credit": "Own work",
+  "file": "Burano Venice 17.jpg",
+  "height": 3600,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/burano-venice-17.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burano_Venice_17.jpg",
+  "restrictions": "",
+  "width": 5400
  },
  "Burgundy vineyards.jpg": {
   "attribution_required": true,
@@ -335,6 +610,32 @@
   "restrictions": "",
   "width": 2000
  },
+ "Calle en Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 07.JPG": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Calle en Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 07.JPG",
+  "height": 5236,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/calle-en-vejer-de-la-frontera-cadiz-espana-2015-12-09-dd-07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Calle_en_Vejer_de_la_Frontera,_C%C3%A1diz,_Espa%C3%B1a,_2015-12-09,_DD_07.JPG",
+  "restrictions": "",
+  "width": 7650
+ },
+ "Cannoli siciliani al Caffè Impero, ad Alcamo.jpg": {
+  "attribution_required": true,
+  "author": "Ensahequ",
+  "credit": "Own work",
+  "file": "Cannoli siciliani al Caffè Impero, ad Alcamo.jpg",
+  "height": 3449,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/cannoli-siciliani-al-caffe-impero-ad-alcamo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero,_ad_Alcamo.jpg",
+  "restrictions": "",
+  "width": 2675
+ },
  "Cappadocia Balloon Inflating Wikimedia Commons.JPG": {
   "attribution_required": true,
   "author": "Benh LIEU SONG (Flickr)",
@@ -347,6 +648,71 @@
   "page": "https://commons.wikimedia.org/wiki/File:Cappadocia_Balloon_Inflating_Wikimedia_Commons.JPG",
   "restrictions": "",
   "width": 5184
+ },
+ "Cappella della Madonna di Vitaleta Panorama.jpg": {
+  "attribution_required": true,
+  "author": "Costaetrusca",
+  "credit": "Own work",
+  "file": "Cappella della Madonna di Vitaleta Panorama.jpg",
+  "height": 3523,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/cappella-della-madonna-di-vitaleta-panorama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cappella_della_Madonna_di_Vitaleta_Panorama.jpg",
+  "restrictions": "",
+  "width": 6049
+ },
+ "Capri BW 2013-05-14 15-13-38 DxO.jpg": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Capri BW 2013-05-14 15-13-38 DxO.jpg",
+  "height": 2494,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/capri-bw-2013-05-14-15-13-38-dxo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Capri_BW_2013-05-14_15-13-38_DxO.jpg",
+  "restrictions": "",
+  "width": 3810
+ },
+ "Cascada de Skradinski Buk (3).jpg": {
+  "attribution_required": true,
+  "author": "Alberto-g-rovi",
+  "credit": "Own work",
+  "file": "Cascada de Skradinski Buk (3).jpg",
+  "height": 4912,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/cascada-de-skradinski-buk-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cascada_de_Skradinski_Buk_(3).jpg",
+  "restrictions": "",
+  "width": 7360
+ },
+ "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07.JPG": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07.JPG",
+  "height": 3574,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/casco-viejo-de-dubrovnik-croacia-2014-04-14-dd-07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+  "restrictions": "",
+  "width": 5556
+ },
+ "Castel Sant'Angelo at dusk, Rome, Italy.jpg": {
+  "attribution_required": false,
+  "author": "Jebulon",
+  "credit": "Own work",
+  "file": "Castel Sant'Angelo at dusk, Rome, Italy.jpg",
+  "height": 2898,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/castel-sant-angelo-at-dusk-rome-italy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_dusk,_Rome,_Italy.jpg",
+  "restrictions": "",
+  "width": 4371
  },
  "Castello Estense --- Ferrara ---.jpg": {
   "attribution_required": true,
@@ -387,6 +753,58 @@
   "restrictions": "",
   "width": 5184
  },
+ "Castillo de Óbidos, Óbidos, Portugal, 2021-09-09, DD 33.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Castillo de Óbidos, Óbidos, Portugal, 2021-09-09, DD 33.jpg",
+  "height": 5410,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/castillo-de-obidos-obidos-portugal-2021-09-09-dd-33.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_%C3%93bidos,_%C3%93bidos,_Portugal,_2021-09-09,_DD_33.jpg",
+  "restrictions": "",
+  "width": 7660
+ },
+ "Catedral de Cádiz, España, 2015-12-08, DD 69-71 HDR.JPG": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Catedral de Cádiz, España, 2015-12-08, DD 69-71 HDR.JPG",
+  "height": 4258,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/catedral-de-cadiz-espana-2015-12-08-dd-69-71-hdr.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_C%C3%A1diz,_Espa%C3%B1a,_2015-12-08,_DD_69-71_HDR.JPG",
+  "restrictions": "",
+  "width": 7729
+ },
+ "Cefalù BW 2025-05-01 09-35-46.jpg": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Cefalù BW 2025-05-01 09-35-46.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/cefalu-bw-2025-05-01-09-35-46.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_BW_2025-05-01_09-35-46.jpg",
+  "restrictions": "",
+  "width": 6016
+ },
+ "Center of Fiskardo Greece 2022.jpg": {
+  "attribution_required": true,
+  "author": "DominikCK1999",
+  "credit": "Own work",
+  "file": "Center of Fiskardo Greece 2022.jpg",
+  "height": 3072,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/center-of-fiskardo-greece-2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Center_of_Fiskardo_Greece_2022.jpg",
+  "restrictions": "",
+  "width": 4080
+ },
  "Chambord Castle Northwest facade.jpg": {
   "attribution_required": true,
   "author": "Benh LIEU SONG",
@@ -399,6 +817,110 @@
   "page": "https://commons.wikimedia.org/wiki/File:Chambord_Castle_Northwest_facade.jpg",
   "restrictions": "",
   "width": 15605
+ },
+ "Chania, old harbour 2019b.jpg": {
+  "attribution_required": true,
+  "author": "Cayambe",
+  "credit": "Own work",
+  "file": "Chania, old harbour 2019b.jpg",
+  "height": 2913,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/chania-old-harbour-2019b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chania,_old_harbour_2019b.jpg",
+  "restrictions": "",
+  "width": 5908
+ },
+ "Chora of Naxos from Harbour, 060450.jpg": {
+  "attribution_required": true,
+  "author": "Zde",
+  "credit": "Own work",
+  "file": "Chora of Naxos from Harbour, 060450.jpg",
+  "height": 2304,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/chora-of-naxos-from-harbour-060450.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chora_of_Naxos_from_Harbour,_060450.jpg",
+  "restrictions": "",
+  "width": 3456
+ },
+ "Church of Panagia Paraportiani, Chora of Mykonos, 247697.jpg": {
+  "attribution_required": true,
+  "author": "Zde",
+  "credit": "Own work",
+  "file": "Church of Panagia Paraportiani, Chora of Mykonos, 247697.jpg",
+  "height": 4024,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/church-of-panagia-paraportiani-chora-of-mykonos-247697.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_Panagia_Paraportiani,_Chora_of_Mykonos,_247697.jpg",
+  "restrictions": "",
+  "width": 6048
+ },
+ "Church of the Virgin Mary Pantanassa - Monastiraki Square, Athens, 20240531 1631 9845.jpg": {
+  "attribution_required": true,
+  "author": "Jakub Hałun",
+  "credit": "Own work",
+  "file": "Church of the Virgin Mary Pantanassa - Monastiraki Square, Athens, 20240531 1631 9845.jpg",
+  "height": 3520,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/church-of-the-virgin-mary-pantanassa-monastiraki-square-athens-20240531-1631-984.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Virgin_Mary_Pantanassa_-_Monastiraki_Square,_Athens,_20240531_1631_9845.jpg",
+  "restrictions": "",
+  "width": 3760
+ },
+ "Cimbrone IMG 9843.JPG": {
+  "attribution_required": true,
+  "author": "Deror_avi",
+  "credit": "Own work",
+  "file": "Cimbrone IMG 9843.JPG",
+  "height": 2304,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/cimbrone-img-9843.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cimbrone_IMG_9843.JPG",
+  "restrictions": "",
+  "width": 3456
+ },
+ "Circular staircase of the Vatican Museums 02.jpg": {
+  "attribution_required": false,
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "credit": "Own work",
+  "file": "Circular staircase of the Vatican Museums 02.jpg",
+  "height": 5504,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/circular-staircase-of-the-vatican-museums-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Circular_staircase_of_the_Vatican_Museums_02.jpg",
+  "restrictions": "",
+  "width": 8256
+ },
+ "City walls with Mali Ston in the background, Ston, Croatia (PPL1-Enhanced) julesvernex2.jpg": {
+  "attribution_required": true,
+  "author": "Jules Verne Times Two",
+  "credit": "Own work http://julesvernex2.com",
+  "file": "City walls with Mali Ston in the background, Ston, Croatia (PPL1-Enhanced) julesvernex2.jpg",
+  "height": 4088,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/city-walls-with-mali-ston-in-the-background-ston-croatia-ppl1-enhanced-julesvern.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:City_walls_with_Mali_Ston_in_the_background,_Ston,_Croatia_(PPL1-Enhanced)_julesvernex2.jpg",
+  "restrictions": "",
+  "width": 6240
+ },
+ "Colline del chianti Gaiole in Chianti.jpg": {
+  "attribution_required": true,
+  "author": "Anna.Massini",
+  "credit": "Own work",
+  "file": "Colline del chianti Gaiole in Chianti.jpg",
+  "height": 2319,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/colline-del-chianti-gaiole-in-chianti.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colline_del_chianti_Gaiole_in_Chianti.jpg",
+  "restrictions": "",
+  "width": 4624
  },
  "Colosseum in Rome, Italy - April 2007.jpg": {
   "attribution_required": true,
@@ -413,6 +935,32 @@
   "restrictions": "",
   "width": 4827
  },
+ "Corfu Kassiopi R05.jpg": {
+  "attribution_required": true,
+  "author": "Marc Ryckaert (MJJR)",
+  "credit": "Own work",
+  "file": "Corfu Kassiopi R05.jpg",
+  "height": 2582,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/corfu-kassiopi-r05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Corfu_Kassiopi_R05.jpg",
+  "restrictions": "",
+  "width": 3888
+ },
+ "Croatia-00534 - St. Mark's Church (9314571591).jpg": {
+  "attribution_required": true,
+  "author": "Dennis G. Jarvis",
+  "credit": "Croatia-00534 - St. Mark's Church",
+  "file": "Croatia-00534 - St. Mark's Church (9314571591).jpg",
+  "height": 4000,
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "local": "images/photos/croatia-00534-st-mark-s-church-9314571591.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Croatia-00534_-_St._Mark%27s_Church_(9314571591).jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Culurgiones Ogliastra.jpg": {
   "attribution_required": true,
   "author": "Marica Massaro",
@@ -425,6 +973,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Culurgiones_Ogliastra.jpg",
   "restrictions": "",
   "width": 4000
+ },
+ "D01.12 Korčula, Altstadthalbinsel.jpg": {
+  "attribution_required": true,
+  "author": "Falk2",
+  "credit": "Own work",
+  "file": "D01.12 Korčula, Altstadthalbinsel.jpg",
+  "height": 3732,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/d01-12-korcula-altstadthalbinsel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:D01.12_Kor%C4%8Dula,_Altstadthalbinsel.jpg",
+  "restrictions": "",
+  "width": 5607
+ },
+ "Delphi tholos.jpg": {
+  "attribution_required": true,
+  "author": "François F.-Dubois",
+  "credit": "Own work",
+  "file": "Delphi tholos.jpg",
+  "height": 1200,
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "local": "images/photos/delphi-tholos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Delphi_tholos.jpg",
+  "restrictions": "",
+  "width": 1600
  },
  "Dinant.jpg": {
   "attribution_required": true,
@@ -439,6 +1013,32 @@
   "restrictions": "",
   "width": 1396
  },
+ "Dome of Cattedrale di Santa Maria del Fiore (Florence).jpg": {
+  "attribution_required": true,
+  "author": "Livioandronico2013",
+  "credit": "Transferred from en.wikipedia to Commons.",
+  "file": "Dome of Cattedrale di Santa Maria del Fiore (Florence).jpg",
+  "height": 3310,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/dome-of-cattedrale-di-santa-maria-del-fiore-florence.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+  "restrictions": "",
+  "width": 4516
+ },
+ "Drei Zinnen Tre Cime di Lavaredo Dolomites.jpg": {
+  "attribution_required": true,
+  "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "credit": "Own work",
+  "file": "Drei Zinnen Tre Cime di Lavaredo Dolomites.jpg",
+  "height": 5504,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/drei-zinnen-tre-cime-di-lavaredo-dolomites.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drei_Zinnen_Tre_Cime_di_Lavaredo_Dolomites.jpg",
+  "restrictions": "",
+  "width": 8256
+ },
  "Dubrovnik centre fortificat.JPG": {
   "attribution_required": true,
   "author": "Fajardoalacant",
@@ -451,6 +1051,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Dubrovnik_centre_fortificat.JPG",
   "restrictions": "",
   "width": 2596
+ },
+ "Duomo (Amalfi) 01.jpg": {
+  "attribution_required": true,
+  "author": "Bernard Gagnon",
+  "credit": "Own work",
+  "file": "Duomo (Amalfi) 01.jpg",
+  "height": 2144,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/duomo-amalfi-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Duomo_(Amalfi)_01.jpg",
+  "restrictions": "",
+  "width": 3216
+ },
+ "Duomo di Orvieto 2014.JPG": {
+  "attribution_required": true,
+  "author": "Livioandronico2013",
+  "credit": "Own work",
+  "file": "Duomo di Orvieto 2014.JPG",
+  "height": 3888,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/duomo-di-orvieto-2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Orvieto_2014.JPG",
+  "restrictions": "",
+  "width": 5184
  },
  "Dürnstein.jpg": {
   "attribution_required": true,
@@ -465,6 +1091,19 @@
   "restrictions": "",
   "width": 1600
  },
+ "Elounda panoramic view from the nearby mountains.jpg": {
+  "attribution_required": true,
+  "author": "Alexey laa",
+  "credit": "Own work",
+  "file": "Elounda panoramic view from the nearby mountains.jpg",
+  "height": 3139,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/elounda-panoramic-view-from-the-nearby-mountains.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elounda_panoramic_view_from_the_nearby_mountains.jpg",
+  "restrictions": "",
+  "width": 10770
+ },
  "Ephesus Celsus Library Façade.jpg": {
   "attribution_required": true,
   "author": "Benh LIEU SONG",
@@ -478,6 +1117,32 @@
   "restrictions": "",
   "width": 9163
  },
+ "Escalinata de la plaza de España, Roma, Italia, 2022-09-14, DD 20.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Escalinata de la plaza de España, Roma, Italia, 2022-09-14, DD 20.jpg",
+  "height": 5343,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/escalinata-de-la-plaza-de-espana-roma-italia-2022-09-14-dd-20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Escalinata_de_la_plaza_de_Espa%C3%B1a,_Roma,_Italia,_2022-09-14,_DD_20.jpg",
+  "restrictions": "",
+  "width": 7520
+ },
+ "Faloria Cortina d'Ampezzo 10.jpg": {
+  "attribution_required": true,
+  "author": "kallerna",
+  "credit": "Own work",
+  "file": "Faloria Cortina d'Ampezzo 10.jpg",
+  "height": 3000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/faloria-cortina-d-ampezzo-10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Faloria_Cortina_d%27Ampezzo_10.jpg",
+  "restrictions": "",
+  "width": 4340
+ },
  "Ferrari-Museum Maranello 8.JPG": {
   "attribution_required": true,
   "author": "Wistula",
@@ -490,6 +1155,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ferrari-Museum_Maranello_8.JPG",
   "restrictions": "",
   "width": 5184
+ },
+ "Ferry Blue Star Naxos in Athinios Port, Santorini, 060797.jpg": {
+  "attribution_required": true,
+  "author": "Zde",
+  "credit": "Own work",
+  "file": "Ferry Blue Star Naxos in Athinios Port, Santorini, 060797.jpg",
+  "height": 2304,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/ferry-blue-star-naxos-in-athinios-port-santorini-060797.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferry_Blue_Star_Naxos_in_Athinios_Port,_Santorini,_060797.jpg",
+  "restrictions": "",
+  "width": 3456
+ },
+ "Firopotamos Φυροπόταμος Milos Μήλος 2021-11-12 2528.jpg": {
+  "attribution_required": true,
+  "author": "Manfred Werner (Tsui)",
+  "credit": "Own work",
+  "file": "Firopotamos Φυροπόταμος Milos Μήλος 2021-11-12 2528.jpg",
+  "height": 4400,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/firopotamos-milos-2021-11-12-2528.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Firopotamos_%CE%A6%CF%85%CF%81%CE%BF%CF%80%CF%8C%CF%84%CE%B1%CE%BC%CE%BF%CF%82_Milos_%CE%9C%CE%AE%CE%BB%CE%BF%CF%82_2021-11-12_2528.jpg",
+  "restrictions": "",
+  "width": 6600
  },
  "Fisherman's Bastion, Budapest, Hungary.jpg": {
   "attribution_required": true,
@@ -516,6 +1207,71 @@
   "page": "https://commons.wikimedia.org/wiki/File:Flamenco_dancer.jpg",
   "restrictions": "",
   "width": 2047
+ },
+ "Florence - Uffizi from Arno.jpg": {
+  "attribution_required": true,
+  "author": "Ingo Mehling",
+  "credit": "Own work",
+  "file": "Florence - Uffizi from Arno.jpg",
+  "height": 2502,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/florence-uffizi-from-arno.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Florence_-_Uffizi_from_Arno.jpg",
+  "restrictions": "",
+  "width": 7796
+ },
+ "Florence Cathedral seen from Piazzale Michelangelo night dllu.jpg": {
+  "attribution_required": true,
+  "author": "Dllu",
+  "credit": "Own work",
+  "file": "Florence Cathedral seen from Piazzale Michelangelo night dllu.jpg",
+  "height": 8744,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/florence-cathedral-seen-from-piazzale-michelangelo-night-dllu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg",
+  "restrictions": "",
+  "width": 11662
+ },
+ "Florence Duomo from Michelangelo hill.jpg": {
+  "attribution_required": true,
+  "author": "Petar Milošević",
+  "credit": "Own work",
+  "file": "Florence Duomo from Michelangelo hill.jpg",
+  "height": 2399,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/florence-duomo-from-michelangelo-hill.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg",
+  "restrictions": "",
+  "width": 3308
+ },
+ "Fontana dell'organo - Villa d'Este - Tivoli, Italy - DSC03877.jpg": {
+  "attribution_required": false,
+  "author": "Daderot",
+  "credit": "Own work",
+  "file": "Fontana dell'organo - Villa d'Este - Tivoli, Italy - DSC03877.jpg",
+  "height": 3648,
+  "license": "Public domain",
+  "license_url": "",
+  "local": "images/photos/fontana-dell-organo-villa-d-este-tivoli-italy-dsc03877.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fontana_dell%27organo_-_Villa_d%27Este_-_Tivoli,_Italy_-_DSC03877.jpg",
+  "restrictions": "",
+  "width": 5472
+ },
+ "Foro Romano visto dal Vittoriano Roma.jpg": {
+  "attribution_required": true,
+  "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "credit": "Own work",
+  "file": "Foro Romano visto dal Vittoriano Roma.jpg",
+  "height": 6152,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/foro-romano-visto-dal-vittoriano-roma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Foro_Romano_visto_dal_Vittoriano_Roma.jpg",
+  "restrictions": "",
+  "width": 11183
  },
  "Forteresse de Dubrovnik.jpg": {
   "attribution_required": true,
@@ -555,6 +1311,45 @@
   "page": "https://commons.wikimedia.org/wiki/File:Fortress_of_Guaita_2013-09-19.jpg",
   "restrictions": "",
   "width": 3348
+ },
+ "Forum (Pompeii) and the Vesuvio.jpg": {
+  "attribution_required": true,
+  "author": "Commonists",
+  "credit": "Own work",
+  "file": "Forum (Pompeii) and the Vesuvio.jpg",
+  "height": 5486,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/forum-pompeii-and-the-vesuvio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Forum_(Pompeii)_and_the_Vesuvio.jpg",
+  "restrictions": "",
+  "width": 8308
+ },
+ "Frigiliana 20230910.jpg": {
+  "attribution_required": true,
+  "author": "Jorge Saturno",
+  "credit": "Own work",
+  "file": "Frigiliana 20230910.jpg",
+  "height": 3000,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/frigiliana-20230910.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frigiliana_20230910.jpg",
+  "restrictions": "",
+  "width": 4000
+ },
+ "Galleria delle carte geografiche (Vatican Museums) September 2015-5.jpg": {
+  "attribution_required": true,
+  "author": "Alvesgaspar",
+  "credit": "Own work",
+  "file": "Galleria delle carte geografiche (Vatican Museums) September 2015-5.jpg",
+  "height": 4693,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/galleria-delle-carte-geografiche-vatican-museums-september-2015-5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Galleria_delle_carte_geografiche_(Vatican_Museums)_September_2015-5.jpg",
+  "restrictions": "",
+  "width": 7035
  },
  "Gent - Graslei (48188680771).jpg": {
   "attribution_required": true,
@@ -608,6 +1403,19 @@
   "restrictions": "",
   "width": 2592
  },
+ "Hadrian's Villa - Canopus and Serapeum.jpg": {
+  "attribution_required": true,
+  "author": "SRP1998",
+  "credit": "Own work",
+  "file": "Hadrian's Villa - Canopus and Serapeum.jpg",
+  "height": 4672,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/hadrian-s-villa-canopus-and-serapeum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Villa_-_Canopus_and_Serapeum.jpg",
+  "restrictions": "ita-mibac",
+  "width": 7008
+ },
  "Hagia Sophia Mars 2013.jpg": {
   "attribution_required": true,
   "author": "Arild Vågen",
@@ -621,6 +1429,19 @@
   "restrictions": "",
   "width": 5514
  },
+ "Halki, Naxos and Lesser Cyclades, South Aegean.jpg": {
+  "attribution_required": true,
+  "author": "Jocelyn Erskine-Kellie",
+  "credit": "https://www.flickr.com/photos/jocelyn777/53353589128/",
+  "file": "Halki, Naxos and Lesser Cyclades, South Aegean.jpg",
+  "height": 3849,
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "local": "images/photos/halki-naxos-and-lesser-cyclades-south-aegean.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Halki,_Naxos_and_Lesser_Cyclades,_South_Aegean.jpg",
+  "restrictions": "",
+  "width": 5848
+ },
  "Hallstatt - Gesamtansicht.jpg": {
   "attribution_required": true,
   "author": "Taxiarchos228",
@@ -633,6 +1454,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Gesamtansicht.jpg",
   "restrictions": "",
   "width": 6656
+ },
+ "Harbour of Hydra island Greece (43058400180).jpg": {
+  "attribution_required": true,
+  "author": "dronepicr",
+  "credit": "Harbour of Hydra island Greece",
+  "file": "Harbour of Hydra island Greece (43058400180).jpg",
+  "height": 4160,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/harbour-of-hydra-island-greece-43058400180.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harbour_of_Hydra_island_Greece_(43058400180).jpg",
+  "restrictions": "",
+  "width": 6240
  },
  "Hot air balloons over Cappadocia 1.jpg": {
   "attribution_required": true,
@@ -672,6 +1506,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Hvar_grad.JPG",
   "restrictions": "",
   "width": 1561
+ },
+ "Imerovigli and crater rim - Santorini - Greece - 02.jpg": {
+  "attribution_required": true,
+  "author": "Norbert Nagel",
+  "credit": "Own work",
+  "file": "Imerovigli and crater rim - Santorini - Greece - 02.jpg",
+  "height": 3264,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/imerovigli-and-crater-rim-santorini-greece-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Imerovigli_and_crater_rim_-_Santorini_-_Greece_-_02.jpg",
+  "restrictions": "",
+  "width": 4928
  },
  "Imola autodromo curva parco delle acque minerali.jpg": {
   "attribution_required": true,
@@ -738,6 +1585,19 @@
   "restrictions": "",
   "width": 2048
  },
+ "Kitesurfer Tarifa Beach.jpg": {
+  "attribution_required": true,
+  "author": "Kmtextor",
+  "credit": "Own work",
+  "file": "Kitesurfer Tarifa Beach.jpg",
+  "height": 2452,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/kitesurfer-tarifa-beach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kitesurfer_Tarifa_Beach.jpg",
+  "restrictions": "",
+  "width": 4358
+ },
  "Kleftiko, Milos, 152805.jpg": {
   "attribution_required": true,
   "author": "Zde",
@@ -750,6 +1610,123 @@
   "page": "https://commons.wikimedia.org/wiki/File:Kleftiko,_Milos,_152805.jpg",
   "restrictions": "",
   "width": 5472
+ },
+ "Klima, Milos (4680430806).jpg": {
+  "attribution_required": true,
+  "author": "Klearchos Kapoutsis from Santorini, Greece",
+  "credit": "Klima, Milos Uploaded by Yarl",
+  "file": "Klima, Milos (4680430806).jpg",
+  "height": 3168,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/klima-milos-4680430806.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Klima,_Milos_(4680430806).jpg",
+  "restrictions": "",
+  "width": 4752
+ },
+ "Knossos north entrance, Crete 001.JPG": {
+  "attribution_required": true,
+  "author": "Moonik",
+  "credit": "Own work",
+  "file": "Knossos north entrance, Crete 001.JPG",
+  "height": 2848,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/knossos-north-entrance-crete-001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Knossos_north_entrance,_Crete_001.JPG",
+  "restrictions": "",
+  "width": 4288
+ },
+ "Korfu (GR), Paleokastritsa -- 2018 -- 1254.jpg": {
+  "attribution_required": true,
+  "author": "Dietmar Rabich",
+  "credit": "Own work",
+  "file": "Korfu (GR), Paleokastritsa -- 2018 -- 1254.jpg",
+  "height": 4480,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/korfu-gr-paleokastritsa-2018-1254.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Korfu_(GR),_Paleokastritsa_--_2018_--_1254.jpg",
+  "restrictions": "",
+  "width": 6720
+ },
+ "Koufonissia.jpg": {
+  "attribution_required": true,
+  "author": "Yanni Haviaras",
+  "credit": "Own work",
+  "file": "Koufonissia.jpg",
+  "height": 2448,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/koufonissia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Koufonissia.jpg",
+  "restrictions": "",
+  "width": 3264
+ },
+ "La Punta, Bellagio, Lago de Como, Italia, 2016-06-25, DD 11.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "La Punta, Bellagio, Lago de Como, Italia, 2016-06-25, DD 11.jpg",
+  "height": 3895,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/la-punta-bellagio-lago-de-como-italia-2016-06-25-dd-11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Punta,_Bellagio,_Lago_de_Como,_Italia,_2016-06-25,_DD_11.jpg",
+  "restrictions": "",
+  "width": 7119
+ },
+ "Lago di Braies South Tyrol 3.jpg": {
+  "attribution_required": true,
+  "author": "kallerna",
+  "credit": "Own work",
+  "file": "Lago di Braies South Tyrol 3.jpg",
+  "height": 3600,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lago-di-braies-south-tyrol-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lago_di_Braies_South_Tyrol_3.jpg",
+  "restrictions": "",
+  "width": 5400
+ },
+ "Lago di Sorapis 1.jpg": {
+  "attribution_required": true,
+  "author": "kallerna",
+  "credit": "Own work",
+  "file": "Lago di Sorapis 1.jpg",
+  "height": 3800,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lago-di-sorapis-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lago_di_Sorapis_1.jpg",
+  "restrictions": "",
+  "width": 6300
+ },
+ "Lake Pamvotida, Ioannina Greece.jpg": {
+  "attribution_required": true,
+  "author": "Chris.rof",
+  "credit": "Own work",
+  "file": "Lake Pamvotida, Ioannina Greece.jpg",
+  "height": 2981,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lake-pamvotida-ioannina-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Pamvotida,_Ioannina_Greece.jpg",
+  "restrictions": "",
+  "width": 3976
+ },
+ "Lama Monachile.jpg": {
+  "attribution_required": true,
+  "author": "Calogero77",
+  "credit": "Own work",
+  "file": "Lama Monachile.jpg",
+  "height": 1280,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lama-monachile.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lama_Monachile.jpg",
+  "restrictions": "",
+  "width": 1920
  },
  "Lavaux.jpg": {
   "attribution_required": true,
@@ -764,6 +1741,97 @@
   "restrictions": "",
   "width": 2048
  },
+ "Le orecchiette di Bari.jpg": {
+  "attribution_required": true,
+  "author": "Maddy16869",
+  "credit": "Own work",
+  "file": "Le orecchiette di Bari.jpg",
+  "height": 3000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/le-orecchiette-di-bari.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_orecchiette_di_Bari.jpg",
+  "restrictions": "",
+  "width": 4000
+ },
+ "Lefkes (Paros) Village View.jpg": {
+  "attribution_required": true,
+  "author": "Kondephy",
+  "credit": "Own work",
+  "file": "Lefkes (Paros) Village View.jpg",
+  "height": 2942,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lefkes-paros-village-view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lefkes_(Paros)_Village_View.jpg",
+  "restrictions": "",
+  "width": 4420
+ },
+ "Limeni from above.JPG": {
+  "attribution_required": true,
+  "author": "Zigomitros Athanasios",
+  "credit": "Own work",
+  "file": "Limeni from above.JPG",
+  "height": 2448,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/limeni-from-above.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Limeni_from_above.JPG",
+  "restrictions": "",
+  "width": 3264
+ },
+ "Lindos Λίνδος Rhodes Ρόδος 2024-12-28 06.jpg": {
+  "attribution_required": true,
+  "author": "Tsui",
+  "credit": "Own work",
+  "file": "Lindos Λίνδος Rhodes Ρόδος 2024-12-28 06.jpg",
+  "height": 5200,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lindos-rhodes-2024-12-28-06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lindos_%CE%9B%CE%AF%CE%BD%CE%B4%CE%BF%CF%82_Rhodes_%CE%A1%CF%8C%CE%B4%CE%BF%CF%82_2024-12-28_06.jpg",
+  "restrictions": "",
+  "width": 7800
+ },
+ "Lions-Gate-Mycenae.jpg": {
+  "attribution_required": true,
+  "author": "Andreas Trepte",
+  "credit": "Own work",
+  "file": "Lions-Gate-Mycenae.jpg",
+  "height": 2430,
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "local": "images/photos/lions-gate-mycenae.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lions-Gate-Mycenae.jpg",
+  "restrictions": "",
+  "width": 3000
+ },
+ "Liston (Corfu), 2008 (01).jpg": {
+  "attribution_required": true,
+  "author": "Bahnfrend",
+  "credit": "Own work",
+  "file": "Liston (Corfu), 2008 (01).jpg",
+  "height": 1856,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/liston-corfu-2008-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liston_(Corfu),_2008_(01).jpg",
+  "restrictions": "",
+  "width": 2787
+ },
+ "Little Venice, Mykonos, 2024.jpg": {
+  "attribution_required": false,
+  "author": "Julian Lupyan",
+  "credit": "Own work",
+  "file": "Little Venice, Mykonos, 2024.jpg",
+  "height": 3639,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/little-venice-mykonos-2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Little_Venice,_Mykonos,_2024.jpg",
+  "restrictions": "ita-mibac",
+  "width": 5962
+ },
  "Luzern asv2022-10 Kapellbrücke img1.jpg": {
   "attribution_required": true,
   "author": "A.Savin",
@@ -776,6 +1844,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_Kapellbr%C3%BCcke_img1.jpg",
   "restrictions": "",
   "width": 7468
+ },
+ "Manarola NW Cinque Terre Sep23 A7C 07233.jpg": {
+  "attribution_required": true,
+  "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+  "credit": "Own work",
+  "file": "Manarola NW Cinque Terre Sep23 A7C 07233.jpg",
+  "height": 3017,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/manarola-nw-cinque-terre-sep23-a7c-07233.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg",
+  "restrictions": "",
+  "width": 5364
+ },
+ "Marina Grande, Sorrento.jpg": {
+  "attribution_required": true,
+  "author": "Davidhermanns",
+  "credit": "Own work",
+  "file": "Marina Grande, Sorrento.jpg",
+  "height": 3024,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/marina-grande-sorrento.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marina_Grande,_Sorrento.jpg",
+  "restrictions": "",
+  "width": 4032
  },
  "Matterhorn Riffelsee 2005-06-11.jpg": {
   "attribution_required": true,
@@ -790,6 +1884,19 @@
   "restrictions": "",
   "width": 1352
  },
+ "Melissani Cave, Kefalonia 1.jpg": {
+  "attribution_required": true,
+  "author": "Matt Sims",
+  "credit": "originally posted to Flickr as Melissáni Cave, Kefalloniá",
+  "file": "Melissani Cave, Kefalonia 1.jpg",
+  "height": 2592,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/melissani-cave-kefalonia-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Melissani_Cave,_Kefalonia_1.jpg",
+  "restrictions": "",
+  "width": 3872
+ },
  "Meteora Agios Triadas IMG 7632.jpg": {
   "attribution_required": true,
   "author": "Dido3",
@@ -802,6 +1909,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Meteora_Agios_Triadas_IMG_7632.jpg",
   "restrictions": "",
   "width": 1365
+ },
+ "Milan Duomo with tourists in Piazza.jpg": {
+  "attribution_required": true,
+  "author": "Daniel Case",
+  "credit": "Own work",
+  "file": "Milan Duomo with tourists in Piazza.jpg",
+  "height": 3768,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/milan-duomo-with-tourists-in-piazza.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milan_Duomo_with_tourists_in_Piazza.jpg",
+  "restrictions": "",
+  "width": 5376
  },
  "Modena - Piazza Grande - Duomo.jpg": {
   "attribution_required": true,
@@ -816,6 +1936,32 @@
   "restrictions": "",
   "width": 4128
  },
+ "Monemvasia (photo 4).jpg": {
+  "attribution_required": true,
+  "author": "DimitrisP67",
+  "credit": "Own work",
+  "file": "Monemvasia (photo 4).jpg",
+  "height": 2833,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/monemvasia-photo-4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monemvasia_(photo_4).jpg",
+  "restrictions": "",
+  "width": 5024
+ },
+ "Monemvasia (photo 5).jpg": {
+  "attribution_required": true,
+  "author": "DimitrisP67",
+  "credit": "Own work",
+  "file": "Monemvasia (photo 5).jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/monemvasia-photo-5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monemvasia_(photo_5).jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Moni Naxos Greece 2018080818570N06177.jpg": {
   "attribution_required": true,
   "author": "Stepanps",
@@ -828,6 +1974,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Moni_Naxos_Greece_2018080818570N06177.jpg",
   "restrictions": "",
   "width": 2272
+ },
+ "Monsaraz January 2020-2.jpg": {
+  "attribution_required": true,
+  "author": "Alvesgaspar",
+  "credit": "Own work",
+  "file": "Monsaraz January 2020-2.jpg",
+  "height": 2235,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/monsaraz-january-2020-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monsaraz_January_2020-2.jpg",
+  "restrictions": "",
+  "width": 3909
  },
  "Mont-Saint-Michel vu du ciel.jpg": {
   "attribution_required": true,
@@ -868,6 +2027,19 @@
   "restrictions": "",
   "width": 1422
  },
+ "Mount Etna 2024 26.jpg": {
+  "attribution_required": true,
+  "author": "Cayambe",
+  "credit": "Own work",
+  "file": "Mount Etna 2024 26.jpg",
+  "height": 3190,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/mount-etna-2024-26.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Etna_2024_26.jpg",
+  "restrictions": "",
+  "width": 8256
+ },
  "Museo Lamborghini (Sant'Agata Bolognese, Bologna, Italy) 004.jpg": {
   "attribution_required": true,
   "author": "Leonard J. DeFrancisci",
@@ -880,6 +2052,58 @@
   "page": "https://commons.wikimedia.org/wiki/File:Museo_Lamborghini_(Sant%27Agata_Bolognese,_Bologna,_Italy)_004.jpg",
   "restrictions": "",
   "width": 4000
+ },
+ "Mykonos Ornos Luftbild 01.jpg": {
+  "attribution_required": true,
+  "author": "Olaf Tausch",
+  "credit": "Own work",
+  "file": "Mykonos Ornos Luftbild 01.jpg",
+  "height": 3311,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/mykonos-ornos-luftbild-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mykonos_Ornos_Luftbild_01.jpg",
+  "restrictions": "",
+  "width": 4412
+ },
+ "Myrtos Beach, Kefalonia.jpg": {
+  "attribution_required": true,
+  "author": "Matt Sims",
+  "credit": "originally posted to Flickr as Mỳrtos Beach, Kefalloniá",
+  "file": "Myrtos Beach, Kefalonia.jpg",
+  "height": 2592,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/myrtos-beach-kefalonia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Myrtos_Beach,_Kefalonia.jpg",
+  "restrictions": "",
+  "width": 3872
+ },
+ "Naxos Mikri Vigla 2025-06-27 1586.jpg": {
+  "attribution_required": true,
+  "author": "Tsui",
+  "credit": "Own work",
+  "file": "Naxos Mikri Vigla 2025-06-27 1586.jpg",
+  "height": 4500,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/naxos-mikri-vigla-2025-06-27-1586.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Naxos_Mikri_Vigla_2025-06-27_1586.jpg",
+  "restrictions": "",
+  "width": 8000
+ },
+ "Noto Cathedral BW 2025-04-26 11-08-40.jpg": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Noto Cathedral BW 2025-04-26 11-08-40.jpg",
+  "height": 4011,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/noto-cathedral-bw-2025-04-26-11-08-40.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Noto_Cathedral_BW_2025-04-26_11-08-40.jpg",
+  "restrictions": "",
+  "width": 5919
  },
  "Nuraghe Su Nuraxi - Barumini - Sardinia - Italy - 07.jpg": {
   "attribution_required": true,
@@ -907,6 +2131,19 @@
   "restrictions": "",
   "width": 1671
  },
+ "Old Corfu town aerial 01.jpg": {
+  "attribution_required": true,
+  "author": "This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page. It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms.",
+  "credit": "Own work",
+  "file": "Old Corfu town aerial 01.jpg",
+  "height": 2835,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/old-corfu-town-aerial-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Corfu_town_aerial_01.jpg",
+  "restrictions": "",
+  "width": 4252
+ },
  "Old vines at Domaine Sigalas in Santorini, Greece.jpg": {
   "attribution_required": true,
   "author": "Treephoto",
@@ -919,6 +2156,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Old_vines_at_Domaine_Sigalas_in_Santorini,_Greece.jpg",
   "restrictions": "",
   "width": 4000
+ },
+ "Ostuni col drone.jpg": {
+  "attribution_required": true,
+  "author": "ParisTaras",
+  "credit": "Own work",
+  "file": "Ostuni col drone.jpg",
+  "height": 3391,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/ostuni-col-drone.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ostuni_col_drone.jpg",
+  "restrictions": "",
+  "width": 4521
+ },
+ "Otranto 01.jpg": {
+  "attribution_required": false,
+  "author": "Bernard Gagnon",
+  "credit": "Own work",
+  "file": "Otranto 01.jpg",
+  "height": 3069,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/otranto-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Otranto_01.jpg",
+  "restrictions": "",
+  "width": 4603
  },
  "Paella de marisco 01.jpg": {
   "attribution_required": true,
@@ -933,6 +2196,19 @@
   "restrictions": "",
   "width": 2427
  },
+ "Palace of the Grand Master of the Knights of Rhodes, Greece.jpg": {
+  "attribution_required": false,
+  "author": "Julian Lupyan",
+  "credit": "Own work",
+  "file": "Palace of the Grand Master of the Knights of Rhodes, Greece.jpg",
+  "height": 3939,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/palace-of-the-grand-master-of-the-knights-of-rhodes-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes,_Greece.jpg",
+  "restrictions": "ita-mibac",
+  "width": 5858
+ },
  "Palazzo Ducale (Urbino).jpg": {
   "attribution_required": true,
   "author": "NikonZ7II",
@@ -945,6 +2221,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducale_(Urbino).jpg",
   "restrictions": "",
   "width": 9156
+ },
+ "Palermo Cathedral BW 2025-04-29 11-14-42.jpg": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Palermo Cathedral BW 2025-04-29 11-14-42.jpg",
+  "height": 3664,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/palermo-cathedral-bw-2025-04-29-11-14-42.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_BW_2025-04-29_11-14-42.jpg",
+  "restrictions": "",
+  "width": 5496
  },
  "Pampaneira general view.jpg": {
   "attribution_required": true,
@@ -972,6 +2261,19 @@
   "restrictions": "",
   "width": 3452
  },
+ "Panorama of Canal Grande and Ponte di Rialto, Venice - September 2017.jpg": {
+  "attribution_required": true,
+  "author": "Martin Falbisoner",
+  "credit": "Own work",
+  "file": "Panorama of Canal Grande and Ponte di Rialto, Venice - September 2017.jpg",
+  "height": 2394,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/panorama-of-canal-grande-and-ponte-di-rialto-venice-september-2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+  "restrictions": "",
+  "width": 5387
+ },
  "Panoramic view of Oia, Santorini island (Thira), Greece.jpg": {
   "attribution_required": true,
   "author": "Mstyslav Chernov",
@@ -984,6 +2286,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Oia,_Santorini_island_(Thira),_Greece.jpg",
   "restrictions": "",
   "width": 3000
+ },
+ "Pantheon (Rome), Dome interior.jpg": {
+  "attribution_required": false,
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "credit": "Own work",
+  "file": "Pantheon (Rome), Dome interior.jpg",
+  "height": 4875,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/pantheon-rome-dome-interior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg",
+  "restrictions": "",
+  "width": 5698
+ },
+ "Papafragas Beach between cliffs on Milos Island, Greece.jpg": {
+  "attribution_required": true,
+  "author": "dronepicr",
+  "credit": "https://www.flickr.com/photos/132646954@N02/50662209716/",
+  "file": "Papafragas Beach between cliffs on Milos Island, Greece.jpg",
+  "height": 3640,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/papafragas-beach-between-cliffs-on-milos-island-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Papafragas_Beach_between_cliffs_on_Milos_Island,_Greece.jpg",
+  "restrictions": "",
+  "width": 5464
  },
  "Parliament Building, Budapest, outside.jpg": {
   "attribution_required": true,
@@ -998,6 +2326,45 @@
   "restrictions": "",
   "width": 5412
  },
+ "Paros Parikia 02.jpg": {
+  "attribution_required": true,
+  "author": "Olaf Tausch",
+  "credit": "Own work",
+  "file": "Paros Parikia 02.jpg",
+  "height": 3038,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/paros-parikia-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paros_Parikia_02.jpg",
+  "restrictions": "",
+  "width": 4056
+ },
+ "Paros naoussa.jpg": {
+  "attribution_required": true,
+  "author": "François F.-Dubois",
+  "credit": "Own work",
+  "file": "Paros naoussa.jpg",
+  "height": 1200,
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "local": "images/photos/paros-naoussa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paros_naoussa.jpg",
+  "restrictions": "",
+  "width": 1600
+ },
+ "Paroskolimpithres.jpg": {
+  "attribution_required": true,
+  "author": "Demetria pl",
+  "credit": "Own work",
+  "file": "Paroskolimpithres.jpg",
+  "height": 3216,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/paroskolimpithres.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paroskolimpithres.jpg",
+  "restrictions": "",
+  "width": 4288
+ },
  "Pastel de nata.jpg": {
   "attribution_required": true,
   "author": "Fitri Penyalai",
@@ -1010,6 +2377,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata.jpg",
   "restrictions": "",
   "width": 780
+ },
+ "Paxos-Gaios-Agios Nikolaos.jpg": {
+  "attribution_required": true,
+  "author": "Philippe Teuwen",
+  "credit": "originally posted to Flickr as The little harbour of Paxos",
+  "file": "Paxos-Gaios-Agios Nikolaos.jpg",
+  "height": 1728,
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "local": "images/photos/paxos-gaios-agios-nikolaos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paxos-Gaios-Agios_Nikolaos.jpg",
+  "restrictions": "",
+  "width": 3456
  },
  "Peristyle of Diocletian's Palace - Split - 51387487617.jpg": {
   "attribution_required": true,
@@ -1024,6 +2404,45 @@
   "restrictions": "",
   "width": 4032
  },
+ "Piazza Tasso - Sorrento BW 2013-05-12.jpg": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Piazza Tasso - Sorrento BW 2013-05-12.jpg",
+  "height": 2566,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/piazza-tasso-sorrento-bw-2013-05-12.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Piazza_Tasso_-_Sorrento_BW_2013-05-12.jpg",
+  "restrictions": "",
+  "width": 3770
+ },
+ "Piazza del Campo 2014 01.jpg": {
+  "attribution_required": false,
+  "author": "Perituss",
+  "credit": "Own work",
+  "file": "Piazza del Campo 2014 01.jpg",
+  "height": 3456,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/piazza-del-campo-2014-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Campo_2014_01.jpg",
+  "restrictions": "",
+  "width": 5184
+ },
+ "PiazzaNavona1.jpg": {
+  "attribution_required": true,
+  "author": "Meshari Alawfi",
+  "credit": "Own work",
+  "file": "PiazzaNavona1.jpg",
+  "height": 4016,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/piazzanavona1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PiazzaNavona1.jpg",
+  "restrictions": "",
+  "width": 6016
+ },
  "Plaza de España (Sevilla) - 01.jpg": {
   "attribution_required": true,
   "author": "Carlos Delgado",
@@ -1036,6 +2455,71 @@
   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
   "restrictions": "",
   "width": 3888
+ },
+ "Ponte Vecchio at sunset from Piazzale Michelangelo Florence 2023 dllu.jpg": {
+  "attribution_required": true,
+  "author": "Daniel Lu (User:dllu)",
+  "credit": "Own work",
+  "file": "Ponte Vecchio at sunset from Piazzale Michelangelo Florence 2023 dllu.jpg",
+  "height": 8567,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/ponte-vecchio-at-sunset-from-piazzale-michelangelo-florence-2023-dllu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_at_sunset_from_Piazzale_Michelangelo_Florence_2023_dllu.jpg",
+  "restrictions": "",
+  "width": 11514
+ },
+ "Pontikonisi (Corfu) 01.jpg": {
+  "attribution_required": true,
+  "author": "GualdimG",
+  "credit": "Own work",
+  "file": "Pontikonisi (Corfu) 01.jpg",
+  "height": 3000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/pontikonisi-corfu-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pontikonisi_(Corfu)_01.jpg",
+  "restrictions": "",
+  "width": 4000
+ },
+ "Poppy flowers blooming in archaeological site at Pella, Macedonia, Greece.jpg": {
+  "attribution_required": true,
+  "author": "MegAlexandrou",
+  "credit": "Own work",
+  "file": "Poppy flowers blooming in archaeological site at Pella, Macedonia, Greece.jpg",
+  "height": 2850,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/poppy-flowers-blooming-in-archaeological-site-at-pella-macedonia-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Poppy_flowers_blooming_in_archaeological_site_at_Pella,_Macedonia,_Greece.jpg",
+  "restrictions": "",
+  "width": 4209
+ },
+ "Portara, Naxos, Greece.jpg": {
+  "attribution_required": true,
+  "author": "Tilemahos Efthimiadis",
+  "credit": "Flickr: Portara, Naxos, Greece",
+  "file": "Portara, Naxos, Greece.jpg",
+  "height": 2695,
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "local": "images/photos/portara-naxos-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portara,_Naxos,_Greece.jpg",
+  "restrictions": "",
+  "width": 1797
+ },
+ "Porto Cesareo 4.jpg": {
+  "attribution_required": true,
+  "author": "Paolo Damiano Dolce",
+  "credit": "Own work",
+  "file": "Porto Cesareo 4.jpg",
+  "height": 3630,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/porto-cesareo-4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Porto_Cesareo_4.jpg",
+  "restrictions": "",
+  "width": 5449
  },
  "Positano Sea.JPG": {
   "attribution_required": true,
@@ -1050,6 +2534,19 @@
   "restrictions": "",
   "width": 4272
  },
+ "Positano, Italia, 2023-03-26, DD 13.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Positano, Italia, 2023-03-26, DD 13.jpg",
+  "height": 4678,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/positano-italia-2023-03-26-dd-13.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Positano,_Italia,_2023-03-26,_DD_13.jpg",
+  "restrictions": "",
+  "width": 8307
+ },
  "Praia da Marinha.jpg": {
   "attribution_required": false,
   "author": "Had01 at Czech Wikipedia (Original text: Had01)",
@@ -1062,6 +2559,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Praia_da_Marinha.jpg",
   "restrictions": "",
   "width": 2592
+ },
+ "Rabelo boats and Ribeira seen from Cais de Gaia, 20250605 1623 9879.jpg": {
+  "attribution_required": true,
+  "author": "Jakub Hałun",
+  "credit": "Own work",
+  "file": "Rabelo boats and Ribeira seen from Cais de Gaia, 20250605 1623 9879.jpg",
+  "height": 3951,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/rabelo-boats-and-ribeira-seen-from-cais-de-gaia-20250605-1623-9879.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia,_20250605_1623_9879.jpg",
+  "restrictions": "",
+  "width": 5920
  },
  "Rabelos en el río Duero, Vila Nova de Gaia, Portugal, 2012-05-09, DD 14.JPG": {
   "attribution_required": true,
@@ -1088,6 +2598,58 @@
   "page": "https://commons.wikimedia.org/wiki/File:Reales_Alc%C3%A1zares_de_Sevilla_-_Patio_de_las_Doncellas.jpg",
   "restrictions": "",
   "width": 4928
+ },
+ "Red Beach, Santorini.jpg": {
+  "attribution_required": true,
+  "author": "Bernard Gagnon",
+  "credit": "Own work",
+  "file": "Red Beach, Santorini.jpg",
+  "height": 1080,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/red-beach-santorini.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Beach,_Santorini.jpg",
+  "restrictions": "",
+  "width": 4653
+ },
+ "Restaurant at sunset, Fira, Santorini, Greece (approx. GPS location) julesvernex2.jpg": {
+  "attribution_required": true,
+  "author": "Jules Verne Times Two",
+  "credit": "Own work http://julesvernex2.com",
+  "file": "Restaurant at sunset, Fira, Santorini, Greece (approx. GPS location) julesvernex2.jpg",
+  "height": 3164,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/restaurant-at-sunset-fira-santorini-greece-approx-gps-location-julesvernex2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_at_sunset,_Fira,_Santorini,_Greece_(approx._GPS_location)_julesvernex2.jpg",
+  "restrictions": "",
+  "width": 4801
+ },
+ "Rethymno old harbour lighthouse 1.jpg": {
+  "attribution_required": true,
+  "author": "This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page. It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms.",
+  "credit": "Own work",
+  "file": "Rethymno old harbour lighthouse 1.jpg",
+  "height": 2362,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/rethymno-old-harbour-lighthouse-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rethymno_old_harbour_lighthouse_1.jpg",
+  "restrictions": "",
+  "width": 3855
+ },
+ "Riomaggiore From Ferry Cinque Terre Italy Sep23 A7C 07414.jpg": {
+  "attribution_required": true,
+  "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+  "credit": "Own work",
+  "file": "Riomaggiore From Ferry Cinque Terre Italy Sep23 A7C 07414.jpg",
+  "height": 3144,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/riomaggiore-from-ferry-cinque-terre-italy-sep23-a7c-07414.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riomaggiore_From_Ferry_Cinque_Terre_Italy_Sep23_A7C_07414.jpg",
+  "restrictions": "",
+  "width": 4716
  },
  "Rovinj.jpg": {
   "attribution_required": true,
@@ -1141,6 +2703,19 @@
   "restrictions": "",
   "width": 12131
  },
+ "Samaria Gorge 09.jpg": {
+  "attribution_required": true,
+  "author": "Lapplaender",
+  "credit": "Own work",
+  "file": "Samaria Gorge 09.jpg",
+  "height": 2400,
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "local": "images/photos/samaria-gorge-09.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Samaria_Gorge_09.jpg",
+  "restrictions": "",
+  "width": 3600
+ },
  "Sarakiniko Beach on the island of Milos, Greece.jpg": {
   "attribution_required": true,
   "author": "dronepicr",
@@ -1166,6 +2741,45 @@
   "page": "https://commons.wikimedia.org/wiki/File:Schloss_Sch%C3%B6nbrunn_Wien_2014_(Zuschnitt_1).jpg",
   "restrictions": "",
   "width": 8247
+ },
+ "Seceda Gherdeina.JPG": {
+  "attribution_required": true,
+  "author": "Wolfgang Moroder",
+  "credit": "Own work",
+  "file": "Seceda Gherdeina.JPG",
+  "height": 2848,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/seceda-gherdeina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seceda_Gherdeina.JPG",
+  "restrictions": "",
+  "width": 4288
+ },
+ "Seiser Alm 04.jpg": {
+  "attribution_required": true,
+  "author": "H. Zell",
+  "credit": "Own work",
+  "file": "Seiser Alm 04.jpg",
+  "height": 3168,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/seiser-alm-04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seiser_Alm_04.jpg",
+  "restrictions": "",
+  "width": 4752
+ },
+ "Sentiero degli Dei 15 Campania.jpg": {
+  "attribution_required": true,
+  "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "credit": "Own work",
+  "file": "Sentiero degli Dei 15 Campania.jpg",
+  "height": 11090,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/sentiero-degli-dei-15-campania.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sentiero_degli_Dei_15_Campania.jpg",
+  "restrictions": "",
+  "width": 15835
  },
  "Sintra Portugal Palácio da Pena-01.jpg": {
   "attribution_required": true,
@@ -1196,13 +2810,41 @@
  "Skiathos Harbor, Greece (51695986703).jpg": {
   "attribution_required": true,
   "author": "dronepicr",
-  "credit": "Flickr",
+  "credit": "Skiathos Harbor, Greece",
   "file": "Skiathos Harbor, Greece (51695986703).jpg",
+  "height": 3640,
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "local": "images/photos/skiathos-harbor-greece-51695986703.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Skiathos_Harbor%2C_Greece_%2851695986703%29.jpg",
-  "restrictions": ""
+  "page": "https://commons.wikimedia.org/wiki/File:Skiathos_Harbor,_Greece_(51695986703).jpg",
+  "restrictions": "",
+  "width": 5464
+ },
+ "Spiaggia Grande (Positano) - 1.jpg": {
+  "attribution_required": false,
+  "author": "Rudolfo Kithera",
+  "credit": "Own work",
+  "file": "Spiaggia Grande (Positano) - 1.jpg",
+  "height": 2283,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/spiaggia-grande-positano-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_Grande_(Positano)_-_1.jpg",
+  "restrictions": "",
+  "width": 4128
+ },
+ "Spinalonga fortress from East, 2019.jpg": {
+  "attribution_required": true,
+  "author": "Cayambe",
+  "credit": "Own work",
+  "file": "Spinalonga fortress from East, 2019.jpg",
+  "height": 3368,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/spinalonga-fortress-from-east-2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spinalonga_fortress_from_East,_2019.jpg",
+  "restrictions": "",
+  "width": 6192
  },
  "Stiniva beach, island of Vis, Croatia (2).jpg": {
   "attribution_required": true,
@@ -1217,6 +2859,45 @@
   "restrictions": "",
   "width": 2048
  },
+ "Street in Apeiranthos, Naxos, 091405.jpg": {
+  "attribution_required": true,
+  "author": "Zde",
+  "credit": "Own work",
+  "file": "Street in Apeiranthos, Naxos, 091405.jpg",
+  "height": 2311,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/street-in-apeiranthos-naxos-091405.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_in_Apeiranthos,_Naxos,_091405.jpg",
+  "restrictions": "",
+  "width": 3471
+ },
+ "Street in Plaka on Milos.152624.jpg": {
+  "attribution_required": true,
+  "author": "Zde",
+  "credit": "Own work",
+  "file": "Street in Plaka on Milos.152624.jpg",
+  "height": 3597,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/street-in-plaka-on-milos-152624.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_in_Plaka_on_Milos.152624.jpg",
+  "restrictions": "",
+  "width": 5396
+ },
+ "Street of the Knights, Medieval City of Rhodes, Greece.jpg": {
+  "attribution_required": false,
+  "author": "Julian Lupyan",
+  "credit": "Own work",
+  "file": "Street of the Knights, Medieval City of Rhodes, Greece.jpg",
+  "height": 2928,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/street-of-the-knights-medieval-city-of-rhodes-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_of_the_Knights,_Medieval_City_of_Rhodes,_Greece.jpg",
+  "restrictions": "ita-mibac",
+  "width": 5458
+ },
  "Sunken City Ruins in Kekova.jpg": {
   "attribution_required": true,
   "author": "JamesDavidShoots",
@@ -1229,6 +2910,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sunken_City_Ruins_in_Kekova.jpg",
   "restrictions": "",
   "width": 6000
+ },
+ "Sunset from Plaka beach, Naxos island, Greece - panoramio.jpg": {
+  "attribution_required": true,
+  "author": "G Da",
+  "credit": "https://web.archive.org/web/20161025101812/http://www.panoramio.com/photo/79023498",
+  "file": "Sunset from Plaka beach, Naxos island, Greece - panoramio.jpg",
+  "height": 1001,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/sunset-from-plaka-beach-naxos-island-greece-panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_from_Plaka_beach,_Naxos_island,_Greece_-_panoramio.jpg",
+  "restrictions": "",
+  "width": 1600
  },
  "Sunset of Mykonos.jpg": {
   "attribution_required": true,
@@ -1256,6 +2950,19 @@
   "restrictions": "",
   "width": 2816
  },
+ "Syrakus BW 2012-10-06 15-01-55.JPG": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Syrakus BW 2012-10-06 15-01-55.JPG",
+  "height": 2494,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/syrakus-bw-2012-10-06-15-01-55.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Syrakus_BW_2012-10-06_15-01-55.JPG",
+  "restrictions": "",
+  "width": 3260
+ },
  "Széchenyi Thermal Bath.jpg": {
   "attribution_required": true,
   "author": "miketnorton",
@@ -1282,6 +2989,19 @@
   "restrictions": "",
   "width": 3264
  },
+ "Taormina BW 2012-10-05 16-23-05 stitch.jpg": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Taormina BW 2012-10-05 16-23-05 stitch.jpg",
+  "height": 2566,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/taormina-bw-2012-10-05-16-23-05-stitch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taormina_BW_2012-10-05_16-23-05_stitch.jpg",
+  "restrictions": "",
+  "width": 5972
+ },
  "Tassel House stairway.JPG": {
   "attribution_required": false,
   "author": "Henry Townsend",
@@ -1295,6 +3015,32 @@
   "restrictions": "",
   "width": 1700
  },
+ "Temple of Concordia, Agrigento BW 2012-10-07 13-09-13.jpg": {
+  "attribution_required": true,
+  "author": "Berthold Werner",
+  "credit": "Own work",
+  "file": "Temple of Concordia, Agrigento BW 2012-10-07 13-09-13.jpg",
+  "height": 2512,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/temple-of-concordia-agrigento-bw-2012-10-07-13-09-13.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Concordia,_Agrigento_BW_2012-10-07_13-09-13.jpg",
+  "restrictions": "",
+  "width": 3714
+ },
+ "Temple of Poseidon at sunset 2.jpg": {
+  "attribution_required": true,
+  "author": "Oleksandr Troitskyi",
+  "credit": "Own work",
+  "file": "Temple of Poseidon at sunset 2.jpg",
+  "height": 2000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/temple-of-poseidon-at-sunset-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_sunset_2.jpg",
+  "restrictions": "",
+  "width": 3000
+ },
  "Terraced vineyards of the Douro.jpg": {
   "attribution_required": true,
   "author": "Rosino",
@@ -1307,6 +3053,188 @@
   "page": "https://commons.wikimedia.org/wiki/File:Terraced_vineyards_of_the_Douro.jpg",
   "restrictions": "",
   "width": 2868
+ },
+ "The Acropolis of Athens from Thrasyllou Street in Plaka on March 20, 2020.jpg": {
+  "attribution_required": true,
+  "author": "George E. Koronaios",
+  "credit": "Own work",
+  "file": "The Acropolis of Athens from Thrasyllou Street in Plaka on March 20, 2020.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/the-acropolis-of-athens-from-thrasyllou-street-in-plaka-on-march-20-2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Acropolis_of_Athens_from_Thrasyllou_Street_in_Plaka_on_March_20,_2020.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
+ "The Old Fortress and the Old Town of Corfu - September 2017.jpg": {
+  "attribution_required": true,
+  "author": "Martin Falbisoner",
+  "credit": "Own work",
+  "file": "The Old Fortress and the Old Town of Corfu - September 2017.jpg",
+  "height": 2951,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/the-old-fortress-and-the-old-town-of-corfu-september-2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg",
+  "restrictions": "",
+  "width": 5615
+ },
+ "The Palaestra in Ancient Olympia on 14 October 2020.jpg": {
+  "attribution_required": true,
+  "author": "George E. Koronaios",
+  "credit": "Own work",
+  "file": "The Palaestra in Ancient Olympia on 14 October 2020.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/the-palaestra-in-ancient-olympia-on-14-october-2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Palaestra_in_Ancient_Olympia_on_14_October_2020.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
+ "The Towers of San Gimignano at Sunset from the Rocca of Montestaffoli.jpg": {
+  "attribution_required": false,
+  "author": "Julian Lupyan",
+  "credit": "Own work",
+  "file": "The Towers of San Gimignano at Sunset from the Rocca of Montestaffoli.jpg",
+  "height": 4508,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/the-towers-of-san-gimignano-at-sunset-from-the-rocca-of-montestaffoli.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Towers_of_San_Gimignano_at_Sunset_from_the_Rocca_of_Montestaffoli.jpg",
+  "restrictions": "ita-mibac",
+  "width": 7360
+ },
+ "The Venetian Lighthouse of Chania.jpg": {
+  "attribution_required": true,
+  "author": "Antonios Palimetakis",
+  "credit": "Own work",
+  "file": "The Venetian Lighthouse of Chania.jpg",
+  "height": 3234,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/the-venetian-lighthouse-of-chania.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Venetian_Lighthouse_of_Chania.jpg",
+  "restrictions": "",
+  "width": 4840
+ },
+ "The White Tower of Thessaloniki - 2.jpg": {
+  "attribution_required": true,
+  "author": "Annatsach",
+  "credit": "Own work",
+  "file": "The White Tower of Thessaloniki - 2.jpg",
+  "height": 3000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/the-white-tower-of-thessaloniki-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_White_Tower_of_Thessaloniki_-_2.jpg",
+  "restrictions": "",
+  "width": 4496
+ },
+ "The castle of Akronaplia and the old town of Nafplio from the fortress of Palamidi on 30 March 2019.jpg": {
+  "attribution_required": false,
+  "author": "George E. Koronaios",
+  "credit": "Own work",
+  "file": "The castle of Akronaplia and the old town of Nafplio from the fortress of Palamidi on 30 March 2019.jpg",
+  "height": 3891,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/the-castle-of-akronaplia-and-the-old-town-of-nafplio-from-the-fortress-of-palami.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_castle_of_Akronaplia_and_the_old_town_of_Nafplio_from_the_fortress_of_Palamidi_on_30_March_2019.jpg",
+  "restrictions": "",
+  "width": 5447
+ },
+ "The glass dome - Galleria Vittorio Emanuele II - Milan.jpg": {
+  "attribution_required": true,
+  "author": "Terragio67",
+  "credit": "Own work",
+  "file": "The glass dome - Galleria Vittorio Emanuele II - Milan.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/the-glass-dome-galleria-vittorio-emanuele-ii-milan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_glass_dome_-_Galleria_Vittorio_Emanuele_II_-_Milan.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
+ "Theater (Ostia Antica).jpg": {
+  "attribution_required": true,
+  "author": "Rabax63",
+  "credit": "Own work",
+  "file": "Theater (Ostia Antica).jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/theater-ostia-antica.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Theater_(Ostia_Antica).jpg",
+  "restrictions": "",
+  "width": 6000
+ },
+ "Theatre of Epidaurus OLC.jpg": {
+  "attribution_required": true,
+  "author": "Olecorre",
+  "credit": "Own work",
+  "file": "Theatre of Epidaurus OLC.jpg",
+  "height": 3073,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/theatre-of-epidaurus-olc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Theatre_of_Epidaurus_OLC.jpg",
+  "restrictions": "",
+  "width": 4608
+ },
+ "Thessaloniki Aristotelous Square with Electra Palace hotel.jpg": {
+  "attribution_required": true,
+  "author": "Ymblanter",
+  "credit": "Own work",
+  "file": "Thessaloniki Aristotelous Square with Electra Palace hotel.jpg",
+  "height": 4008,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/thessaloniki-aristotelous-square-with-electra-palace-hotel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Aristotelous_Square_with_Electra_Palace_hotel.jpg",
+  "restrictions": "",
+  "width": 6008
+ },
+ "Thessaloniki Bey Hamam interior 1.jpg": {
+  "attribution_required": true,
+  "author": "Ymblanter",
+  "credit": "Own work",
+  "file": "Thessaloniki Bey Hamam interior 1.jpg",
+  "height": 4008,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/thessaloniki-bey-hamam-interior-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Bey_Hamam_interior_1.jpg",
+  "restrictions": "",
+  "width": 6008
+ },
+ "Thessaloniki Saint George Rotunda from the Arch of Galerius.jpg": {
+  "attribution_required": true,
+  "author": "Ymblanter",
+  "credit": "Own work",
+  "file": "Thessaloniki Saint George Rotunda from the Arch of Galerius.jpg",
+  "height": 3816,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/thessaloniki-saint-george-rotunda-from-the-arch-of-galerius.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Saint_George_Rotunda_from_the_Arch_of_Galerius.jpg",
+  "restrictions": "",
+  "width": 5832
+ },
+ "Thira (Santorini) - Fira-01.jpg": {
+  "attribution_required": true,
+  "author": "Taxiarchos228",
+  "credit": "Own work",
+  "file": "Thira (Santorini) - Fira-01.jpg",
+  "height": 4871,
+  "license": "FAL",
+  "license_url": "http://artlibre.org/licence/lal/en",
+  "local": "images/photos/thira-santorini-fira-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thira_(Santorini)_-_Fira-01.jpg",
+  "restrictions": "",
+  "width": 9082
  },
  "Tihany Abbey Balaton panorama at sunset.jpg": {
   "attribution_required": true,
@@ -1412,6 +3340,58 @@
   "restrictions": "",
   "width": 4288
  },
+ "Trevi Fountain, Rome, Italy 2 - May 2007.jpg": {
+  "attribution_required": true,
+  "author": "Diliff",
+  "credit": "Own work",
+  "file": "Trevi Fountain, Rome, Italy 2 - May 2007.jpg",
+  "height": 2325,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/trevi-fountain-rome-italy-2-may-2007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain,_Rome,_Italy_2_-_May_2007.jpg",
+  "restrictions": "",
+  "width": 3500
+ },
+ "Trogir panorama 1b.jpg": {
+  "attribution_required": true,
+  "author": "VitVit",
+  "credit": "Own work",
+  "file": "Trogir panorama 1b.jpg",
+  "height": 3404,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/trogir-panorama-1b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trogir_panorama_1b.jpg",
+  "restrictions": "",
+  "width": 5109
+ },
+ "Trulli in Alberobello 2015.jpg": {
+  "attribution_required": true,
+  "author": "Livioandronico2013",
+  "credit": "Own work",
+  "file": "Trulli in Alberobello 2015.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/trulli-in-alberobello-2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trulli_in_Alberobello_2015.jpg",
+  "restrictions": "",
+  "width": 5096
+ },
+ "Tsigrado Beach on Milos Island, Greece.jpg": {
+  "attribution_required": true,
+  "author": "dronepicr",
+  "credit": "https://www.flickr.com/photos/132646954@N02/50662220811/",
+  "file": "Tsigrado Beach on Milos Island, Greece.jpg",
+  "height": 4160,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/tsigrado-beach-on-milos-island-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsigrado_Beach_on_Milos_Island,_Greece.jpg",
+  "restrictions": "",
+  "width": 6240
+ },
  "Turkish breakfast.jpg": {
   "attribution_required": true,
   "author": "Wimmiden",
@@ -1438,6 +3418,32 @@
   "restrictions": "",
   "width": 3072
  },
+ "Urtijëi dal pas de Pinëi.JPG": {
+  "attribution_required": true,
+  "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "credit": "Own work",
+  "file": "Urtijëi dal pas de Pinëi.JPG",
+  "height": 4912,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/urtijei-dal-pas-de-pinei.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Urtij%C3%ABi_dal_pas_de_Pin%C3%ABi.JPG",
+  "restrictions": "",
+  "width": 7360
+ },
+ "Vathia - panoramio.jpg": {
+  "attribution_required": true,
+  "author": "macrolepis",
+  "credit": "https://web.archive.org/web/20161012210321/http://www.panoramio.com/photo/15722532",
+  "file": "Vathia - panoramio.jpg",
+  "height": 1810,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/vathia-panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vathia_-_panoramio.jpg",
+  "restrictions": "",
+  "width": 2816
+ },
  "Veduta notturna di Piazza Unità d'Italia a Trieste.jpg": {
   "attribution_required": true,
   "author": "Meri Valenti (TCI)",
@@ -1450,6 +3456,97 @@
   "page": "https://commons.wikimedia.org/wiki/File:Veduta_notturna_di_Piazza_Unit%C3%A0_d%27Italia_a_Trieste.jpg",
   "restrictions": "",
   "width": 4624
+ },
+ "Venetian Fortress in Heraklion Crete NE side.jpg": {
+  "attribution_required": true,
+  "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "credit": "Own work",
+  "file": "Venetian Fortress in Heraklion Crete NE side.jpg",
+  "height": 3982,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/venetian-fortress-in-heraklion-crete-ne-side.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Venetian_Fortress_in_Heraklion_Crete_NE_side.jpg",
+  "restrictions": "",
+  "width": 7360
+ },
+ "Vernazza dal Sentiero Azzurro.jpg": {
+  "attribution_required": true,
+  "author": "СССР",
+  "credit": "Own work",
+  "file": "Vernazza dal Sentiero Azzurro.jpg",
+  "height": 2676,
+  "license": "CC BY-SA 2.5 ca",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+  "local": "images/photos/vernazza-dal-sentiero-azzurro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vernazza_dal_Sentiero_Azzurro.jpg",
+  "restrictions": "",
+  "width": 4500
+ },
+ "View from Balcón de Europa in Nerja 2014.jpg": {
+  "attribution_required": true,
+  "author": "Tuxyso",
+  "credit": "Own work",
+  "file": "View from Balcón de Europa in Nerja 2014.jpg",
+  "height": 3025,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/view-from-balcon-de-europa-in-nerja-2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_from_Balc%C3%B3n_de_Europa_in_Nerja_2014.jpg",
+  "restrictions": "",
+  "width": 4381
+ },
+ "View of Lindos from the Acropolis. Rhodes, Greece.jpg": {
+  "attribution_required": true,
+  "author": "Ввласенко",
+  "credit": "Own work",
+  "file": "View of Lindos from the Acropolis. Rhodes, Greece.jpg",
+  "height": 3971,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/view-of-lindos-from-the-acropolis-rhodes-greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Lindos_from_the_Acropolis._Rhodes,_Greece.jpg",
+  "restrictions": "",
+  "width": 5951
+ },
+ "View of Marina Grande from SS145 at golden hour, Sorrento, 2010.jpg": {
+  "attribution_required": false,
+  "author": "DimiTalen",
+  "credit": "Own work",
+  "file": "View of Marina Grande from SS145 at golden hour, Sorrento, 2010.jpg",
+  "height": 1725,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/view-of-marina-grande-from-ss145-at-golden-hour-sorrento-2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Marina_Grande_from_SS145_at_golden_hour,_Sorrento,_2010.jpg",
+  "restrictions": "",
+  "width": 2595
+ },
+ "View of Sassi di Matera, Matera, Italy (PPL1-Corrected) julesvernex2.jpg": {
+  "attribution_required": true,
+  "author": "Jules Verne Times Two",
+  "credit": "Own work https://julesvernex2.com",
+  "file": "View of Sassi di Matera, Matera, Italy (PPL1-Corrected) julesvernex2.jpg",
+  "height": 2707,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/view-of-sassi-di-matera-matera-italy-ppl1-corrected-julesvernex2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Sassi_di_Matera,_Matera,_Italy_(PPL1-Corrected)_julesvernex2.jpg",
+  "restrictions": "",
+  "width": 4701
+ },
+ "View west along Duomo roof, Milan.jpg": {
+  "attribution_required": true,
+  "author": "Daniel Case",
+  "credit": "Own work",
+  "file": "View west along Duomo roof, Milan.jpg",
+  "height": 3308,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/view-west-along-duomo-roof-milan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_west_along_Duomo_roof,_Milan.jpg",
+  "restrictions": "",
+  "width": 3998
  },
  "Views from Visegrád Castle, 2006 (01).jpg": {
   "attribution_required": true,
@@ -1464,6 +3561,84 @@
   "restrictions": "",
   "width": 3008
  },
+ "Vikos Gorge seen from Beloi Viewpoint, September 2022 03.jpg": {
+  "attribution_required": true,
+  "author": "Calistemon",
+  "credit": "Own work",
+  "file": "Vikos Gorge seen from Beloi Viewpoint, September 2022 03.jpg",
+  "height": 2448,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/vikos-gorge-seen-from-beloi-viewpoint-september-2022-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vikos_Gorge_seen_from_Beloi_Viewpoint,_September_2022_03.jpg",
+  "restrictions": "",
+  "width": 3264
+ },
+ "Vista de Varenna, lago de Como, Italia, 2016-06-25, DD 10.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Vista de Varenna, lago de Como, Italia, 2016-06-25, DD 10.jpg",
+  "height": 4366,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/vista-de-varenna-lago-de-como-italia-2016-06-25-dd-10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Varenna,_lago_de_Como,_Italia,_2016-06-25,_DD_10.jpg",
+  "restrictions": "",
+  "width": 8677
+ },
+ "Vista de Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 22.JPG": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Vista de Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 22.JPG",
+  "height": 2935,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/vista-de-vejer-de-la-frontera-cadiz-espana-2015-12-09-dd-22.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Vejer_de_la_Frontera,_C%C3%A1diz,_Espa%C3%B1a,_2015-12-09,_DD_22.JPG",
+  "restrictions": "",
+  "width": 5833
+ },
+ "Voidokilia beach.jpg": {
+  "attribution_required": true,
+  "author": "Fotis Bougas",
+  "credit": "Own work",
+  "file": "Voidokilia beach.jpg",
+  "height": 3072,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/voidokilia-beach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Voidokilia_beach.jpg",
+  "restrictions": "",
+  "width": 4608
+ },
+ "Vue de la ville (Montepulciano).jpg": {
+  "attribution_required": true,
+  "author": "Gzen92",
+  "credit": "Own work",
+  "file": "Vue de la ville (Montepulciano).jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/vue-de-la-ville-montepulciano.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vue_de_la_ville_(Montepulciano).jpg",
+  "restrictions": "",
+  "width": 5472
+ },
+ "Walls of Lucca, May 2013 (02).JPG": {
+  "attribution_required": true,
+  "author": "Ardfern",
+  "credit": "Own work",
+  "file": "Walls of Lucca, May 2013 (02).JPG",
+  "height": 3456,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/walls-of-lucca-may-2013-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walls_of_Lucca,_May_2013_(02).JPG",
+  "restrictions": "",
+  "width": 5184
+ },
  "Water flowing through a narrow passage at Plitvice Lakes National Park in Croatia (DSC 0348).jpg": {
   "attribution_required": true,
   "author": "Trougnouf",
@@ -1476,6 +3651,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Water_flowing_through_a_narrow_passage_at_Plitvice_Lakes_National_Park_in_Croatia_(DSC_0348).jpg",
   "restrictions": "",
   "width": 6000
+ },
+ "Zagori - Kipi bridge.JPG": {
+  "attribution_required": true,
+  "author": "Erik1980",
+  "credit": "Own work",
+  "file": "Zagori - Kipi bridge.JPG",
+  "height": 3000,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/zagori-kipi-bridge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zagori_-_Kipi_bridge.JPG",
+  "restrictions": "",
+  "width": 4000
  },
  "Èze und Cap Ferrat-Grande Corniche.jpg": {
   "attribution_required": true,
@@ -1502,5 +3690,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ortak%C3%B6y_Mosque_and_Bosphorus_Bridge,_Istanbul_2008.jpg",
   "restrictions": "",
   "width": 2576
+ },
+ "Λαδάδικα 1942.jpg": {
+  "attribution_required": true,
+  "author": "C messier",
+  "credit": "Own work",
+  "file": "Λαδάδικα 1942.jpg",
+  "height": 3456,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/1942.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%CE%9B%CE%B1%CE%B4%CE%AC%CE%B4%CE%B9%CE%BA%CE%B1_1942.jpg",
+  "restrictions": "",
+  "width": 4608
  }
 }
