@@ -61,6 +61,17 @@ Florence hotels are expensive in high season, and rooms are often small. Country
 
 Yes, on day trips. Siena, Chianti, San Gimignano, Pisa and Lucca are all within about an hour or so, by car or with a tour. But the Val d'Orcia, Montalcino and Montepulciano are two hours away, and you'll miss the best part of Tuscany: the evenings, when the day visitors leave and the light turns gold over the hills.
 
+
+## Why a local planner makes such a difference
+
+Florence and Tuscany both reward local knowledge, from the hotel you can walk home to after dinner to the winery where the owner pours the wine.
+
+- **The right hotels, not just available ones.** A quiet hotel in the Oltrarno, or a farm stay in the Val d'Orcia with a great kitchen and a pool among the vines.
+- **The best local drivers and guides.** Art historians who make the Renaissance make sense, and drivers who know the family wineries, so nobody has to stay sober.
+- **Experiences beyond the standard tour.** A meal cooked in a farmhouse kitchen, a truffle hunt in autumn, a tasting with the winemaker in the cellar.
+- **A trip designed around you.** Art, food, wine or scenery: we split your nights between city and countryside to suit you.
+- **Help while you're travelling.** If a museum shuts or a storm closes a country road, someone in Italy changes the plan.
+
 ## Florence vs Tuscany: our verdict
 
 - **Choose Florence** if it's your first trip to Italy, you love art and you don't want to drive.

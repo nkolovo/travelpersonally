@@ -75,6 +75,17 @@ Two or three nights is enough for the **Cinque Terre**: one day to walk, one to 
 
 The best time for both is **May, June and September**. For the Cinque Terre, spring and autumn are best for hiking. For the Amalfi Coast, June and September are best for swimming. See the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/) for a month-by-month guide.
 
+
+## Why a local planner makes such a difference
+
+Whichever coast you choose, both are crowded in season and both reward local knowledge.
+
+- **The right hotels, not just available ones.** A room with a sea view in Vernazza or a hotel in Ravello above the crowds: chosen for how you like to travel.
+- **The best local drivers and guides.** Walking guides who know which paths are open and quiet, drivers from Naples or La Spezia, skippers who know each coast.
+- **Experiences beyond the standard tour.** A day on the water away from the ferries, a winemaker's own terrace, a cooking class with lemons from the garden.
+- **A trip designed around you.** Hiking or relaxing, a short stop or a week: we plan the coast that suits you.
+- **Help while you're travelling.** If a trail closes or the boats stop, you'll have someone in Italy to call.
+
 ## Cinque Terre vs Amalfi Coast: our verdict
 
 - **Choose the Cinque Terre** if you love hiking, want a simple, rugged coast, and plan a short stay as part of a trip through Tuscany or the north.

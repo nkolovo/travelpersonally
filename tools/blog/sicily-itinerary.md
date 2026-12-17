@@ -93,6 +93,17 @@ The best time to visit Sicily is **May, June, September and October**. The weath
 
 Rent a car. Trains in Sicily are slow and don't reach many of the best places, and buses are better between the big cities. The exceptions are Palermo to Cefalù and Catania to Taormina, which are easy by train. Avoid driving in central Palermo and Catania: park and walk.
 
+
+## Why a local planner makes such a difference in Sicily
+
+Sicily is big, and the best of it is often hidden: the farm stay, the winery, the trattoria with no sign.
+
+- **The right hotels, not just available ones.** A farm stay on the slopes of Etna, a palazzo in Ortigia, a baroque town house in Noto: chosen for your trip.
+- **The best local drivers and guides.** Guides who know the moods of Etna and the layers of Syracuse, and drivers who know Sicily's roads and its lunch stops.
+- **Experiences beyond the standard tour.** A winery on Etna's slopes, a cooking class with a Sicilian family, a boat along the coast.
+- **A trip designed around you.** Food, history, beaches or baroque towns: we plan the route around you.
+- **Help while you're travelling.** If Etna acts up or a road closes, someone in Italy changes the plan.
+
 ## Planning your Sicily trip
 
 A good Sicily itinerary is about the painful art of choosing where not to go, and finding the farm stays, wineries and family-run trattorias that make the island so special. If you want to combine Sicily with the mainland, our [3 week Italy itinerary](../3-week-italy-itinerary/) ends here, and our list of the [things to do in Italy](../things-to-do-in-italy/) has more ideas for the rest of the country.

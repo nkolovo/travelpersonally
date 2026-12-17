@@ -98,6 +98,17 @@ Driving yourself isn't worth it. Parking is scarce and expensive, the road is na
 
 The best months are **May, June and September**, when the sea is warm enough to swim and the ferries are running, without the peak crowds of July and August. Many hotels and restaurants close from November to March. Our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/) goes through it month by month.
 
+
+## Why a local planner makes such a difference on the Amalfi Coast
+
+The Amalfi Coast is one narrow road, a few thousand steps and a lot of people with the same plan. Local knowledge makes it relaxing.
+
+- **The right hotels, not just available ones.** Positano, Amalfi, Ravello or Praiano: we choose the base and the hotel, and check how many steps lie between it and the sea.
+- **The best local drivers and guides.** A driver waiting when you land in Naples, a walking guide who knows the coast's old mule paths, a skipper who knows which coves are calm today.
+- **Experiences beyond the standard tour.** A private boat to Capri or the hidden coves, a lemon grove lunch, a cooking class above the sea.
+- **A trip designed around you.** Beaches, walking or long lunches: your days follow what you came for.
+- **Help while you're travelling.** If the sea is too rough for the boats, someone local rearranges the day before you've finished breakfast.
+
 ## Planning your Amalfi Coast trip
 
 The Amalfi Coast rewards planning more than almost anywhere in Italy, largely because everyone else has had the same idea. The best hotels book up months ahead, the boats need reserving, and the right base makes the difference between a relaxing trip and a stressful one. It also pairs well with Rome: see our [1 week Italy itinerary](../1-week-italy-itinerary/) for how to combine them, or compare it with Liguria in our guide to [Cinque Terre vs the Amalfi Coast](../cinque-terre-vs-amalfi-coast/).

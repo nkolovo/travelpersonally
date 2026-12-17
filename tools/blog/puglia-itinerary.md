@@ -75,6 +75,17 @@ The best time to visit Puglia is **May, June and September**, for warm sea, quie
 
 You need a car. Puglia's towns are spread out and public transport is slow outside Bari and Lecce. Roads are good and mostly flat. Park outside the old towns, which are mostly restricted traffic zones.
 
+
+## Why a local planner makes such a difference in Puglia
+
+Puglia's best places are spread out and not always signposted. Local knowledge makes the difference between a long drive and a perfect day.
+
+- **The right hotels, not just available ones.** The right masseria, with a pool, a kitchen and olive groves, or a palazzo in Lecce: chosen for your trip.
+- **The best local drivers and guides.** Guides who know the stories behind the trulli and the cave houses of Matera, and drivers who know the back roads between the towns.
+- **Experiences beyond the standard tour.** Making pasta with a Pugliese family, tasting new olive oil where it's pressed, a boat along the cliffs of Polignano.
+- **A trip designed around you.** Beaches, food, baroque towns or slow countryside: we plan the week around you.
+- **Help while you're travelling.** If the wind spoils one coast, someone in Italy points you to the calm one.
+
 ## Planning your Puglia trip
 
 The best Puglia itinerary depends on a few things you can't find in a guidebook: the right masseria, the right beaches for the wind that day, and the trattorias where locals eat. If you want to add Puglia to a longer trip, see the second route in our [3 week Italy itinerary](../3-week-italy-itinerary/), and for other regions, our list of the [things to do in Italy](../things-to-do-in-italy/).

@@ -72,8 +72,19 @@ Milos has a small airport with short flights from Athens, and ferries from Pirae
 
 Torn between islands? Our guide to Milos vs Santorini compares the two, and Milos is one of our best Greek islands for couples.
 
+
+## Why a local planner makes such a difference on Milos
+
+Milos is a small island with a wild coastline, and most of its magic is reached by boat or down a dirt road. Local knowledge makes all of it easy.
+
+- **The right hotels, not just available ones.** A room near the sunset in Plaka, a sea-view suite in Pollonia, a converted boathouse in Klima: chosen for your trip.
+- **The best local drivers and guides.** A skipper who still runs small trips to Kleftiko, and a driver for the island's rough roads to the wilder beaches.
+- **Experiences beyond the standard tour.** A private boat to Kleftiko with lunch on board, a visit to a small winery, a fish taverna the locals keep to themselves.
+- **A trip designed around you.** Beaches, exploring or simply slowing down: we plan the four days around you.
+- **Help while you're travelling.** On Milos the wind decides the beach. Someone local checks the forecast and moves your plans.
+
 ## Plan your Milos trip
 
-Milos is easy to love and surprisingly easy to get wrong: the wrong beach on a windy day, a boat trip that's crowded instead of quiet, a room nowhere near the sunset. Christos is Greek, plans Cycladic trips every day, and knows which boats, rooms and tavernas make Milos special.
+Milos is easy to love and surprisingly easy to get wrong: the wrong beach on a windy day, a boat trip that's crowded instead of quiet, a room nowhere near the sunset.
 
 Ready for Milos? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

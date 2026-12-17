@@ -71,6 +71,17 @@ Give Tuscany at least three or four days outside Florence. That's enough to see 
 
 The best time to visit Tuscany is **May, June, September and October**. Spring is green and full of flowers, while autumn brings the grape harvest, truffles and new olive oil. July and August are hot, and many towns are busy. See our guide to the [best time to visit Italy](../best-time-to-visit-italy/) for more.
 
+
+## Why a local planner makes such a difference in Tuscany
+
+Tuscany is a region of small roads, family estates and long lunches, and it opens up to people who know it.
+
+- **The right hotels, not just available ones.** A farm stay with a great kitchen, a hill-town hotel with a view over the Val d'Orcia: chosen for your trip.
+- **The best local drivers and guides.** Drivers who know the hill towns and the family wineries, so everyone can taste.
+- **Experiences beyond the standard tour.** A farmhouse cooking class, an autumn truffle hunt, a tasting with the winemaker.
+- **A trip designed around you.** Wine, food, art or scenery: we plan the days around you.
+- **Help while you're travelling.** If a road closes or the weather turns, someone in Italy changes the plan.
+
 ## Planning your Tuscany trip
 
 The best things to do in Tuscany are often the ones you won't find on your own, because the Tuscans, quite sensibly, have not put up signs to them: the winery where the owner pours the wine themselves, the farm with the best dinner, the hidden hot spring. Still deciding where to stay? Read our guide to [Florence vs Tuscany](../florence-vs-tuscany/).

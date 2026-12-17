@@ -82,8 +82,19 @@ Some travellers prefer two bases rather than four. Five nights in Tuscany and fi
 
 The best months for this route are **May, June and September**. The Amalfi Coast is in season, the countryside is green or golden, and the cities are warm but not yet scorching. April and October work well too, but some boats and coast hotels run reduced schedules. See our guide to the [best time to visit Italy](../best-time-to-visit-italy/) for the full month by month.
 
+
+## Why a local planner makes such a difference in Italy
+
+Ten days in Italy means three or four regions, and a lot of decisions about trains, cars, boats and hotels. Getting them right is what makes the trip feel easy.
+
+- **The right hotels, not just available ones.** The farm stay with the best kitchen in the Val d'Orcia, the right base on the Amalfi Coast, a hotel in Rome you can walk home to.
+- **The best local drivers and guides.** Guides who make Rome's ruins feel like a story rather than a lecture, and drivers who know the Tuscan back roads and where to stop for lunch.
+- **Experiences beyond the standard tour.** Winemakers who pour their own wine, a cooking class in a farmhouse kitchen, a day at sea instead of on a crowded ferry.
+- **A trip designed around you.** Cities, countryside or coast: we balance the ten days to your pace and interests.
+- **Help while you're travelling.** A cancelled train or a stormy day on the coast is easier with someone in Italy to call.
+
 ## Planning your 10 days in Italy
 
-A good 10 day Italy itinerary comes down to a few decisions: which regions, how many hotel changes, and where to splurge. The rest is long lunches. If you have a few more days, our [2 week Italy itinerary](../2-week-italy-itinerary/) adds Venice to this route. Our Italy planner lives in Italy and can tell you which farm stay has the best kitchen, which boat captain knows the quiet coves, and how to fit it all around your dates.
+A good 10 day Italy itinerary comes down to a few decisions: which regions, how many hotel changes, and where to splurge. The rest is long lunches. If you have a few more days, our [2 week Italy itinerary](../2-week-italy-itinerary/) adds Venice to this route.
 
 Ready to plan your trip? [Tell our Italy planner about your 10 days in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

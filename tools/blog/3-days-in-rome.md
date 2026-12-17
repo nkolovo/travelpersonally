@@ -80,6 +80,17 @@ Stay central, so you can walk everywhere and rest in the afternoon. The best are
 - **Trastevere:** charming and full of restaurants, but noisier at night.
 - **Prati:** calm, elegant and close to the Vatican, a little further from the rest.
 
+
+## Why a local planner makes such a difference in Rome
+
+Three days in Rome go fast, and the difference between a great trip and an exhausting one is mostly local knowledge.
+
+- **The right hotels, not just available ones.** A hotel you can walk home from after dinner, in the neighbourhood that suits you, not just the one with a free room.
+- **The best local drivers and guides.** Guides who make ancient Rome and the Vatican come alive, with the entry times already booked.
+- **Experiences beyond the standard tour.** A Roman showing you where Romans eat, a pasta class, a quiet church most visitors walk past.
+- **A trip designed around you.** History, art or food first? Your three days are ordered around what matters to you.
+- **Help while you're travelling.** If a site closes unexpectedly or it pours, someone in Italy can rearrange your day.
+
 ## Making the most of 3 days in Rome
 
 Three days in Rome goes by fast, and the difference between a great trip and an exhausting one is usually the bookings. The other difference is learning to sit down in a piazza and do nothing at all, which Romans consider an essential skill. If you're still choosing what to see, our list of the [things to do in Rome](../things-to-do-in-rome/) has the ten we'd never miss, and if Rome is part of a longer trip, see our [1 week Italy itinerary](../1-week-italy-itinerary/).

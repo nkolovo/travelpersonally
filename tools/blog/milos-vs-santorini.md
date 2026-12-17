@@ -71,8 +71,19 @@ Our Milos itinerary and Santorini itinerary have day-by-day plans for each islan
 
 **A local tip:** on Milos, choose your beach by the wind. When the summer meltemi blows from the north, swim in the south, and the other way round. It's the one thing that most changes a day on Milos.
 
+
+## Why a local planner makes such a difference
+
+Milos and Santorini are neighbours with very different personalities, and both are best with someone who knows them.
+
+- **The right hotels, not just available ones.** A caldera hotel on Santorini that deserves the splurge, or a quiet room by the sea in Pollonia or Klima on Milos.
+- **The best local drivers and guides.** A skipper who still runs small trips to Kleftiko, and a licensed guide for Akrotiri.
+- **Experiences beyond the standard tour.** A day at sea around Milos's sea caves, a sail around the caldera at dusk, a tour of the volcanic vineyards.
+- **A trip designed around you.** Views, beaches, wine or quiet: one island or both, planned around what you love.
+- **Help while you're travelling.** If the wind cancels a boat day, someone local finds a better plan, and a good table for dinner.
+
 ## Which should you choose?
 
-Santorini gives you the view you came for. Milos gives you the days you didn't know you wanted. Christos is Greek, plans Cycladic trips every day, and knows both islands, from which caldera hotel deserves the splurge to which Milos boat captain still runs small trips to Kleftiko.
+Santorini gives you the view you came for. Milos gives you the days you didn't know you wanted.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Milos, Santorini, or both. The first conversation is free and there's no commitment.

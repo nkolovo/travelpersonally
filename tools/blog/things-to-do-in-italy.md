@@ -101,6 +101,17 @@ The evening stroll, when the whole town puts on its good clothes and walks up an
 
 From the Palio horse race in Siena to the Easter processions of Sicily and the lemon festivals of the south, Italy's calendar is full of local festivals. Ask your planner what's on during your dates.
 
+
+## Why a local planner makes such a difference in Italy
+
+Italy has too many things to do for one trip. Choosing the right ones, and doing them well, is where a local planner helps.
+
+- **The right hotels, not just available ones.** A city hotel you can walk home to, a farm stay with a great kitchen, a sea-view room on the coast: chosen for your trip.
+- **The best local drivers and guides.** Guides who bring Rome's ruins to life, drivers for the wine country, skippers who know every cove.
+- **Experiences beyond the standard tour.** A cooking class in a farmhouse, a family winery, a local festival on your dates.
+- **A trip designed around you.** Art, food, landscapes or slow travel: we plan the route around you.
+- **Help while you're travelling.** If plans change, you'll have someone in Italy to call.
+
 ## How to fit it all in
 
 You can't do everything on this list in one trip, and you shouldn't try. Italians have made an art of taking their time, and a visitor who rushes has rather missed the lesson. Most first visits combine two or three regions: see our [1 week Italy itinerary](../1-week-italy-itinerary/), the [10 day Italy itinerary](../10-day-italy-itinerary/) or the [2 week Italy itinerary](../2-week-italy-itinerary/) for routes, and the [best time to visit Italy](../best-time-to-visit-italy/) for when to go.

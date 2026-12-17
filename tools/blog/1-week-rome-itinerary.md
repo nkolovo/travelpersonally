@@ -89,8 +89,19 @@ With a week, you can stay somewhere a little calmer than the busiest streets. **
 
 If you're still choosing what to see, our list of the [things to do in Rome](../things-to-do-in-rome/) has more.
 
+
+## Why a local planner makes such a difference in Rome
+
+A week gives you time to see Rome properly, and to be in the wrong place for a lot of it. A local planner makes sure you aren't.
+
+- **The right hotels, not just available ones.** Monti, Trastevere or a quiet street near the Pantheon: we match the neighbourhood and the hotel to how you like to spend your evenings.
+- **The best local drivers and guides.** Guides who make the Colosseum and the Vatican come alive, and a driver for Tivoli, Orvieto or Pompeii, with the next guide waiting when you arrive.
+- **Experiences beyond the standard tour.** A pasta class, an evening food walk, a private visit to a villa or a garden most visitors walk past.
+- **A trip designed around you.** Ancient history, Renaissance art, or simply eating well: your week follows what you love, not a standard list.
+- **Help while you're travelling.** If a site closes or a day trip needs to move, someone in Italy sorts it out while you finish your coffee.
+
 ## Planning your week in Rome
 
-A 1 week Rome itinerary works best when the bookings are done before you land, leaving you free for the far more important business of lunch: the Vatican, the Colosseum, the Borghese and a guide for Pompeii. Our Italy planner lives in Italy and can set up the drivers, the guides and the restaurants, so you only have to enjoy it.
+A 1 week Rome itinerary works best when the bookings are done before you land, leaving you free for the far more important business of lunch: the Vatican, the Colosseum, the Borghese and a guide for Pompeii.
 
 Ready to plan your week? [Tell our Italy planner about your week in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your trip. The first conversation is free and there's no commitment.

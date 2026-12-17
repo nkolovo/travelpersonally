@@ -97,6 +97,17 @@ This version skips the busiest places in summer and has more countryside, food a
 - **Plan one slow day a week:** no sights, no tickets, just a market, a lunch and a nap.
 - **Avoid August if you can:** it's the hottest month and Italy's own holiday month, and the coast is at its most crowded. See the [best time to visit Italy](../best-time-to-visit-italy/).
 
+
+## Why a local planner makes such a difference in Italy
+
+Three weeks lets you see Italy from the Alps to Sicily, and the longer the trip, the more a planner who lives there is worth.
+
+- **The right hotels, not just available ones.** From Lake Como to Sicily, every base is chosen for its location, its feel and how it fits the route.
+- **The best local drivers and guides.** Guides in Venice, Florence and Rome who know their cities inside out, drivers who know the Tuscan back roads, and a guide who knows the moods of Etna.
+- **Experiences beyond the standard tour.** A private boat on Lake Como, a cooking class in a farmhouse, a sunset aperitivo on the Amalfi Coast.
+- **A trip designed around you.** Three weeks lets you go slower: we decide together where to linger and what to skip.
+- **Help while you're travelling.** Over three weeks something will change. You'll have someone in Italy to call when it does.
+
 ## Planning your 3 weeks in Italy
 
 A 3 week Italy itinerary has a lot of moving parts: trains, ferries, a car, a flight to Sicily and hotels in seven places. That's where a local planner helps most. If you have a little less time, our [2 week Italy itinerary](../2-week-italy-itinerary/) covers the classic route from Venice to the Amalfi Coast.

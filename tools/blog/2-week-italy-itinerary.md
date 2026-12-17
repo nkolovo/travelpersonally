@@ -97,10 +97,19 @@ The classic route isn't the only one. A few alternatives we love:
 
 Italy's high-speed trains are fast, comfortable and right in the city centres. Venice, Florence, Rome and Naples are all connected directly. Book in advance for the best fares, especially in summer, and remember that you don't need a car until you reach the countryside. In the cities, a car is more trouble than help: many historic centres are restricted traffic zones with heavy fines.
 
+
+## Why a local planner makes such a difference in Italy
+
+Two weeks from Venice to the Amalfi Coast is a lot of trains, transfers and hotels. A planner who lives in Italy makes it feel effortless.
+
+- **The right hotels, not just available ones.** A canal-side room in Venice, a farm stay in Tuscany, a hotel on the coast with a view and a lift: chosen for how you travel.
+- **The best local drivers and guides.** Art historians who make Florence's masterpieces make sense, Roman guides who bring the ruins to life, and drivers who know the wine roads.
+- **Experiences beyond the standard tour.** Venice's lagoon islands by private boat, a cooking class with a local family, a day on the water along the coast or around Capri.
+- **A trip designed around you.** Art, food, scenery or the sea: we shape the fortnight around what you love.
+- **Help while you're travelling.** A train strike or a rough sea is easier when someone in Italy can change the plan for you.
+
 ## Is 2 weeks in Italy enough?
 
 Two weeks in Italy is enough to see the highlights of the classic route at a comfortable pace, or to explore one region in depth. You won't see everything, and you may leave with a weakness for fresh pasta, several bottles of wine and a sudden interest in Tuscan property listings. That's the best excuse to come back.
-
-The best 2 week Italy itinerary is the one shaped around you: your pace, your interests and when you travel. Our Italy planner lives in Italy and knows which hotels, guides and trattorias are worth your time, and how to avoid the queues.
 
 Ready to start planning? [Tell our Italy planner a little about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your two weeks in Italy. The first conversation is free and there's no commitment.

@@ -75,6 +75,17 @@ See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/) for 
 - **Dress code:** cover shoulders and knees for the cathedral and churches.
 - **Don't drive in:** the centre is a restricted traffic zone. Arrive by train.
 
+
+## Why a local planner makes such a difference in Florence
+
+Florence is small, but its best things are easy to miss, or to see badly, without local knowledge.
+
+- **The right hotels, not just available ones.** A hotel you can walk home from, in the Oltrarno or near the Duomo, with the quiet room at the back.
+- **The best local drivers and guides.** Art historians who make the Uffizi make sense, and drivers who know the Chianti back roads.
+- **Experiences beyond the standard tour.** Shopping the market with a cook, an Oltrarno artisan workshop most visitors never see, a tasting in a wine bar.
+- **A trip designed around you.** Art, food or shopping: we plan the days around you.
+- **Help while you're travelling.** If a museum closes or a strike hits the trains, someone in Italy rearranges your day.
+
 ## How long to spend in Florence
 
 Two days is enough to see the top 10 things to do in Florence, though rarely enough to stop wanting to. Three lets you add the Pitti Palace, the Oltrarno workshops and a slower pace, and four or more lets you add day trips into Tuscany. Our [10 day Italy itinerary](../10-day-italy-itinerary/) gives Florence two days, then heads into the countryside. Deciding between cities? Read our guide to [Rome vs Florence](../rome-vs-florence/).

@@ -86,6 +86,17 @@ Winter, from December to March, is ski season, with the Sella Ronda circuit and 
 
 A car gives you the most freedom, but mountain passes can be busy in summer, and some are closed to cars at certain hours. Local buses and cable cars connect most of the main sights, and many hotels give you a mobility card for free public transport. Book your lifts as early in the day as you can.
 
+
+## Why a local planner makes such a difference in the Dolomites
+
+In the Dolomites, the weather decides the walk, and local knowledge decides whether you get the view or the cloud.
+
+- **The right hotels, not just available ones.** A mountain hotel with a great kitchen, in the valley that suits your walks.
+- **The best local drivers and guides.** Mountain guides who know which routes suit your legs and the weather, and drivers who know the passes and drop you right at the trailhead.
+- **Experiences beyond the standard tour.** A night in a mountain hut, a farm lunch, a cable car at the right time of day.
+- **A trip designed around you.** Gentle walks or big days: we match the routes to your legs and your interests.
+- **Help while you're travelling.** If a storm comes in, someone local can swap your days so you still see the best of it.
+
 ## Planning your Dolomites trip
 
 A great Dolomites itinerary is all about matching the walks to the weather and your legs, in roughly that order of importance, and finding the huts and hotels with the best food. The Dolomites also pair beautifully with Venice and Lake Como: see our [3 week Italy itinerary](../3-week-italy-itinerary/) for how to fit them into a longer trip, or the [best time to visit Italy](../best-time-to-visit-italy/) for the rest of the country.

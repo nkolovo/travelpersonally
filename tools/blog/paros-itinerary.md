@@ -68,8 +68,19 @@ Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten
 - **Getting there:** ferries from Piraeus and Rafina, and from almost every island in the Cyclades. There are also short flights to Athens.
 - **When to go:** late May to June and September for warm water and fewer crowds. July and August are busy, lively and windy. Our guide to the best time to visit Greece goes through every month.
 
+
+## Why a local planner makes such a difference on Paros
+
+Paros is small enough to see in a few days and full of places that only locals know about.
+
+- **The right hotels, not just available ones.** A harbour hotel in Naoussa, a quiet room in Parikia or a village house near Lefkes: chosen for your trip.
+- **The best local drivers and guides.** A guide who knows every stone of the Byzantine path, a driver waiting where it ends, someone to meet your ferry.
+- **Experiences beyond the standard tour.** A day at sea along the coast and to Antiparos, a tasting at a local winery, a table by the water that the guidebooks don't mention.
+- **A trip designed around you.** Beaches, villages or evenings out: we plan the four days around you.
+- **Help while you're travelling.** If the wind changes your plans, someone local finds a better one.
+
 ## Plan your Paros trip
 
-Paros is easy to fall for and easy to overfill. The best of it is in the small choices: where to stay, which beach on which wind, which taverna in Naoussa still has a table at 9 pm in August. Christos is Greek, plans Cycladic trips every day and knows Paros well.
+Paros is easy to fall for and easy to overfill. The best of it is in the small choices: where to stay, which beach on which wind, which taverna in Naoussa still has a table at 9 pm in August.
 
 Ready for Paros? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

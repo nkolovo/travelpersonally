@@ -96,6 +96,17 @@ The cheapest time to visit Italy is **November to March**, outside Christmas, Ne
 - **October and November:** truffle season, including the white truffle fair in Alba.
 - **December:** Christmas markets in the north and nativity scenes in Naples.
 
+
+## Why a local planner makes such a difference in Italy
+
+Once you know when to go, the next question is how to make the most of that season. That's where local knowledge helps.
+
+- **The right hotels, not just available ones.** A sea-view hotel that's open in May, a farm stay with a fire in November: we choose for your dates.
+- **The best local drivers and guides.** Guides who know when each museum is quietest and how to be first through the door, and drivers for the countryside.
+- **Experiences beyond the standard tour.** Harvest-time winery visits, truffle hunts in autumn, a boat day on the coast in early summer.
+- **A trip designed around you.** Cities, coast, countryside or mountains: we match the route to the season and to you.
+- **Help while you're travelling.** If the weather turns or a festival closes the roads, someone in Italy can change the plan.
+
 ## Choosing your dates
 
 The best time to visit Italy is the one that matches where you're going. A first trip with cities and the coast is perfect in late May, June or September. Once you have your dates, see our [1 week Italy itinerary](../1-week-italy-itinerary/), [10 day Italy itinerary](../10-day-italy-itinerary/) or [2 week Italy itinerary](../2-week-italy-itinerary/) for a route, and our list of the [things to do in Italy](../things-to-do-in-italy/) for ideas.

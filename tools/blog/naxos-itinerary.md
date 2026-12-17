@@ -90,8 +90,19 @@ Four to five days is perfect: enough for the beaches, the villages and a boat da
 
 Late May to June and September are ideal, with warm water and fewer visitors. July and August are warmer, busier and windy, though Naxos handles crowds better than most islands. Many places close from November to March. Our guide to the best time to visit Greece goes through each month.
 
+
+## Why a local planner makes such a difference on Naxos
+
+Naxos has more to it than most visitors ever see, from marble villages to farms and tiny offshore islands. Someone local opens it up.
+
+- **The right hotels, not just available ones.** A beach studio at Plaka, a hotel by the old town or a village house in Halki: chosen for the trip you want.
+- **The best local drivers and guides.** A driver-guide for the mountain villages and Mount Zas, and a skipper for the Small Cyclades.
+- **Experiences beyond the standard tour.** A day at sea around the Small Cyclades, a cooking class, a farm or cheesemaker visit, a kitron tasting in Halki.
+- **A trip designed around you.** Beaches, villages, hiking or food: we plan the five days around you.
+- **Help while you're travelling.** If the wind keeps the boats in port, someone local swaps your days.
+
 ## Plan your Naxos trip
 
-Naxos is a generous island, but it's big, and the best of it is spread out: the right village to sleep in, the beach the wind won't reach today, the mountain taverna where the owner's mother still does the cooking. Christos is Greek, knows Naxos well, and plans Cycladic trips every day.
+Naxos is a generous island, but it's big, and the best of it is spread out: the right village to sleep in, the beach the wind won't reach today, the mountain taverna where the owner's mother still does the cooking.
 
 Ready for Naxos? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

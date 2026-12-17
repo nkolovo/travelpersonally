@@ -93,10 +93,21 @@ With 5 days in Athens, use the city as a base and add two day trips:
 - **Syntagma:** central and well connected, with direct metro to the airport.
 - **Kolonaki:** elegant and residential, with boutiques and smart restaurants, a short walk uphill from Syntagma.
 
+
+## Why a local planner makes such a difference in Athens
+
+Athens is a big, busy city, and the best of it is easy to miss without someone who lives there.
+
+- **The right hotels, not just available ones.** Plaka, Koukaki or Kolonaki: we choose the neighbourhood and the hotel for your trip, ideally with a view of the Acropolis.
+- **The best local drivers and guides.** A licensed guide who brings the Acropolis and the Agora to life, and drivers who know the coast road to Sounion and the mountain road to Delphi.
+- **Experiences beyond the standard tour.** A food walk through the Central Market, a cooking lesson with a local chef, a rooftop for sunset.
+- **A trip designed around you.** Ancient history, food, or simply wandering: your days follow what you love.
+- **Help while you're travelling.** If a site closes in the heat or a strike hits the metro, you have someone Greek to call.
+
 ## Fitting Athens into your Greece itinerary
 
 Most Athens Greece itineraries put the city at the start or end of the trip, as though it were a doorway rather than a destination. Athens has opinions about this. We usually suggest two nights at the start, to get over the flight and see the sites while you have energy, and one more night at the end if your flight home leaves early. From Athens, the islands are a ferry from Piraeus or Rafina, or a short flight.
 
 If you're combining Athens with island hopping or the mainland, our two-week Greece itinerary shows how it all fits together. Check our guide to the best time to visit Greece too: Athens is at its best in spring and autumn, when it's warm but not too hot. Still wondering whether to give the city the time? Our guide on whether Athens is worth visiting has an honest answer, and Athens vs Santorini explains how to split your days.
 
-The best Athens itinerary depends on what you love, whether that's ancient history, food or simply wandering. Our Greece planner, Christos, is Greek and knows the city's best neighbourhoods, guides and tables. [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days in Athens and the rest of Greece. The first conversation is free and there's no commitment.
+[Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days in Athens and the rest of Greece. The first conversation is free and there's no commitment.
