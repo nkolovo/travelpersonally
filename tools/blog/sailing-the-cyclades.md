@@ -31,7 +31,7 @@ It is important to remember that the Cyclades are more demanding to sail than so
 
 ### Mykonos: cosmopolitan Greece and the ancient world
 
-Mykonos is perhaps the most internationally famous of the Greek islands. Its reputation for nightlife, fashionable beach clubs and sophisticated restaurants is well deserved, but there is considerably more to discover.
+Mykonos is perhaps the most internationally famous of the Greek islands. Its reputation for nightlife, fashionable beach clubs and sophisticated restaurants is well deserved, but there is considerably more to discover. A local planner can add an archaeological visit to Delos, a private food excursion on Naxos or a winery experience on Santorini.
 
 The old town, with its narrow whitewashed streets, colourful balconies and famous windmills, is one of the most attractive in the Cyclades. Little Venice, where historic houses stand directly above the water, is particularly beautiful at sunset.
 
@@ -127,7 +127,7 @@ For sailors, a sunset excursion around the caldera, with views of the volcanic i
 
 ## A suggested 10-day sailing holiday in the Cyclades
 
-*Starting from Lavrio or Paros · Kea, Syros, Mykonos, Naxos, the Small Cyclades and Santorini*
+*Starting from Lavrio or Paros · Kea, Syros, Mykonos, Naxos, the Small Cyclades and Santorini* A specialist local planner can match the sailing distances to your experience and find the right hotel for the nights before or after.
 
 The Cyclades offer many possible sailing routes. This is one suggested longer journey, designed to include both the famous islands and some quieter destinations. The route and order should be adapted to the prevailing winds and the crew's experience.
 
@@ -148,21 +148,11 @@ This is an ambitious itinerary for a sailing holiday and should only be attempte
 
 ## When to sail the Cyclades
 
-The main sailing season generally extends from May to October. June and September are particularly attractive, offering warm weather and generally fewer crowds than the peak summer months.
+The main sailing season generally extends from May to October. June and September are particularly attractive, offering warm weather and generally fewer crowds than the peak summer months. Having someone available on land throughout the trip is valuable if conditions require a change of plans.
 
 July and August bring the famous meltemi, the strong northerly wind that sweeps across the Aegean. It can provide wonderful sailing conditions for experienced crews, but it can also produce challenging seas, particularly in the more exposed central Cyclades.
 
 For this reason, the Cyclades are not necessarily the best choice for inexperienced bareboat sailors during the height of summer. A professional skipper can make an enormous difference, adapting the itinerary and selecting sheltered anchorages according to the weather. Our guide to the best time to visit Greece has the islands month by month.
-
-## Why a local planner makes such a difference on a Cyclades sailing holiday
-
-The Cyclades offer so many possibilities that choosing the right route is almost as important as choosing the yacht.
-
-- **The right yacht and the right places to stay.** A specialist local planner can match the sailing distances and conditions to your experience, and find the right hotel for the nights before or after.
-- **The best local skippers, drivers and guides.** The right skipper for the meltemi, and excellent local guides, wine producers and specialist tour operators.
-- **Experiences beyond the standard tour.** An archaeological visit to Delos, a private food excursion in Naxos or a winery experience in Santorini add considerably to the holiday.
-- **A trip designed around you.** The famous islands, the quiet western Cyclades or the Small Cyclades: the route follows your interests and your crew's experience.
-- **Help while you're travelling.** Having someone available on land throughout the trip is valuable if weather conditions or personal preferences require a change of plans.
 
 ## Plan your Cyclades sailing holiday
 

@@ -25,13 +25,13 @@ Best for caldera views, sunsets, wine, honeymoons and slow days, with a little c
 
 ## Sights and history
 
-**[Athens](../athens-itinerary/)** is one of the great historic cities of the world. The Acropolis and the Parthenon, the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum would take most travellers a few days on their own. **[Santorini](../santorini-itinerary/)** has Akrotiri, a Bronze Age town preserved under volcanic ash, and the hilltop ruins of Ancient Thira, both worth a visit, but history isn't the main reason to go.
+**[Athens](../athens-itinerary/)** is one of the great historic cities of the world. The Acropolis and the Parthenon, the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum would take most travellers a few days on their own. **[Santorini](../santorini-itinerary/)** has Akrotiri, a Bronze Age town preserved under volcanic ash, and the hilltop ruins of Ancient Thira, both worth a visit, but history isn't the main reason to go. A licensed guide for the Acropolis or Akrotiri makes either one far richer.
 
 **Our verdict:** Athens, without question.
 
 ## Views and scenery
 
-**Santorini** is one of the most beautiful places in Greece, and that's saying something. The caldera, the clifftop villages and the sunsets are why people come. **Athens** has its own great views, the Acropolis lit up at night from a rooftop bar, or the whole city from Lycabettus Hill, but it's a city of concrete and character, not of postcards.
+**Santorini** is one of the most beautiful places in Greece, and that's saying something. The caldera, the clifftop villages and the sunsets are why people come. **Athens** has its own great views, the Acropolis lit up at night from a rooftop bar, or the whole city from Lycabettus Hill, but it's a city of concrete and character, not of postcards. Christos can find you a rooftop with an Acropolis view in Athens, or a quiet caldera hotel on Santorini away from crowded Oia.
 
 **Our verdict:** Santorini.
 
@@ -70,18 +70,7 @@ Best for caldera views, sunsets, wine, honeymoons and slow days, with a little c
 - **By plane:** about 45 minutes, with many flights a day. The fastest option.
 - **By ferry:** from Piraeus or Rafina, about 5 to 8 hours depending on the boat. Slower, but scenic, and lets you stop at other islands on the way.
 
-**A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back.
-
-
-## Why a local planner makes such a difference
-
-Athens and Santorini are two very different trips, and each one is easy to get slightly wrong. A local planner helps with both.
-
-- **The right hotels, not just available ones.** A rooftop with an Acropolis view in Athens, a quiet caldera hotel on Santorini that isn't in crowded Oia.
-- **The best local drivers and guides.** A licensed guide for the Acropolis or Akrotiri, and drivers waiting at every port and airport, so you never queue for a taxi.
-- **Experiences beyond the standard tour.** A sunset sail around the caldera, a winery tour, a food walk through Athens.
-- **A trip designed around you.** How many days in each, and in which order, depends on what you love. We start there.
-- **Help while you're travelling.** If a ferry or flight changes, someone local rearranges the transfers for you.
+**A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back. Christos has a driver waiting at every port and airport, so you never queue for a taxi, and if a ferry or flight changes, someone local rearranges the transfers.
 
 ## Which should you choose?
 

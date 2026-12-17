@@ -47,7 +47,7 @@ note: Order the local potatoes, cheeses and a glass of kitron. Trust me.
 
 ## Days 1 to 3: Athens
 
-Spend your first two days on the classic sights: the Acropolis at opening time, the Acropolis Museum, the Ancient Agora, the old streets of Plaka and Anafiotika, and the Central Market. Our Athens itinerary has a full plan for two days in Athens.
+Spend your first two days on the classic sights: the Acropolis at opening time, the Acropolis Museum, the Ancient Agora, the old streets of Plaka and Anafiotika, and the Central Market. Our Athens itinerary has a full plan for two days in Athens. Christos can find you a rooftop with a view of the Acropolis.
 
 On day 3, visit the National Archaeological Museum in the morning, then drive down the coast to the Temple of Poseidon at Cape Sounion for sunset, about an hour and a half each way.
 
@@ -55,13 +55,13 @@ On day 3, visit the National Archaeological Museum in the morning, then drive do
 
 ## Day 4: Delphi
 
-Drive about two and a half hours north-west to Delphi, which the ancient Greeks believed was the centre of the world. The Sanctuary of Apollo, where the oracle gave her prophecies, climbs the slope of Mount Parnassus above a valley of olive trees that runs down to the sea. Start at the museum, walk up through the Treasury of the Athenians and the theatre to the stadium, then see the round Tholos a short walk down the road.
+Drive about two and a half hours north-west to Delphi, which the ancient Greeks believed was the centre of the world. The Sanctuary of Apollo, where the oracle gave her prophecies, climbs the slope of Mount Parnassus above a valley of olive trees that runs down to the sea. Start at the museum, walk up through the Treasury of the Athenians and the theatre to the stadium, then see the round Tholos a short walk down the road. Christos lives near Delphi and knows the guides at the site and the drivers who make the mainland easy.
 
 Stay the night in Delphi or in Arachova, a mountain village nearby with stone houses and great tavernas. Or, if you want to squeeze in a swim in the sea, spend the night in Galaxidi, on the coast below Delphi.
 
 ## Day 5: Meteora
 
-Continue north, about three and a half hours' drive, to Meteora. Here, Orthodox monasteries sit on top of huge sandstone pillars, some rising hundreds of metres above the plain. Six are still active and open to visitors on a rotating schedule, so check which are open that day. Visit two or three, then watch sunset from one of the viewpoints along the road.
+Continue north, about three and a half hours' drive, to Meteora. Here, Orthodox monasteries sit on top of huge sandstone pillars, some rising hundreds of metres above the plain. Six are still active and open to visitors on a rotating schedule, so check which are open that day. Visit two or three, then watch sunset from one of the viewpoints along the road. Christos can book a stone guesthouse in Kalambaka and a sunset tour of the monasteries.
 
 Stay in Kalambaka or the village of Kastraki, right under the rocks.
 
@@ -75,7 +75,7 @@ See one more monastery early, before the tour buses, then drive back to Athens, 
 
 ## Days 7 to 9: Naxos
 
-Spend the first day on the long sandy beaches south of Naxos Town, like Agios Prokopios and Plaka. On the second, drive into the mountain villages: Halki, Filoti and the marble lanes of Apiranthos. Leave time for sunset at the Portara, the giant marble gateway beside the harbour. And by all means, take a guided food tour in town. You won't regret it.
+Spend the first day on the long sandy beaches south of Naxos Town, like Agios Prokopios and Plaka. On the second, drive into the mountain villages: Halki, Filoti and the marble lanes of Apiranthos. Leave time for sunset at the Portara, the giant marble gateway beside the harbour. And by all means, take a guided food tour in town. You won't regret it. A private boat to Koufonisia is one of the best days of the trip.
 
 Prefer something a bit livelier? Swap Naxos for Paros. Our guide to Naxos vs Paros explains the difference.
 
@@ -107,18 +107,7 @@ A third option for history lovers swaps the islands for the Peloponnese: Nafplio
 - **Domestic flights.** Short flights from Athens to the islands can save half a day.
 - **Timing.** Spring and autumn are perfect for this route, because the mainland is pleasant and the sea is warm enough by late May. Our guide to the best time to visit Greece covers each month.
 
-**A local tip:** spend a little more for private tours of the Acropolis and the sites on the mainland. It really brings the history to life. You'll probably never visit Greece again, so make it memorable.
-
-
-## Why a local planner makes such a difference in Greece
-
-Two weeks in Greece means ferries, a drive to Delphi and Meteora and hotels in four or five places. A local planner makes all of it fit together.
-
-- **The right hotels, not just available ones.** A rooftop view of the Acropolis, a stone guesthouse in Kalambaka, a quiet beach hotel on Naxos: chosen for you, not just for availability.
-- **The best local drivers and guides.** Our Greece planner, Christos, lives near Delphi and knows the guides at the ancient sites and the drivers who make the mainland easy.
-- **Experiences beyond the standard tour.** A private boat to Koufonisia, a sunset sail on Santorini, a monastery tour at Meteora.
-- **A trip designed around you.** Ancient history, food, beaches or a bit of everything: the route follows your interests and your pace.
-- **Help while you're travelling.** Ferries change with the wind. You'll have someone local to call who can rearrange the next day.
+**A local tip:** spend a little more for private tours of the Acropolis and the sites on the mainland. It really brings the history to life. You'll probably never visit Greece again, so make it memorable. Ferries change with the wind, and you'll have someone local to call who can rearrange the next day.
 
 ## Is 2 weeks in Greece enough?
 

@@ -17,7 +17,7 @@ So below are two complete 10 day Greece itineraries, the two our Greece planner,
 
 ## 10 day Greece itinerary 1: Athens and the islands
 
-This first route spends two nights in Athens, then four nights on Naxos and three on Santorini. Two islands rather than three means only two travel days, and long enough on each one to unpack properly.
+This first route spends two nights in Athens, then four nights on Naxos and three on Santorini. Two islands rather than three means only two travel days, and long enough on each one to unpack properly. Christos can match the hotels to you, from a beach hotel on Naxos to a caldera view on Santorini, and add a private boat to Koufonisia.
 
 [[itinerary]]
 title: Athens, Naxos and Santorini
@@ -59,7 +59,7 @@ Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two.
 
 ## 10 day Greece itinerary 2: Athens and the mainland
 
-The second route is a road trip, and the one we wish more people knew about. With more time, our two-week Greece road trip adds the mountains of Zagori and the Ionian coast. The ancient Greeks put their greatest sanctuaries on the mainland, and they were not people who did things by halves. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese.
+The second route is a road trip, and the one we wish more people knew about. With more time, our two-week Greece road trip adds the mountains of Zagori and the Ionian coast. The ancient Greeks put their greatest sanctuaries on the mainland, and they were not people who did things by halves. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese. Christos lives near Delphi and works with licensed guides at the Acropolis, Mycenae and Delphi, plus a driver for the loop, a tasting in Nemea and a sunset tour of Meteora's monasteries.
 
 [[itinerary]]
 title: Athens and the mainland by car
@@ -136,16 +136,7 @@ You can, as long as you keep it simple. Spend two nights in Athens, then two nig
 - **Domestic flights.** Santorini, Naxos and many other islands have flights to Athens.
 - **When to go.** For the islands route, late May to early October. For the mainland, April to June and September to October, when it's warm but not too hot for ancient sites. Our guide to the best time to visit Greece goes through it month by month.
 
-
-## Why a local planner makes such a difference in Greece
-
-Ten days in Greece is enough for a great trip, but not enough to spend any of it on the wrong ferry or in the wrong hotel. Our Greece planner, Christos, lives near Delphi and plans these routes every day.
-
-- **The right hotels, not just available ones.** A caldera view on Santorini, a beach hotel on Naxos or a stone guesthouse below Meteora: chosen for where it is and how it feels.
-- **The best local drivers and guides.** A licensed guide at the Acropolis, Mycenae or Delphi, a driver for the mainland loop, a skipper who knows the quiet coves.
-- **Experiences beyond the standard tour.** A private boat to Koufonisia, a tasting in Nemea, a sunset tour of Meteora's monasteries.
-- **A trip designed around you.** Islands or mainland, beaches or ancient sites: we start with what you love and build the ten days around it.
-- **Help while you're travelling.** If the wind cancels a ferry or a road closes, you have someone Greek to call, not a call centre.
+If the wind cancels a ferry or a road closes, you have someone Greek to call, not a call centre.
 
 ## Is 10 days in Greece enough?
 

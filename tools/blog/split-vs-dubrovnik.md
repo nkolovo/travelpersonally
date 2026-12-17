@@ -14,18 +14,18 @@ If you have to choose one, the short answer is this: choose Dubrovnik for the ol
 [[months]]
 
 ### Split
-:: Feel Lively and lived-in | Stay 2 to 3 days | Busy
+:: Feel Lively and lived-in | Stay 3 days | Busy
 Best for a base for the islands, Roman history, food and day trips.
 
 ### Dubrovnik
-:: Feel Beautiful and dramatic | Stay 2 to 3 days | Peak
+:: Feel Beautiful and dramatic | Stay 3 days | Peak
 Best for the old town, the walls, romance and the southern islands.
 
 [[/months]]
 
 ## The old towns
 
-**Dubrovnik's** old town is one of the most complete medieval walled towns in Europe: marble streets, baroque churches and two kilometres of walls, all wrapped around a little harbour. It's stunning, and almost entirely given over to visitors.
+**Dubrovnik's** old town is one of the most complete medieval walled towns in Europe: marble streets, baroque churches and two kilometres of walls, all wrapped around a little harbour. It's stunning, and almost entirely given over to visitors. A good guide makes either one far richer.
 
 **Split's** old town is Diocletian's Palace, a Roman emperor's palace that became a town. It's less polished and more alive, with people living, shopping and drinking coffee inside 1,700-year-old walls.
 
@@ -35,7 +35,7 @@ Neither city is a beach destination, but both have good swimming. **Dubrovnik** 
 
 ## Crowds
 
-**Dubrovnik** is the busier of the two, especially when cruise ships are in port, because the old town is small and everyone wants to be in it at once. **Split** is busy in summer too, but the crowds spread out over a bigger city and onto the ferries.
+**Dubrovnik** is the busier of the two, especially when cruise ships are in port, because the old town is small and everyone wants to be in it at once. **Split** is busy in summer too, but the crowds spread out over a bigger city and onto the ferries. Robi plans Dubrovnik days around the cruise ship calendar, so you walk the walls when the ships are away.
 
 ## Food and evenings
 
@@ -43,7 +43,7 @@ Both have excellent seafood. **Split** has more local life in the evenings, with
 
 ## Day trips and islands
 
-This is where **Split** wins. It's the main port for the central Dalmatian islands, with catamarans to Hvar, Brač, Vis and Korčula, and it's close to Trogir, Krka and the Cetina canyon. **Dubrovnik** has the Elafiti islands, Ston, Cavtat and the Bay of Kotor in Montenegro.
+This is where **Split** wins. It's the main port for the central Dalmatian islands, with catamarans to Hvar, Brač, Vis and Korčula, and it's close to Trogir, Krka and the Cetina canyon. **Dubrovnik** has the Elafiti islands, Ston, Cavtat and the Bay of Kotor in Montenegro. A driver or a private boat between the two cities, with oysters in Ston on the way, turns the transfer into a day out.
 
 **We can arrange this:** a private driver between Split and Dubrovnik with a stop in Ston for oysters, or a private boat that takes you down the coast via Hvar and Korčula instead.
 
@@ -55,17 +55,7 @@ Both cities have international airports. The drive between them takes about four
 
 - **Choose Dubrovnik** if it's your first trip and you want the most beautiful old town, a romantic stay, or you're combining Croatia with Montenegro. Our Dubrovnik itinerary has three days there.
 - **Choose Split** if you want a base for the islands, more local life and better value, or you're coming with family and want beaches nearby. Our Split itinerary has three days there.
-- **Do both** if you have a week. Start in Split, spend a few days on the islands, and finish in Dubrovnik. Our Croatia itinerary does exactly this.
-
-## Why a local planner makes such a difference
-
-Split and Dubrovnik are both easy to love and easy to get wrong in summer.
-
-- **The right hotels, not just available ones.** A quiet room inside Split's palace, a terrace above Dubrovnik's old port.
-- **The best local drivers, skippers and guides.** A guide in each city, and a driver or a boat between them.
-- **Experiences beyond the standard tour.** Klapa singing in Split, the walls at opening in Dubrovnik, oysters in Ston in between.
-- **A trip designed around you.** One city or both, with the islands in between: we build the route around you.
-- **Help while you're travelling.** If the cruise ships crowd Dubrovnik or the wind stops the boats, someone local moves your day.
+- **Do both** if you have a week. Start in Split, with a boat day out to the islands, and finish in Dubrovnik. Our Croatia itinerary does exactly this.
 
 ## Which should you choose?
 

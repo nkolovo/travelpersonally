@@ -13,7 +13,7 @@ What it also has is the Acropolis, which is worth crossing the world for on its 
 
 ### The Acropolis, and everything around it
 
-The Parthenon is one of the most famous structures on earth, and seeing it in person, on its rock above the city, is still astonishing after 2,400 years. Around it is a whole ancient city you can walk through: the Ancient Agora where Socrates argued with anyone who'd stand still, the Temple of Olympian Zeus, Hadrian's Library, the Roman Agora and the theatre of Dionysus, where theatre was born. The Acropolis Museum, at the foot of the hill, is one of the best museums in the world.
+The Parthenon is one of the most famous structures on earth, and seeing it in person, on its rock above the city, is still astonishing after 2,400 years. Around it is a whole ancient city you can walk through: the Ancient Agora where Socrates argued with anyone who'd stand still, the Temple of Olympian Zeus, Hadrian's Library, the Roman Agora and the theatre of Dionysus, where theatre was born. The Acropolis Museum, at the foot of the hill, is one of the best museums in the world. A licensed guide turns the Acropolis from a ruin into a story.
 
 ### The food
 
@@ -36,6 +36,8 @@ Athens is a coastal city, which many visitors forget. The Athens Riviera, with i
 - **The crowds at the Acropolis.** In summer, the Acropolis is very busy. Book a private tour in advance and take the first slot of the day.
 - **Pickpockets.** As in any big city, watch your bag on the metro and in crowded places like Monastiraki.
 
+If the heat closes a site early or a strike hits the metro, you'll have someone Greek to call.
+
 ## Who might skip Athens?
 
 If you've been before, have only a week, and want nothing but beaches, you can fly straight to an island. Santorini, Mykonos, Crete, Rhodes, Corfu and many others have direct international flights in summer. But for a first trip to Greece, we'd always include at least a day or two. You can't really understand Greece without seeing where it started.
@@ -46,20 +48,11 @@ If you've been before, have only a week, and want nothing but beaches, you can f
 - **2 days:** our recommendation for most travellers. Add the Ancient Agora, the Central Market and the neighbourhoods. Our Athens itinerary has the full plan.
 - **3 to 5 days:** add day trips to Sounion, Delphi or Hydra, and more time to eat and wander.
 
+Christos can choose a neighbourhood that makes the city feel friendly, ideally with an Acropolis view from the roof, and add a food walk through the Central Market or a rooftop for sunset.
+
 ## Athens vs the islands, or Athens and the islands?
 
 Most of our travellers do both: two days in Athens, then the islands. Athens is the main ferry port and the hub for domestic flights, so it fits naturally at the start or end of a trip. Our guides to Athens vs Santorini and Athens vs Thessaloniki compare it with the alternatives.
-
-
-## Why a local planner makes such a difference in Athens
-
-Athens wins people over gradually. It helps to have someone who knows the city show you where to start.
-
-- **The right hotels, not just available ones.** Plaka, Koukaki or Pangrati: a neighbourhood and a hotel that make the city feel friendly, ideally with an Acropolis view from the roof.
-- **The best local drivers and guides.** A licensed guide who turns the Acropolis from a ruin into a story, and a driver to Cape Sounion or Delphi.
-- **Experiences beyond the standard tour.** A food walk through the Central Market with a local, a cooking lesson, a rooftop bar for sunset.
-- **A trip designed around you.** Ancient history, food, art or nightlife: two days or five, we plan them around you.
-- **Help while you're travelling.** If the summer heat closes a site early or a strike hits the metro, you'll have someone Greek to call.
 
 ## So, is Athens worth visiting?
 

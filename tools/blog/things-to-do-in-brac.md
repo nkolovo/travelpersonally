@@ -21,7 +21,7 @@ The highest peak on any Adriatic island, about 780 metres above Bol. Drive, cycl
 
 ### 3. Visit the Blaca hermitage
 
-A monastery built into a cliff in a remote valley on the south coast, founded by monks fleeing the Ottomans in the 16th century. You reach it on foot, down a rocky path from the road or up from a little bay by boat. Check the opening days before you go.
+A monastery built into a cliff in a remote valley on the south coast, founded by monks fleeing the Ottomans in the 16th century. You reach it on foot, down a rocky path from the road or up from a little bay by boat. Check the opening days before you go. Robi can arrange a guide for Blaca and Škrip.
 
 ### 4. See the stonemasons of Pučišća
 
@@ -37,11 +37,11 @@ A sheltered harbour on the west of the island, full of sailing boats in summer a
 
 ### 7. Taste olive oil and wine
 
-Brač has been growing olives for centuries. Visit a family mill for a tasting, and try the island's Plavac Mali and the local wines of Bol.
+Brač has been growing olives for centuries. Visit a family mill for a tasting, and try the island's Plavac Mali and the local wines of Bol. Robi can arrange a visit to a family olive mill.
 
 ### 8. Find a quiet cove
 
-Away from Bol, the coves around Postira, Lovrečina, Murvica and the south coast are calmer. A small boat or a scooter gets you to the best of them.
+Away from Bol, the coves around Postira, Lovrečina, Murvica and the south coast are calmer. A small boat or a scooter gets you to the best of them. A skipper shows you the island's coves, and if the wind is up, your beach day moves to the sheltered side.
 
 **We can arrange this:** a private boat around the island with a swim at Zlatni Rat before the crowds, a guided walk to the Blaca hermitage, an olive oil tasting with a family in Škrip, and a sunset drive up Vidova Gora.
 
@@ -61,22 +61,14 @@ The honest note: Brač isn't empty. Bol and Zlatni Rat are busy in high summer. 
 - **Supetar:** the ferry port, easy and practical, with a long town beach.
 - **Milna, Postira or Pučišća:** small harbours on the north and west coasts, quieter and more local.
 
+Robi can find you a stone house in Milna, a villa with a pool above Bol or a quiet room in Pučišća.
+
 ## Getting to Brač
 
 Car ferries run from Split to Supetar several times a day, taking about fifty minutes. Catamarans run from Split to Bol and Milna, and in summer from Bol to Jelsa on Hvar. Brač also has a small airport near Bol. Our Croatia island hopping guide has more about the boats.
 
-## Why a local planner makes such a difference on Brač
-
-Brač is easy to reach and easy to stay on the surface of. A local planner takes you further in.
-
-- **The right hotels, not just available ones.** A stone house in Milna, a villa with a pool above Bol, a quiet room in Pučišća.
-- **The best local guides and skippers.** A skipper to show you the island's coves, and a guide for Blaca and Škrip.
-- **Experiences beyond the standard tour.** A family olive mill, a stonemason's workshop, Zlatni Rat before the crowds.
-- **A trip designed around you.** One island or two, beach days or hiking: we plan Brač around what you want.
-- **Help while you're travelling.** If the wind is up, your beach day moves to the sheltered side of the island.
-
 ## Planning your time on Brač
 
-Two or three nights is the right amount of time for most of these things to do in Brač, and it's an easy addition to a few days in Split.
+Three nights is the right amount of time for most of these things to do in Brač, and it's an easy addition to a few days in Split.
 
 Ready to plan your trip? [Tell Robi a little about it](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

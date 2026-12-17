@@ -13,7 +13,7 @@ Our Croatia planner, Robi, was born in Dubrovnik. These are the things Robi woul
 
 ### 1. Walk the city walls
 
-About two kilometres around the old town, with views into hidden courtyards, over the roofs and out to sea. Buy your ticket the day before and go when they open, or in the last couple of hours before closing. Our Dubrovnik itinerary puts this and the rest of the list into three days.
+About two kilometres around the old town, with views into hidden courtyards, over the roofs and out to sea. Buy your ticket the day before and go when they open, or in the last couple of hours before closing. Our Dubrovnik itinerary puts this and the rest of the list into three days. Robi, who was born here, plans your walls day around the cruise ship timetable.
 
 ### 2. Walk the Stradun at night
 
@@ -50,29 +50,19 @@ Go through a small door in the walls to the rocks below the Buža bars, or to Ba
 - **Cavtat:** a pretty harbour town south of Dubrovnik, lovely by boat.
 - **The Bay of Kotor:** across the border in Montenegro, a fjord-like bay and the walled town of Kotor.
 
-With a week, our Croatia itinerary combines Dubrovnik with the rest of the coast and an island.
+With a week, our Croatia itinerary combines Dubrovnik with the rest of the coast and an island. A skipper makes the islands a slow day of coves, and if the sea is too rough, there's a plan B already in mind.
 
 **We can arrange this:** an early guided walk on the walls, a kayak tour with a local guide, a private boat to the Elafiti islands, and an afternoon of oysters and wine in Ston.
 
 ## Where to eat in Dubrovnik
 
-The old town's main streets cater mostly to visitors. Eat in the side streets, or head to Gruž and Lapad, where locals eat. Order black risotto, grilled fish, Ston oysters and a glass of Pošip, and look for the konobas that write the day's catch on a board.
+The old town's main streets cater mostly to visitors. Eat in the side streets, or head to Gruž and Lapad, where locals eat. Order black risotto, grilled fish, Ston oysters and a glass of Pošip, and look for the konobas that write the day's catch on a board. Robi can point you to a konoba in Gruž that the tour groups don't know.
 
 ## Things to do in Dubrovnik at night
 
 Walk the Stradun after dark, have a drink on the rocks below the walls at sunset, catch a summer festival concert in an old town square, or take the cable car up for the lights of the city.
 
 **A local tip:** check the cruise ship schedule before you plan your days. On a big ship day, see the walls early and spend the middle of the day on Lokrum or a day trip.
-
-## Why a local planner makes such a difference in Dubrovnik
-
-Dubrovnik is small, famous and busy, so knowing when to do what matters more than knowing what to do.
-
-- **The right hotels, not just available ones.** A room in the old town without too many stairs, a sea view in Ploče, a quiet hotel in Lapad.
-- **The best local guides and skippers.** A guide who grew up inside the walls, and a skipper for the islands.
-- **Experiences beyond the standard tour.** The walls at opening, a konoba in Gruž, a cove on Šipan.
-- **A trip designed around you.** We plan your days around the cruise ship timetable, not into it.
-- **Help while you're travelling.** If the sea is too rough for the islands, there's a plan B already in mind.
 
 ## Planning your days in Dubrovnik
 
