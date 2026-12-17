@@ -5,7 +5,7 @@ description: Sorrento vs Positano compared: views, beaches, transport, day trips
 keyword: sorrento vs positano
 ---
 
-Sorrento vs Positano is the first big decision of most Amalfi Coast trips, and it's really a question of where to sleep. Positano is the one in the photographs: pastel houses stacked up a cliff to a beach of grey sand and striped umbrellas, and staircases where the locals have calves of steel. Sorrento is a real town on a flat clifftop above the Bay of Naples, with a lively old centre, lemon groves, trains and ferries in every direction. Positano is the dream. Sorrento is the dream's very sensible older sister, who knows the bus timetable.
+Sorrento vs Positano is the first big decision of most [Amalfi Coast](../amalfi-coast-itinerary/) trips, and it's really a question of where to sleep. Positano is the one in the photographs: pastel houses stacked up a cliff to a beach of grey sand and striped umbrellas, and staircases where the locals have calves of steel. Sorrento is a real town on a flat clifftop above the Bay of Naples, with a lively old centre, lemon groves, trains and ferries in every direction. Positano is the dream. Sorrento is the dream's very sensible older sister, who knows the bus timetable.
 
 The short answer: choose Positano for the views, the beach and the romance, if you don't mind steps or the cost. Choose Sorrento for easy transport, day trips to Pompeii and Capri, more choice and better value. Many travellers stay in both.
 
@@ -67,7 +67,7 @@ Both eat very well: lemons in everything, fresh seafood, gnocchi alla sorrentina
 - **Choose Positano** if you want the iconic views, a beach and a romantic stay, especially for a honeymoon, and you don't mind the steps.
 - **Choose both:** two or three nights in Sorrento for Pompeii and Capri, then two or three in Positano for the coast. They're about an hour apart by bus, or less by ferry in season.
 
-You might also consider staying further along the coast: Amalfi for its central location and ferries, or Ravello for its gardens and calm. Our Amalfi Coast itinerary goes through all the options, and our guide to the best time to visit the Amalfi Coast explains when each place is at its best. Choosing between coasts? See our Cinque Terre vs Amalfi Coast guide.
+You might also consider staying further along the coast: Amalfi for its central location and ferries, or Ravello for its gardens and calm. Our guide to the best time to visit the Amalfi Coast explains when each place is at its best, and Cinque Terre vs Amalfi Coast compares the two coasts.
 
 **A local tip:** the coast road between Sorrento and Positano is narrow, winding and very busy in summer. In season, the ferry is often quicker and always more beautiful. Sit on the right-hand side of the bus going east from Sorrento for the sea views.
 

@@ -33,7 +33,9 @@ These are the island groups we plan trips around most often:
 | Dodecanese | Rhodes, Kos, Symi, Patmos | Medieval towns, history, island culture |
 | Saronic | Hydra, Aegina, Poros, Spetses | Short trips from Athens, weekends, sailing |
 
-For a first trip, the Cyclades are hard to beat. If you have more time, Santorini to Crete is another excellent combination, with seasonal fast ferries connecting the two. Our guide to Crete vs Santorini compares them.
+For a first trip, the Cyclades are hard to beat, by ferry or by yacht (see our guide to sailing the Cyclades). If you have more time, Santorini to Crete is another excellent combination, with seasonal fast ferries connecting the two. Our guide to Crete vs Santorini compares them.
+
+Prefer a quieter sea? We also have guides to sailing the Dodecanese and sailing the Sporades, each with a suggested route.
 
 Don't choose on fame alone, though. Milos has extraordinary coastal scenery and boat trips, while Naxos has a wonderfully varied countryside and a more traditional, farming character. Folegandros is quieter and more intimate, and Mykonos has a sophisticated international atmosphere and a famously lively social scene.
 
@@ -53,7 +55,7 @@ With children, the best islands have shallow sandy beaches, short transfers and 
 - **Naxos** is our first choice for families: long, shallow beaches at Agios Prokopios, Agia Anna and Plaka, spacious apartments and generous, simple food. Older children can try windsurfing, and a day in the mountains shows them traditional villages, local crafts and the island's farms.
 - **Crete** has everything in one (enormous) place: beaches, gorges, ancient palaces, charming towns and plenty of family hotels, with no ferries needed once you arrive. Visit the Palace of Knossos, take a boat to Spinalonga, try a Cretan cooking class or explore the countryside around Chania. A local driver-guide makes these days much easier with young children.
 - **Paros** is small enough to get around easily, with calm beaches, gentle boat trips, village visits and the short hop to Antiparos.
-- **Corfu**, in the Ionian, is green and varied, with sandy beaches on the north and west coasts and direct flights from many European cities. Beyond the beaches, there's the Venetian old town, the Achilleion Palace and boat trips to nearby coves.
+- **Corfu**, in the Ionian, is green and varied, with sandy beaches on the north and west coasts and direct flights from many European cities. Beyond the beaches, there's the Venetian old town, the Achilleion Palace and boat trips to nearby coves. For a week at sea, see our guide to sailing the Ionian Islands.
 
 A family holiday needs a little more thought behind the scenes. The hotel's location, the walk to the beach, family rooms, good restaurants and reliable transfers matter more than the photos in a brochure.
 
@@ -65,7 +67,7 @@ For couples, we love Santorini for the views and the hotels, and Milos and Foleg
 - **Milos** is for couples who love scenery and exploring: a private boat along the coast, swims in secluded coves and the old fishing village of Klima.
 - **Folegandros** is less commercial, with a beautiful Chora, the clifftop church of Panagia and quiet beaches. A sunset dinner in the village can be as memorable as any five-star hotel.
 - **Paros** combines stylish hotels, pretty villages and excellent restaurants: a private sail, a wine tasting or a romantic dinner in Naoussa.
-- **Hydra** is a lovely short escape from Athens, with stone mansions, harbourfront cafés and no cars at all.
+- **Hydra** is a lovely short escape from Athens, with stone mansions, harbourfront cafés and no cars at all. It's also a highlight of a week sailing the Saronic Gulf.
 
 The best choice depends on the kind of romance you have in mind. A honeymoon with a private plunge pool and a caldera view is a different trip from traditional villages, long lunches and quiet beaches. Our guide to the best Greek islands for couples compares seven romantic islands and who each one suits.
 

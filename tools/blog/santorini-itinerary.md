@@ -70,7 +70,7 @@ Rent a car or a quad for a day or two to reach Akrotiri, the wineries and the be
 
 ### Santorini beaches
 
-Santorini is not exactly a beach island, and anyone who tells you otherwise is probably selling sunbeds. Its beaches are black or red volcanic sand and pebbles. **Kamari** and **Perissa** on the east coast are long and organised. **Vlychada** in the south has strange wind-carved cliffs. **Red Beach** is best admired from above, as the cliff is unstable. If beaches are a priority, pair Santorini with Naxos, Paros or Milos.
+Santorini is not exactly a beach island, and anyone who tells you otherwise is probably selling sunbeds. Its beaches are black or red volcanic sand and pebbles. **Kamari** and **Perissa** on the east coast are long and organised. **Vlychada** in the south has strange wind-carved cliffs. **Red Beach** is best admired from above, as the cliff is unstable. If beaches are a priority, pair Santorini with Naxos, Paros or Milos: our guide to Milos vs Santorini compares the last two.
 
 ### Avoiding the crowds on Santorini
 
@@ -78,7 +78,7 @@ Santorini has many visitors, and on busy summer days several cruise ships anchor
 
 ### How many days in Santorini?
 
-Three days is right for most people. Four lets you slow down and see the south of the island. Most visitors combine Santorini with one or two other islands: our guides to Santorini vs Mykonos and Milos vs Santorini compare them, and our 10-day island hopping itinerary puts Santorini at the end.
+Three days is right for most people. Four lets you slow down and see the south of the island. Most visitors combine Santorini with one or two other islands: our guide to Santorini vs Mykonos compares the two most famous, and our 10-day island hopping itinerary puts Santorini at the end.
 
 ### When to visit Santorini
 

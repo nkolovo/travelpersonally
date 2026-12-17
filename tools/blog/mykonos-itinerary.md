@@ -38,7 +38,7 @@ Start early, before the cruise ships unload, and wander through the lanes of Cho
 
 ### Day 2: Delos and the south-coast beaches
 
-Take the morning boat from the old harbour to Delos, the island where Apollo and Artemis were born, and for centuries the religious centre of the Aegean. It's an entire ancient city: temples, mosaics, theatres and the famous marble lions. Nobody lives there, and no one may stay the night, which gives it a still, slightly eerie quality. Back on Mykonos, spend the afternoon on a south-coast beach: Ornos and Agios Ioannis for calm water, Psarou and Paradise if you want the scene.
+Take the morning boat from the old harbour to Delos, the island where Apollo and Artemis were born, and for centuries the religious centre of the Aegean. It's an entire ancient city: temples, mosaics, theatres and the famous marble lions. Nobody lives there, and no one may stay the night, which gives it a still, slightly eerie quality. Back on Mykonos, spend the afternoon on a south-coast beach: Ornos and Agios Ioannis for calm water, Psarou and Paradise if you want the scene. Arriving by yacht? Our guide to sailing the Cyclades starts with Mykonos and Delos.
 
 **A local tip:** take water and a hat to Delos. There's almost no shade on the island, and the site is big. The boats don't run every day and stop in rough weather, so check before you plan.
 

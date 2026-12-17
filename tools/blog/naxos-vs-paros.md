@@ -77,11 +77,11 @@ Whichever island you choose, the best of it depends on where you stay and what y
 
 ## Which island should you choose?
 
-Choose **Naxos** if you want long sandy beaches, real village life and great food, or if you're travelling with children. It rewards a longer stay and a rental car.
+Choose **[Naxos](../naxos-itinerary/)** if you want long sandy beaches, real village life and great food, or if you're travelling with children. It rewards a longer stay and a rental car.
 
-Choose **Paros** if you want pretty harbour towns, a bit of evening buzz and a smaller island that's easy to get around. It's a great first island for anyone new to the Cyclades.
+Choose **[Paros](../paros-itinerary/)** if you want pretty harbour towns, a bit of evening buzz and a smaller island that's easy to get around. It's a great first island for anyone new to the Cyclades.
 
-Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands. Our Naxos itinerary and Paros itinerary have a day-by-day plan for each.
+Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands.
 
 Neither island will disappoint you; at worst, one will make you plan a return trip to the other.
 

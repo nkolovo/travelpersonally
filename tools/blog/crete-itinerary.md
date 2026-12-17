@@ -92,7 +92,7 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 - **Eat the food.** Cretan cuisine is one of the best in Greece: dakos, wild greens, snails, lamb with stamnagathi, graviera cheese, and raki after every meal.
 - **When to go.** Late April to June and September to October. Crete is the warmest of the islands and its season is longer than the Cyclades. Our guide to the best time to visit Greece goes through each month.
 
-Still choosing your island? Our guides to Crete vs Santorini, Corfu vs Crete and Rhodes vs Crete compare them.
+Still choosing your island? Our guides to Crete vs Santorini and Rhodes vs Crete compare them.
 
 
 ## Why a local planner makes such a difference on Crete
