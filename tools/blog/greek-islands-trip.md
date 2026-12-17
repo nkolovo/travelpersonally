@@ -35,6 +35,8 @@ These are the island groups we plan trips around most often:
 
 For a first trip, the Cyclades are hard to beat. If you have more time, Santorini to Crete is another excellent combination, with seasonal fast ferries connecting the two. Our guide to Crete vs Santorini compares them.
 
+Prefer to see the islands from the deck of a yacht? Our guides to sailing the Cyclades, sailing the Ionian Islands, sailing the Saronic Gulf, sailing the Dodecanese and sailing the Sporades go island by island, with a suggested route for each.
+
 Don't choose on fame alone, though. Milos has extraordinary coastal scenery and boat trips, while Naxos has a wonderfully varied countryside and a more traditional, farming character. Folegandros is quieter and more intimate, and Mykonos has a sophisticated international atmosphere and a famously lively social scene.
 
 ## Best Greek islands for friends

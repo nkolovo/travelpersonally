@@ -63,7 +63,7 @@ Crete is also the best island for a trip in spring or autumn, because the season
 
 Hydra is about two hours from Athens by fast ferry, and it feels a world away. Cars and motorbikes aren't allowed, so you get around on foot, by water taxi or by donkey. Stone mansions rise from a horseshoe harbour, and swimming means diving off the rocks along the coastal path.
 
-Hydra is perfect for a two or three-night escape at the start or end of a trip, or as an add-on to two days in Athens.
+Hydra is perfect for a two or three-night escape at the start or end of a trip, or as an add-on to two days in Athens. It's also a highlight of a week sailing the Saronic Gulf.
 
 ## Best Greek island for a honeymoon
 

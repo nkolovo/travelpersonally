@@ -83,7 +83,7 @@ This also works as a weekend in Athens: the Acropolis and old town on Friday or 
 With 5 days in Athens, use the city as a base and add two day trips:
 
 1. **Delphi.** The ancient sanctuary of the oracle sits high on the slopes of Mount Parnassus, about two and a half hours' drive from Athens. It's a long day, but one of the most memorable in Greece. You can also stay a night and continue to the monasteries of Meteora.
-2. **An island day.** Hydra, with no cars and a beautiful stone harbour, is about two hours away by fast ferry. Aegina is closer, about 40 minutes, and known for its pistachios and the Temple of Aphaia.
+2. **An island day.** Hydra, with no cars and a beautiful stone harbour, is about two hours away by fast ferry. Aegina is closer, about 40 minutes, and known for its pistachios and the Temple of Aphaia. With a week to spare, you can see them all by boat: our guide to sailing the Saronic Gulf has a route from Athens.
 3. **The Peloponnese.** Alternatively, drive to Nafplio, a lovely Venetian harbour town, and see the ancient theatre of Epidaurus and the ruins of Mycenae on the way.
 
 ## Where to stay in Athens

@@ -49,7 +49,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 ## Island hopping
 
-**Rhodes** is the hub of the Dodecanese, with ferries to Symi, an hour or so away with its harbour of colourful neoclassical houses, and to Kos, Kalymnos, Tilos and more. **Crete** is more of a destination in itself; Santorini is about two hours away by fast ferry in season.
+**Rhodes** is the hub of the Dodecanese, with ferries to Symi, an hour or so away with its harbour of colourful neoclassical houses, and to Kos, Kalymnos, Tilos and more. To see several of them by yacht, read our guide to sailing the Dodecanese. **Crete** is more of a destination in itself; Santorini is about two hours away by fast ferry in season.
 
 **Our verdict:** Rhodes for hopping to small islands, Crete for staying put.
 
