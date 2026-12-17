@@ -246,6 +246,58 @@ SORRENTO_TASSO = _p("Piazza Tasso - Sorrento BW 2013-05-12.jpg", "Piazza Tasso, 
 SORRENTO_CLIFFS = _p("2014 Cliffs Sorrento 6.JPG", "Hotels on top of the sheer cliffs of Sorrento above the sea", "The cliffs of Sorrento", "Klaus Bärwinkel", "CC BY 3.0")
 POSITANO_BEACH = _p("Spiaggia Grande (Positano) - 1.jpg", "The Spiaggia Grande beach in Positano", "Spiaggia Grande, Positano", "Rudolfo Kithera", "CC0")
 
+# Croatia, Spain and Portugal (tailor-made / custom trip posts, Dec 16). Subject, photographer and
+# licence read from Commons on 2026-12-16; the rest are the country pages' photos.
+DUBROVNIK_OLD = _p("Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07.JPG", "The red roofs and walls of Dubrovnik's old town above the Adriatic",
+                   "Dubrovnik's old town", "Diego Delso", "CC BY-SA 3.0")
+DUBROVNIK_WALLS = _p("Forteresse de Dubrovnik.jpg", "Dubrovnik's city walls and the Minčeta Tower", "Dubrovnik's walls and Minčeta Tower", "Romanceor", "CC BY-SA 3.0")
+SPLIT_PERISTYLE = _p("Peristyle of Diocletian's Palace - Split - 51387487617.jpg", "The columned Peristyle of Diocletian's Palace in Split", "Diocletian's Palace, Split", "TimeTravelRome", "CC BY 2.0")
+HVAR = _p("Hvar grad.JPG", "Hvar town and its harbour, with the Pakleni islands offshore", "Hvar town and the Pakleni islands", "Andres rus", "CC BY-SA 3.0")
+STINIVA = _p("Stiniva beach, island of Vis, Croatia (2).jpg", "The narrow rock gateway into Stiniva cove on Vis", "Stiniva, Vis", "Ante Perkovic", "CC BY-SA 3.0")
+STON = _p("City walls with Mali Ston in the background, Ston, Croatia (PPL1-Enhanced) julesvernex2.jpg", "The medieval walls of Ston climbing the hill, with Mali Ston behind",
+          "The walls of Ston, Pelješac", "Jules Verne Times Two", "CC BY-SA 4.0")
+SCAMPI = _p("Skampi Na Zaru - Konoba Ivan (14929244641).jpg", "Grilled Adriatic scampi served in a Croatian konoba", "Grilled scampi in a konoba", "Haydn Blackey", "CC BY-SA 2.0")
+ROVINJ = _p("Rovinj.jpg", "The red rooftops and harbour of Rovinj in Istria", "Rovinj, Istria")
+VEJER = _p("Vista de Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 22.JPG", "The white hill town of Vejer de la Frontera above the countryside",
+           "Vejer de la Frontera", "Diego Delso", "CC BY-SA 4.0")
+VEJER_STREET = _p("Calle en Vejer de la Frontera, Cádiz, España, 2015-12-09, DD 07.JPG", "A whitewashed street in the old town of Vejer de la Frontera",
+                  "A street in Vejer de la Frontera", "Diego Delso", "CC BY-SA 4.0")
+CADIZ = _p("Catedral de Cádiz, España, 2015-12-08, DD 69-71 HDR.JPG", "Cádiz Cathedral and its golden dome above the old town",
+           "Cádiz Cathedral", "Diego Delso", "CC BY-SA 4.0")
+TARIFA = _p("Kitesurfer Tarifa Beach.jpg", "A kitesurfer on the beach at Tarifa", "Kitesurfing at Tarifa", "Kmtextor", "CC BY-SA 4.0")
+NERJA = _p("View from Balcón de Europa in Nerja 2014.jpg", "The coves and cliffs of Nerja seen from the Balcón de Europa",
+           "The view from the Balcón de Europa, Nerja", "Tuxyso", "CC BY-SA 3.0")
+FRIGILIANA = _p("Frigiliana 20230910.jpg", "The white village of Frigiliana on its hillside above the coast", "Frigiliana", "Jorge Saturno", "CC BY 4.0")
+FLAMENCO = _p("Flamenco dancer.jpg", "A flamenco dancer in a white dress lit on a dark stage", "Flamenco", "Karnivoros", "CC BY 4.0")
+PORTO_RIBEIRA = _p("Rabelo boats and Ribeira seen from Cais de Gaia, 20250605 1623 9879.jpg", "Rabelo boats on the Douro in front of Porto's Ribeira waterfront",
+                   "Rabelo boats and the Ribeira, Porto", "Jakub Hałun", "CC BY 4.0")
+PORTO_RABELOS = _p("Rabelos en el río Duero, Vila Nova de Gaia, Portugal, 2012-05-09, DD 14.JPG", "Traditional rabelo boats on the Douro River with Porto behind",
+                   "Rabelo boats on the Douro, Porto", "Diego Delso", "CC BY-SA 3.0")
+DOURO = _p("Terraced vineyards of the Douro.jpg", "Terraced vineyards along the Douro river", "The Douro Valley", "Rosino", "CC BY-SA 2.0")
+ALFAMA = _p("Alfama lisboa.jpg", "Rooftops of the Alfama quarter running down to the Tagus", "Alfama, Lisbon", "Morgan Sand", "CC BY-SA 3.0")
+PENA = _p("Sintra Portugal Palácio da Pena-01.jpg", "The colourful Pena Palace on a hilltop in Sintra", "Pena Palace, Sintra", "Uwe Aranas", "CC BY-SA 3.0")
+TRAM_28 = _p("Tram 28 (5833810313).jpg", "A yellow number 28 tram climbing a narrow street in Lisbon", "Tram 28, Lisbon", "Ewan Munro", "CC BY-SA 2.0")
+CABO_ESPICHEL = _p("Cabo Espichel, Portugal, 2012-08-18, DD 08.JPG", "Sea cliffs at Cabo Espichel on Portugal's Atlantic coast", "Cabo Espichel, Atlantic coast", "Diego Delso", "CC BY-SA 3.0")
+MONSARAZ = _p("Monsaraz January 2020-2.jpg", "The walled hilltop village of Monsaraz above the Alentejo plain", "Monsaraz, the Alentejo", "Alvesgaspar", "CC BY-SA 4.0")
+MARINHA = _p("Praia da Marinha.jpg", "Golden cliffs and sea stacks above Praia da Marinha in the Algarve", "Praia da Marinha, the Algarve", "Had01", "Public domain")
+OBIDOS = _p("Castillo de Óbidos, Óbidos, Portugal, 2021-09-09, DD 33.jpg", "The castle and walls of Óbidos above the town", "The castle of Óbidos", "Diego Delso", "CC BY-SA 4.0")
+PASTEL_NATA = _p("Pastel de nata.jpg", "A pastel de nata held up on a Lisbon street", "Pastel de nata, Lisbon", "Fitri Penyalai", "CC BY-SA 4.0")
+
+DUBROVNIK_CENTRE = _p("Dubrovnik centre fortificat.JPG", "Dubrovnik's walled old town and harbour on the Adriatic", "Dubrovnik's old town", "Fajardoalacant", "CC BY-SA 3.0")
+PLITVICE = _p("Water flowing through a narrow passage at Plitvice Lakes National Park in Croatia (DSC 0348).jpg", "Clear water flowing between lakes at Plitvice Lakes National Park",
+              "Plitvice Lakes National Park", "Benoit Brummer", "CC BY 4.0")
+# New Croatia photos (Dec 17): subject, author and licence read from each Commons file page.
+KORCULA = _p("D01.12 Korčula, Altstadthalbinsel.jpg", "Korčula's walled old town on its peninsula, with the tower of St Mark's Cathedral",
+             "Korčula old town", "Falk2", "CC BY-SA 4.0")
+ZLATNI_RAT = _p("Aerial view of Zlatni rat (Golden Horn) Beach in Bol, Croatia (48608813081).jpg", "The long pebble spit of Zlatni Rat beach at Bol on Brač, seen from the air",
+                "Zlatni Rat, Bol, Brač", "dronepicr", "CC BY 2.0")
+KRKA = _p("Skradinski buk Krka National Park 10.jpg", "Wooden trails over the waterfalls of Skradinski buk in Krka National Park",
+          "Skradinski buk, Krka National Park", "kallerna", "CC BY-SA 4.0")
+TROGIR = _p("Trogir panorama 1b.jpg", "The old town of Trogir on its island, seen across the water", "Trogir", "VitVit", "CC BY-SA 4.0")
+ZADAR = _p("A view from above to the Sea Organ in Zadar, Croatia (48607627926).jpg", "The marble steps of the Sea Organ on Zadar's waterfront, from above",
+           "The Sea Organ, Zadar", "dronepicr", "CC BY 2.0")
+ZAGREB = _p("Croatia-00534 - St. Mark's Church (9314571591).jpg", "St Mark's Church in Zagreb's Upper Town, with its tiled roof",
+            "St Mark's Church, Zagreb", "Dennis G. Jarvis", "CC BY-SA 2.0")
 # Sailing posts (Dec 17): subject, photographer and licence checked on Commons on 2026-12-17; local copies in images/photos/
 SKOPELOS_CHAPEL = _p("1008 Chapel of Agios Ioannis in Skopelos Photo by Giles Laurent.jpg", "The chapel of Agios Ioannis on top of its rock above the sea on Skopelos",
                      "Agios Ioannis Kastri, the Mamma Mia! chapel, Skopelos", "Giles Laurent", "CC BY-SA 4.0")
@@ -553,4 +605,89 @@ BLOG_POSTS = [
                  ("Best time to visit the Italian countryside", CHIANTI), ("Best time to visit the Dolomites", BRAIES)],
      "links": [("Rome", "things-to-do-in-rome"), ("Florence", "things-to-do-in-florence"), ("Sicily", "sicily-itinerary"), ("Puglia", "puglia-itinerary"), ],
      "related": ["best-time-to-visit-the-amalfi-coast", "10-day-italy-itinerary", "things-to-do-in-italy"]},
+    {"slug": "tailor-made-dalmatian-coast-holidays", "country": "croatia", "date": "2026-12-16", "hero": DUBROVNIK_OLD,
+     "figures": [("Choosing your base", HVAR), ("Days 7 and 8", STON), ("For food and wine lovers", SCAMPI), ("Beyond the coast", ROVINJ)],
+     "links": [("Brač", "things-to-do-in-brac"), ("Split itinerary", "split-itinerary"), ("Croatia island hopping guide", "croatia-island-hopping"), ("best time to visit Croatia", "best-time-to-visit-croatia")],
+     "itinerary": [SPLIT_PERISTYLE, HVAR, STINIVA, STON, DUBROVNIK_WALLS],
+     "related": ["croatia-itinerary", "croatia-island-hopping", "hvar-vs-korcula"]},
+    {"slug": "tailor-made-holidays-coastal-andalucia", "country": "spain", "date": "2026-12-16", "hero": VEJER,
+     "figures": [("Coastal Andalucía at a glance", CADIZ), ("Days 5 to 7", TARIFA), ("Days 9 and 10", FRIGILIANA)],
+     "links": [],
+     "itinerary": [FLAMENCO, CADIZ, VEJER_STREET, NERJA],
+     "related": ["portugal-custom-itinerary", "tailor-made-dalmatian-coast-holidays", "sorrento-vs-positano"]},
+    {"slug": "portugal-custom-itinerary", "country": "portugal", "date": "2026-12-16", "hero": PORTO_RIBEIRA,
+     "figures": [("Days 1 to 3: Lisbon", PENA), ("Days 4 to 6", MONSARAZ), ("Days 7 to 10: the Algarve", MARINHA),
+                 ("Days 6 and 7", OBIDOS), ("For food and wine lovers", PASTEL_NATA)],
+     "links": [],
+     # two itinerary boxes: the south (4 tabs), then Porto to Lisbon (4 tabs)
+     "itinerary": [ALFAMA, CABO_ESPICHEL, MONSARAZ, MARINHA, PORTO_RABELOS, DOURO, OBIDOS, TRAM_28],
+     "related": ["tailor-made-holidays-coastal-andalucia", "tailor-made-dalmatian-coast-holidays", "10-day-italy-itinerary"]},
+    {"slug": "croatia-itinerary", "country": "croatia", "date": "2026-12-17", "hero": DUBROVNIK_CENTRE,
+     "figures": [("10 day Croatia itinerary", PLITVICE), ("Getting around Croatia", STINIVA)],
+     "links": [("Split itinerary", "split-itinerary"), ("Hvar vs Korčula", "hvar-vs-korcula"), ("Dubrovnik itinerary", "dubrovnik-itinerary"),
+               ("Plitvice vs Krka", "plitvice-vs-krka"), ("Croatia island hopping guide", "croatia-island-hopping"),
+               ("2 week Croatia itinerary", "2-week-croatia-itinerary"), ("tailor-made Dalmatian Coast holidays", "tailor-made-dalmatian-coast-holidays")],
+     "itinerary": [SPLIT_PERISTYLE, HVAR, DUBROVNIK_WALLS],
+     "related": ["2-week-croatia-itinerary", "best-time-to-visit-croatia", "croatia-island-hopping"]},
+    {"slug": "2-week-croatia-itinerary", "country": "croatia", "date": "2026-12-17", "hero": PLITVICE,
+     "figures": [("Days 4 and 5", ZADAR), ("Days 6 and 7", KRKA), ("Days 8 to 11", KORCULA), ("Days 12 to 14", STON), ("An alternative", ROVINJ)],
+     "links": [("Plitvice vs Krka", "plitvice-vs-krka"), ("Hvar vs Korčula", "hvar-vs-korcula"), ("Croatia itinerary", "croatia-itinerary")],
+     "itinerary": [ZAGREB, PLITVICE, ZADAR, SPLIT_PERISTYLE, HVAR, DUBROVNIK_WALLS],
+     "related": ["croatia-itinerary", "croatia-island-hopping", "plitvice-vs-krka"]},
+    {"slug": "dubrovnik-itinerary", "country": "croatia", "date": "2026-12-17", "hero": DUBROVNIK_OLD,
+     "figures": [("Day 3: a day trip", STON), ("Where to stay in Dubrovnik", DUBROVNIK_CENTRE)],
+     "links": [("things to do in Dubrovnik", "things-to-do-in-dubrovnik"), ("Croatia itinerary", "croatia-itinerary"), ("best time to visit Croatia", "best-time-to-visit-croatia")],
+     "itinerary": [DUBROVNIK_WALLS, DUBROVNIK_OLD, STON],
+     "related": ["things-to-do-in-dubrovnik", "split-vs-dubrovnik", "croatia-itinerary"]},
+    {"slug": "split-itinerary", "country": "croatia", "date": "2026-12-17", "hero": SPLIT_PERISTYLE,
+     "figures": [("Day 2: an island day", HVAR), ("Day 3: Trogir", TROGIR), ("Where to stay in Split", SCAMPI)],
+     "links": [("Brač", "things-to-do-in-brac"), ("Plitvice vs Krka", "plitvice-vs-krka"), ("Croatia island hopping guide", "croatia-island-hopping"), ("Croatia itinerary", "croatia-itinerary"),
+               ("Split vs Dubrovnik", "split-vs-dubrovnik"), ("things to do in Split", "things-to-do-in-split")],
+     "itinerary": [SPLIT_PERISTYLE, HVAR, TROGIR],
+     "related": ["things-to-do-in-split", "split-vs-dubrovnik", "things-to-do-in-brac"]},
+    {"slug": "best-time-to-visit-croatia", "country": "croatia", "date": "2026-12-17", "hero": STINIVA,
+     "figures": [("Croatia in May", PLITVICE), ("Croatia in September", STON), ("Croatia in summer", HVAR), ("Croatia in winter", DUBROVNIK_CENTRE)],
+     "links": [("Croatia itinerary", "croatia-itinerary")],
+     "related": ["croatia-itinerary", "croatia-island-hopping", "croatia-vs-greece"]},
+    {"slug": "things-to-do-in-croatia", "country": "croatia", "date": "2026-12-17", "hero": DUBROVNIK_WALLS,
+     "figures": [("2. Explore Diocletian", SPLIT_PERISTYLE), ("3. Walk the boardwalks", PLITVICE), ("5. Swim at Stiniva", STINIVA), ("6. Eat oysters", STON), ("7. Watch the sunset", ZADAR), ("8. See the waterfalls", KRKA),
+                 ("9. Explore Hvar", HVAR), ("5 more things", ROVINJ), ("Things to eat", SCAMPI)],
+     "links": [("Dubrovnik itinerary", "dubrovnik-itinerary"), ("Croatia island hopping guide", "croatia-island-hopping"), ("Plitvice vs Krka", "plitvice-vs-krka"),
+               ("Hvar vs Korčula", "hvar-vs-korcula"), ("Croatia itinerary", "croatia-itinerary"), ("best time to visit Croatia", "best-time-to-visit-croatia")],
+     "related": ["croatia-itinerary", "things-to-do-in-dubrovnik", "things-to-do-in-split"]},
+    {"slug": "things-to-do-in-dubrovnik", "country": "croatia", "date": "2026-12-17", "hero": DUBROVNIK_CENTRE,
+     "figures": [("1. Walk the city walls", DUBROVNIK_WALLS), ("4 day trips", STON), ("Where to eat", SCAMPI)],
+     "links": [("Dubrovnik itinerary", "dubrovnik-itinerary"), ("Croatia itinerary", "croatia-itinerary")],
+     "related": ["dubrovnik-itinerary", "split-vs-dubrovnik", "croatia-itinerary"]},
+    {"slug": "things-to-do-in-split", "country": "croatia", "date": "2026-12-17", "hero": SPLIT_PERISTYLE,
+     "figures": [("Day trips from Split", TROGIR), ("Where to eat in Split", SCAMPI)],
+     "links": [("Brač", "things-to-do-in-brac"), ("Plitvice vs Krka", "plitvice-vs-krka"), ("Split itinerary", "split-itinerary"), ("Split vs Dubrovnik", "split-vs-dubrovnik")],
+     "related": ["split-itinerary", "things-to-do-in-brac", "split-vs-dubrovnik"]},
+    {"slug": "split-vs-dubrovnik", "country": "croatia", "date": "2026-12-17", "hero": DUBROVNIK_OLD,
+     "figures": [("The old towns", SPLIT_PERISTYLE), ("Day trips and islands", HVAR), ("Food and evenings", SCAMPI)],
+     "links": [("Croatia itinerary", "croatia-itinerary"), ("Split itinerary", "split-itinerary"), ("Dubrovnik itinerary", "dubrovnik-itinerary")],
+     "related": ["split-itinerary", "dubrovnik-itinerary", "croatia-itinerary"]},
+    {"slug": "hvar-vs-korcula", "country": "croatia", "date": "2026-12-17", "hero": HVAR,
+     "figures": [("The towns", KORCULA), ("Beaches and swimming", STINIVA), ("Food and wine", STON)],
+     "links": [("2 week Croatia itinerary", "2-week-croatia-itinerary"), ("Croatia island hopping guide", "croatia-island-hopping")],
+     "related": ["croatia-island-hopping", "things-to-do-in-brac", "tailor-made-dalmatian-coast-holidays"]},
+    {"slug": "croatia-vs-greece", "country": "croatia", "date": "2026-12-17", "hero": STINIVA,
+     "figures": [("Islands", KORCULA), ("Beaches", ELAFONISI), ("History and culture", ACROPOLIS_PHILOPAPPOS), ("Food and wine", SCAMPI)],
+     "links": [("best time to visit Croatia", "best-time-to-visit-croatia"), ("best time to visit Greece", "best-time-to-visit-greece"),
+               ("Croatia itinerary", "croatia-itinerary"), ("10 day Greece trip guide", "10-day-greece-trip")],
+     "related": ["croatia-itinerary", "greek-islands-trip", "best-time-to-visit-croatia"]},
+    {"slug": "plitvice-vs-krka", "country": "croatia", "date": "2026-12-17", "hero": PLITVICE,
+     "figures": [("The waterfalls and lakes", KRKA)],
+     "links": [("best time to visit Croatia", "best-time-to-visit-croatia"), ("2 week Croatia itinerary", "2-week-croatia-itinerary"), ("Croatia itinerary", "croatia-itinerary")],
+     "related": ["2-week-croatia-itinerary", "split-itinerary", "croatia-itinerary"]},
+    {"slug": "croatia-island-hopping", "country": "croatia", "date": "2026-12-17", "hero": HVAR,
+     "figures": [("How to get between the islands", STINIVA), ("The wind and the weather", KORCULA)],
+     "links": [("Brač", "things-to-do-in-brac"), ("Croatia itinerary", "croatia-itinerary"), ("best time to visit Croatia", "best-time-to-visit-croatia"), ("Hvar vs Korčula", "hvar-vs-korcula"),
+               ("tailor-made Dalmatian Coast holidays", "tailor-made-dalmatian-coast-holidays")],
+     "itinerary": [HVAR, STINIVA, KORCULA, DUBROVNIK_OLD],
+     "related": ["hvar-vs-korcula", "croatia-itinerary", "tailor-made-dalmatian-coast-holidays"]},
+    {"slug": "things-to-do-in-brac", "country": "croatia", "date": "2026-12-17", "hero": ZLATNI_RAT,
+     "figures": [("Brač or Hvar?", HVAR)],
+     "links": [("Hvar vs Korčula", "hvar-vs-korcula"), ("Croatia island hopping guide", "croatia-island-hopping"), ("Split itinerary", "split-itinerary"), ("Croatia itinerary", "croatia-itinerary")],
+     "related": ["hvar-vs-korcula", "split-itinerary", "croatia-island-hopping"]},
 ]

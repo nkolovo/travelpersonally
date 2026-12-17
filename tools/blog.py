@@ -17,6 +17,8 @@ PLANNERS = {
     # country slug -> (planner name for the call to action, photo or None)
     "greece": ("Christos", "images/planners/chris-face.jpg"),
     "italy": (None, None),  # no named Italy planner yet
+    "croatia": ("Robi", "images/planners/robi.jpg"),
+    # Spain and Portugal: no named planner yet
 }
 
 
@@ -140,7 +142,7 @@ def itinerary_box(block, photos, planner, prefix, img_src, n=0):
         panels.append(f'<div class="day{" active" if on else ""}" role="tabpanel" id="{pre}d{i}" aria-labelledby="{pre}t{i}"{data}{"" if on else " hidden"}>'
                       f'<div class="day-head"><h3>{heading}</h3><span class="day-place">{esc(t["place"])}</span></div>'
                       f'<ol class="timeline">\n{lis}\n</ol>{extra}</div>')
-    cover = photos[0] if photos else None
+    cover = next((im for im in photos if im), None)  # a tab may have no photo yet (None)
     cover_html = (f'<div class="doc-cover"><img src="{esc(img_src(cover, 1200, prefix))}" alt="{esc(cover["alt"])}" loading="lazy"/></div>'
                   if cover else "")
     return f'''<div class="doc post-doc">
@@ -461,7 +463,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Travel guides and itineraries | {brand}</title>
-<meta name="description" content="Itineraries, island comparisons and when-to-go guides for Greece and Italy, written by our local trip planners."/>
+<meta name="description" content="Itineraries, comparisons and when-to-go guides for Greece, Italy, Croatia, Spain and Portugal, written by our local trip planners."/>
 <link rel="canonical" href="{site}/blog/"/>
 <link rel="icon" href="../images/favicon.png"/>
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
