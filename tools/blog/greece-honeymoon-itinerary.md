@@ -79,19 +79,10 @@ Our guide to the best time to visit Greece goes through it month by month.
 - **Tell the hotel.** Many family-run hotels will quietly leave something in your room. Greeks love a wedding.
 - **Leave days empty.** The best honeymoon days in Greece are the ones where the only decision is which taverna for lunch.
 
-
-## Why a local planner makes such a difference on a honeymoon
-
-A honeymoon should feel effortless, and that takes someone local looking after the details.
-
-- **The right hotels, not just available ones.** The plunge pool on Santorini, the quiet hotel on Milos: chosen for privacy and romance, not just availability.
-- **The best local drivers and guides.** A private transfer and an Acropolis guide in Athens, a skipper who knows the coves of Milos.
-- **Experiences beyond the standard tour.** A sunset sail for two, a day at sea around Milos's sea caves, a winery tasting, a dinner on the sand.
-- **A trip designed around you.** Some couples want stillness, others adventure. We plan around the two of you.
-- **Help while you're travelling.** If the wind cancels a boat day, someone local finds you a better plan, so you never have to.
-
 ## Plan your Greece honeymoon
 
 A honeymoon is the one trip where every detail matters, from the room with the right view to the table at the right time for sunset.
+
+A honeymoon should feel effortless, and that takes someone local looking after the details. Christos can choose the plunge pool on Santorini and the quiet hotel on Milos for privacy and romance, arrange a private transfer and an Acropolis guide in Athens and a skipper who knows Milos's sea caves, and add a winery tasting or a dinner on the sand. If the wind cancels a boat day, someone local finds you a better plan, so you never have to.
 
 Planning your honeymoon? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands and where to stay. The first conversation is free and there's no commitment.

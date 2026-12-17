@@ -94,19 +94,10 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 
 Still choosing your island? Our guides to Crete vs Santorini and Rhodes vs Crete compare them.
 
-
-## Why a local planner makes such a difference on Crete
-
-Crete is so big that the hotel you choose decides half your trip, and the island's best villages, wineries and coves are rarely signposted.
-
-- **The right hotels, not just available ones.** A village hotel near Chania, a beach resort or a farm stay in the hills: chosen for where you'll spend your days.
-- **The best local drivers and guides.** Guides who make the Minoans come alive at Knossos, and drivers who get you to the gorges and beaches before the coaches arrive.
-- **Experiences beyond the standard tour.** A cooking class in a village, an olive mill or winery visit, a boat to Balos.
-- **A trip designed around you.** Beaches, hiking, history or food: we shape the route around what you love.
-- **Help while you're travelling.** If the gorge closes for wind or the boat can't sail, someone local rearranges the day.
-
 ## Plan your Crete trip
 
 Crete is big, varied and full of choices, and a week can feel too short or just right depending on how you use it.
+
+Crete is so big that the hotel you choose decides half your trip, and its best villages, wineries and coves are rarely signposted. Christos can choose a village hotel near Chania, a beach resort or a farm stay in the hills, book guides who make the Minoans come alive and drivers who get you to the gorges before the coaches, and add a village cooking class or an olive mill. If the gorge closes for wind or the boat can't sail, someone local rearranges the day.
 
 Ready for Crete? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your week on the island. The first conversation is free and there's no commitment.

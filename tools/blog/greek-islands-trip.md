@@ -144,18 +144,10 @@ With only a week, drop one stop. Spend one night in Athens, then three nights on
 - **On the islands.** On the bigger islands, a rental car makes a huge difference. On the smaller ones, local buses, taxis and boats may be enough. For mountain villages, wineries and ancient sites, a private driver is often the easiest way.
 - **Private transfers.** Don't underestimate a driver waiting at the port. After a ferry, with luggage or children, it makes the day much easier, especially where taxis are hard to find.
 
-## Why a local planner makes such a difference
-
-Booking sites can show you a thousand rooms, but they can't tell you which beach fills up in August, which boat operator is good with children, or which guide makes Delos come alive rather than reciting dates. That's what a local planner is for.
-
-- **The right hotels, not just available ones.** A village boutique hotel on Naxos, a beachfront resort or a caldera suite: we match the location, atmosphere and room to you, not the photos.
-- **The best local drivers and guides.** A guide at the Acropolis, a driver for the Naxos mountains, a skipper who knows every cove on Milos. These are relationships built over years.
-- **Experiences beyond the standard tour.** A private boat instead of a crowded excursion, a cooking lesson, a small winery, a farm visit.
-- **A trip designed around you.** Not everyone wants three hours of ruins or every afternoon on a beach. We listen first, then build the islands around you.
-- **Help while you're travelling.** Ferries run late and the wind cancels boat trips. You'll have someone local to call, for a new plan or simply a good dinner nearby.
-
 ## Planning your trip
 
 The islands have been welcoming sailors for three thousand years and are in no hurry to change their habits for anyone's schedule. A good Greek islands trip comes down to the details: which ferry to take, which side of the island to stay on, which beach suits the children, which day to leave room for the wind. Our Greece planner, Christos, is Greek and plans island routes every day, from the classic Cyclades loop to quieter combinations most visitors never think of. If you also want to see the mainland, our two-week Greece itinerary adds Delphi and Meteora, and our 10 day Greece trip guide has a mainland road trip too.
+
+Booking sites can show you a thousand rooms, but they can't tell you which beach fills up in August, which boat operator is good with children, or which guide makes Delos come alive rather than reciting dates. Christos matches the hotel to you, not the photos, works with guides, drivers and skippers built up over years, and can swap a crowded excursion for a private boat, a cooking lesson or a small winery. Ferries run late and the wind cancels boat trips, so you'll have someone local to call, for a new plan or simply a good dinner nearby.
 
 Ready to start? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands, your hotels and the experiences that might suit you best. The first conversation is free and there's no commitment.

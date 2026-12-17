@@ -61,17 +61,6 @@ The train between Athens and Thessaloniki takes about four hours, and there are 
 
 **A local tip:** if you go to Thessaloniki, eat the way the locals do: bougatsa at 9, a long lunch, the seafront at sunset and dinner no earlier than 9 pm.
 
-
-## Why a local planner makes such a difference
-
-Whichever city you choose, the best of it is in details a visitor rarely finds alone: the right street to stay on, the taverna worth the walk, the guide who makes the stones talk.
-
-- **The right hotels, not just available ones.** Plaka or Koukaki in Athens, the waterfront or Ano Poli in Thessaloniki: we choose the hotel for the neighbourhood you'll enjoy coming home to.
-- **The best local drivers and guides.** Private guides for the Acropolis or Thessaloniki's Roman and Byzantine monuments, and a driver-guide for Delphi, Vergina or Mount Olympus.
-- **Experiences beyond the standard tour.** A food walk through the Varvakios or Modiano market, a tasting at a Macedonian winery, sunset at Cape Sounion.
-- **A trip designed around you.** Ancient sites, food or nightlife, one city or both: we shape the days around what you came for.
-- **Help while you're travelling.** If a strike, a heatwave or a closed site changes your plans, you'll have someone Greek to call who knows both cities.
-
 ## Which should you choose?
 
 - **Choose [Athens](../athens-itinerary/)** for a first trip to Greece, for the Acropolis and classical sites, and if you're heading on to the islands.
@@ -79,5 +68,7 @@ Whichever city you choose, the best of it is in details a visitor rarely finds a
 - **Choose both** with a week or more on the mainland.
 
 Still unsure about the capital? Our guide on whether Athens is worth visiting explains why we'd always give it a proper chance.
+
+Whichever city you choose, the best of it is in the details: the right street to stay on, the taverna worth the walk, the guide who makes the stones talk. Christos can choose a hotel in the neighbourhood you'll enjoy coming home to, book private guides and a driver-guide for Delphi, Vergina or Mount Olympus, and add a market food walk or a Macedonian winery. If a strike or a heatwave changes your plans, you'll have someone Greek to call who knows both cities.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Athens, Thessaloniki, or both. The first conversation is free and there's no commitment.

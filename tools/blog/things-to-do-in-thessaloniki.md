@@ -77,19 +77,10 @@ Two days is barely enough for the city's highlights and to eat very well. Three 
 
 **When to go:** spring and autumn are perfect. Summers are hot and many locals head for Halkidiki at weekends. Winter is mild and the city is at its most local, with cosy tavernas and Christmas lights. Our guide to the best time to visit Greece goes through each month.
 
-
-## Why a local planner makes such a difference in Thessaloniki
-
-Thessaloniki has two thousand years of history packed into one walkable city, and plenty of it is easy to walk straight past.
-
-- **The right hotels, not just available ones.** A hotel on the waterfront or a quieter one in Ano Poli: chosen for your trip.
-- **The best local drivers and guides.** A guide for the Roman and Byzantine monuments, and drivers who know the roads to the royal tombs and the mountain.
-- **Experiences beyond the standard tour.** A food walk through the Modiano and Kapani markets, a winery visit in Macedonia.
-- **A trip designed around you.** History, food or nightlife: we plan the days around you.
-- **Help while you're travelling.** If plans change, you'll have someone Greek to call.
-
 ## Plan your Thessaloniki trip
 
 Thessaloniki is a city best shown by someone who loves it: which bougatsa, which taverna in which neighbourhood, which day trip suits your dates.
+
+Thessaloniki packs two thousand years into one walkable city, and plenty of it is easy to walk straight past. Christos can choose a hotel on the waterfront or in Ano Poli, book a guide for the Roman and Byzantine monuments and a driver for the royal tombs and the mountain, and add a food walk through the Modiano and Kapani markets. If plans change, you'll have someone Greek to call.
 
 Ready for Thessaloniki? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days in the city. The first conversation is free and there's no commitment.

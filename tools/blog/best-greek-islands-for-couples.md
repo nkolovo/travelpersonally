@@ -73,19 +73,10 @@ For the best honeymoon, though, combine two islands with different moods. Santor
 
 Timing matters too. June and September are the most romantic months on the islands: the sea is warm, the evenings are long and the crowds are lighter. Our guide to the best time to visit Greece goes through it month by month.
 
-
-## Why a local planner makes such a difference for couples
-
-For couples, the details are the trip: the quiet terrace, the sheltered beach, the right table at sunset.
-
-- **The right hotels, not just available ones.** A cave suite on Santorini or a village house on Folegandros: chosen for privacy, view and mood, not just availability.
-- **The best local drivers and guides.** A skipper who knows the coves of Milos, a driver for the Naxos mountains, a guide who makes Knossos come alive.
-- **Experiences beyond the standard tour.** A sunset sail for two, a day at sea around Milos with lunch on board, a winery tasting or a cooking class together.
-- **A trip designed around you.** Some couples want stillness, others want to explore. We plan around the two of you.
-- **Help while you're travelling.** If the wind changes your boat day, someone local finds you a better plan, and a good table for dinner.
-
 ## Planning a trip as a couple
 
 Romance, the Greeks will tell you, is mostly a matter of good light, good food and nowhere in particular to be. The right island depends on how you like to spend your days together, and on details that are hard to judge from home: which hotel has the quiet terrace, which beach is sheltered from the wind that week, which taverna is worth the drive.
+
+For couples, the details are the trip: the quiet terrace, the sheltered beach, the right table at sunset. Christos can choose a cave suite on Santorini or a village house on Folegandros for privacy, view and mood, book a sunset sail for two or a day at sea around Milos with lunch on board, and plan around whether the two of you want stillness or exploring. If the wind changes your boat day, someone local finds you a better plan, and a good table for dinner.
 
 Ready to plan? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the islands that suit you both. The first conversation is free and there's no commitment.

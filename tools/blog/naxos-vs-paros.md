@@ -64,17 +64,6 @@ For **families**, we usually recommend Naxos. The beaches are shallow and sandy,
 
 For **couples**, both work well, and it comes down to mood. Paros has the romantic harbour dinners and a glass of wine on the water in Naoussa. Naxos is for couples who like to explore: mountain villages, empty beaches and sunsets at the Portara. We cover more ideas in our guide to the best Greek islands for couples.
 
-
-## Why a local planner makes such a difference
-
-Whichever island you choose, the best of it depends on where you stay and what you do there.
-
-- **The right hotels, not just available ones.** A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes.
-- **The best local drivers and guides.** A driver-guide for the marble villages of Naxos, and a skipper who knows the coves of Paros and Antiparos.
-- **Experiences beyond the standard tour.** A private boat day, a cooking class in the mountains, a family-run taverna most visitors never find.
-- **A trip designed around you.** Beaches, villages, food or nightlife: we plan the island, or both, around you.
-- **Help while you're travelling.** If the wind changes your boat day, someone local sorts it out.
-
 ## Which island should you choose?
 
 Choose **[Naxos](../naxos-itinerary/)** if you want long sandy beaches, real village life and great food, or if you're travelling with children. It rewards a longer stay and a rental car.
@@ -84,5 +73,7 @@ Choose **[Paros](../paros-itinerary/)** if you want pretty harbour towns, a bit 
 Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands.
 
 Neither island will disappoint you; at worst, one will make you plan a return trip to the other.
+
+Whichever island you choose, the best of it depends on where you stay and what you do there: a beach studio at Plaka and a village house in Halki make two very different trips, and so do Naoussa and a quiet bay near Lefkes. Christos can book a driver-guide for the marble villages of Naxos, a skipper for the coves of Paros and Antiparos, and a family-run taverna most visitors never find, and if the wind changes your boat day, someone local sorts it out.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Naxos, your Paros, or both. The first conversation is free and there's no commitment.

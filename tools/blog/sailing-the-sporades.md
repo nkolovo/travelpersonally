@@ -101,16 +101,8 @@ July and August are busier, particularly around Skiathos and Skopelos, although 
 
 The Sporades can be affected by northerly winds, particularly during the summer meltemi season, but their geography provides a number of more sheltered cruising options. An experienced local skipper can make a considerable difference when choosing the daily route and overnight stops. For the rest of the year, month by month, see our guide to the best time to visit Greece.
 
-## Why a local planner makes such a difference on a Sporades sailing holiday
-
-The Sporades are ideal for combining sailing with experiences that are difficult to arrange independently.
-
-- **The right yacht and the right places to stay.** A local planner can help you choose the most suitable departure point, yacht and skipper, and the right hotel in Volos or Skiathos before you board.
-- **The best local skippers, drivers and guides.** A skipper who knows which bays are sheltered in a northerly, and the island's best guides for the Mamma Mia! locations.
-- **Experiences beyond the standard tour.** A filming-location excursion on Skopelos, a culinary tour on Skiathos, authorised diving experiences around Alonissos.
-- **A trip designed around you.** Quiet anchorages, the famous film locations or the islands' traditional villages: the route is adjusted to the weather and the interests of your party.
-- **Help while you're travelling.** Having someone available on land is reassuring if weather conditions require a change of plans, or you need help with transport, restaurant reservations or an excursion.
-
 ## Plan your Sporades sailing holiday
+
+A local planner can help you choose the departure point, yacht and skipper, one who knows which bays are sheltered in a northerly, and the right hotel in Volos or Skiathos before you board, then add the experiences that are hard to arrange alone, from a filming-location excursion on Skopelos to authorised diving around Alonissos. Having someone available on land is reassuring if the weather requires a change of plans, or you need help with transport or a restaurant.
 
 Ready to discover the real Mamma Mia! islands? [Tell Christos about your sailing plans](https://travelpersonally.com/greece/#start) and we'll help you create a sailing holiday that combines the beauty of the Sporades with the experiences and local discoveries that make the journey special. The first conversation is free, and there is no commitment.

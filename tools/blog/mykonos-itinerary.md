@@ -78,19 +78,10 @@ Two to three days is right for most travellers, and it's usually one stop on a l
 
 Our guide to the best time to visit Greece goes through each month.
 
-
-## Why a local planner makes such a difference on Mykonos
-
-Mykonos moves fast in summer, and the island rewards anyone who knows it from the inside.
-
-- **The right hotels, not just available ones.** Mykonos Town, a quiet bay in the north or a lively south-coast beach: the right hotel for the trip you want.
-- **The best local drivers and guides.** A licensed guide on Delos, and private transfers on an island where taxis are scarce in summer.
-- **Experiences beyond the standard tour.** A small-group or private boat to Delos and Rhenia, a farm lunch in the hills, a cooking class.
-- **A trip designed around you.** Beach clubs or quiet coves, late nights or early swims: we plan around you.
-- **Help while you're travelling.** If the wind cancels the Delos boat, someone local swaps your days.
-
 ## Plan your Mykonos trip
 
 Mykonos can be the best or the most frustrating island in Greece, and the difference is almost always in the planning: where you stay, which beach on which day, which tables to book weeks ahead and which tavernas never take bookings at all.
+
+Mykonos moves fast in summer, and rewards anyone who knows it from the inside. Christos can choose the right base for the trip you want, from Mykonos Town to a quiet bay in the north, book a licensed guide on Delos and private transfers on an island where taxis are scarce, and add a farm lunch in the hills. If the wind cancels the Delos boat, someone local swaps your days.
 
 Ready for Mykonos? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

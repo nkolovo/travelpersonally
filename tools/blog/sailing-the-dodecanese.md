@@ -156,16 +156,8 @@ September and early October are especially appealing. The sea remains warm, the 
 
 Summer winds are generally northerly, although their strength and direction vary across the region. Some passages can be exposed, and the longer distances between islands require sensible route planning. A knowledgeable local skipper is particularly valuable when navigating the more open stretches of the south-eastern Aegean. Our guide to the best time to visit Greece has the weather month by month.
 
-## Why a local planner makes such a difference on a Dodecanese sailing holiday
-
-The Dodecanese are ideal for travellers who want to combine sailing with history, culture and authentic island experiences.
-
-- **The right yacht and the right places to stay.** A local planner can recommend the right starting point, route and boat, and a hotel inside the walls of Rhodes for the night before.
-- **The best local skippers, drivers and guides.** Imagine a local expert introducing you to the medieval city of Rhodes, a guide explaining the sponge-diving tradition in Kalymnos, or a knowledgeable guide taking you through the volcanic landscape of Nisyros.
-- **Experiences beyond the standard tour.** Specialist archaeological guides, a climbing day on Kalymnos, a private visit to Patmos's monastery.
-- **A trip designed around you.** History, quiet islands or long swims: the route follows what you enjoy, not a fixed loop.
-- **Help while you're travelling.** Having someone available on land throughout the trip is valuable if weather conditions require a change of itinerary, or you need help with transport, reservations or excursions.
-
 ## Plan your Dodecanese sailing holiday
+
+A local planner can recommend the right starting point, route and boat, with a hotel inside the walls of Rhodes for the night before, and arrange specialist guides for the medieval city, the sponge-diving tradition of Kalymnos or the volcano on Nisyros. Having someone available on land throughout the trip is valuable if the weather requires a change of itinerary, or you need help with transport, reservations or excursions.
 
 Ready to discover the Dodecanese? [Tell Christos about your sailing holiday](https://travelpersonally.com/greece/#start) and we'll help you design a journey that combines the right yacht, the right sailing route and the experiences that best suit your interests. The first conversation is free, and there is no commitment.

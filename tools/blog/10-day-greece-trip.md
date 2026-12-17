@@ -136,19 +136,10 @@ You can, as long as you keep it simple. Spend two nights in Athens, then two nig
 - **Domestic flights.** Santorini, Naxos and many other islands have flights to Athens.
 - **When to go.** For the islands route, late May to early October. For the mainland, April to June and September to October, when it's warm but not too hot for ancient sites. Our guide to the best time to visit Greece goes through it month by month.
 
-
-## Why a local planner makes such a difference in Greece
-
-Ten days in Greece is enough for a great trip, but not enough to spend any of it on the wrong ferry or in the wrong hotel. Our Greece planner, Christos, lives near Delphi and plans these routes every day.
-
-- **The right hotels, not just available ones.** A caldera view on Santorini, a beach hotel on Naxos or a stone guesthouse below Meteora: chosen for where it is and how it feels.
-- **The best local drivers and guides.** A licensed guide at the Acropolis, Mycenae or Delphi, a driver for the mainland loop, a skipper who knows the quiet coves.
-- **Experiences beyond the standard tour.** A private boat to Koufonisia, a tasting in Nemea, a sunset tour of Meteora's monasteries.
-- **A trip designed around you.** Islands or mainland, beaches or ancient sites: we start with what you love and build the ten days around it.
-- **Help while you're travelling.** If the wind cancels a ferry or a road closes, you have someone Greek to call, not a call centre.
-
 ## Is 10 days in Greece enough?
 
 Yes. Ten days in Greece is enough for a rich first trip, as long as you choose islands or mainland and don't try to rush both. You'll see Athens properly and either two islands or the mainland's greatest ancient sites, with time left over for long lunches and late swims. You won't see everything, and that's fine: Greece rather likes to leave a few things for next time, so that you'll come back. Our list of must-see things in Greece has plenty of ideas for the next trip.
+
+Ten days is enough for a great trip, but not enough to spend any of it on the wrong ferry or in the wrong hotel. Christos lives near Delphi and plans these routes every day: a caldera view on Santorini, a beach hotel on Naxos or a stone guesthouse below Meteora, licensed guides at the Acropolis, Mycenae and Delphi, and a skipper who knows the quiet coves. Add a private boat to Koufonisia, a tasting in Nemea or a sunset tour of Meteora's monasteries, and if the wind cancels a ferry, you have someone Greek to call, not a call centre.
 
 Ready to plan your ten days? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

@@ -88,19 +88,10 @@ Three days is right for most people. Four lets you slow down and see the south o
 
 Our guide to the best time to visit Greece goes through each month.
 
-
-## Why a local planner makes such a difference on Santorini
-
-Santorini is the most visited island in Greece, and the one where local knowledge makes the biggest difference.
-
-- **The right hotels, not just available ones.** A caldera view without the crowds, in Imerovigli, Firostefani or Pyrgos rather than the busiest corner of Oia.
-- **The best local drivers and guides.** A licensed guide for Akrotiri, and transfers and a driver instead of crowded buses and scarce parking.
-- **Experiences beyond the standard tour.** A sail around the caldera at dusk, a tour of the volcanic vineyards, a cooking class with local produce.
-- **A trip designed around you.** Views, wine, beaches or history: we plan the days around you, and around the cruise ship timetable.
-- **Help while you're travelling.** If a ferry changes or the wind picks up, someone local changes your plans.
-
 ## Plan your Santorini trip
 
 The difference between a crowded Santorini and a magical one is mostly timing and choosing the right village.
+
+Santorini is the island where local knowledge makes the biggest difference. Christos can find you a caldera view without the crowds, in Imerovigli, Firostefani or Pyrgos, book a licensed guide for Akrotiri and a driver instead of crowded buses, and plan your days around the cruise ship timetable. If a ferry changes or the wind picks up, someone local changes your plans.
 
 Ready for Santorini? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

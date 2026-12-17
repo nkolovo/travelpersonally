@@ -87,19 +87,10 @@ Corfu has its own international airport with direct flights from much of Europe 
 
 Choosing between islands? Our guide to Corfu vs Crete compares the two.
 
-
-## Why a local planner makes such a difference on Corfu
-
-Corfu has been welcoming visitors since the Venetians, and its best corners still aren't on the coach-tour route. Someone who knows the island finds them for you.
-
-- **The right hotels, not just available ones.** The old town for evenings, the green northeast coast for calm swimming, the west for sunsets: we choose the base and the hotel to match.
-- **The best local drivers and guides.** A local guide for the Venetian lanes and fortresses of Corfu Town, and a driver for the mountain villages and the Achilleion.
-- **Experiences beyond the standard tour.** A private boat to Paxos and Antipaxos without the crowd of day-trippers, a tasting at an olive estate, a long lunch in a family taverna.
-- **A trip designed around you.** Lazy beach days, walking, history or food: the five days follow what you love.
-- **Help while you're travelling.** If the sea is too rough for Paxos, someone local moves your boat day and has a better plan ready.
-
 ## Plan your Corfu trip
 
 The best of Corfu is in the details: which side of the island to stay on, which cove has a taverna and which only has a goat, which day the boat to Paxos will be calm.
+
+Corfu's best corners still aren't on the coach-tour route. Christos can choose your base to match the trip, from the old town for evenings to the green northeast coast for calm swimming, book a local guide for Corfu Town and a driver for the mountain villages, and arrange a private boat to Paxos without the crowd of day-trippers. If the sea is too rough for Paxos, someone local moves your boat day and has a better plan ready.
 
 Ready for Corfu? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

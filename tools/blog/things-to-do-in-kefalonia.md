@@ -95,19 +95,10 @@ Kefalonia has an airport with direct flights from much of Europe in summer, and 
 
 **A local tip:** Kefalonia is long and the roads are slow, so don't try to see it all from one base. If you have a week, split it between the north (Fiskardo or Assos) and the south (Argostoli or Skala).
 
-
-## Why a local planner makes such a difference on Kefalonia
-
-Kefalonia is big and mountainous, and its best beaches and villages are spread far apart. Knowing the island saves you hours in the car.
-
-- **The right hotels, not just available ones.** A small hotel in Fiskardo, a family-run place near Assos or a villa above Myrtos: chosen for your trip.
-- **The best local drivers and guides.** A driver for the island's mountain roads, and a skipper for Ithaca and the north coast.
-- **Experiences beyond the standard tour.** A day at sea to Ithaca and the quiet coves of the north, a family winery for Robola.
-- **A trip designed around you.** Beaches, caves, villages or food: we plan the days around you.
-- **Help while you're travelling.** If the wind changes the beach, someone local finds a better one.
-
 ## Plan your Kefalonia trip
 
 Kefalonia rewards travellers who know where to go and when: which beach in which wind, which cave at which hour, which village taverna still makes its own meat pie.
+
+Kefalonia's best beaches and villages are spread far apart, and knowing the island saves you hours in the car. Christos can find a small hotel in Fiskardo or a villa above Myrtos, book a driver for the mountain roads and a skipper for Ithaca and the north coast, and add a family winery for Robola. If the wind changes the beach, someone local finds a better one.
 
 Ready for Kefalonia? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

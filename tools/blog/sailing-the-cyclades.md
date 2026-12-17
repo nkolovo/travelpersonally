@@ -154,16 +154,8 @@ July and August bring the famous meltemi, the strong northerly wind that sweeps 
 
 For this reason, the Cyclades are not necessarily the best choice for inexperienced bareboat sailors during the height of summer. A professional skipper can make an enormous difference, adapting the itinerary and selecting sheltered anchorages according to the weather. Our guide to the best time to visit Greece has the islands month by month.
 
-## Why a local planner makes such a difference on a Cyclades sailing holiday
-
-The Cyclades offer so many possibilities that choosing the right route is almost as important as choosing the yacht.
-
-- **The right yacht and the right places to stay.** A specialist local planner can match the sailing distances and conditions to your experience, and find the right hotel for the nights before or after.
-- **The best local skippers, drivers and guides.** The right skipper for the meltemi, and excellent local guides, wine producers and specialist tour operators.
-- **Experiences beyond the standard tour.** An archaeological visit to Delos, a private food excursion in Naxos or a winery experience in Santorini add considerably to the holiday.
-- **A trip designed around you.** The famous islands, the quiet western Cyclades or the Small Cyclades: the route follows your interests and your crew's experience.
-- **Help while you're travelling.** Having someone available on land throughout the trip is valuable if weather conditions or personal preferences require a change of plans.
-
 ## Plan your Cyclades sailing holiday
+
+Choosing the right route is almost as important as choosing the yacht. A specialist local planner can match the sailing distances and conditions to your experience, find the right skipper for the meltemi and a hotel for the nights before or after, and add an archaeological visit to Delos, a food excursion on Naxos or a winery on Santorini. Having someone available on land throughout the trip is valuable if the weather or your preferences require a change of plans.
 
 Ready to sail the Cyclades? [Tell Christos about your sailing plans](https://travelpersonally.com/greece/#start) and we'll help you select the right yacht, plan a sensible route and arrange the local guides, excursions and special experiences that will make your holiday extraordinary. The first conversation is free, and there is no commitment.

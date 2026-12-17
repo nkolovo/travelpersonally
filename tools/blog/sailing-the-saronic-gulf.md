@@ -133,16 +133,8 @@ The sailing season is particularly long, generally extending from April through 
 
 The region is relatively sheltered from the strong northerly winds that affect much of the Aegean, unlike sailing the Cyclades in high summer, although local weather conditions still need to be considered. Its convenient location, shorter passages and variety of sheltered harbours make it one of the best sailing areas in Greece for beginners and families. For the rest of the year, see our guide to the best time to visit Greece.
 
-## Why a local planner makes such a difference on a Saronic sailing holiday
-
-This region is particularly rewarding when sailing and cultural exploration are planned together.
-
-- **The right yacht and the right places to stay.** The right boat for your group, and a hotel in Athens or Nafplio before or after the charter.
-- **The best local skippers, drivers and guides.** A private driver from a suitable port to Mycenae or Epidaurus, accompanied by an archaeological guide, can turn an ordinary sailing stop into a memorable cultural experience.
-- **Experiences beyond the standard tour.** Local food tastings such as pistachios on Aegina, and visits to historic mansions and museums.
-- **A trip designed around you.** The right choice of harbour and overnight stop matters, particularly when planning excursions ashore.
-- **Help while you're travelling.** Having someone available during the holiday to coordinate changes, transport and reservations allows you to enjoy the journey without worrying about the details.
-
 ## Plan your Saronic sailing holiday
+
+This region is particularly rewarding when sailing and cultural exploration are planned together. A local planner can choose the right boat and the right harbours for your excursions ashore, such as a private driver and an archaeological guide to Mycenae or Epidaurus, with a hotel in Athens or Nafplio before or after the charter. Having someone available during the holiday to coordinate changes, transport and reservations lets you enjoy the journey without worrying about the details.
 
 Ready to sail through Greek history? [Tell Christos about your sailing plans](https://travelpersonally.com/greece/#start) and we'll help you combine beautiful sailing routes with the archaeological treasures, historic towns and local experiences of the Saronic and Argolic Gulfs. The first conversation is free, and there is no commitment.

@@ -138,16 +138,8 @@ The sailing season generally runs from May to October. June and September are pa
 
 July and August are busier, but the Ionian's sheltered geography and relatively predictable afternoon breezes make it a popular choice for family sailing holidays. The region is particularly suitable for less experienced sailors, although an appropriate skipper and sensible route planning are always important. Our guide to the best time to visit Greece has the weather month by month.
 
-## Why a local planner makes such a difference on an Ionian sailing holiday
-
-The Ionian is wonderfully flexible, but the choice of islands makes a considerable difference to the character of the holiday.
-
-- **The right yacht and the right places to stay.** A local planner can help you choose between a relaxed family route, a more adventurous journey towards Zakynthos or a food-and-wine itinerary through Kefalonia and Corfu, and the right boat for it.
-- **The best local skippers, drivers and guides.** A skipper who knows the bays, and guides who bring Corfu's Venetian past and Ithaca's Homeric legends to life.
-- **Experiences beyond the standard tour.** Sea kayaking, guided walks, wine tasting, diving or archaeological excursions: the Ionian has enough variety to make every day different.
-- **A trip designed around you.** Local guides, private boat excursions, winery visits and countryside experiences can all be arranged around your sailing schedule.
-- **Help while you're travelling.** Should the weather or your preferences change, having someone available on land to help with arrangements makes the holiday considerably more relaxing.
-
 ## Plan your Ionian sailing holiday
+
+The choice of islands makes a considerable difference to the character of the holiday, and a local planner can help you choose between a relaxed family route, a more adventurous one towards Zakynthos or a food-and-wine route through Kefalonia and Corfu, with the right boat and skipper for it. Guides, private boat excursions and winery visits can all be arranged around your sailing schedule, and if the weather changes, someone on land helps with the new plan.
 
 Ready to explore the Ionian? [Tell Christos about your sailing plans](https://travelpersonally.com/greece/#start) and we'll help you choose the right yacht, islands and experiences for a sailing holiday that reflects your interests. The first conversation is free, and there is no commitment.

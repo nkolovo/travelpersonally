@@ -72,19 +72,10 @@ Best for caldera views, sunsets, wine, honeymoons and slow days, with a little c
 
 **A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back.
 
-
-## Why a local planner makes such a difference
-
-Athens and Santorini are two very different trips, and each one is easy to get slightly wrong. A local planner helps with both.
-
-- **The right hotels, not just available ones.** A rooftop with an Acropolis view in Athens, a quiet caldera hotel on Santorini that isn't in crowded Oia.
-- **The best local drivers and guides.** A licensed guide for the Acropolis or Akrotiri, and drivers waiting at every port and airport, so you never queue for a taxi.
-- **Experiences beyond the standard tour.** A sunset sail around the caldera, a winery tour, a food walk through Athens.
-- **A trip designed around you.** How many days in each, and in which order, depends on what you love. We start there.
-- **Help while you're travelling.** If a ferry or flight changes, someone local rearranges the transfers for you.
-
 ## Which should you choose?
 
 Athens is where Greece began. Santorini is where most people fall in love with it. For a first trip, do both, and give Athens at least two days: our guide on whether Athens is worth visiting explains why.
+
+Each of these trips is easy to get slightly wrong. Christos can find you a rooftop with an Acropolis view in Athens and a quiet caldera hotel on Santorini away from crowded Oia, book a licensed guide for the Acropolis or Akrotiri, and have a driver waiting at every port and airport, so you never queue for a taxi. If a ferry or flight changes, someone local rearranges the transfers for you.
 
 Planning Athens, Santorini, or both? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.
