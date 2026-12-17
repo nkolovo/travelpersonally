@@ -55,18 +55,10 @@ Both are busy in July and August. **Croatia's** season is a little shorter: many
 - **Choose Greece** if you want ancient sites, sandy beaches, whitewashed islands or a later-season trip.
 - **Do both** if you have two weeks or more. Fly between Dubrovnik and Athens, and see both coasts in one trip.
 
-## Why a local planner makes such a difference
-
-We plan both, so we can tell you honestly which suits you, and plan either one with someone who grew up there.
-
-- **The right hotels, not just available ones.** A stone house on a Croatian island or a caldera view on Santorini: chosen for your trip.
-- **The best local drivers, skippers and guides.** Robi's skippers in Croatia, Christos's guides in Greece.
-- **Experiences beyond the standard tour.** A family cellar on Pelješac or a village taverna on Naxos.
-- **A trip designed around you.** One country or both: we build the route around what you love.
-- **Help while you're travelling.** A local planner a message away in either country.
-
 ## Which should you choose?
 
 For sailing, short distances and medieval towns, Croatia. For ancient history, sandy beaches and a longer season, Greece. Or, with two weeks, both.
+
+We plan both, so we can tell you honestly which suits you, and plan either one with someone local: in Croatia, a stone house on an island, Robi's skippers and a family cellar on Pelješac; in Greece, a caldera view on Santorini, Christos's guides and a village taverna on Naxos. Whichever you choose, your planner is a message away while you travel.
 
 Ready to decide? [Tell Robi a little about your Croatia trip](https://travelpersonally.com/croatia/#start), or [ask Christos about Greece](https://travelpersonally.com/greece/#start). The first conversation is free and there's no commitment.

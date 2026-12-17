@@ -76,18 +76,10 @@ Still choosing a base for your trip? Our guide to Split vs Dubrovnik compares th
 
 Catamarans run from Split's harbour to Hvar, Brač, Vis and Korčula, and in summer down to Dubrovnik. Our Croatia island hopping guide explains the boats. For a full week on the coast, our Croatia itinerary goes from Split to Dubrovnik via Hvar.
 
-## Why a local planner makes such a difference in Split
-
-Split is easy to visit and easy to rush. A local planner makes it a base, not just a ferry stop.
-
-- **The right hotels, not just available ones.** A room inside the palace walls that is actually quiet at night, or a house in Varoš with a terrace.
-- **The best local drivers, skippers and guides.** A guide who knows the palace's secrets, and a skipper for a day on the islands.
-- **Experiences beyond the standard tour.** Rafting on the Cetina, a winery on Brač, a dinner in a konoba the tour groups don't know.
-- **A trip designed around you.** History, beaches or adventure: we plan your days in Split around what you love.
-- **Help while you're travelling.** If the wind cancels your boat, your island day moves and your day trip takes its place.
-
 ## Planning your days in Split
 
 Three days is the right length for a Split itinerary: enough for the palace, an island and a day trip.
+
+Robi can find you a room inside the palace walls that is actually quiet at night, or a house with a terrace in Varoš, book a guide who knows the palace's secrets and a skipper for your island day, and add something beyond the standard tour, such as rafting on the Cetina or a winery on Brač. If the wind cancels your boat, your island day and your day trip simply swap places.
 
 Ready to plan your trip? [Tell Robi a little about your Split itinerary](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.

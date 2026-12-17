@@ -74,18 +74,10 @@ Steep vineyards of Plavac Mali, Croatia's best-known red grape, on the peninsula
 
 Sea kayaking, snorkelling in shallow bays, the boardwalks of Plitvice, the zip lines at Omiš and boat days with plenty of swimming stops. Sandy beaches are rare in Croatia, so bring water shoes for the pebbles.
 
-## Why a local planner makes such a difference in Croatia
-
-Croatia's best experiences are often small, seasonal and hidden behind the famous ones.
-
-- **The right hotels, not just available ones.** A stone house on an island, a room above an old harbour, a farmhouse in Istria.
-- **The best local drivers, skippers and guides.** Skippers who know the coves, guides who make the history come alive, and truffle hunters who know the forest.
-- **Experiences beyond the standard tour.** A family cellar with no sign, peka ordered a day ahead, a cove before the day boats.
-- **A trip designed around you.** Sailing, food, history or beaches: we build the route around what you love.
-- **Help while you're travelling.** If the wind or the crowds get in the way, someone local changes the plan.
-
 ## Planning your trip
 
 You won't fit all of these into one trip, and you shouldn't try. Pick the ones that make you smile, and build the route around them.
+
+Many of the best experiences here are small and seasonal: a family cellar with no sign, peka ordered a day ahead, a cove before the day boats arrive. Robi can arrange them, along with skippers who know the coves, guides who make the history come alive, and a stone house on an island or a farmhouse in Istria to come back to. And if the wind or the crowds get in the way, someone local changes the plan.
 
 Ready to plan your trip? [Tell Robi which of these appeal to you](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

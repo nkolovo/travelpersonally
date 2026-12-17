@@ -69,18 +69,10 @@ From November to March, the coast is quiet and the islands mostly sleep. Many ho
 
 **We can arrange this:** a sailing week with a skipper in June or September, a harvest day at a family winery on Pelješac, or a quiet winter trip with a guide for Dubrovnik and Plitvice in the snow.
 
-## Why a local planner makes such a difference in Croatia
-
-Timing is everything on the Croatian coast, and the calendar is only half of it.
-
-- **The right hotels, not just available ones.** In May and October, we choose the places that are actually open. In August, the ones with shade, a pool and a quiet terrace.
-- **The best local drivers, skippers and guides.** A skipper who knows where to anchor when the wind turns, and guides who start before the crowds.
-- **Experiences beyond the standard tour.** The grape harvest in September, the Advent market in Zagreb, Plitvice when the waterfalls are fullest.
-- **A trip designed around you.** Beaches, sailing, hiking or food: we suggest the month that suits what you want, and plan around it.
-- **Help while you're travelling.** If a ferry is cancelled by the bora, someone local moves your day.
-
 ## So when should you go?
 
 For most travellers, the best time to visit Croatia is late May to mid-June, or September. Come in July and August for warm water and a lively coast, and in April or October for calm towns, walking and food.
+
+Whichever month you choose, Robi plans around it: in May and October, hotels that are actually open, and in August, ones with shade, a pool and a quiet terrace. Robi also knows when the extras are at their best, from the grape harvest in September to Plitvice when the waterfalls are fullest, and if the bora cancels a ferry, someone local moves your day.
 
 Ready to plan your trip? [Tell Robi when you'd like to go](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

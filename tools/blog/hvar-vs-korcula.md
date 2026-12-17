@@ -14,11 +14,11 @@ The short answer: choose Hvar for a lively harbour, beach clubs and the Pakleni 
 [[months]]
 
 ### Hvar
-:: Feel Glamorous and lively | Stay 2 to 4 days | Peak in August
+:: Feel Glamorous and lively | Stay 3 to 4 days | Peak in August
 Best for nightlife, boat days, lavender and the Pakleni islands.
 
 ### Korčula
-:: Feel Calm and historic | Stay 2 to 4 days | Busy
+:: Feel Calm and historic | Stay 3 to 4 days | Busy
 Best for couples, families, wine and a quieter old town.
 
 [[/months]]
@@ -55,20 +55,12 @@ Both are wine islands. **Hvar** grows Plavac Mali and Bogdanjuša and has the UN
 
 - **Choose Hvar** if you want nightlife, a lively harbour, beach clubs and the Pakleni islands.
 - **Choose Korčula** if you want a quieter island, wine, a beautiful old town and an easy link to Dubrovnik.
-- **Do both** if you have a week. Hvar first, then Korčula, then Dubrovnik. Our 2 week Croatia itinerary does exactly this.
-
-## Why a local planner makes such a difference
-
-Two islands, one catamaran timetable and a lot of wind. A local planner knows how to make them work.
-
-- **The right hotels, not just available ones.** A quiet bay outside Hvar town, a stone house in Korčula's old town.
-- **The best local skippers and guides.** A skipper for the Pakleni islands, and a guide for Korčula's history.
-- **Experiences beyond the standard tour.** A Grk tasting in Lumbarda, the Moreška sword dance, a cove only boats reach.
-- **A trip designed around you.** Lively or quiet, one island or two: we choose around what you want.
-- **Help while you're travelling.** If the wind cancels the catamaran, someone local has a boat or a driver ready.
+- **Do both** if you have a week: three nights on Hvar, then three on Korčula, and on to Dubrovnik. Our Croatia island hopping guide does exactly this.
 
 ## Which should you choose?
 
 For nightlife and boat days, Hvar. For a calm, beautiful island with wine and history, Korčula. With time, both.
+
+Robi can choose the right base on either island, from a quiet bay outside Hvar town to a stone house in Korčula's old town, book a skipper for the Pakleni islands, a Grk tasting in Lumbarda or a night at the Moreška sword dance, and keep a boat or a driver ready if the wind cancels the catamaran.
 
 Ready to choose? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

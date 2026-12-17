@@ -64,18 +64,10 @@ Walk the Stradun after dark, have a drink on the rocks below the walls at sunset
 
 **A local tip:** check the cruise ship schedule before you plan your days. On a big ship day, see the walls early and spend the middle of the day on Lokrum or a day trip.
 
-## Why a local planner makes such a difference in Dubrovnik
-
-Dubrovnik is small, famous and busy, so knowing when to do what matters more than knowing what to do.
-
-- **The right hotels, not just available ones.** A room in the old town without too many stairs, a sea view in Ploče, a quiet hotel in Lapad.
-- **The best local guides and skippers.** A guide who grew up inside the walls, and a skipper for the islands.
-- **Experiences beyond the standard tour.** The walls at opening, a konoba in Gruž, a cove on Šipan.
-- **A trip designed around you.** We plan your days around the cruise ship timetable, not into it.
-- **Help while you're travelling.** If the sea is too rough for the islands, there's a plan B already in mind.
-
 ## Planning your days in Dubrovnik
 
 These are the best things to do in Dubrovnik, and three days is enough for most of them. The trick is doing them in the right order, at the right hour.
+
+Robi was born here, and can plan your days around the cruise ship timetable rather than into it, with a guide who knows the old town, a skipper for the islands and a room without too many stairs to climb. If the sea is too rough for the islands, there's a plan B already in mind.
 
 Ready to plan your trip? [Tell Robi a little about your days in Dubrovnik](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.

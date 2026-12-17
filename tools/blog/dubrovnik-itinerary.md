@@ -83,18 +83,10 @@ May, June, September and October are the best months: warm, sunny and calmer tha
 
 **A local tip:** check the cruise ship schedule for your dates. A day with several big ships in port and a day with none are two very different towns.
 
-## Why a local planner makes such a difference in Dubrovnik
-
-Dubrovnik rewards good timing more than any other town on the coast.
-
-- **The right hotels, not just available ones.** A room in the old town with no stairs to climb, a terrace in Ploče, a quiet hotel by the sea in Lapad.
-- **The best local guides and skippers.** A guide who knows the stories behind the walls, and a skipper for the islands.
-- **Experiences beyond the standard tour.** The walls at opening, a konoba in Gruž, oysters straight from the bay in Ston.
-- **A trip designed around you.** Beaches, history or day trips: we plan your days around the cruise ship schedule, not into it.
-- **Help while you're travelling.** If the sea is too rough for the islands, someone local has a plan B ready.
-
 ## Planning your days in Dubrovnik
 
 Three days is the right length for a Dubrovnik itinerary. Add a week on the coast and the islands, and you have the classic Croatia trip.
+
+Robi was born in Dubrovnik, and it shows in the details: a room in the old town without too many stairs, or a quiet hotel by the sea in Lapad, a guide who knows the stories behind the walls, and your walls morning moved around the cruise ship schedule rather than into it. A skipper can take you out to the Elafiti islands, and if the sea is too rough, Robi has a plan B ready.
 
 Ready to plan your trip? [Tell Robi a little about your Dubrovnik itinerary](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.

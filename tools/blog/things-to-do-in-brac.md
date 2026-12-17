@@ -65,18 +65,10 @@ The honest note: Brač isn't empty. Bol and Zlatni Rat are busy in high summer. 
 
 Car ferries run from Split to Supetar several times a day, taking about fifty minutes. Catamarans run from Split to Bol and Milna, and in summer from Bol to Jelsa on Hvar. Brač also has a small airport near Bol. Our Croatia island hopping guide has more about the boats.
 
-## Why a local planner makes such a difference on Brač
-
-Brač is easy to reach and easy to stay on the surface of. A local planner takes you further in.
-
-- **The right hotels, not just available ones.** A stone house in Milna, a villa with a pool above Bol, a quiet room in Pučišća.
-- **The best local guides and skippers.** A skipper to show you the island's coves, and a guide for Blaca and Škrip.
-- **Experiences beyond the standard tour.** A family olive mill, a stonemason's workshop, Zlatni Rat before the crowds.
-- **A trip designed around you.** One island or two, beach days or hiking: we plan Brač around what you want.
-- **Help while you're travelling.** If the wind is up, your beach day moves to the sheltered side of the island.
-
 ## Planning your time on Brač
 
-Two or three nights is the right amount of time for most of these things to do in Brač, and it's an easy addition to a few days in Split.
+Three nights is the right amount of time for most of these things to do in Brač, and it's an easy addition to a few days in Split.
+
+Robi can find you a stone house in Milna or a villa with a pool above Bol, book a skipper for the island's coves and a guide for Blaca and Škrip, and add a family olive mill or a stonemason's workshop. If the wind is up, your beach day moves to the sheltered side of the island.
 
 Ready to plan your trip? [Tell Robi a little about it](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

@@ -11,7 +11,7 @@ The coast runs all the way from Zadar down to Dubrovnik, with hundreds of island
 
 ## Why tailor-made holidays on the Dalmatian Coast work so well
 
-A package tour of Dalmatia follows the same line as everyone else: Split, Hvar, Dubrovnik, with the ferry timetables setting the pace. A tailor-made holiday starts from you instead. Do you want to swim every day or walk Roman streets? Party in Hvar or eat oysters in a village of two hundred people? Move every two nights or unpack once and explore by boat?
+A package tour of Dalmatia follows the same line as everyone else: Split, Hvar, Dubrovnik, with the ferry timetables setting the pace. A tailor-made holiday starts from you instead. Do you want to swim every day or walk Roman streets? Party in Hvar or eat oysters in a village of two hundred people? Move every three nights or unpack once and explore by boat?
 
 Our Croatia planner, Robi, was born in Dubrovnik and grew up on the Pelješac peninsula. Robi is a licensed guide and skipper, and plans the coast around the things that actually shape a day here: the sea, the wind, the boat timetables and the people who run the best konobas. That's what tailor-made means on this coast. Not a fancier hotel, but a better-timed day.
 
@@ -22,75 +22,76 @@ Most tailor-made Dalmatian Coast holidays use two to four bases. Here's what eac
 [[months]]
 
 ### Split
-:: Stay 2 to 3 nights | Best for Roman history, food, boats | Busy
+:: Stay 3 nights | Best for Roman history, food, boats | Busy
 A living city inside an emperor's palace, and the hub for catamarans to the islands.
 
 ### Hvar
-:: Stay 2 to 3 nights | Best for Harbour life, lavender, the Pakleni islands | Peak in August
+:: Stay 3 nights | Best for Harbour life, lavender, the Pakleni islands | Peak in August
 Glamorous in town, gentle in the villages of Stari Grad and Jelsa.
 
 ### Vis
-:: Stay 2 to 4 nights | Best for Quiet coves, wine, sailing | Quiet
+:: Stay A day by boat, or 3 to 4 nights | Best for Quiet coves, wine, sailing | Quiet
 The furthest inhabited island, closed to visitors for decades and still unhurried.
 
 ### Korčula and Pelješac
-:: Stay 2 to 3 nights | Best for Wine, oysters, a walled old town | Moderate
+:: Stay 3 nights | Best for Wine, oysters, a walled old town | Moderate
 Robi's home ground: Plavac Mali vineyards, Ston's oysters and a miniature Dubrovnik.
 
 ### Dubrovnik
-:: Stay 2 to 3 nights | Best for The city walls, Lokrum, day trips | Peak in summer
+:: Stay 3 nights | Best for The city walls, Lokrum, day trips | Peak in summer
 The finale of most trips. Best early in the morning and late in the evening.
 
 ### Šibenik and Krka
-:: Stay 1 to 2 nights | Best for Waterfalls, a quieter old town | Moderate
-An easy first stop if you fly into Split and want a gentler start.
+:: Stay A day from Split, or 3 nights | Best for Waterfalls, a quieter old town | Moderate
+An easy day out from Split, or a gentler first base if you want one.
 
 [[/months]]
 
-## A sample tailor-made Dalmatian Coast vacation: 10 days, Split to Dubrovnik
+## A sample tailor-made Dalmatian Coast vacation: 13 days, Split to Dubrovnik
 
-This is the route we suggest most often for a first tailor-made Dalmatian Coast vacation. It travels in one direction, from Split down to Dubrovnik, so you never double back, and it mixes one lively island with quieter ones. Think of it as a starting point, not a script.
+This is the route we suggest most often for a first tailor-made Dalmatian Coast vacation. It travels in one direction, from Split down to Dubrovnik, so you never double back, and it gives each of its four bases three nights, with day trips by boat for the islands in between. Think of it as a starting point, not a script.
 
 [[itinerary]]
 title: Split to Dubrovnik, island by island
-meta: 10 days · 9 nights · Split 2, Hvar 2, Vis 2, Korčula 2, Dubrovnik 1
-== Days 1–2 | Split | An emperor's <em>palace</em>
+meta: 13 days · 12 nights · Split 3, Hvar 3, Korčula 3, Dubrovnik 3
+== Days 1–3 | Split | An emperor's <em>palace</em>
 - Day 1 | Arrive in Split | Evening walk on the Riva, dinner inside the palace walls.
 - Day 2 | Diocletian's Palace with a guide | Then Marjan hill for a swim off the rocks and the view over the islands.
+- Day 3 | Krka or Trogir | The waterfalls and lunch in Skradin, or the little island town of Trogir.
 note: Do the palace early. By eleven the Peristyle belongs to the tour groups.
-== Days 3–4 | Hvar | Harbour lights and <em>hidden coves</em>
-- Day 3 | Catamaran to Hvar town | About an hour across. Afternoon in the Pakleni islands by water taxi.
-- Day 4 | Stari Grad and the lavender villages | Lunch in an old stone village, back to town for the evening.
+== Days 4–6 | Hvar | Harbour lights and <em>hidden coves</em>
+- Day 4 | Catamaran to Hvar town | About an hour across. Afternoon in the Pakleni islands by water taxi.
+- Day 5 | Private boat to Vis | Via the Blue Cave on Biševo, if the sea allows, then Stiniva cove and lunch in Komiža.
+- Day 6 | Stari Grad and the lavender villages | Lunch in an old stone village, back to town for the evening.
 planb: Bora blowing? We swap the boat day for an inland drive and a winery.
-== Days 5–6 | Vis | The island <em>that time forgot</em>
-- Day 5 | Private boat to Vis | Via the Blue Cave on Biševo, if the sea allows.
-- Day 6 | Stiniva cove and Komiža | Swim early, then fish baked under the peka for dinner.
-note: Order the peka the day before. It takes hours, and it's worth every one of them.
-== Days 7–8 | Korčula | Walls, wine <em>and oysters</em>
+== Days 7–9 | Korčula | Walls, wine <em>and oysters</em>
 - Day 7 | Boat to Korčula | Afternoon in the old town, which is laid out like a fishbone to catch the breeze.
 - Day 8 | Pelješac and Ston | Plavac Mali in a family cellar, oysters from Mali Ston Bay, then Ston's walls.
+- Day 9 | Lumbarda | Grk wine, a sandy beach and a long, slow lunch.
 note: Robi grew up here. Ask about the cellars that don't have signs.
-== Days 9–10 | Dubrovnik | The <em>grand finale</em>
-- Day 9 | Drive to Dubrovnik | Walk the city walls in the late afternoon, then the cable car at sunset.
-- Day 10 | Kayak to Lokrum, or fly home | A last swim before the airport.
+== Days 10–13 | Dubrovnik | The <em>grand finale</em>
+- Day 10 | Drive to Dubrovnik | Walk the city walls in the late afternoon, then the cable car at sunset.
+- Day 11 | Lokrum and the old town | Kayak or ferry to Lokrum for a swim, the Stradun after dark.
+- Day 12 | The Elafiti islands | Koločep, Lopud and Šipan by boat, car-free and sleepy.
+- Day 13 | Fly home | A last swim before the airport, if your flight allows.
 planb: Cruise ships in port? Your planner checks the schedule and moves the walls to the quieter hours.
 [[/itinerary]]
 
-### Days 1 and 2: Split
+### Days 1 to 3: Split
 
-Split was built around the retirement home of the Roman emperor Diocletian, and nobody ever really moved out. Today there are cafés in the cellars, washing lines between the columns and a cathedral in the emperor's mausoleum, which is either the ultimate act of revenge or very good recycling. See it with a guide in the morning, then walk up Marjan hill for a swim and a view over the islands you're about to visit. Our Split itinerary has three full days there.
+Split was built around the retirement home of the Roman emperor Diocletian, and nobody ever really moved out. Today there are cafés in the cellars, washing lines between the columns and a cathedral in the emperor's mausoleum, which is either the ultimate act of revenge or very good recycling. See it with a guide in the morning, then walk up Marjan hill for a swim and a view over the islands you're about to visit. On the third day, head inland to the waterfalls of Krka, or along the coast to Trogir. Our Split itinerary has three full days there.
 
-### Days 3 to 6: Hvar and Vis
+### Days 4 to 6: Hvar and Vis
 
-Hvar town is the island's famous face: a harbour full of yachts, a Venetian square and a fortress above it all. The rest of the island is calmer, with lavender fields, stone villages and the old town of Stari Grad. After two nights, take a private boat to Vis, stopping at the Blue Cave on Biševo if the sea is calm. Vis was a military base until 1989 and closed to foreign visitors, so it skipped the boom years. What it kept instead is quiet coves, family wineries and the cove of Stiniva, a little beach hidden behind a gap in the cliffs.
+Hvar town is the island's famous face: a harbour full of yachts, a Venetian square and a fortress above it all. The rest of the island is calmer, with lavender fields, stone villages and the old town of Stari Grad. From Hvar, take a private boat out to Vis for the day, stopping at the Blue Cave on Biševo if the sea is calm. Vis was a military base until 1989 and closed to foreign visitors, so it skipped the boom years. What it kept instead is quiet coves, family wineries and the cove of Stiniva, a little beach hidden behind a gap in the cliffs. If Vis is the island you fall for, it's worth three nights of its own on a slower trip.
 
-### Days 7 and 8: Korčula and Pelješac
+### Days 7 to 9: Korčula and Pelješac
 
 Korčula's old town sits on a small peninsula, with streets laid out like a fishbone so the summer breeze can flow through them and the winter wind can't. Across the channel is Pelješac, where Robi grew up: steep vineyards of Plavac Mali, the red grape of Dalmatia, and at the far end, Ston, with its oysters and some of the longest defensive walls in Europe. A day here is mostly eating and drinking, with a short walk on the walls to make you feel better about it.
 
-### Days 9 and 10: Dubrovnik
+### Days 10 to 13: Dubrovnik
 
-Save Dubrovnik for the end. It's the most famous town on the coast and also the busiest, so timing matters. Walk the city walls early in the morning or late in the afternoon, take the cable car up Mount Srđ for sunset, and on your last morning, kayak or take the little ferry to Lokrum island for a swim.
+Save Dubrovnik for the end. It's the most famous town on the coast and also the busiest, so timing matters. Walk the city walls early in the morning or late in the afternoon, take the cable car up Mount Srđ for sunset, kayak or take the little ferry to Lokrum island for a swim, and spend a slow day on the car-free Elafiti islands.
 
 **We can arrange this:** a private skipper from Hvar to Vis via the Blue Cave, a guide for Diocletian's Palace, a cellar tasting on Pelješac with oysters in Ston, and an early guided walk on Dubrovnik's walls.
 
@@ -124,18 +125,10 @@ May, June and September are the sweet spot: the sea is warm enough to swim, the 
 
 The Dalmatian Coast is the heart of most trips, but not the whole country. If you have more than ten days, a [tailor-made Croatia vacation](https://travelpersonally.com/croatia/) can start inland, at the waterfall lakes of Plitvice, or in Istria, with its hill towns, truffles and the harbour of Rovinj. You can also cross into Montenegro's Bay of Kotor from Dubrovnik for a day. All of it fits with the coast, as long as someone plans the order sensibly.
 
-## Why a local planner makes such a difference on the Dalmatian Coast
-
-On this coast, the details decide the day: the boat, the wind, the hour you reach the cove. Robi plans around all three.
-
-- **The right hotels, not just available ones.** A stone house on Vis, a room above Korčula's harbour, a villa with a pool on Brač: chosen for where it is and how it feels, not because it had a room left.
-- **The best local skippers, drivers and guides.** A skipper who knows which anchorage is sheltered when the wind turns, a guide who makes Diocletian's Palace come alive, a driver for the coast road.
-- **Experiences beyond the standard tour.** A cellar on Pelješac with no sign outside, peka ordered the day before, a cove the day boats haven't reached yet.
-- **A trip designed around you.** Islands or old towns, sailing or beaches, lively Hvar or sleepy Vis: we build the route around what you love, and around the real boat timetable.
-- **Help while you're travelling.** If the bora cancels a crossing or the cruise ships pile into Dubrovnik, someone on the coast moves your day.
-
 ## Planning your Dalmatian Coast holiday
 
 The best tailor-made Dalmatian Coast holiday is the one built around you: how you like to travel, what you want from the sea and when you can go. Get the order right and the coast does the rest.
+
+Robi can choose hotels for where they are and how they feel, not because they had a room left, from a stone house on Vis to a room above Korčula's harbour or a villa with a pool on Brač. Add a skipper who knows which anchorage is sheltered when the wind turns, a guide who makes Diocletian's Palace come alive, and a cellar on Pelješac with no sign outside. If the bora cancels a crossing or the cruise ships pile into Dubrovnik, someone on the coast moves your day.
 
 Ready to plan your coast? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

@@ -14,11 +14,11 @@ If you have to choose one, the short answer is this: choose Dubrovnik for the ol
 [[months]]
 
 ### Split
-:: Feel Lively and lived-in | Stay 2 to 3 days | Busy
+:: Feel Lively and lived-in | Stay 3 days | Busy
 Best for a base for the islands, Roman history, food and day trips.
 
 ### Dubrovnik
-:: Feel Beautiful and dramatic | Stay 2 to 3 days | Peak
+:: Feel Beautiful and dramatic | Stay 3 days | Peak
 Best for the old town, the walls, romance and the southern islands.
 
 [[/months]]
@@ -55,20 +55,12 @@ Both cities have international airports. The drive between them takes about four
 
 - **Choose Dubrovnik** if it's your first trip and you want the most beautiful old town, a romantic stay, or you're combining Croatia with Montenegro. Our Dubrovnik itinerary has three days there.
 - **Choose Split** if you want a base for the islands, more local life and better value, or you're coming with family and want beaches nearby. Our Split itinerary has three days there.
-- **Do both** if you have a week. Start in Split, spend a few days on the islands, and finish in Dubrovnik. Our Croatia itinerary does exactly this.
-
-## Why a local planner makes such a difference
-
-Split and Dubrovnik are both easy to love and easy to get wrong in summer.
-
-- **The right hotels, not just available ones.** A quiet room inside Split's palace, a terrace above Dubrovnik's old port.
-- **The best local drivers, skippers and guides.** A guide in each city, and a driver or a boat between them.
-- **Experiences beyond the standard tour.** Klapa singing in Split, the walls at opening in Dubrovnik, oysters in Ston in between.
-- **A trip designed around you.** One city or both, with the islands in between: we build the route around you.
-- **Help while you're travelling.** If the cruise ships crowd Dubrovnik or the wind stops the boats, someone local moves your day.
+- **Do both** if you have a week. Start in Split, with a boat day out to the islands, and finish in Dubrovnik. Our Croatia itinerary does exactly this.
 
 ## Which should you choose?
 
 For a first trip with a few days, Dubrovnik. For a base and the islands, Split. With a week, both.
+
+Robi can find you a quiet room inside Split's palace or a terrace above Dubrovnik's old port, book a guide in each city and a driver or a boat between them, with oysters in Ston on the way. If the cruise ships crowd Dubrovnik or the wind stops the boats, someone local moves your day.
 
 Ready to decide? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

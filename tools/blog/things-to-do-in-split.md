@@ -63,18 +63,10 @@ Eat in Varoš, the old fishermen's quarter below Marjan, or in the small konobas
 
 Have a drink on the Riva, listen to a klapa group singing a cappella in the Peristyle's dome, the Vestibule, or follow the locals to the bars on the palace's narrow side streets.
 
-## Why a local planner makes such a difference in Split
-
-Split has more to it than a night between ferries, and a local planner knows where to look.
-
-- **The right hotels, not just available ones.** A quiet room inside the palace walls, or a house with a terrace in Varoš.
-- **The best local drivers, skippers and guides.** A guide for the palace, a skipper for the islands, a driver for Krka.
-- **Experiences beyond the standard tour.** Rafting on the Cetina, a winery on Brač, klapa singing in the Vestibule.
-- **A trip designed around you.** History, beaches or adventure: we plan your days around what you love.
-- **Help while you're travelling.** If the wind cancels your island day, your plan B is already waiting.
-
 ## Planning your days in Split
 
-Split rewards at least two or three days. Give it the time, and it gives you a lot back.
+Split rewards at least three days. Give it the time, and it gives you a lot back.
+
+Robi can book a guide for the palace, a skipper for the islands and a driver for Krka, find you a quiet room inside the palace walls or a terrace in Varoš, and add the extras, such as rafting on the Cetina or klapa singing in the Vestibule. If the wind cancels your island day, the plan B is already waiting.
 
 Ready to plan your trip? [Tell Robi a little about your days in Split](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.
