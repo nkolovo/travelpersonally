@@ -250,7 +250,8 @@ def read_minutes(md):
 
 
 def nice_date(d):
-    return datetime.date.fromisoformat(d).strftime("%-d %B %Y")
+    dt = datetime.date.fromisoformat(d)
+    return f"{dt.day} {dt:%B %Y}"
 
 
 def card(p, meta, href_prefix, img_src, img_prefix):
