@@ -152,6 +152,51 @@ HADRIANS_VILLA = _p("Hadrian's Villa - Canopus and Serapeum.jpg", "The long pool
 TAGLIATELLE = _p("Tagliatelle al ragù.jpg", "A plate of tagliatelle with a rich meat ragù", "Tagliatelle al ragù", "Catia Giaccherini", "CC BY-SA 3.0")
 MONTALCINO = _p("Fortezza-Montalcino-SI-IT.jpg", "The medieval fortress of Montalcino", "The fortress, Montalcino", "Type17", "CC BY 2.5")
 
+# Photos for the Dec 17 Italy batch (subject, photographer and licence checked on Commons on 2026-12-17)
+CALA_BRANDINCHI = _p("Cala Brandinchi - Cerdeña - panoramio.jpg", "Turquoise shallow water and pale sand at Cala Brandinchi in northeast Sardinia",
+                     "Cala Brandinchi, Sardinia", "Ramon Espiña Fernand…", "CC BY-SA 3.0")
+MADDALENA = _p("Tramonto sull'arcipelago della Maddalena dalla Roccia dell'Orso - panoramio.jpg", "Sunset over the islands of the La Maddalena archipelago, seen from the granite of Capo d'Orso",
+               "The La Maddalena archipelago at sunset", "Carlo Pelagalli", "CC BY-SA 3.0")
+CASTELSARDO = _p("Castelsardo, panorama (01).jpg", "Castelsardo's old town and castle on their rocky promontory above the harbour",
+                 "Castelsardo, Sardinia", "Gianni Careddu", "CC BY-SA 4.0")
+ALGHERO = _p("Bastioni di Alghero e il campanile di Santa Maria.jpg", "Alghero's sea walls and the bell tower of Santa Maria above the water",
+             "The sea walls of Alghero", "Basilicofresco", "CC BY-SA 4.0")
+SU_NURAXI = _p("Nuraghe Su Nuraxi - Barumini - Sardinia - Italy - 07.jpg", "The Bronze Age stone towers and village of Su Nuraxi at Barumini",
+               "Su Nuraxi, Barumini", "Norbert Nagel", "CC BY-SA 3.0")
+CULURGIONES = _p("Culurgiones Ogliastra.jpg", "A plate of culurgiones, Sardinian filled pasta with folded edges, in tomato sauce",
+                 "Culurgiones from the Ogliastra", "Marica Massaro", "CC BY-SA 4.0")
+ENZO_FERRARI_MUSEUM = _p("Interior of the Museo Enzo Ferrari, Modena, 2019, 12.jpg", "A classic red Ferrari racing car on display in the Enzo Ferrari Museum in Modena",
+                         "The Enzo Ferrari Museum, Modena", "Chris Olszewski", "CC BY-SA 4.0")
+FERRARI_MUSEUM = _p("Ferrari-Museum Maranello 8.JPG", "A red Ferrari race car on display at the Ferrari Museum in Maranello",
+                    "The Ferrari Museum, Maranello", "Wistula", "CC BY-SA 3.0")
+LAMBORGHINI_MUSEUM = _p("Museo Lamborghini (Sant'Agata Bolognese, Bologna, Italy) 004.jpg", "A classic Lamborghini Miura on display in the Lamborghini Museum",
+                        "The Lamborghini Museum, Sant'Agata Bolognese", "Leonard J. DeFrancisci", "CC BY-SA 4.0")
+IMOLA = _p("Imola autodromo curva parco delle acque minerali.jpg", "A racing car on the curve by the Acque Minerali park at the Imola circuit",
+           "The Imola circuit", "Monia Mascagni", "CC BY-SA 4.0")
+MODENA = _p("Modena - Piazza Grande - Duomo.jpg", "Modena Cathedral and the Ghirlandina tower on Piazza Grande",
+            "Piazza Grande and the cathedral, Modena", "Gerolamondo", "CC BY-SA 4.0")
+ACETAIA = _p("Acetaia di Novellara 1.jpg", "Rows of small wooden barrels of traditional balsamic vinegar in an acetaia",
+             "Balsamic vinegar barrels in an acetaia", "Mauro Storchi", "CC BY-SA 4.0")
+TORTELLINI = _p("Tortellini in brodo - Bologna.jpg", "A bowl of tortellini in brodo in Bologna", "Tortellini in brodo, Bologna", "Desyman", "CC BY-SA 4.0")
+BAROLO = _p("Barolo - chiesa di San Donato - vista dall'alto della chiesa e dei vigneti.JPG", "The village of Barolo and its church among the vineyards of the Langhe",
+            "Barolo and its vineyards", "Monica_Rondoni", "CC BY-SA 4.0")
+PROSECCO_HILLS = _p("Tra le vigne di Collagù - wikiraduno Alle colline del prosecco abc 01.jpg", "Steep green vineyards in the Prosecco hills of Conegliano and Valdobbiadene",
+                    "Vineyards in the Prosecco hills", "Patafisik", "CC BY-SA 4.0")
+BOLOGNA = _p("Bologna Palazzo d'Accursio Vista su la Piazza Maggiore 5.jpg", "Piazza Maggiore in Bologna, seen from above, with the Basilica of San Petronio",
+             "Piazza Maggiore, Bologna", "Zairon", "CC BY-SA 4.0")
+FERRARA = _p("Castello Estense --- Ferrara ---.jpg", "The moated Castello Estense in the centre of Ferrara", "The Castello Estense, Ferrara", "Vanni Lazzari", "CC BY-SA 4.0")
+SAN_VITALE = _p("Apse mosaic - Basilica of San Vitale (Ravenna).jpg", "The gold apse mosaic of the Basilica of San Vitale in Ravenna",
+                "The apse of San Vitale, Ravenna", "Petar Milošević", "CC BY-SA 4.0")
+COMACCHIO = _p("Trepponti Comacchio - Comacchio.jpg", "The Trepponti bridge and its stairways over the canals of Comacchio",
+               "The Trepponti, Comacchio", "Vanni Lazzari", "CC BY-SA 4.0")
+SAN_MARINO = _p("Fortress of Guaita 2013-09-19.jpg", "The Guaita tower on the cliffs of Monte Titano, San Marino",
+                "The Guaita tower, San Marino", "Max_Ryazanov", "CC BY-SA 3.0")
+URBINO = _p("Palazzo Ducale (Urbino).jpg", "The Palazzo Ducale of Urbino rising above the hilltop town", "The Palazzo Ducale, Urbino", "NikonZ7II", "CC BY-SA 4.0")
+TRIESTE = _p("Veduta notturna di Piazza Unità d'Italia a Trieste.jpg", "Piazza Unità d'Italia in Trieste lit up at night",
+             "Piazza Unità d'Italia, Trieste", "Meri Valenti (TCI)", "CC BY 4.0")
+MIRAMARE = _p("Castello di Miramare (Trieste) (7).jpg", "The white Miramare Castle and its gardens near Trieste",
+              "Miramare Castle, Trieste", "Michał Bulsa", "CC BY-SA 4.0")
+
 # Photos for the Dec 16 Greece batch (subject, photographer and licence checked on Commons on 2026-12-16)
 CORFU_FORTRESS = _p("The Old Fortress and the Old Town of Corfu - September 2017.jpg", "The Old Fortress of Corfu on its headland beside the old town and the sea",
                     "The Old Fortress and the old town, Corfu", "Martin Falbisoner", "CC BY-SA 4.0")
@@ -550,13 +595,34 @@ BLOG_POSTS = [
                  ("Getting around", CEFALU), ("When to visit", CANNOLI)],
      "links": [],
      "itinerary": [TAORMINA, ETNA, ORTIGIA, NOTO],
-     "related": ["3-week-italy-itinerary", "puglia-itinerary", "things-to-do-in-italy"]},
+     "related": ["3-week-italy-itinerary", "puglia-itinerary", "sardinia-itinerary"]},
+    {"slug": "sardinia-itinerary", "country": "italy", "date": "2026-12-17", "hero": CALA_BRANDINCHI,
+     "figures": [("Day 2", MADDALENA), ("Day 3", CASTELSARDO), ("Day 4", ALGHERO), ("Day 5", SU_NURAXI), ("Day 6", CULURGIONES)],
+     "links": [],
+     "itinerary": [CALA_BRANDINCHI, ALGHERO, SU_NURAXI],
+     "related": ["sicily-itinerary", "puglia-itinerary", "food-and-wine-tours-italy"]},
+    {"slug": "motor-valley-italy", "country": "italy", "date": "2026-12-17", "hero": FERRARI_MUSEUM,
+     "figures": [("Modena", ENZO_FERRARI_MUSEUM), ("Sant'Agata", LAMBORGHINI_MUSEUM), ("Imola", IMOLA), ("Where to stay", MODENA), ("Beyond the cars", ACETAIA)],
+     "links": [("Milan", "things-to-do-in-milan"), ("Bologna", "hidden-gems-in-italy"), ],
+     "related": ["food-and-wine-tours-italy", "hidden-gems-in-italy", "things-to-do-in-milan"]},
+    {"slug": "food-and-wine-tours-italy", "country": "italy", "date": "2026-12-17", "hero": CHIANTI,
+     "figures": [("Bologna and Emilia", TORTELLINI), ("Visit a traditional acetaia", ACETAIA), ("Explore the wine towns", MONTALCINO), ("Florence", TAGLIATELLE),
+                 ("Piedmont", BAROLO), ("Discover the Prosecco", PROSECCO_HILLS), ("Visit the vineyards of the Cinque", MANAROLA), ("Puglia", ORECCHIETTE),
+                 ("Sicily", CANNOLI), ("Visit the vineyards of Mount", ETNA)],
+     "links": [("Bologna", "hidden-gems-in-italy"), ("Tuscany", "things-to-do-in-tuscany"), ("Florence", "things-to-do-in-florence"), ("Cinque Terre", "cinque-terre-vs-amalfi-coast"),
+               ("Puglia", "puglia-itinerary"), ("Sicily", "sicily-itinerary"), ("Sardinia", "sardinia-itinerary"), ],
+     "related": ["things-to-do-in-tuscany", "things-to-do-in-italy", "motor-valley-italy"]},
+    {"slug": "hidden-gems-in-italy", "country": "italy", "date": "2026-12-17", "hero": SAN_MARINO,
+     "figures": [("Day 2", FERRARA), ("Day 3", SAN_VITALE), ("Day 4", COMACCHIO), ("Day 7", URBINO), ("Day 8", TRIESTE), ("Day 9", MIRAMARE)],
+     "links": [("Rome", "things-to-do-in-rome"), ],
+     "itinerary": [BOLOGNA, SAN_MARINO, TRIESTE],
+     "related": ["things-to-do-in-italy", "food-and-wine-tours-italy", "2-week-italy-itinerary"]},
     {"slug": "puglia-itinerary", "country": "italy", "date": "2026-12-15", "hero": POLIGNANO,
      "figures": [("Days 1 and 2", ORECCHIETTE), ("Days 3 and 4", ALBEROBELLO), ("Days 5 to 7", LECCE), ("Where to stay", OSTUNI),
                  ("Getting around", PORTO_CESAREO)],
      "links": [],
      "itinerary": [ORECCHIETTE, ALBEROBELLO, OTRANTO],
-     "related": ["sicily-itinerary", "things-to-do-in-italy", "3-week-italy-itinerary"]},
+     "related": ["sicily-itinerary", "sardinia-itinerary", "3-week-italy-itinerary"]},
     {"slug": "dolomites-itinerary", "country": "italy", "date": "2026-12-15", "hero": TRE_CIME,
      "figures": [("Days 1 and 2", SECEDA), ("Days 4 and 5", CORTINA), ("When to visit", SIUSI)],
      "links": [],
@@ -567,7 +633,7 @@ BLOG_POSTS = [
                  ("6. Stand before", AGRIGENTO), ("7. Take a private boat", POSITANO), ("9. Hike in the Dolomites", TRE_CIME), ("10. Explore the Cinque Terre", MANAROLA),
                  ("11. Discover Lake Como", BELLAGIO), ("12. Spend a day", VAL_DORCIA), ("13. Take a pasta", TAGLIATELLE), ("18. Enjoy aperitivo", SPRITZ),
                  ("19. Discover Sicily", CANNOLI)],
-     "links": [("Tuscany", "things-to-do-in-tuscany"), ],
+     "links": [("Tuscany", "things-to-do-in-tuscany"), ("Bologna", "food-and-wine-tours-italy"), ],
      "related": ["things-to-do-in-rome", "things-to-do-in-florence", "things-to-do-in-milan"]},
     {"slug": "things-to-do-in-rome", "country": "italy", "date": "2026-12-15", "hero": TREVI,
      "figures": [("1. The Colosseum", COLOSSEUM), ("2. The Roman Forum", FORUM), ("3. The Vatican Museums", VATICAN_STAIRS), ("4. St Peter", ST_PETERS),
@@ -582,7 +648,7 @@ BLOG_POSTS = [
     {"slug": "things-to-do-in-milan", "country": "italy", "date": "2026-12-15", "hero": MILAN_DUOMO,
      "figures": [("1. Visit Milan Cathedral", MILAN_ROOF), ("3. Explore the Galleria", GALLERIA), ("7. Spend an evening", SPRITZ), ("The best day trips", BELLAGIO)],
      "links": [],
-     "related": ["things-to-do-in-italy", "things-to-do-in-florence", "3-week-italy-itinerary"]},
+     "related": ["things-to-do-in-italy", "motor-valley-italy", "3-week-italy-itinerary"]},
     {"slug": "things-to-do-in-tuscany", "country": "italy", "date": "2026-12-15", "hero": VITALETA,
      "figures": [("Things to do in Tuscany's hill towns", SIENA), ("Wine and food", CHIANTI), ("The landscapes", MONTEPULCIANO),
                  ("Hot springs", BAGNO_VIGNONI), ("How to explore", SAN_GIMIGNANO)],
