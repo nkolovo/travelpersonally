@@ -291,8 +291,8 @@ KORCULA = _p("D01.12 Korčula, Altstadthalbinsel.jpg", "Korčula's walled old to
              "Korčula old town", "Falk2", "CC BY-SA 4.0")
 ZLATNI_RAT = _p("Aerial view of Zlatni rat (Golden Horn) Beach in Bol, Croatia (48608813081).jpg", "The long pebble spit of Zlatni Rat beach at Bol on Brač, seen from the air",
                 "Zlatni Rat, Bol, Brač", "dronepicr", "CC BY 2.0")
-KRKA = _p("Skradinski buk Krka National Park 10.jpg", "Wooden trails over the waterfalls of Skradinski buk in Krka National Park",
-          "Skradinski buk, Krka National Park", "kallerna", "CC BY-SA 4.0")
+KRKA = _p("Cascada de Skradinski Buk (3).jpg", "The waterfalls of Skradinski buk tumbling into a green pool in Krka National Park, in summer",
+          "Skradinski buk, Krka National Park", "Alberto-g-rovi", "CC BY 4.0")
 TROGIR = _p("Trogir panorama 1b.jpg", "The old town of Trogir on its island, seen across the water", "Trogir", "VitVit", "CC BY-SA 4.0")
 ZADAR = _p("A view from above to the Sea Organ in Zadar, Croatia (48607627926).jpg", "The marble steps of the Sea Organ on Zadar's waterfront, from above",
            "The Sea Organ, Zadar", "dronepicr", "CC BY 2.0")

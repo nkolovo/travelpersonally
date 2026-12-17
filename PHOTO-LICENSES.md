@@ -46,7 +46,7 @@ planners, with written permission) is the safer route.
 | [The Towers of San Gimignano at Sunset from the Rocca of Montestaffoli.jpg](https://commons.wikimedia.org/wiki/File:The_Towers_of_San_Gimignano_at_Sunset_from_the_Rocca_of_Montestaffoli.jpg) | `images/photos/the-towers-of-san-gimignano-at-sunset-from-the-rocca-of-montestaffoli.jpg` | Julian Lupyan | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | ita-mibac |
 | [Palace of the Grand Master of the Knights of Rhodes, Greece.jpg](https://commons.wikimedia.org/wiki/File:Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes,_Greece.jpg) | `images/photos/palace-of-the-grand-master-of-the-knights-of-rhodes-greece.jpg` | Julian Lupyan | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | ita-mibac |
 
-## CC BY: credit required, not for image ads (44)
+## CC BY: credit required, not for image ads (45)
 
 | Photo | Local file | Author | Licence | Restrictions |
 |---|---|---|---|---|
@@ -93,9 +93,10 @@ planners, with written permission) is the safer route.
 | [Frigiliana 20230910.jpg](https://commons.wikimedia.org/wiki/File:Frigiliana_20230910.jpg) | `images/photos/frigiliana-20230910.jpg` | Jorge Saturno | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |  |
 | [Rabelo boats and Ribeira seen from Cais de Gaia, 20250605 1623 9879.jpg](https://commons.wikimedia.org/wiki/File:Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia,_20250605_1623_9879.jpg) | `images/photos/rabelo-boats-and-ribeira-seen-from-cais-de-gaia-20250605-1623-9879.jpg` | Jakub Hałun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |  |
 | [A view from above to the Sea Organ in Zadar, Croatia (48607627926).jpg](https://commons.wikimedia.org/wiki/File:A_view_from_above_to_the_Sea_Organ_in_Zadar,_Croatia_(48607627926).jpg) | `images/photos/a-view-from-above-to-the-sea-organ-in-zadar-croatia-48607627926.jpg` | dronepicr | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |  |
+| [Cascada de Skradinski Buk (3).jpg](https://commons.wikimedia.org/wiki/File:Cascada_de_Skradinski_Buk_(3).jpg) | `images/photos/cascada-de-skradinski-buk-3.jpg` | Alberto-g-rovi | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |  |
 | [Aerial view of Zlatni rat (Golden Horn) Beach in Bol, Croatia (48608813081).jpg](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Zlatni_rat_(Golden_Horn)_Beach_in_Bol,_Croatia_(48608813081).jpg) | `images/photos/aerial-view-of-zlatni-rat-golden-horn-beach-in-bol-croatia-48608813081.jpg` | dronepicr | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |  |
 
-## CC BY-SA / Free Art License: credit + share-alike, not for ads (193)
+## CC BY-SA / Free Art License: credit + share-alike, not for ads (192)
 
 | Photo | Local file | Author | Licence | Restrictions |
 |---|---|---|---|---|
@@ -286,7 +287,6 @@ planners, with written permission) is the safer route.
 | [View from Balcón de Europa in Nerja 2014.jpg](https://commons.wikimedia.org/wiki/File:View_from_Balc%C3%B3n_de_Europa_in_Nerja_2014.jpg) | `images/photos/view-from-balcon-de-europa-in-nerja-2014.jpg` | Tuxyso | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |  |
 | [Monsaraz January 2020-2.jpg](https://commons.wikimedia.org/wiki/File:Monsaraz_January_2020-2.jpg) | `images/photos/monsaraz-january-2020-2.jpg` | Alvesgaspar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |  |
 | [Castillo de Óbidos, Óbidos, Portugal, 2021-09-09, DD 33.jpg](https://commons.wikimedia.org/wiki/File:Castillo_de_%C3%93bidos,_%C3%93bidos,_Portugal,_2021-09-09,_DD_33.jpg) | `images/photos/castillo-de-obidos-obidos-portugal-2021-09-09-dd-33.jpg` | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |  |
-| [Skradinski buk Krka National Park 10.jpg](https://commons.wikimedia.org/wiki/File:Skradinski_buk_Krka_National_Park_10.jpg) | `images/photos/skradinski-buk-krka-national-park-10.jpg` | kallerna | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |  |
 | [D01.12 Korčula, Altstadthalbinsel.jpg](https://commons.wikimedia.org/wiki/File:D01.12_Kor%C4%8Dula,_Altstadthalbinsel.jpg) | `images/photos/d01-12-korcula-altstadthalbinsel.jpg` | Falk2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |  |
 | [Croatia-00534 - St. Mark's Church (9314571591).jpg](https://commons.wikimedia.org/wiki/File:Croatia-00534_-_St._Mark%27s_Church_(9314571591).jpg) | `images/photos/croatia-00534-st-mark-s-church-9314571591.jpg` | Dennis G. Jarvis | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |  |
 | [Trogir panorama 1b.jpg](https://commons.wikimedia.org/wiki/File:Trogir_panorama_1b.jpg) | `images/photos/trogir-panorama-1b.jpg` | VitVit | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |  |
