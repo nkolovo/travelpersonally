@@ -20,7 +20,7 @@ If you've already read our guide to Santorini vs Mykonos, think of this as the c
 | Villages | Mountain villages built of marble and stone | Whitewashed harbour and hill villages |
 | Food | Cheese, potatoes, meat, kitron liqueur | Seafood, tavernas by the water, local wine |
 | Nightlife | Relaxed bars in Naxos Town | Cocktail bars and late nights in Naoussa |
-| Best for | Families, food lovers, hikers, longer stays | Couples, friends, first-time island hoppers |
+| Best for | Families, food lovers, hikers, divers, longer stays | Couples, friends, first-time island hoppers |
 | Ideal stay | 4 to 5 nights | 3 to 4 nights |
 | Getting there | Ferry from Piraeus or Rafina, or a short flight from Athens | Ferry from Piraeus or Rafina, or a short flight from Athens |
 
@@ -36,7 +36,7 @@ Paros has more variety in a smaller space. Kolymbithres, near Naoussa, is famous
 
 ## Villages and food
 
-This is where Naxos really pulls ahead. Its interior is a mountain world that most visitors never see. Halki has old Venetian towers and the distillery that makes kitron, a liqueur from citron leaves. Apiranthos is built almost entirely from marble, with streets paved in it. Filoti sits under Mount Zas, the highest peak in the Cyclades, and the walk to the summit takes about three hours there and back. In Naxos Town, the Portara, a giant marble doorway from an unfinished temple of Apollo, is the place for sunset.
+This is where Naxos really pulls ahead. Its interior is a mountain world that most visitors never see. Halki has old Venetian towers and the distillery that makes kitron, a liqueur from the leaves and fruit of the citron tree. Apiranthos is built almost entirely from marble, with streets paved in it. Filoti sits under Mount Zas, the highest peak in the Cyclades, and the walk to the summit takes about three hours there and back. In Naxos Town, the Portara, a giant marble doorway from an unfinished temple of Apollo, is the place for sunset.
 
 Naxos is also a farming island, so the food is generous. Try the graviera cheese, the famous Naxos potatoes, slow-cooked local meat and a glass of kitron to finish.
 
@@ -55,6 +55,8 @@ Naxos is quieter. Naxos Town has bars around the harbour and in the old Kastro, 
 Plan four to five nights for Naxos. It's a big island, and the mountain villages, the beaches and a day on Mount Zas need time. Three to four nights is enough for Paros, plus one more if you want a day on Antiparos.
 
 Better still, do both. The ferry from Paros to Naxos takes about 25 minutes on a fast boat and around 45 minutes on a conventional ferry, with several sailings a day in summer. A week split between the two is one of the easiest and most rewarding island trips in Greece. Our 10-day island hopping route adds Santorini at the end.
+
+**A local tip:** add a day to your stay and you can easily take the ferry from one island to the other for a day of exploring, and see one more island without having to pack and unpack. Mykonos is also a comfortable day trip from either island.
 
 ## Naxos vs Paros for couples and families
 

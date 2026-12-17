@@ -15,7 +15,7 @@ The short answer: choose Rhodes for a week of history, sunshine and easy beaches
 
 ### Rhodes
 :: Size 80 km long | Stay 5 to 7 days | Busy
-Best for a medieval old town, Lindos, sunshine, easy beaches and day trips to Symi.
+Best for a medieval old town, ancient Lindos, sunshine, easy beaches and day trips to Symi.
 
 ### Crete
 :: Size 260 km long | Stay 7 to 10 days | Busy

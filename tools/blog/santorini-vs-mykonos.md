@@ -29,7 +29,7 @@ Season matters on both islands. Most ferries, beach clubs and seasonal tavernas 
 
 ## Beaches
 
-Mykonos wins on beaches, and it isn't close. Its south coast is a string of golden-sand bays with calm, clear water: Psarou and Platis Gialos for sunbeds and service, Ornos for an easy family swim, and Paradise and Super Paradise if you want music with your sea. For something quieter, head to Agrari, Lia or Fokos, or to Agios Sostis in the north, where there are no sunbeds at all.
+Mykonos wins on beaches, and it isn't close. Its south coast is a string of golden-sand bays with calm, clear water: Psarou and Platis Gialos for sunbeds and service, Ornos for an easy family swim, and Paradise and Super Paradise if you want music with your sea. Further east, Elia is a stunning, wide, sandy beach. For something quieter, head to Agrari, Lia or Fokos, or to Agios Sostis in the north, where there are no sunbeds at all.
 
 Santorini's beaches are dramatic rather than idyllic. Kamari, Perissa and Perivolos are long stretches of black volcanic sand with tavernas and sunbeds along the water. Vlychada, on the south coast, sits under wind-carved pale cliffs that look almost lunar. Red Beach is the famous one, but access is often restricted because of rockfall risk, so we usually suggest seeing it from the path above. The best way to swim on Santorini is from a boat: a caldera cruise stops at the hot springs by the volcano and at coves you can't reach by road.
 
@@ -68,7 +68,9 @@ Here's how we'd use four days:
 3. **Day 3:** A wine morning in the vineyards around Pyrgos and Megalochori, then lunch and a swim at Perissa or Vlychada.
 4. **Day 4:** A caldera boat trip with the volcano, the hot springs and a swim stop, then a final dinner in Oia or Ammoudi Bay.
 
-If you're combining islands, the fast ferry from Santorini to Mykonos takes around two hours, and the slower conventional ferries take about three. Ferries run regularly from spring to October. A popular plan is three or four nights on each island, with Athens at one end.
+**Tip:** a private island tour can combine Akrotiri, the village of Pyrgos, a winery and the countryside in half a day, leaving more time to enjoy the views from your own balcony.
+
+If you're combining islands, the fast ferry from Santorini to Mykonos takes around two hours, and the slower conventional ferries take about three. Ferries run regularly from spring to October. A popular plan is three or four nights on each island, with a night or two in Athens at the beginning.
 
 **A local tip:** Oia's sunset is beautiful, but the castle viewpoint gets packed an hour before. Watch from Imerovigli or Pyrgos instead, or book a table with a view and let the crowds come to you. Also check the cruise ship schedule: on busy days, Fira and Oia are much calmer before 10 am and after 6 pm.
 
