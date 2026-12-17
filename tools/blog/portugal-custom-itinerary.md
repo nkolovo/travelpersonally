@@ -71,15 +71,15 @@ note: The western Algarve is wilder, the eastern side calmer and warmer. Choose 
 
 ### Days 1 to 3: Lisbon and Sintra
 
-Lisbon is built on seven hills, and makes you climb every one of them, but rewards each climb with a viewpoint and a café. Walk Alfama's lanes on your first evening and end at a small fado house. On day 2, go west to Belém for the Jerónimos Monastery and the pastries that made the neighbourhood famous. Spend day 3 in Sintra, where the kings of Portugal built their summer palaces in a forest that looks borrowed from a fairy tale.
+Lisbon is built on seven hills, and makes you climb every one of them, but rewards each climb with a viewpoint and a café. Walk Alfama's lanes on your first evening and end at a small fado house. On day 2, go west to Belém for the Jerónimos Monastery and the pastries that made the neighbourhood famous. Spend day 3 in Sintra, where the kings of Portugal built their summer palaces in a forest that looks borrowed from a fairy tale. Our Portugal planner can book a guide for Sintra's palaces, and if Sintra is lost in fog, swap the day.
 
 ### Days 4 to 6: Comporta and the Alentejo
 
-Cross the Sado estuary to Comporta, a stretch of rice fields, pine woods and long empty beaches that the Portuguese kept quiet about for as long as they could. Then head inland to Évora, a walled town with a Roman temple in the middle of it and a chapel lined, rather startlingly, with human bones. The Alentejo is Portugal's slowest region, and it's very good at it.
+Cross the Sado estuary to Comporta, a stretch of rice fields, pine woods and long empty beaches that the Portuguese kept quiet about for as long as they could. Then head inland to Évora, a walled town with a Roman temple in the middle of it and a chapel lined, rather startlingly, with human bones. The Alentejo is Portugal's slowest region, and it's very good at it. In Portugal, where you sleep is half the trip: our planner can find a farmhouse in the Alentejo, and add a tasting of wine made in clay amphorae.
 
 ### Days 7 to 10: the Algarve
 
-The Algarve's west is golden cliffs, sea stacks and coves, best seen from a small boat or a cliff path. Lagos and Carvoeiro make good bases. Further east, Tavira is a calm old town of churches and bridges, with island beaches reached by little ferries. Fly home from Faro.
+The Algarve's west is golden cliffs, sea stacks and coves, best seen from a small boat or a cliff path. Lagos and Carvoeiro make good bases. Further east, Tavira is a calm old town of churches and bridges, with island beaches reached by little ferries. Fly home from Faro. A skipper shows you the Algarve's caves, and if the Atlantic is too wild for the boat, someone in Portugal changes the plan.
 
 **We can arrange this:** your Pena Palace tickets and a guide for Sintra, a dolphin boat on the Sado, a winery lunch in the Alentejo, and a private boat along the Algarve's sea caves.
 
@@ -109,7 +109,7 @@ note: In September, ask about joining the harvest. Treading grapes is harder tha
 
 ### Days 1 to 5: Porto and the Douro
 
-Porto is Lisbon's more serious northern cousin, until you get it near a glass of port. Spend three nights here, crossing the river to the port lodges of Vila Nova de Gaia and walking the top deck of the Dom Luís I bridge at sunset. Then go up the Douro, by the train along the river or by car, for two nights at a quinta among the terraced vineyards.
+Porto is Lisbon's more serious northern cousin, until you get it near a glass of port. Spend three nights here, crossing the river to the port lodges of Vila Nova de Gaia and walking the top deck of the Dom Luís I bridge at sunset. Then go up the Douro, by the train along the river or by car, for two nights at a quinta among the terraced vineyards. A driver for the Douro's switchbacks and a night at a quinta among the vines make this route; in September, ask about a harvest day at a family quinta.
 
 ### Days 6 and 7: Coimbra, Nazaré and Óbidos
 
@@ -117,7 +117,7 @@ On the way south, stop in Coimbra, home to one of the oldest universities in Eur
 
 ### Days 8 to 10: Lisbon
 
-Finish in Lisbon, with Alfama and the castle, a day in Sintra or Belém, and a last plate of grilled fish before your flight. Want both routes? Put them together for a 14-day Portugal custom itinerary that runs from Porto all the way to the Algarve.
+Finish in Lisbon, with Alfama and the castle, a day in Sintra or Belém, and a last plate of grilled fish before your flight. Want both routes? Put them together for a 14-day Portugal custom itinerary that runs from Porto all the way to the Algarve. A palace hotel and an evening of fado in a house with a few tables and no microphones finish the trip well.
 
 **We can arrange this:** a port lodge tasting in Gaia, a night at a family quinta in the Douro with a private boat on the river, and a visit to Coimbra's baroque library.
 
@@ -150,16 +150,6 @@ Add Madeira for flowers, cliffs and levadas, or the Azores for crater lakes, wha
 ## When to go
 
 April to June and September to October are the best months for a Portugal custom itinerary: warm, sunny and calmer than high summer. July and August are hot inland and busy on the Algarve, though the north and the Atlantic coast stay fresher. Winter is mild in Lisbon and the Algarve, and quiet everywhere. Our [Portugal page](https://travelpersonally.com/portugal/) has more on the regions and the seasons.
-
-## Why a local planner makes such a difference in Portugal
-
-Portugal looks small on the map, but the best of it is off the motorways, behind a quinta gate or at a table with six seats.
-
-- **The right hotels, not just available ones.** A palace hotel in Lisbon, a quinta among the Douro's vines, a farmhouse in the Alentejo: in Portugal, where you sleep is half the trip.
-- **The best local drivers and guides.** A guide for Sintra's palaces, a driver for the Douro's switchbacks, a skipper for the Algarve's caves.
-- **Experiences beyond the standard tour.** A harvest day at a family quinta, wine from clay amphorae in the Alentejo, fado in a house with a few tables and no microphones.
-- **A trip designed around you.** City, wine or coast, train or car, one region or the whole country: we start with what you love and build the days around it.
-- **Help while you're travelling.** If Sintra is lost in fog or the Atlantic is too wild for the boat, someone in Portugal changes the plan.
 
 ## Planning your Portugal trip
 

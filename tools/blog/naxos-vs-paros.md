@@ -13,16 +13,19 @@ If you've already read our guide to Santorini vs Mykonos, think of this as the c
 
 ## Naxos vs Paros at a glance
 
-|  | Naxos | Paros |
-| --- | --- | --- |
-| Feel | Big, green, rural and relaxed | Compact, stylish, lively harbour towns |
-| Beaches | Long sandy beaches with shallow water | Smaller coves, granite rock formations, windsurfing bays |
-| Villages | Mountain villages built of marble and stone | Whitewashed harbour and hill villages |
-| Food | Cheese, potatoes, meat, kitron liqueur | Seafood, tavernas by the water, local wine |
-| Nightlife | Relaxed bars in Naxos Town | Cocktail bars and late nights in Naoussa |
-| Best for | Families, food lovers, hikers, divers, longer stays | Couples, friends, first-time island hoppers |
-| Ideal stay | 4 to 5 nights | 3 to 4 nights |
-| Getting there | Ferry from Piraeus or Rafina, or a short flight from Athens | Ferry from Piraeus or Rafina, or a short flight from Athens |
+[[months]]
+
+### Naxos
+:: Feel Big, green and relaxed | Stay 4 to 5 nights | Busy in August
+Best for families, food lovers, hikers, divers and longer stays: long sandy beaches, marble mountain villages, cheese and kitron.
+
+### Paros
+:: Feel Compact and stylish | Stay 3 to 4 nights | Busy
+Best for couples, friends and first-time island hoppers: smaller coves, whitewashed harbour villages, seafood and late nights in Naoussa.
+
+[[/months]]
+
+Both are reached by ferry from Piraeus or Rafina, or by a short flight from Athens.
 
 Both islands are at their best from late May to late September. Our guide to the best time to visit Greece covers each month in detail.
 
