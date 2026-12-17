@@ -1,91 +1,87 @@
 ---
 title: Dolomites itinerary: 5 to 7 days of lakes, peaks and mountain huts
 meta_title: Dolomites Itinerary: 5 to 7 Days of Peaks, Lakes and Huts
-description: A Dolomites itinerary for summer: Val Gardena, Seceda, the Alpe di Siusi, Lago di Braies, Tre Cime and Cortina in 5 to 7 days, with where to stay and when to go.
+description: A Dolomites itinerary for summer: Val Gardena, Seceda, the Alpe di Siusi, Val di Funes, Lago di Braies, Tre Cime and Cortina in 5 to 7 days, with when to go.
 keyword: dolomites itinerary
 ---
 
-This Dolomites itinerary covers six days in the most beautiful mountains in Italy: the jagged ridge of Seceda, the high meadows of the Alpe di Siusi, the emerald lake of Lago di Braies, the three great towers of the Tre Cime di Lavaredo and the elegant resort of Cortina d'Ampezzo. It's planned for summer, with two bases, a car, and walks that range from an easy stroll to a full day on the trails.
+The Dolomites are among Europe's most spectacular mountain landscapes: pale limestone peaks, high meadows, deep valleys and lakes that seem to have borrowed their colour from a painter. Five to seven days is enough for a memorable summer visit, provided you choose your bases carefully and allow time to enjoy the scenery rather than spending every day travelling.
 
-The Dolomites are a UNESCO World Heritage Site in north-eastern Italy, where pale limestone peaks rise straight out of green valleys with the theatrical flair of a country that has never seen the point of an understated landscape. The region has its own character: in the South Tyrol, German is spoken as much as Italian, dinner might be dumplings or pasta, and the mountain huts serve some of the best food you'll eat in the Alps. Below is our day-by-day plan, a shorter version, and how to time your trip.
+This Dolomites itinerary combines the jagged ridge of Seceda, the high meadows of the Alpe di Siusi, the emerald waters of Lago di Braies, the famous Tre Cime di Lavaredo and the elegant mountain resort of Cortina d'Ampezzo.
 
 ## Dolomites itinerary at a glance
 
 [[itinerary]]
-title: Six days in the Dolomites
-meta: 6 days · Val Gardena, Alpe di Siusi, Val di Funes, Lago di Braies, Tre Cime, Cortina
-== Day 1 | Val Gardena | Arrive in <em>the mountains</em>
-- Afternoon | Drive from Venice, Verona or Innsbruck | About 3 hours. Check in at Ortisei or Selva.
-- Evening | A walk through the village | Then dinner of canederli and a glass of Lagrein.
-== Day 2 | Seceda | The ridge you've seen <em>in photos</em>
-- Morning | Cable car from Ortisei | Walk the ridge and down past the farm huts.
-- Afternoon | Lunch at a mountain hut | Apple strudel on the terrace.
-note: Go up on the first lift. By late morning the clouds often roll in.
-== Day 3 | Alpe di Siusi | Europe's highest <em>meadow</em>
-- All day | Gondola from Ortisei or Siusi | Easy, flat walks with the Sassolungo all around you.
-== Day 4 | Val di Funes and Braies | Churches and <em>emerald water</em>
-- Morning | St Johann in Ranui | The little church in front of the Odle peaks.
-- Afternoon | Lago di Braies | Walk around the lake (in summer, book your parking or arrive early), then on to Cortina.
-planb: Raining? The Messner Mountain Museum at Plan de Corones, above the clouds.
-== Day 5 | Tre Cime di Lavaredo | The great <em>towers</em>
-- All day | The loop from Rifugio Auronzo | About 10 km and 4 hours, around the three peaks.
-== Day 6 | Cortina | Lakes and <em>the Olympic town</em>
-- Morning | Lago di Sorapis or Cinque Torri | A harder hike, or an easy lift and the open-air war museum.
-- Afternoon | Drive to Venice | About 2.5 hours to the airport.
+title: Five to seven days in the Dolomites
+meta: 5 to 7 days · Val Gardena, Seceda, Alpe di Siusi, Val di Funes, Lago di Braies, Tre Cime, Cortina
+== Days 1–2 | Val Gardena | Seceda and <em>the meadows</em>
+- Day 1 | Arrive in Ortisei | A private transfer from Venice, Verona or Innsbruck, then the village.
+- Day 2 | Seceda | The cable car to the ridge, or a gentler day on the Alpe di Siusi.
+== Day 3 | Val di Funes and Braies | Churches and <em>emerald water</em>
+- Morning | St Johann in Ranui | The little church beneath the Odle peaks.
+- Afternoon | Lago di Braies | A walk along the shore, or a wooden boat in season.
+note: In summer, access and parking at some popular sites can be regulated. Your planner checks the current rules.
+== Days 4–5 | Cortina and Tre Cime | The great <em>towers</em>
+- Day 4 | Tre Cime di Lavaredo | The circular walk around the three rock towers.
+- Day 5 | The Cinque Torri | Dramatic scenery and the First World War positions, with a local guide.
+== Days 6–7 | Lakes and villages | Take it <em>slowly</em>
+- Day 6 | Lago di Sorapis or a smaller valley | Or a relaxed day among the mountain villages.
+- Day 7 | Misurina or Cortina | Then a private transfer to Venice or Verona.
 [[/itinerary]]
 
-Fly into Venice and out of Venice, or come from Verona or Innsbruck. You'll need a car: the bus network is good but slow between valleys.
+## Days 1 and 2: Val Gardena and Seceda
 
-## Where to stay in the Dolomites
+Arrive via Venice, Verona or Innsbruck and arrange a private transfer to **Ortisei** or another village in **Val Gardena**. Your planner can help choose a hotel that is convenient for the lifts, restaurants and walking trails.
 
-Split your stay between two bases, one in the west and one in the east:
+Spend your first day exploring Ortisei, a handsome mountain village with a strong woodcarving tradition. The following morning, take the cable car to **Seceda**. The views from the ridge, with its dramatic line of limestone peaks, are among the most recognisable in the Dolomites.
 
-- **Val Gardena (Ortisei or Selva):** the best base for Seceda and the Alpe di Siusi, with lifts from the village. Ortisei has the nicest old centre.
-- **Cortina d'Ampezzo:** the most elegant town in the Dolomites, with smart shops and restaurants, and the best base for the Tre Cime and the lakes of the east.
-- **Alta Badia (Corvara or San Cassiano):** a quieter alternative between the two, famous for its food.
+For a gentler day, visit the **Alpe di Siusi**, Europe's largest high-altitude alpine meadow. Its open pastures, mountain huts and walking paths offer wonderful scenery without requiring a demanding hike.
 
-## Day 1: arrive in Val Gardena
+## Day 3: Val di Funes and Lago di Braies
 
-Drive up from Venice, Verona or Innsbruck, about three hours, and check in at **Ortisei**. The village is known for its woodcarvers, and in the evening its pedestrian streets are full of people coming down from the mountains. Have dinner of *canederli*, bread dumplings with speck or cheese, and a glass of Lagrein, the local red.
+Arrange a private driver for a day exploring the eastern side of the region.
 
-## Day 2: Seceda
+Begin in **Val di Funes**, where the little church of **St Johann in Ranui** stands beneath the dramatic Odle peaks. It is one of the most photographed scenes in the Dolomites, and for good reason.
 
-Some views are famous because they're photographed; this one is photographed because it's genuinely astonishing. Take the cable car from Ortisei to **Seceda**, where a ridge of jagged peaks drops away in a sheer wall on one side and green slopes on the other. It's the most famous view in the Dolomites. Walk along the ridge, then down past the wooden huts and farms of the Odle nature park, stopping for lunch at a *rifugio*, a mountain hut.
+Continue to **Lago di Braies**, whose emerald water and surrounding mountains make it one of the region's most beautiful lakes. Walk along the shore or take a traditional wooden boat when services are operating.
 
-## Day 3: Alpe di Siusi
+In summer, visitor access and parking arrangements at some popular sites can be regulated. Your planner can check current access requirements and arrange the most suitable transfer and arrival time.
 
-The **Alpe di Siusi** (Seiser Alm in German) is the largest high-altitude meadow in Europe, a rolling green plateau ringed by peaks. Take the gondola up from Ortisei or Siusi and spend the day on its easy, mostly flat paths, between huts serving lunch on sunny terraces. It's perfect for families and for a rest day between bigger walks.
+**We can arrange this:** a private mountain guide for the hikes, and a driver between the valleys and the trailheads, with the arrival times worked out for the busiest lakes.
 
-**We can arrange this:** a private mountain guide for the hikes or a first via ferrata, and a driver between the valleys and the trailheads, so you never fight for parking.
+## Days 4 and 5: Cortina d'Ampezzo and Tre Cime
 
-## Day 4: Val di Funes and Lago di Braies
+Transfer privately to **Cortina d'Ampezzo**, an elegant mountain resort and an excellent base for exploring the eastern Dolomites.
 
-Drive to the **Val di Funes** for the view of the little church of **St Johann in Ranui** in its meadow, with the Odle peaks behind. Then continue east to **Lago di Braies**, a lake of emerald water under a huge rock wall. Walk the path around the lake, about an hour, or rent one of the wooden rowing boats. Continue to Cortina for the night.
+Spend a full day visiting **Tre Cime di Lavaredo**, the three great rock towers that have become the symbol of the region. The circular walking route offers spectacular views, although the full circuit requires reasonable fitness and suitable footwear.
 
-**A local tip:** in high summer, access to Lago di Braies by car is limited during the day and you need to book a parking slot in advance. Go early, or arrive by shuttle bus.
+A mountain guide can help select a route that suits your abilities and assess the weather conditions. In the mountains, a sensible plan is more important than a heroic ambition.
 
-## Day 5: the Tre Cime di Lavaredo
+The **Cinque Torri** is another excellent excursion, combining dramatic scenery with open-air evidence of the First World War. The area has a network of trails and historic positions that can be explored with a local guide.
 
-The **Tre Cime di Lavaredo**, three giant towers of rock, are the symbol of the Dolomites. Drive up the toll road to Rifugio Auronzo and walk the loop around the peaks: about 10 kilometres and four hours, with little climbing and the towers in view the whole way. Stop for lunch at Rifugio Locatelli, with the best view of the north faces.
+## Days 6 and 7: lakes, valleys and mountain villages
 
-## Day 6: Cortina d'Ampezzo
+If you have a sixth day, choose a walk around **Lago di Sorapis**, a visit to one of the smaller valleys or a relaxed day among the mountain villages.
 
-Spend your last morning near Cortina. Hike to **Lago di Sorapis**, a milky turquoise lake under the peaks, about four hours return and quite steep in places, or take the lift to the **Cinque Torri**, five rock towers with an open-air museum of the First World War trenches. Then drive back to Venice.
+With a seventh day, you could add a further excursion to the **Misurina** area or simply enjoy Cortina and its surroundings. The Dolomites are not a destination to be hurried.
 
-## A shorter Dolomites itinerary
-
-With only 3 or 4 days in the Dolomites, choose one base. Stay in Val Gardena for Seceda, the Alpe di Siusi and the Val di Funes, or in Cortina for the Tre Cime, Lago di Braies and the Cinque Torri. Both are wonderful. Val Gardena is better for easy walks and families, Cortina for bigger hikes and the classic peaks.
+Finish with a private transfer to Venice, Verona or another departure point, depending on your onward journey.
 
 ## When to visit the Dolomites
 
-For hiking, the best time to visit the Dolomites is **mid-June to late September**, when the lifts and mountain huts are open. July and August are the busiest months. **September** is our favourite: the weather is usually stable, the crowds have gone and the larches start to turn gold. Many lifts and huts close between late September and early December, and again in spring.
+The main walking season is **June to September**. July and August offer the most reliable access to high-altitude trails and mountain huts, although popular areas are busier.
 
-Winter, from December to March, is ski season, with the Sella Ronda circuit and Cortina's slopes, which hosted the 2026 Winter Olympics.
+June and September can be particularly attractive for travellers who prefer quieter trails. Snow conditions at higher elevations can vary, so check the status of lifts and paths before travelling.
+
+Winter is a different experience altogether, with skiing and snow sports taking centre stage.
 
 ## Getting around the Dolomites
 
-A car gives you the most freedom, but mountain passes can be busy in summer, and some are closed to cars at certain hours. Local buses and cable cars connect most of the main sights, and many hotels give you a mobility card for free public transport. Book your lifts as early in the day as you can.
+The Dolomites cover a large mountainous area, divided into several valleys. Trains are useful for reaching the region's main gateways, but many hotels, trailheads, lakes and mountain villages are not close to railway stations.
 
+A practical arrangement is to travel by train to a convenient station and have a private driver meet you for the transfer to your hotel. Private drivers are also useful for selected sightseeing days, particularly when you want to visit several valleys or reach a trailhead without depending on infrequent connections.
+
+Your planner can recommend the best base for your interests, arrange mountain guides, check seasonal lift operations and coordinate transfers.
 
 ## Why a local planner makes such a difference in the Dolomites
 
@@ -99,6 +95,6 @@ In the Dolomites, the weather decides the walk, and local knowledge decides whet
 
 ## Planning your Dolomites trip
 
-A great Dolomites itinerary is all about matching the walks to the weather and your legs, in roughly that order of importance, and finding the huts and hotels with the best food. The Dolomites also pair beautifully with Venice and Lake Como: see our [3 week Italy itinerary](../3-week-italy-itinerary/) for how to fit them into a longer trip, or the [best time to visit Italy](../best-time-to-visit-italy/) for the rest of the country.
+With the bases, guides and transfers arranged, you are free to concentrate on the mountains, which is really why you came. The Dolomites also pair beautifully with Venice and Lake Como: see our [3 week Italy itinerary](../3-week-italy-itinerary/) for how to fit them into a longer trip, or the [best time to visit Italy](../best-time-to-visit-italy/) for the rest of the country.
 
 Ready to plan your trip? [Tell our Italy planner about your Dolomites itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your walks and where to stay. The first conversation is free and there's no commitment.

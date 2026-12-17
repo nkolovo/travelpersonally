@@ -1,98 +1,110 @@
 ---
 title: Sicily itinerary: 1 week in Sicily, plus 3 days and 10 days
 meta_title: Sicily Itinerary: 1 Week in Sicily, Plus 3 and 10 Days
-description: A Sicily itinerary for a first trip: one week from Palermo to Taormina, the top things to do in Sicily, plus 3 days in Sicily and a 10-day loop.
+description: A Sicily itinerary for a first trip: one week from Taormina and Etna to Syracuse and the Val di Noto, plus 3 days in Sicily and a 10-day route.
 keyword: sicily itinerary
 ---
 
-This Sicily itinerary is built around one week, which is the right amount of time for a first visit if you focus on one side of the island. Our 7-day route runs along the east and south-east coast: Taormina, Mount Etna, Syracuse and the baroque towns of the Val di Noto. We've also included a plan for 3 days in Sicily, a 10-day loop of the whole island, and the top things to do in Sicily so you can shape your own.
+Sicily is not simply another Italian destination. It is a world of Greek temples, Arab-Norman architecture, baroque towns, volcanic landscapes and food with a personality all its own. Greeks, Romans, Arabs, Normans and Spanish rulers have all left their mark, creating an island that feels distinctly different from the rest of Italy.
 
-Sicily is the largest island in the Mediterranean, and it has never been entirely convinced that it belongs to anybody. Greeks, Romans, Arabs, Normans and Spaniards all came, all left something behind, and all ended up eating very well. Greek temples, Arab-Norman churches, baroque towns and an active volcano sit alongside some of the best food in Italy. It's also bigger than most people expect: Palermo to Syracuse is more than three hours by car. Choosing one or two bases makes all the difference.
+For a first visit, one week is a good amount of time if you concentrate on one part of the island. The Sicily itinerary below focuses on the east and south-east: Taormina, Mount Etna, Syracuse and the baroque towns of the Val di Noto. We also include shorter and longer alternatives.
 
 ## Sicily itinerary at a glance
 
 [[itinerary]]
 title: One week in eastern Sicily
-meta: 7 days · Taormina, Etna, Syracuse, Noto, Ragusa
-== Days 1–3 | Taormina | Theatre, sea and <em>Etna</em>
-- Day 1 | Fly into Catania | About an hour to Taormina. The Corso and the Greek theatre at sunset.
-- Day 2 | Mount Etna | A guided walk on the craters, then lunch at a winery on the slopes.
-- Day 3 | Isola Bella and the sea | A boat along the coast, or a day trip to the Alcantara gorge.
-note: Etna's summit is weather-dependent. Keep day 2 or 3 flexible.
+meta: 7 days · Taormina, Etna, Syracuse, the Val di Noto
+== Days 1–2 | Taormina | Theatre and <em>sea</em>
+- Day 1 | Catania to Taormina | A private transfer from the airport, then Corso Umberto and the little squares.
+- Day 2 | The Greek theatre and Isola Bella | Views of Etna, then a boat along the coast.
+== Day 3 | Mount Etna | Europe's most active <em>volcano</em>
+- Morning | A guided excursion | Lava fields and craters, depending on the season and the volcano.
+- Afternoon | A winery on the slopes | A tasting and lunch, then back to Taormina.
+note: Access on Etna depends on the weather and volcanic activity. A specialist guide knows the current conditions.
 == Days 4–5 | Syracuse | Ortigia and the <em>Greeks</em>
-- Day 4 | Drive to Syracuse | About 1.5 hours. The Neapolis archaeological park.
-- Day 5 | Ortigia | The market, the cathedral built into a Greek temple, a swim off the rocks.
+- Day 4 | Neapolis Archaeological Park | The Greek theatre, the Roman amphitheatre and the Ear of Dionysius.
+- Day 5 | Ortigia | The cathedral built around a Greek temple, and the food market.
 == Days 6–7 | Val di Noto | Golden <em>baroque</em>
-- Day 6 | Noto and Modica | Noto's honey-coloured cathedral, chocolate in Modica.
-- Day 7 | Ragusa Ibla, then home | A morning in the old town, then fly home from Catania.
+- Day 6 | Noto, Modica and Ragusa Ibla | A day with a private driver, perhaps adding Scicli.
+- Day 7 | Back to Catania | A private transfer for your flight home.
 [[/itinerary]]
 
-You'll want a car for this route. Pick it up at Catania airport after a couple of days in Taormina, where you won't need it.
+## One week in eastern Sicily
 
-## Days 1 to 3: Taormina and Mount Etna
+### Days 1 and 2: Taormina
 
-Visitors have been falling for Taormina since the Greeks built a theatre with the best view in the ancient world. **Taormina** sits on a terrace high above the sea, with the ancient Greek theatre on its edge and Mount Etna in the background. It's the most elegant town in Sicily, and busy in summer, so stay for the evenings, when the day visitors have left.
+Arrive at Catania Airport and take a private transfer to **Taormina**. Perched on a terrace above the sea, the town has one of the most spectacular settings in Italy.
 
-On day 2, go up **Mount Etna**, Europe's highest active volcano. A guided walk among the craters is the best way to see it safely, and the black volcanic soil on its slopes produces some of Italy's most exciting wines. Finish with lunch and a tasting at a winery.
+Visit the **ancient Greek theatre**, with its extraordinary views of Mount Etna and the coastline. Wander along Corso Umberto, explore the little squares and enjoy the restaurants and cafés.
 
-Spend day 3 at the sea: a boat trip along the coast to **Isola Bella**, a tiny island nature reserve, or a swim in the cold water of the **Alcantara gorge**.
+Below the town, **Isola Bella** is one of the region's most attractive coastal spots. A boat excursion is a lovely way to explore the coastline and discover quieter swimming places.
 
-## Days 4 and 5: Syracuse
+### Day 3: Mount Etna
 
-**Syracuse** was once one of the greatest cities of the ancient Greek world, and a rival to Athens, which it has never quite allowed Athens to forget. In the **Neapolis archaeological park**, you can sit in the Greek theatre and stand inside the Ear of Dionysius, a vast cave with an echo.
+**Mount Etna** dominates eastern Sicily. It is Europe's most active volcano and one of the island's defining landmarks.
 
-The heart of the city is **Ortigia**, a small island joined to the mainland by bridges. See the cathedral, built into the columns of a Greek temple, and the white marble Piazza Duomo, then explore the morning market, where you can taste the island's best street food. Swim off the rocks along the seafront in summer.
+Arrange a guided excursion with a specialist local guide who understands the terrain, weather and current access conditions. Depending on the season and volcanic activity, you may be able to walk among lava fields, explore craters and enjoy the extraordinary views.
 
-**We can arrange this:** a volcano guide for Mount Etna and a winery on its slopes, a guide for Ortigia, and a private driver between the towns.
+The volcanic slopes are also home to some of Sicily's most interesting wineries. A visit to a local estate, with a tasting and lunch, is a wonderful way to combine the landscape with the island's food and wine culture.
 
-## Days 6 and 7: the Val di Noto
+A private driver can coordinate the day's stops and return you to Taormina.
 
-The towns of the **Val di Noto** were rebuilt in golden baroque stone after an earthquake in 1693, and they're now a UNESCO World Heritage Site. **Noto** has the grandest cathedral and the best almond granita. **Modica** is famous for its gritty, cold-worked chocolate. **Ragusa Ibla**, on its own hilltop, is the most beautiful at dusk.
+**We can arrange this:** a specialist volcano guide for Mount Etna and a winery on its slopes, a guide for Syracuse and Ortigia, and a private driver between the towns.
 
-Fly home from Catania, about an hour and a half from Ragusa.
+### Days 4 and 5: Syracuse and Ortigia
 
-## 3 days in Sicily
+Travel south to **Syracuse**, preferably with a private transfer so you can make a stop along the way if you wish.
 
-With 3 days in Sicily, choose one base. For a first visit, we'd pick one of these:
+Syracuse was once one of the most powerful cities in the Greek world. Visit the **Neapolis Archaeological Park**, with its Greek theatre, Roman amphitheatre and famous Ear of Dionysius.
 
-- **Taormina:** the theatre, Mount Etna and the sea. Easiest from Catania airport, and no car needed.
-- **Palermo:** the cathedral, the golden mosaics of Monreale, the street markets and a day trip to Cefalù by train.
-- **Syracuse:** Ortigia, the Greek theatre and a day trip to Noto.
+Then settle into **Ortigia**, the historic island at the heart of Syracuse. Its narrow streets, waterfront promenades and elegant piazzas are wonderful for exploring on foot.
 
-## 10 days in Sicily
+Visit the cathedral, built around an ancient Greek temple, and spend time in the lively food market. Syracuse is also a fine place to enjoy seafood and traditional Sicilian dishes.
 
-With ten days, you can drive a loop of the whole island:
+### Days 6 and 7: the Val di Noto
 
-- **Days 1 to 3:** Palermo, Monreale and Cefalù
-- **Day 4:** The salt pans of Trapani and the hilltop town of Erice
-- **Day 5:** The Valley of the Temples in Agrigento, and the white cliffs of the Scala dei Turchi
-- **Days 6 and 7:** Ragusa, Modica and Noto
-- **Days 8 and 9:** Syracuse and Ortigia
-- **Day 10:** Mount Etna, then fly home from Catania
+Use a private driver for a day exploring the baroque towns of south-eastern Sicily.
 
-## Top things to do in Sicily
+**Noto** is famous for its honey-coloured architecture and elegant streets. **Modica** is known for its unusual chocolate-making tradition, while **Ragusa Ibla** is a beautiful maze of lanes, churches and palaces.
 
-If you're building your own Sicily itinerary, these are the ten things we'd put on it:
+You could also include **Scicli**, another baroque gem with a quieter atmosphere.
 
-1. **Climb Mount Etna** with a guide, and taste the wines grown on its slopes.
-2. **See a play in Taormina's Greek theatre**, or just watch the sunset from it.
-3. **Walk among the temples** of the Valley of the Temples in Agrigento, some of the best-preserved Greek temples in the world.
-4. **Explore Ortigia**, the old island heart of Syracuse.
-5. **Eat your way through Palermo's markets**: Ballarò, the Capo and the Vucciria.
-6. **See the golden mosaics** of Monreale Cathedral and the Palatine Chapel.
-7. **Tour the baroque towns** of Noto, Modica and Ragusa.
-8. **Swim at the Scala dei Turchi**, a staircase of white rock above the sea.
-9. **Sail to the Aeolian Islands**: Stromboli's erupting crater, or the hot springs of Vulcano.
-10. **Eat a cannolo** filled to order with fresh sheep's milk ricotta, and an arancina for good measure.
+On your final day, return to Catania by private transfer for your flight home.
 
-## When to visit Sicily
+## If you have only three days in Sicily
 
-The best time to visit Sicily is **May, June, September and October**. The weather is warm, the sea is good for swimming from June, and the inland sites are comfortable to visit. July and August are very hot, especially inland at Agrigento. Spring is lovely for wildflowers and the Easter processions, and winter is mild on the coast.
+With just three days, choose one base rather than attempting to cross the island.
+
+**Taormina** makes an excellent choice. Spend the first day exploring the town and Greek theatre, the second on a guided excursion to Mount Etna and a winery, and the third enjoying the coastline or taking a boat trip.
+
+If ancient history is your priority, base yourself in **Syracuse** instead and explore Ortigia, the archaeological park and the nearby baroque towns.
+
+## If you have ten days in Sicily
+
+Ten days gives you the opportunity to explore more of the island, including Palermo and the west. A possible route is:
+
+- **Days 1 and 2:** Palermo, including the cathedral, the Palazzo dei Normanni, the markets and the historic centre.
+- **Day 3:** Monreale and its extraordinary cathedral mosaics.
+- **Days 4 and 5:** Agrigento and the Valley of the Temples, with time for the nearby coastline.
+- **Days 6 and 7:** Syracuse and Ortigia.
+- **Days 8 and 9:** Mount Etna and Taormina.
+- **Day 10:** Departure from Catania.
+
+This is a more ambitious route, so the hotel locations and transfers need to be planned carefully. Trains can be useful between some of the main towns, while private drivers are particularly valuable for archaeological sites, wineries and countryside visits.
 
 ## Getting around Sicily
 
-Rent a car. Trains in Sicily are slow and don't reach many of the best places, and buses are better between the big cities. The exceptions are Palermo to Cefalù and Catania to Taormina, which are easy by train. Avoid driving in central Palermo and Catania: park and walk.
+Sicily is a large island, and its attractions are spread over considerable distances. Trains connect several important towns, including Palermo, Messina, Catania and Syracuse, although journey times can be longer than visitors expect.
 
+A combination of trains and pre-arranged private transfers is often the most comfortable arrangement. Private drivers are especially useful for Mount Etna, wineries, the Valley of the Temples and the smaller baroque towns.
+
+Your planner can recommend hotels in convenient locations, organise the intercity journeys, arrange airport and station transfers, and coordinate specialist local guides.
+
+## When to visit Sicily
+
+**May, June, September and early October** are excellent months. The weather is generally warm, the sea is pleasant and sightseeing is more comfortable than during the height of summer.
+
+July and August are best for a dedicated beach holiday, although the cities and archaeological sites can become very hot.
 
 ## Why a local planner makes such a difference in Sicily
 
@@ -106,6 +118,6 @@ Sicily is big, and the best of it is often hidden: the farm stay, the winery, th
 
 ## Planning your Sicily trip
 
-A good Sicily itinerary is about the painful art of choosing where not to go, and finding the farm stays, wineries and family-run trattorias that make the island so special. If you want to combine Sicily with the mainland, our [3 week Italy itinerary](../3-week-italy-itinerary/) ends here, and our list of the [things to do in Italy](../things-to-do-in-italy/) has more ideas for the rest of the country.
+Sicily is an island that deserves time. A well-planned week will give you a wonderful introduction, but ten days or more will reveal just how many different worlds it contains. If you want to combine Sicily with the mainland, our [3 week Italy itinerary](../3-week-italy-itinerary/) ends here.
 
 Ready to plan your trip? [Tell our Italy planner about your Sicily itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.
