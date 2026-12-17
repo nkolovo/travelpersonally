@@ -15,14 +15,14 @@ Santorini is the most famous island in Greece for one reason: about 3,600 years 
 title: Three or four days on Santorini
 meta: 3 to 4 days · the caldera, Oia, Akrotiri, wine, a sunset sail
 == Day 1 | Imerovigli and Fira | The caldera, <em>first look</em>
-- 15:00 | Check in on the caldera | Imerovigli or Firostefani, for the view without the crowds.
+- 15:00 | Check in on the caldera | Imerovigli or Firostefani, for the stunning view without the crowds.
 - 17:00 | Skaros Rock | A short walk out to the ruined castle on its rock.
 - 20:00 | Sunset and dinner | From your terrace, then dinner on the caldera in Fira.
 == Day 2 | The caldera walk to Oia | Cliffs, chapels <em>and blue domes</em>
 - 07:30 | Fira to Oia on foot | About 10 km along the rim. Early, before the heat and the cruise crowds.
 - 12:00 | Lunch at Ammoudi Bay | Grilled fish below Oia, a swim off the rocks at Agios Nikolaos.
 - 15:00 | Back to rest | Oia fills up before sunset. Watch it from somewhere calmer.
-note: The walk is easy but has no shade. Water, hat, sunscreen, and the bus or a taxi back.
+note: The walk is easy but has no shade. Water, hat, sunscreen, and the bus or a taxi back. Or walk it in the afternoon and enjoy the sunset as you go.
 == Day 3 | The south | Akrotiri, wine <em>and a sunset sail</em>
 - 09:30 | Akrotiri | The Bronze Age town buried by the eruption, under a great roof.
 - 11:30 | Red Beach viewpoint | Red cliffs over the sea. Look from above.
@@ -33,6 +33,7 @@ planb: Too windy for the boat? Swap it for sunset from the castle in Pyrgos and 
 - 09:00 | Ancient Thira | A hilltop ancient city high above the sea, reached by a winding road.
 - 12:00 | Kamari or Perissa | Black-sand beaches on the east coast, with tavernas on the sand.
 - 19:00 | Dinner in Pyrgos | The highest village on the island, and a calm last night.
+note: A private island tour can combine Akrotiri, a winery, the countryside and the village of Pyrgos in half a day, leaving you more time on your own balcony on the cliffs.
 [[/itinerary]]
 
 ### Day 1: Imerovigli and Fira
@@ -57,7 +58,7 @@ With a fourth day, drive up the switchbacks to Ancient Thira, the island's ancie
 
 - **Imerovigli and Firostefani:** our first choice. The same caldera views as Oia, more privacy, quieter evenings, and close to Fira.
 - **Oia:** the famous one, beautiful and very busy at sunset. Best for a special occasion.
-- **Fira:** the main town, lively, with good connections. Great for a first visit on a tighter budget.
+- **Fira:** the main town, lively, with plenty to see and do. Great for a first visit on a tighter budget.
 - **Pyrgos and Megalochori:** traditional inland villages, calmer, close to the wineries.
 - **Kamari and Perissa:** beach towns on the east coast, without caldera views, good for families.
 
@@ -65,9 +66,11 @@ With a fourth day, drive up the switchbacks to Ancient Thira, the island's ancie
 
 Rent a car or a quad for a day or two to reach Akrotiri, the wineries and the beaches. Buses connect Fira with most villages and beaches. Parking in Oia and Fira is hard in summer. Taxis are few, so book transfers to the port and airport in advance.
 
+**We can arrange this:** a sunset sail on the caldera, and transfers and a driver, which save you the crowded buses and scarce parking.
+
 ### Santorini beaches
 
-Santorini is not a beach island, and anyone who tells you otherwise is probably selling sunbeds. Its beaches are black or red volcanic sand and pebbles. **Kamari** and **Perissa** on the east coast are long and organised. **Vlychada** in the south has strange wind-carved cliffs. **Red Beach** is best admired from above, as the cliff is unstable. If beaches are a priority, pair Santorini with Naxos, Paros or Milos.
+Santorini is not exactly a beach island, and anyone who tells you otherwise is probably selling sunbeds. Its beaches are black or red volcanic sand and pebbles. **Kamari** and **Perissa** on the east coast are long and organised. **Vlychada** in the south has strange wind-carved cliffs. **Red Beach** is best admired from above, as the cliff is unstable. If beaches are a priority, pair Santorini with Naxos, Paros or Milos.
 
 ### Avoiding the crowds on Santorini
 
@@ -80,13 +83,24 @@ Three days is right for most people. Four lets you slow down and see the south o
 ### When to visit Santorini
 
 - **Late April to June** and **September to October** are best: warm, clear, and calmer than summer.
-- **July and August** are the busiest months, with the most cruise ships.
+- **July and August** are also good months, but with the most cruise ships.
 - **November to March** is quiet and cool, with many hotels closed, but the caldera is all yours.
 
 Our guide to the best time to visit Greece goes through each month.
 
+
+## Why a local planner makes such a difference on Santorini
+
+Santorini is the most visited island in Greece, and the one where local knowledge makes the biggest difference.
+
+- **The right hotels, not just available ones.** A caldera view without the crowds, in Imerovigli, Firostefani or Pyrgos rather than the busiest corner of Oia.
+- **The best local drivers and guides.** A licensed guide for Akrotiri, and transfers and a driver instead of crowded buses and scarce parking.
+- **Experiences beyond the standard tour.** A sail around the caldera at dusk, a tour of the volcanic vineyards, a cooking class with local produce.
+- **A trip designed around you.** Views, wine, beaches or history: we plan the days around you, and around the cruise ship timetable.
+- **Help while you're travelling.** If a ferry changes or the wind picks up, someone local changes your plans.
+
 ## Plan your Santorini trip
 
-The difference between a crowded Santorini and a magical one is mostly timing and choosing the right village. Christos is Greek and plans Cycladic trips every day: which hotel has the view without the crowds, which winery is worth the drive, and which day the cruise ships are coming.
+The difference between a crowded Santorini and a magical one is mostly timing and choosing the right village.
 
 Ready for Santorini? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

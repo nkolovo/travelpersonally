@@ -86,6 +86,8 @@ The Phoenicians founded Cádiz about three thousand years ago, and the city stil
 
 Vejer de la Frontera is a white town on a hill, a short drive from the coast, and the best base for the Costa de la Luz. From here, the beaches run south: Caños de Meca, Zahara de los Atunes and Bolonia, where a Roman fish-salting town lies on the sand beside one of the largest dunes in Europe. Tarifa is half an hour further on, with the wind, the kitesurfers and, on a clear day, Africa across the water.
 
+**We can arrange this:** a guided sherry tasting in a Jerez bodega, a guide for Cádiz's old town, a whale and dolphin trip from Tarifa, and a private driver for the white villages on the way to Ronda.
+
 **A local tip:** in late spring, the fishermen of Barbate and Zahara still catch bluefin tuna with the almadraba, a net system older than the Romans. If you're here then, eat tuna. Lots of it.
 
 ### Day 8: Ronda
@@ -114,18 +116,22 @@ Build the trip around the table: sherry in Jerez, langostinos in Sanlúcar, tuna
 
 Go east to Cabo de Gata in Almería, a volcanic natural park with empty coves and whitewashed fishing villages. It's further from everything, which is exactly the point.
 
-## What makes it tailor-made
-
-- **Wind.** On the Atlantic coast, the levante can blow for days. A tailor-made trip moves your beach days to the sheltered side, or swaps them for a white town or a bodega.
-- **Water.** The Atlantic is cooler and wilder, the Mediterranean warmer and calmer. Families and swimmers often want a bit of both.
-- **Timing.** Fiestas can make or break a visit: Cádiz's carnival, the horse fair in Jerez, or the summer horse races on the beach at Sanlúcar. We'll tell you what's on during your dates.
-- **Getting around.** You'll want a car or a driver on this coast. We plan the drives so none is long, and so you're not in Málaga's summer traffic at the wrong hour.
-- **Where you stay.** A small hotel in a white town or a farmhouse in the hills, instead of a resort that could be anywhere.
-
 ## When to go
 
 May, June, September and early October are ideal: warm, sunny and calm enough for beaches and towns. July and August are hot and busy, especially on the Costa del Sol, though the Atlantic breeze keeps the Costa de la Luz fresher. Málaga stays mild enough for walking and eating outside even in winter, when the rest of Europe is grey.
 
-The best tailor-made holiday in coastal Andalucía is the one built around you: how much beach, how much history, how late you like to eat. Our Spain planner knows this coast well, from which beach to choose when the wind turns to which bodega is worth the visit.
+## Why a local planner makes such a difference in coastal Andalucía
+
+On this coast, the small things make the trip: which beach on which day, which bodega, which bar at which hour. Our Spain planner knows them.
+
+- **The right hotels, not just available ones.** A small hotel in a white town, a farmhouse among the cork oaks, a house by the dunes: chosen for the trip, not from the resort strip.
+- **The best local drivers and guides.** A guide who brings three thousand years of Cádiz to life, a sherry expert in Jerez, a driver who knows the mountain roads to Ronda.
+- **Experiences beyond the standard tour.** Flamenco in a Jerez bar rather than a dinner show, tuna season in Barbate, a horse fair or a fiesta that happens to fall on your dates.
+- **A trip designed around you.** Atlantic or Mediterranean, beaches or bodegas, a few nights in Seville or Granada too: we build the route around what you love.
+- **Help while you're travelling.** If the levante blows for three days, your beach days move to the sheltered side and someone local tells you where.
+
+## Planning your coastal Andalucía holiday
+
+The best tailor-made holiday in coastal Andalucía is the one built around you: how much beach, how much history, how late you like to eat.
 
 Ready to plan your Andalucía? [Tell our Spain planner a little about your trip](https://travelpersonally.com/spain/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

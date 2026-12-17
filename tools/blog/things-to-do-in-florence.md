@@ -55,6 +55,8 @@ The covered market of San Lorenzo, with butchers, cheese sellers and food stalls
 
 Florence is a city for meat lovers, and it does not apologise for it. Order *bistecca alla fiorentina*, a thick T-bone steak grilled over wood and served rare, for two or more people. Try *ribollita*, a hearty bread and bean soup, and *pappa al pomodoro* in summer. Look for the *buchette del vino*, little wine windows in the walls of old palaces, some of which serve wine again today. And end every day with a gelato.
 
+**We can arrange this:** a private guide for the Uffizi and the Accademia with timed entries, a cooking class or market walk, and a driver for Chianti or Siena.
+
 ## Day trips from Florence
 
 Florence is a perfect base for Tuscany, and the countryside starts almost the moment the city ends. The easiest day trips:
@@ -72,6 +74,17 @@ See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/) for 
 - **Mondays** are tricky: many museums close, including the Uffizi and the Accademia.
 - **Dress code:** cover shoulders and knees for the cathedral and churches.
 - **Don't drive in:** the centre is a restricted traffic zone. Arrive by train.
+
+
+## Why a local planner makes such a difference in Florence
+
+Florence is small, but its best things are easy to miss, or to see badly, without local knowledge.
+
+- **The right hotels, not just available ones.** A hotel you can walk home from, in the Oltrarno or near the Duomo, with the quiet room at the back.
+- **The best local drivers and guides.** Art historians who make the Uffizi make sense, and drivers who know the Chianti back roads.
+- **Experiences beyond the standard tour.** Shopping the market with a cook, an Oltrarno artisan workshop most visitors never see, a tasting in a wine bar.
+- **A trip designed around you.** Art, food or shopping: we plan the days around you.
+- **Help while you're travelling.** If a museum closes or a strike hits the trains, someone in Italy rearranges your day.
 
 ## How long to spend in Florence
 

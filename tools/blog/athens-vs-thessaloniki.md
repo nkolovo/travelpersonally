@@ -7,7 +7,7 @@ keyword: athens vs thessaloniki
 
 Athens vs Thessaloniki is a rivalry Greeks take personally. Athens is the capital: huge, ancient and a little chaotic, with the Acropolis at its heart. Thessaloniki is the second city: smaller, younger, more relaxed, built along a seafront promenade, and convinced it has the best food in Greece. Ask an Athenian which is better and you'll get a lecture on the Parthenon. Ask a Thessalonian and you'll get a bougatsa and a long, pitying look.
 
-The short answer: for a first trip to Greece, choose Athens, for the ancient sites and the islands on its doorstep. Choose Thessaloniki for food, Byzantine history, a more local city break, and northern Greece. If you have the time, the train between them takes about four hours.
+The short answer: for a first trip to Greece, choose Athens, for the ancient sites and the islands on its doorstep. Choose Thessaloniki for food, Byzantine history, a more local city break, and northern Greece. If you have the time, the drive between them is very scenic, but the flight takes only about an hour.
 
 ## Athens vs Thessaloniki at a glance
 
@@ -49,6 +49,8 @@ From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of H
 
 **Our verdict:** a draw. Athens for ancient sites and islands, Thessaloniki for Macedonia and beaches.
 
+**We can arrange this:** a private guide in either city, and a driver-guide for the day trips: Delphi or Cape Sounion from Athens, Vergina's royal tombs or Mount Olympus from Thessaloniki.
+
 ## Getting there and cost
 
 **Athens** has the country's main international airport and the biggest ferry ports, so it's the natural start of most Greek trips. **Thessaloniki** has its own international airport with direct flights from much of Europe. Thessaloniki is generally a little cheaper for hotels and eating out.
@@ -59,12 +61,23 @@ The train between Athens and Thessaloniki takes about four hours, and there are 
 
 **A local tip:** if you go to Thessaloniki, eat the way the locals do: bougatsa at 9, a long lunch, the seafront at sunset and dinner no earlier than 9 pm.
 
+
+## Why a local planner makes such a difference
+
+Whichever city you choose, the best of it is in details a visitor rarely finds alone: the right street to stay on, the taverna worth the walk, the guide who makes the stones talk.
+
+- **The right hotels, not just available ones.** Plaka or Koukaki in Athens, the waterfront or Ano Poli in Thessaloniki: we choose the hotel for the neighbourhood you'll enjoy coming home to.
+- **The best local drivers and guides.** Private guides for the Acropolis or Thessaloniki's Roman and Byzantine monuments, and a driver-guide for Delphi, Vergina or Mount Olympus.
+- **Experiences beyond the standard tour.** A food walk through the Varvakios or Modiano market, a tasting at a Macedonian winery, sunset at Cape Sounion.
+- **A trip designed around you.** Ancient sites, food or nightlife, one city or both: we shape the days around what you came for.
+- **Help while you're travelling.** If a strike, a heatwave or a closed site changes your plans, you'll have someone Greek to call who knows both cities.
+
 ## Which should you choose?
 
 - **Choose Athens** for a first trip to Greece, for the Acropolis and classical sites, and if you're heading on to the islands.
 - **Choose Thessaloniki** if you've already seen Athens, for a food-focused city break, or for northern Greece, Halkidiki and Mount Olympus.
 - **Choose both** with a week or more on the mainland.
 
-Our Athens itinerary has two days in the capital, and our guide on whether Athens is worth visiting explains why we'd always give it a proper chance. Christos is Greek and knows both cities well, including which side of the rivalry to keep quiet about.
+Our Athens itinerary has two days in the capital, and our guide on whether Athens is worth visiting explains why we'd always give it a proper chance.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Athens, Thessaloniki, or both. The first conversation is free and there's no commitment.

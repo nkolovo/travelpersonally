@@ -50,6 +50,8 @@ See the excellent Delphi museum in the morning, then drive north to Meteora, abo
 
 **A local tip:** dress for the monasteries. Shoulders and knees covered, and women are usually asked to wear a skirt, though most monasteries lend wraps at the door.
 
+**We can arrange this:** licensed guides at Delphi and the Acropolis, and a sunset tour of the Meteora monasteries.
+
 ## Days 5 to 7: Zagori, the Vikos Gorge and Ioannina
 
 This is the part of the trip people talk about afterwards. Cross the Pindus mountains west to Zagori, a cluster of more than forty stone villages linked by old mule paths and arched stone bridges. Stay two nights in Papingo or Monodendri. On day 6, walk part of the Vikos Gorge, one of the deepest in the world, or simply look down into it from the viewpoints at Oxya and Beloi. On day 7, drive down to Ioannina, a lakeside town with an Ottoman castle, silversmiths, and an island in the lake you can visit by boat.
@@ -65,6 +67,8 @@ Drive south and cross the Gulf of Corinth on the Rio–Antirrio bridge, one of t
 ## Days 11 to 13: Nafplio, Mycenae and Epidaurus
 
 Cross the mountains of Arcadia to Nafplio, Greece's first capital and our favourite town on the mainland: Venetian houses, bougainvillea, seafront cafés and a fortress on the hill above. From here, Mycenae and Epidaurus are both a short drive. See the Lion Gate of Mycenae in the morning, and the 2,400-year-old theatre of Epidaurus in the afternoon, where a coin dropped on the stage can be heard from the top row. Keep one day just for Nafplio. Our Peloponnese road trip goes deeper into this region, south to Monemvasia and the Mani.
+
+**We can arrange this:** a hiking guide for the Vikos Gorge, guides at Olympia and Mycenae, and a private driver for any stretch you'd rather not drive.
 
 ## Day 14: back to Athens
 

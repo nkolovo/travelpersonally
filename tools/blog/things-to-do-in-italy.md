@@ -41,6 +41,8 @@ A Roman city buried by Vesuvius in 79 AD and frozen in time: streets, houses, ba
 
 The coast is best seen from the water: a day on a boat, swimming in coves and stopping for lunch at a beach restaurant you can only reach by sea. See our [Amalfi Coast itinerary](../amalfi-coast-itinerary/).
 
+**We can arrange this:** a private guide for the Colosseum and the Vatican, and a private boat with a skipper on the Amalfi Coast.
+
 ### 8. The Val d'Orcia, Tuscany
 
 Cypress-lined roads, golden hills and hilltop towns like Pienza and Montepulciano. Stay at a farm and do nothing at all for a day.
@@ -71,6 +73,8 @@ Make pasta by hand with a local cook, in a farmhouse in Tuscany, a lemon grove o
 
 Taste Brunello in Montalcino, Barolo in the Langhe or Nerello Mascalese on Etna, ideally with the family who made it.
 
+**We can arrange this:** the cooking class, in a city kitchen or a country farmhouse, and the family winery to go with it.
+
 ### 15. Eat pizza in Naples
 
 In Naples, pizza is less a meal than a matter of civic pride, and after your first one you'll understand why. Soft, blistered and simple, from a wood-fired oven, for a few euros.
@@ -96,6 +100,17 @@ The evening stroll, when the whole town puts on its good clothes and walks up an
 ### 20. Watch a festival
 
 From the Palio horse race in Siena to the Easter processions of Sicily and the lemon festivals of the south, Italy's calendar is full of local festivals. Ask your planner what's on during your dates.
+
+
+## Why a local planner makes such a difference in Italy
+
+Italy has too many things to do for one trip. Choosing the right ones, and doing them well, is where a local planner helps.
+
+- **The right hotels, not just available ones.** A city hotel you can walk home to, a farm stay with a great kitchen, a sea-view room on the coast: chosen for your trip.
+- **The best local drivers and guides.** Guides who bring Rome's ruins to life, drivers for the wine country, skippers who know every cove.
+- **Experiences beyond the standard tour.** A cooking class in a farmhouse, a family winery, a local festival on your dates.
+- **A trip designed around you.** Art, food, landscapes or slow travel: we plan the route around you.
+- **Help while you're travelling.** If plans change, you'll have someone in Italy to call.
 
 ## How to fit it all in
 

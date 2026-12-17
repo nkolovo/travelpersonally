@@ -35,6 +35,8 @@ A Roman temple nearly two thousand years old, whose engineers would be quietly a
 
 The most famous fountain in the world. It's crowded by day, and since 2026 going down to the edge of the basin needs a small ticket from 9 am to 10 pm. See it late at night, when it's calmer and free, and throw a coin over your shoulder to make sure you return.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican with the entry times booked, and a food walk through Trastevere or a pasta class.
+
 ### 7. Piazza Navona
 
 A long baroque square built on the track of an ancient stadium, with Bernini's Fountain of the Four Rivers in the middle. Lovely in the evening, when the street artists come out.
@@ -73,6 +75,17 @@ Rome is at its most beautiful after dark, when the day's crowds have gone home a
 ## Things to do in Rome with kids
 
 Children love the Colosseum, especially with a guide who tells gladiator stories, as well as the Mouth of Truth, the gardens of the Villa Borghese (with rowing boats and bikes) and the Explora children's museum. Pizza by the slice, *supplì* and gelato are easy wins at lunch.
+
+
+## Why a local planner makes such a difference in Rome
+
+Rome has more to do than any visitor can manage. Local knowledge helps you pick the right things and do them well.
+
+- **The right hotels, not just available ones.** A hotel you can walk home to, in Monti, Trastevere or near the Pantheon.
+- **The best local drivers and guides.** Guides who make the Colosseum and the Vatican come alive, rather than reciting dates.
+- **Experiences beyond the standard tour.** Eating your way through Trastevere with a Roman, a pasta class, a quiet church most visitors walk past.
+- **A trip designed around you.** History, art, food or a trip with children: we plan the days around you.
+- **Help while you're travelling.** If a site closes or it pours, someone in Italy rearranges your day.
 
 ## Planning your days in Rome
 

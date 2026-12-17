@@ -5,7 +5,7 @@ description: A Greece honeymoon itinerary from our Greek planner: Athens, Santor
 keyword: greece honeymoon itinerary
 ---
 
-A good Greece honeymoon itinerary does two things at once: it gives you the famous views you've been imagining since the engagement, and it leaves enough empty space for the two of you to do absolutely nothing together. Greece is very good at both. It has had several thousand years of practice at romance, most of it, admittedly, involving gods behaving badly, but the scenery has held up beautifully.
+A Greece honeymoon itinerary does two things at once: it puts you in the right place and the right mood, and it leaves you enough time for the romance. Greece is very good at both. It has had several thousand years of practice at romance, most of it, admittedly, involving gods behaving badly, but the scenery has held up beautifully.
 
 This is the honeymoon our Greece planner, Christos, builds most often: two nights in Athens, four on Santorini and four on Milos. Santorini for the caldera, the sunsets and the hotel with the private plunge pool. Milos for the beaches, the boat days and the feeling that you've found somewhere the rest of the world hasn't quite noticed yet. Further down are shorter and slower versions, and the honeymoon islands we'd swap in.
 
@@ -15,15 +15,15 @@ This is the honeymoon our Greece planner, Christos, builds most often: two night
 title: A Greek honeymoon
 meta: 11 days · 10 nights · Athens 2, Santorini 4, Milos 4
 == Days 1–2 | Athens | The Acropolis, <em>then a rooftop</em>
-- Day 1 | Arrive and slow down | A long lunch in Koukaki, the Acropolis Museum, then cocktails on a rooftop facing the Parthenon.
+- Day 1 | Arrive and slow down | A long lunch in Plaka, the Acropolis Museum, then cocktails on a rooftop facing the Parthenon.
 - Day 2 | The Acropolis at opening time | Plaka and Anafiotika on foot, then sunset at the Temple of Poseidon at Sounion.
-note: Book your Acropolis time slot before you fly. First slot of the day, while it's cool and quiet.
+note: Book your private Acropolis tour for the early-morning slot before you fly. First slot of the day, while it's cool and quiet.
 == Days 3–6 | Santorini | The caldera, <em>all to yourselves</em>
 - Day 3 | Fly or sail to Santorini | Check in on the caldera in Imerovigli. Watch the sunset from your own terrace.
 - Day 4 | Fira to Oia on foot | The cliff path early, a late lunch at Ammoudi Bay, back before Oia fills up.
 - Day 5 | Wine and a private sail | Vineyards around Pyrgos, then a catamaran around the volcano at sunset.
 - Day 6 | A day off | Plunge pool, spa, a swim at a black-sand beach. Dinner in Pyrgos.
-note: A private boat costs more than the shared one, and is worth every euro on a honeymoon.
+note: A private boat costs more than the shared one, but is worth every euro on a honeymoon.
 == Days 7–10 | Milos | Coves, boats <em>and fish by the water</em>
 - Day 7 | Ferry to Milos | Sunset from the Kastro above Plaka, dinner in the village.
 - Day 8 | The boat to Kleftiko | A full day sailing to sea caves you can only reach by water.
@@ -48,11 +48,11 @@ Santorini is the island everyone pictures, and for a honeymoon it deserves its r
 
 Walk the cliff path from Fira to Oia early in the morning, taste wine from the island's low, basket-woven vines, and take a sunset cruise around the volcano. Then leave one full day with nothing planned at all. Our Santorini itinerary has more detail, and our guide to Santorini vs Mykonos explains why we usually choose Santorini for couples.
 
+**We can arrange this:** a private transfer and your Acropolis guide in Athens, a sunset sail for two on Santorini, and a private boat to Kleftiko on Milos.
+
 ### Days 7 to 10: Milos
 
 From late spring to early autumn, ferries link Santorini and Milos in a few hours, sometimes with a stop or two on the way. Milos is an island of volcanic rock in every colour, with more than seventy beaches and a very relaxed idea of time. Stay in Plaka, the hilltop village, or in a hotel by the sea near Pollonia. Spend one day on a boat to Kleftiko, a cove of white rock arches and caves that you can only reach by sea. See Sarakiniko's moon-white rocks at sunrise, before anyone else arrives, and eat grilled fish by the water in the little fishing harbours of the north coast. Our Milos itinerary has a full four-day plan.
-
-**A local tip:** don't plan a ferry on your last day. Fly from Milos to Athens the day before your flight home, or early on the day if your connection is late. Summer winds can delay boats, and you don't want the first argument of your marriage to be about a cancelled catamaran.
 
 ## A shorter Greece honeymoon: 7 nights
 
@@ -79,8 +79,19 @@ Our guide to the best time to visit Greece goes through it month by month.
 - **Tell the hotel.** Many family-run hotels will quietly leave something in your room. Greeks love a wedding.
 - **Leave days empty.** The best honeymoon days in Greece are the ones where the only decision is which taverna for lunch.
 
+
+## Why a local planner makes such a difference on a honeymoon
+
+A honeymoon should feel effortless, and that takes someone local looking after the details.
+
+- **The right hotels, not just available ones.** The plunge pool on Santorini, the quiet hotel on Milos: chosen for privacy and romance, not just availability.
+- **The best local drivers and guides.** A private transfer and an Acropolis guide in Athens, a skipper who knows the coves of Milos.
+- **Experiences beyond the standard tour.** A sunset sail for two, a day at sea around Milos's sea caves, a winery tasting, a dinner on the sand.
+- **A trip designed around you.** Some couples want stillness, others adventure. We plan around the two of you.
+- **Help while you're travelling.** If the wind cancels a boat day, someone local finds you a better plan, so you never have to.
+
 ## Plan your Greece honeymoon
 
-A honeymoon is the one trip where every detail matters, from the room with the right view to the table at the right time for sunset. That's what Christos does every day: he's Greek, knows these islands well, and knows which small hotels and family tavernas make a honeymoon feel personal rather than packaged.
+A honeymoon is the one trip where every detail matters, from the room with the right view to the table at the right time for sunset.
 
 Planning your honeymoon? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands and where to stay. The first conversation is free and there's no commitment.

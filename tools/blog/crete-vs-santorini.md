@@ -49,6 +49,8 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 
 **Our verdict:** Crete for eating, Santorini for wine with a view.
 
+**We can arrange this:** a licensed guide for Knossos or Akrotiri, a wine tour on Santorini or a cooking class in a Cretan village, and the ferry between the two islands.
+
 ## Crowds and cost
 
 **Santorini** is one of the busiest places in Greece in summer, with cruise ships and day-trippers concentrated in Oia and Fira, and hotel rooms with caldera views are among the most expensive in the country. **Crete** is big enough to absorb its visitors, and away from the main resorts it's easy to find quiet beaches and good-value village hotels.
@@ -67,8 +69,19 @@ Start with three nights on Santorini, then take the fast ferry to Heraklion and 
 
 **A local tip:** do Santorini first and Crete second. If wind cancels the ferry, Crete has two international airports and many more flights out.
 
+
+## Why a local planner makes such a difference
+
+Crete and Santorini are very different islands, and each rewards someone who knows it well: which village to stay in, which beach to skip, which day to sail.
+
+- **The right hotels, not just available ones.** A quiet caldera hotel in Imerovigli rather than crowded Oia, or a stone village house in the hills above Chania.
+- **The best local drivers and guides.** Guides who make the Minoans come alive at Knossos or Akrotiri, and drivers for Crete's mountain roads and gorges.
+- **Experiences beyond the standard tour.** A tour of Santorini's volcanic vineyards, a meal cooked with a Cretan family, a sunset sail on the caldera.
+- **A trip designed around you.** One island or both, and in which order: we build the trip around what you love.
+- **Help while you're travelling.** If the ferry between the two islands changes, someone local rearranges the transfers and the hotel nights.
+
 ## Which should you choose?
 
-Santorini is the island you'll photograph. Crete is the island you'll tell stories about. Both are wonderful, and the right one depends on your dates, how long you have and what you love. Christos is Greek, plans Crete and Cycladic trips every week, and knows which village on which island suits which traveller.
+Santorini is the island you'll photograph. Crete is the island you'll tell stories about. Both are wonderful, and the right one depends on your dates, how long you have and what you love.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Crete, Santorini, or both. The first conversation is free and there's no commitment.

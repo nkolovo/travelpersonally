@@ -13,11 +13,13 @@ What it also has is the Acropolis, which is worth crossing the world for on its 
 
 ### The Acropolis, and everything around it
 
-The Parthenon is one of the most famous buildings on earth, and seeing it in person, on its rock above the city, is still astonishing after 2,400 years. Around it is a whole ancient city you can walk through: the Ancient Agora where Socrates argued with anyone who'd stand still, the Temple of Olympian Zeus, Hadrian's Library, the Roman Agora and the theatre of Dionysus, where Western theatre was born. The Acropolis Museum, at the foot of the hill, is one of the best museums in the world.
+The Parthenon is one of the most famous structures on earth, and seeing it in person, on its rock above the city, is still astonishing after 2,400 years. Around it is a whole ancient city you can walk through: the Ancient Agora where Socrates argued with anyone who'd stand still, the Temple of Olympian Zeus, Hadrian's Library, the Roman Agora and the theatre of Dionysus, where theatre was born. The Acropolis Museum, at the foot of the hill, is one of the best museums in the world.
 
 ### The food
 
 Athens is a city that takes lunch seriously. Grilled meat and souvlaki in Monastiraki, fish and mezedes in Piraeus, modern Greek cooking in Koukaki and Pangrati, and the Central Market, where you can eat a perfect lunch among the butchers and fishmongers. Eating out is still good value compared with most European capitals.
+
+**We can arrange this:** a licensed private guide for the Acropolis, a food walk through the market with a local, and a driver to Cape Sounion at sunset or to Delphi.
 
 ### The neighbourhoods
 
@@ -29,9 +31,9 @@ Athens is a coastal city, which many visitors forget. The Athens Riviera, with i
 
 ## What's not so good about Athens
 
-- **The heat.** In July and August, the city is very hot in the middle of the day. Plan the Acropolis for opening time, rest in the afternoon, and come back out in the evening, as Athenians do.
+- **The heat.** In July and August, the city is very hot in the middle of the day. Plan your tour of the Acropolis for opening time, rest in the afternoon, and come back out in the evening, as Athenians do.
 - **First impressions.** The road in from the airport and parts of the centre are concrete, graffiti and traffic. The beauty is in the details and the neighbourhoods, not the skyline.
-- **The crowds at the Acropolis.** In summer, the Acropolis is very busy. Book a timed ticket in advance and take the first slot of the day.
+- **The crowds at the Acropolis.** In summer, the Acropolis is very busy. Book a private tour in advance and take the first slot of the day.
 - **Pickpockets.** As in any big city, watch your bag on the metro and in crowded places like Monastiraki.
 
 ## Who might skip Athens?
@@ -48,12 +50,19 @@ If you've been before, have only a week, and want nothing but beaches, you can f
 
 Most of our travellers do both: two days in Athens, then the islands. Athens is the main ferry port and the hub for domestic flights, so it fits naturally at the start or end of a trip. Our guides to Athens vs Santorini and Athens vs Thessaloniki compare it with the alternatives.
 
-**A local tip:** spend your last night in Athens rather than your first. Ferries and island flights can be delayed by wind, and a night in Athens at the end of the trip means you never risk missing your flight home.
+
+## Why a local planner makes such a difference in Athens
+
+Athens wins people over gradually. It helps to have someone who knows the city show you where to start.
+
+- **The right hotels, not just available ones.** Plaka, Koukaki or Pangrati: a neighbourhood and a hotel that make the city feel friendly, ideally with an Acropolis view from the roof.
+- **The best local drivers and guides.** A licensed guide who turns the Acropolis from a ruin into a story, and a driver to Cape Sounion or Delphi.
+- **Experiences beyond the standard tour.** A food walk through the Central Market with a local, a cooking lesson, a rooftop bar for sunset.
+- **A trip designed around you.** Ancient history, food, art or nightlife: two days or five, we plan them around you.
+- **Help while you're travelling.** If the summer heat closes a site early or a strike hits the metro, you'll have someone Greek to call.
 
 ## So, is Athens worth visiting?
 
 Yes. Not as a quick stop between the airport and the port, but as a place in its own right, for at least two days. Arrive with an open mind and good walking shoes, see the Acropolis at dawn, eat lunch at the market, find a rooftop at sunset, and let Athens do what it has been doing to visitors for three thousand years, which is to win them over gradually and then refuse to let them go.
-
-Christos is Greek and knows Athens the way only a local does: which hill for sunset, which taverna is worth the walk, which neighbourhood suits you best.
 
 Thinking about Athens? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days in the city and beyond. The first conversation is free and there's no commitment.

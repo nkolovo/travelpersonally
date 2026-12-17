@@ -92,6 +92,8 @@ Korčula's old town sits on a small peninsula, with streets laid out like a fish
 
 Save Dubrovnik for the end. It's the most famous town on the coast and also the busiest, so timing matters. Walk the city walls early in the morning or late in the afternoon, take the cable car up Mount Srđ for sunset, and on your last morning, kayak or take the little ferry to Lokrum island for a swim.
 
+**We can arrange this:** a private skipper from Hvar to Vis via the Blue Cave, a guide for Diocletian's Palace, a cellar tasting on Pelješac with oysters in Ston, and an early guided walk on Dubrovnik's walls.
+
 **A local tip:** check the cruise ship calendar before you choose your Dubrovnik days. A day with several large ships in port and a day with none are two very different cities.
 
 ## More tailor-made Dalmatian Coast holiday ideas
@@ -114,16 +116,6 @@ Base yourself on Pelješac and Korčula, add a day in the Neretva Valley for its
 
 One island, one week. Vis or Korčula suits this best: rent a small boat, find a favourite konoba by the third night and let the days blur together pleasantly.
 
-## What makes a holiday tailor-made on this coast
-
-On paper, any travel website can sell you a week in Dalmatia. The difference is in the details a local planner handles before you even land.
-
-- **Boats.** Catamarans between Split and the islands run often in summer and much less from autumn to spring. We build your route around the real timetable, and use a private boat where it saves you half a day.
-- **Wind.** The bora and the jugo can cancel small boats or make a crossing unpleasant. Every boat day has a plan B already in mind.
-- **Crowds.** Dubrovnik, Hvar's harbour and the Blue Cave all have busy hours. We put you there before or after them.
-- **Tables.** The best konobas are small, and some dishes, like peka, need ordering a day ahead. We do that for you.
-- **Season.** Many island hotels and restaurants close from late autumn to spring, so a winter trip needs a different shape altogether.
-
 ## When to go
 
 May, June and September are the sweet spot: the sea is warm enough to swim, the boats are running and the towns are calmer than in high summer. July and August are hot, lively and busy, especially in Dubrovnik and Hvar. October is still lovely for walking and food, with the first places starting to close. Our [Croatia page](https://travelpersonally.com/croatia/) has more on the seasons.
@@ -132,6 +124,18 @@ May, June and September are the sweet spot: the sea is warm enough to swim, the 
 
 The Dalmatian Coast is the heart of most trips, but not the whole country. If you have more than ten days, a [tailor-made Croatia vacation](https://travelpersonally.com/croatia/) can start inland, at the waterfall lakes of Plitvice, or in Istria, with its hill towns, truffles and the harbour of Rovinj. You can also cross into Montenegro's Bay of Kotor from Dubrovnik for a day. All of it fits with the coast, as long as someone plans the order sensibly.
 
-The best tailor-made Dalmatian Coast holiday is the one built around you: how you like to travel, what you want from the sea and when you can go. Robi lives on this coast and plans it every day, from which island suits your pace to which konoba is worth the boat ride.
+## Why a local planner makes such a difference on the Dalmatian Coast
+
+On this coast, the details decide the day: the boat, the wind, the hour you reach the cove. Robi plans around all three.
+
+- **The right hotels, not just available ones.** A stone house on Vis, a room above Korčula's harbour, a villa with a pool on Brač: chosen for where it is and how it feels, not because it had a room left.
+- **The best local skippers, drivers and guides.** A skipper who knows which anchorage is sheltered when the wind turns, a guide who makes Diocletian's Palace come alive, a driver for the coast road.
+- **Experiences beyond the standard tour.** A cellar on Pelješac with no sign outside, peka ordered the day before, a cove the day boats haven't reached yet.
+- **A trip designed around you.** Islands or old towns, sailing or beaches, lively Hvar or sleepy Vis: we build the route around what you love, and around the real boat timetable.
+- **Help while you're travelling.** If the bora cancels a crossing or the cruise ships pile into Dubrovnik, someone on the coast moves your day.
+
+## Planning your Dalmatian Coast holiday
+
+The best tailor-made Dalmatian Coast holiday is the one built around you: how you like to travel, what you want from the sea and when you can go. Get the order right and the coast does the rest.
 
 Ready to plan your coast? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

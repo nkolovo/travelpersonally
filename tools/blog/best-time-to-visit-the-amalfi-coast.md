@@ -65,6 +65,8 @@ The sea on the Amalfi Coast warms slowly. In May it's refreshing, around 18 to 1
 
 For the Path of the Gods and the other coastal paths, go in **April, May or October**. The summer sun is intense and the paths have very little shade, so in July and August you need to start at dawn. In spring, the hillsides are green and full of wildflowers, and the lemon terraces are in blossom.
 
+**We can arrange this:** a private boat with a skipper for the coves you can only reach from the sea, and a local walking guide for the Path of the Gods, with a driver to the start.
+
 ## When to avoid the Amalfi Coast
 
 **July and August** are the busiest months. Hotel prices are at their highest, the roads are jammed, and ferries and beaches are crowded. August is also Italy's own holiday month: on and around 15 August, Ferragosto, half of Naples heads for the coast. If summer is your only option, book months ahead, use the boats rather than the road, and plan beach days around a booked sunbed.
@@ -95,6 +97,17 @@ Quiet, cool and authentic. Many hotels close, so choose your base carefully: Ama
 - **Late June:** the Feast of Sant'Andrea in Amalfi, with the saint's statue carried at a run up the cathedral steps.
 - **Summer:** the Ravello Festival of music and the arts.
 - **15 August:** Ferragosto, the peak of the Italian summer holidays, with fireworks over the sea.
+
+
+## Why a local planner makes such a difference on the Amalfi Coast
+
+On the Amalfi Coast, the season changes everything: which hotels are open, which boats run, how busy the road is.
+
+- **The right hotels, not just available ones.** The right base for your month, with a view, a pool or a short walk to the sea.
+- **The best local drivers and guides.** Walking guides who know which paths are best in each season, a driver to the trailheads, a skipper who knows the coves.
+- **Experiences beyond the standard tour.** A private boat to the coves you can only reach from the sea, a cooking class among the lemon groves.
+- **A trip designed around you.** Swimming, walking or long lunches: we fit the days to your dates and pace.
+- **Help while you're travelling.** If the sea is too rough for the boats, someone local finds you a better plan.
 
 ## Planning your trip
 

@@ -5,7 +5,7 @@ description: The best things to do in Kefalonia, from Myrtos beach and Melissani
 keyword: things to do in kefalonia
 ---
 
-The best things to do in Kefalonia are mostly outdoors: swimming at Myrtos, rowing across the underground lake of Melissani, walking through fir forests on Mount Ainos and eating slowly in the harbour of Fiskardo. Kefalonia is the largest of the Ionian islands, mountainous and green, with beaches of white pebbles that turn the sea an almost unreasonable shade of blue. It's an island for people who like a little space. Even in August, you can drive for half an hour and meet nobody but goats, who regard the roads as theirs and are, legally speaking, not wrong.
+The best things to do in Kefalonia are mostly outdoors: swimming at Myrtos, rowing across the underground lake of Melissani, walking through fir forests on Mount Ainos and eating slowly in the harbour of Fiskardo. Kefalonia is the largest of the Ionian islands, mountainous and green, with beaches of white pebbles that turn the sea an almost unreasonable shade of blue. It's an island for people who like a little space. Even in August, you can drive for half an hour and meet nobody but goats, who regard the roads as theirs and are, legally speaking, correct.
 
 Most of the island was rebuilt after the great earthquake of 1953, so its villages are newer than on other islands. Fiskardo, in the north, survived and still has its old Venetian houses. What Kefalonia lacks in old towns, it makes up for in landscape. Here are the twelve things our Greece planner, Christos, sends every first-time visitor to do, followed by a three-day plan.
 
@@ -47,6 +47,8 @@ The island's capital has a seafront where wild loggerhead turtles come right up 
 
 Kefalonia makes one of Greece's best white wines from the Robola grape, grown high on the slopes of Mount Ainos. Visit a winery in the Omala valley, near the monastery of Saint Gerasimos, the island's patron saint.
 
+**We can arrange this:** a private boat to Ithaca and the coves around Fiskardo, and a family winery visit for Robola, with a driver so everyone can taste.
+
 ### 10. Walk on Mount Ainos
 
 The highest mountain in the Ionian is a national park, covered in a fir species found only in Greece, and home to semi-wild horses. Drive most of the way up and walk to the summit for a view of the whole island.
@@ -61,7 +63,7 @@ On the Paliki peninsula near Lixouri, a long beach of red-gold sand below white 
 
 ## 3 days in Kefalonia
 
-Three days is enough for a first taste of the island. Stay in the centre, near Sami or Agia Efimia, so that the north and south are both within reach.
+Three days is enough for a first taste of the island, just about. Stay in the centre, near Sami or Agia Efimia, so that the north and south are both within reach.
 
 [[itinerary]]
 title: Three days on Kefalonia
@@ -86,15 +88,26 @@ With five days or more, add a full day on Ithaca, a day on the Paliki peninsula 
 ## When to visit Kefalonia
 
 - **May, June and September** are ideal: warm, green and quiet.
-- **July and August** are hot and busy, especially at Myrtos and Melissani. Go early or late in the day.
+- **July and August** are warmer and busier, but the Ionian sea is at its most inviting.
 - **October** is still warm enough to swim, but many hotels and tavernas begin to close.
 
 Kefalonia has an airport with direct flights from much of Europe in summer, and flights to Athens all year. There are also ferries to Kyllini in the Peloponnese, and to Ithaca and Lefkada. You'll need a car: the island is big, the roads are mountainous and the buses are few. Our guide to the best time to visit Greece covers each month in detail.
 
 **A local tip:** Kefalonia is long and the roads are slow, so don't try to see it all from one base. If you have a week, split it between the north (Fiskardo or Assos) and the south (Argostoli or Skala).
 
+
+## Why a local planner makes such a difference on Kefalonia
+
+Kefalonia is big and mountainous, and its best beaches and villages are spread far apart. Knowing the island saves you hours in the car.
+
+- **The right hotels, not just available ones.** A small hotel in Fiskardo, a family-run place near Assos or a villa above Myrtos: chosen for your trip.
+- **The best local drivers and guides.** A driver for the island's mountain roads, and a skipper for Ithaca and the north coast.
+- **Experiences beyond the standard tour.** A day at sea to Ithaca and the quiet coves of the north, a family winery for Robola.
+- **A trip designed around you.** Beaches, caves, villages or food: we plan the days around you.
+- **Help while you're travelling.** If the wind changes the beach, someone local finds a better one.
+
 ## Plan your Kefalonia trip
 
-Kefalonia rewards travellers who know where to go and when: which beach in which wind, which cave at which hour, which village taverna still makes its own meat pie. Christos is Greek, plans Ionian trips every week, and knows the island's small hotels and family-run tavernas.
+Kefalonia rewards travellers who know where to go and when: which beach in which wind, which cave at which hour, which village taverna still makes its own meat pie.
 
 Ready for Kefalonia? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

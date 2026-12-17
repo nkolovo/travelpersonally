@@ -50,6 +50,8 @@ Drive or take a taxi to Kanoni, just south of town, for the famous view of the l
 
 Paleokastritsa is the most famous spot on the island: six little coves of green water below wooded cliffs. Take a small boat into the sea caves, visit the monastery on the headland, and have lunch in Lakones, a village on the cliff high above, with one of the great views of the Ionian. In the late afternoon, walk up to Angelokastro, a Byzantine castle on a crag above the sea, for sunset.
 
+**We can arrange this:** a walking tour of Corfu's old town with a local guide, and a private boat to Paxos and Antipaxos, without a crowd of day-trippers.
+
 ### Day 4: the northeast coast
 
 The northeast coast faces Albania across a narrow channel, and its water is the calmest on the island. Drive north to Kalami, where Lawrence Durrell lived in the White House by the water before the war, and to the next cove, Agni, for lunch at a taverna on the beach. Continue to Kassiopi, a harbour village under a ruined Venetian castle. This is the best part of Corfu to rent a small motorboat, which you don't need a licence for, and find a cove of your own.
@@ -81,12 +83,23 @@ Beyond the five days above, here are more of the best things to do in Corfu:
 - **5 days:** the itinerary above, which we think is right for a first visit.
 - **7 days or more:** slow down, add a second boat day and the Corfu Trail, or take the ferry to the mainland for Parga. Our Greece road trip passes nearby.
 
-Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: May, June and September are ideal, warm and green without the August crowds. Our guide to the best time to visit Greece goes through each month.
+Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: June, July and August are ideal, when the island is green, the sea is warm and everything is open. Our guide to the best time to visit Greece goes through each month.
 
 Choosing between islands? Our guide to Corfu vs Crete compares the two.
 
+
+## Why a local planner makes such a difference on Corfu
+
+Corfu has been welcoming visitors since the Venetians, and its best corners still aren't on the coach-tour route. Someone who knows the island finds them for you.
+
+- **The right hotels, not just available ones.** The old town for evenings, the green northeast coast for calm swimming, the west for sunsets: we choose the base and the hotel to match.
+- **The best local drivers and guides.** A local guide for the Venetian lanes and fortresses of Corfu Town, and a driver for the mountain villages and the Achilleion.
+- **Experiences beyond the standard tour.** A private boat to Paxos and Antipaxos without the crowd of day-trippers, a tasting at an olive estate, a long lunch in a family taverna.
+- **A trip designed around you.** Lazy beach days, walking, history or food: the five days follow what you love.
+- **Help while you're travelling.** If the sea is too rough for Paxos, someone local moves your boat day and has a better plan ready.
+
 ## Plan your Corfu trip
 
-The best of Corfu is in the details: which side of the island to stay on, which cove has a taverna and which only has a goat, which day the boat to Paxos will be calm. Christos is Greek and plans island trips every day, and knows Corfu's small hotels and family tavernas well.
+The best of Corfu is in the details: which side of the island to stay on, which cove has a taverna and which only has a goat, which day the boat to Paxos will be calm.
 
 Ready for Corfu? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

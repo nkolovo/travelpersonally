@@ -58,12 +58,25 @@ The Milanese take their food as seriously as their tailoring. Try *risotto alla 
 - **Bergamo:** a walled upper town on a hill, about 50 minutes by train.
 - **Verona:** Roman arena, Juliet's balcony and piazzas, just over an hour by fast train.
 
+**We can arrange this:** tickets and a guide for the Last Supper, which sells out weeks ahead, and a driver and private boat for Lake Como.
+
 ## Milan tips
 
 - **Book the Last Supper first:** it's the hardest ticket in Italy.
 - **Avoid fashion and design weeks** if you want affordable hotels, or plan around them for the buzz. Salone del Mobile, the design fair, is in April.
 - **Many restaurants close in August**, when the Milanese go to the sea.
 - **Use the metro:** it's fast and easy, and the city is bigger than it looks.
+
+
+## Why a local planner makes such a difference in Milan
+
+Milan rewards local knowledge, from the Last Supper tickets that sell out weeks ahead to the best day on Lake Como.
+
+- **The right hotels, not just available ones.** A hotel near the Duomo, in Brera or by the Navigli: chosen for how you like to spend your evenings.
+- **The best local drivers and guides.** A guide for the Last Supper and the Duomo, and a driver for Lake Como or Bergamo.
+- **Experiences beyond the standard tour.** A private boat on Lake Como, a fashion district guide, the aperitivo bars locals love.
+- **A trip designed around you.** Art, fashion, food or the lakes: we plan the days around you.
+- **Help while you're travelling.** If a train or a booking changes, you'll have someone in Italy to call.
 
 ## How long to spend in Milan
 

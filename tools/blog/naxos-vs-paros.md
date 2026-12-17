@@ -20,7 +20,7 @@ If you've already read our guide to Santorini vs Mykonos, think of this as the c
 | Villages | Mountain villages built of marble and stone | Whitewashed harbour and hill villages |
 | Food | Cheese, potatoes, meat, kitron liqueur | Seafood, tavernas by the water, local wine |
 | Nightlife | Relaxed bars in Naxos Town | Cocktail bars and late nights in Naoussa |
-| Best for | Families, food lovers, hikers, longer stays | Couples, friends, first-time island hoppers |
+| Best for | Families, food lovers, hikers, divers, longer stays | Couples, friends, first-time island hoppers |
 | Ideal stay | 4 to 5 nights | 3 to 4 nights |
 | Getting there | Ferry from Piraeus or Rafina, or a short flight from Athens | Ferry from Piraeus or Rafina, or a short flight from Athens |
 
@@ -36,11 +36,13 @@ Paros has more variety in a smaller space. Kolymbithres, near Naoussa, is famous
 
 ## Villages and food
 
-This is where Naxos really pulls ahead. Its interior is a mountain world that most visitors never see. Halki has old Venetian towers and the distillery that makes kitron, a liqueur from citron leaves. Apiranthos is built almost entirely from marble, with streets paved in it. Filoti sits under Mount Zas, the highest peak in the Cyclades, and the walk to the summit takes about three hours there and back. In Naxos Town, the Portara, a giant marble doorway from an unfinished temple of Apollo, is the place for sunset.
+This is where Naxos really pulls ahead. Its interior is a mountain world that most visitors never see. Halki has old Venetian towers and the distillery that makes kitron, a liqueur from the leaves and fruit of the citron tree. Apiranthos is built almost entirely from marble, with streets paved in it. Filoti sits under Mount Zas, the highest peak in the Cyclades, and the walk to the summit takes about three hours there and back. In Naxos Town, the Portara, a giant marble doorway from an unfinished temple of Apollo, is the place for sunset.
 
 Naxos is also a farming island, so the food is generous. Try the graviera cheese, the famous Naxos potatoes, slow-cooked local meat and a glass of kitron to finish.
 
 Paros is all about its waterfront towns. Naoussa is a working fishing harbour lined with tavernas, where the boats come in a few metres from your table. Parikia, the port town, hides the Panagia Ekatontapiliani, one of the oldest churches in Greece. Up in the hills, Lefkes is a quiet white village with views over the island, and an old Byzantine stone path leads down from it to Prodromos.
+
+**We can arrange this:** a private boat day from either island, and a cooking class or a driver-guide for the mountain villages.
 
 ## Nightlife
 
@@ -54,11 +56,24 @@ Plan four to five nights for Naxos. It's a big island, and the mountain villages
 
 Better still, do both. The ferry from Paros to Naxos takes about 25 minutes on a fast boat and around 45 minutes on a conventional ferry, with several sailings a day in summer. A week split between the two is one of the easiest and most rewarding island trips in Greece. Our 10-day island hopping route adds Santorini at the end.
 
+**A local tip:** add a day to your stay and you can easily take the ferry from one island to the other for a day of exploring, and see one more island without having to pack and unpack. Mykonos is also a comfortable day trip from either island.
+
 ## Naxos vs Paros for couples and families
 
 For **families**, we usually recommend Naxos. The beaches are shallow and sandy, the apartments are spacious, the food is simple and filling, and the prices are a bit lower.
 
 For **couples**, both work well, and it comes down to mood. Paros has the romantic harbour dinners and a glass of wine on the water in Naoussa. Naxos is for couples who like to explore: mountain villages, empty beaches and sunsets at the Portara. We cover more ideas in our guide to the best Greek islands for couples.
+
+
+## Why a local planner makes such a difference
+
+Whichever island you choose, the best of it depends on where you stay and what you do there.
+
+- **The right hotels, not just available ones.** A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes.
+- **The best local drivers and guides.** A driver-guide for the marble villages of Naxos, and a skipper who knows the coves of Paros and Antiparos.
+- **Experiences beyond the standard tour.** A private boat day, a cooking class in the mountains, a family-run taverna most visitors never find.
+- **A trip designed around you.** Beaches, villages, food or nightlife: we plan the island, or both, around you.
+- **Help while you're travelling.** If the wind changes your boat day, someone local sorts it out.
 
 ## Which island should you choose?
 
@@ -68,6 +83,6 @@ Choose **Paros** if you want pretty harbour towns, a bit of evening buzz and a s
 
 Choose **both** if you have a week. They're less than an hour apart by ferry, and together they show two very different sides of the islands. Our Naxos itinerary and Paros itinerary have a day-by-day plan for each.
 
-Neither island will disappoint you; at worst, one will make you plan a return trip to the other. The right answer also depends on where you stay. A beach studio at Plaka and a village house in Halki make two very different trips to Naxos, and the same is true of Naoussa and a quiet bay near Lefkes. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows both islands well, and knows which tavernas and family-run hotels are worth your time.
+Neither island will disappoint you; at worst, one will make you plan a return trip to the other.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Naxos, your Paros, or both. The first conversation is free and there's no commitment.

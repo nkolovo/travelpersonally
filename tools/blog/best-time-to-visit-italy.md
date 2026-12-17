@@ -73,6 +73,8 @@ For the **Amalfi Coast**, **Sardinia**, **Puglia** and **Sicily**, the best time
 
 For **Tuscany**, **Umbria** and the hill towns, go in **May, June, September or October**. In spring, the countryside is green and full of poppies. In autumn, it's the harvest: grapes in September and October, truffles and chestnuts in October and November, and the new olive oil in November. See our list of the [things to do in Tuscany](../things-to-do-in-tuscany/).
 
+**We can arrange this:** early-entry guides for the Vatican, the Colosseum and the Uffizi, and harvest-time winery visits and cooking classes, with a driver so nobody has to stay sober.
+
 ## Best time to visit the Dolomites and the lakes
 
 For hiking in the **Dolomites**, go from **mid-June to late September**, when the lifts and mountain huts are open. September is our favourite, with stable weather and fewer people. For skiing, go from December to March. See our [Dolomites itinerary](../dolomites-itinerary/).
@@ -93,6 +95,17 @@ The cheapest time to visit Italy is **November to March**, outside Christmas, Ne
 - **September and October:** the grape harvest, and the Venice Film Festival at the start of September.
 - **October and November:** truffle season, including the white truffle fair in Alba.
 - **December:** Christmas markets in the north and nativity scenes in Naples.
+
+
+## Why a local planner makes such a difference in Italy
+
+Once you know when to go, the next question is how to make the most of that season. That's where local knowledge helps.
+
+- **The right hotels, not just available ones.** A sea-view hotel that's open in May, a farm stay with a fire in November: we choose for your dates.
+- **The best local drivers and guides.** Guides who know when each museum is quietest and how to be first through the door, and drivers for the countryside.
+- **Experiences beyond the standard tour.** Harvest-time winery visits, truffle hunts in autumn, a boat day on the coast in early summer.
+- **A trip designed around you.** Cities, coast, countryside or mountains: we match the route to the season and to you.
+- **Help while you're travelling.** If the weather turns or a festival closes the roads, someone in Italy can change the plan.
 
 ## Choosing your dates
 

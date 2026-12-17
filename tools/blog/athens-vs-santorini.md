@@ -19,7 +19,7 @@ Best for ancient history, museums, food, nightlife and day trips.
 
 ### Santorini
 :: Feel Small, romantic island | Stay 3 to 4 days | Peak
-Best for caldera views, sunsets, wine, honeymoons and slow days.
+Best for caldera views, sunsets, wine, honeymoons and slow days, with a little culture.
 
 [[/months]]
 
@@ -39,7 +39,9 @@ Best for caldera views, sunsets, wine, honeymoons and slow days.
 
 **Athens** is the better place to eat: tavernas in every neighbourhood, the Central Market, street food, modern Greek restaurants and rooftop bars. It's also the place for nightlife, from wine bars in Koukaki to clubs in Gazi. **Santorini** has beautiful restaurants with caldera views and excellent wineries, but fewer everyday places, and evenings are mostly about sunset and a long dinner.
 
-**Our verdict:** Athens for food and nightlife, Santorini for wine with a view.
+**Our verdict:** Athens for food and nightlife, Santorini for wine and fine dining with a view.
+
+**We can arrange this:** a licensed guide for the Acropolis or for Akrotiri, a sunset sail around Santorini's caldera, and private transfers at every port and airport.
 
 ## Beaches and the sea
 
@@ -68,12 +70,21 @@ Best for caldera views, sunsets, wine, honeymoons and slow days.
 - **By plane:** about 45 minutes, with many flights a day. The fastest option.
 - **By ferry:** from Piraeus or Rafina, about 5 to 8 hours depending on the boat. Slower, but scenic, and lets you stop at other islands on the way.
 
-**A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back. Your last night before your flight home should be in Athens or close to it, not on an island where the wind can cancel boats.
+**A local tip:** fly into Athens and spend your first two nights there, then take the ferry out and fly back.
+
+
+## Why a local planner makes such a difference
+
+Athens and Santorini are two very different trips, and each one is easy to get slightly wrong. A local planner helps with both.
+
+- **The right hotels, not just available ones.** A rooftop with an Acropolis view in Athens, a quiet caldera hotel on Santorini that isn't in crowded Oia.
+- **The best local drivers and guides.** A licensed guide for the Acropolis or Akrotiri, and drivers waiting at every port and airport, so you never queue for a taxi.
+- **Experiences beyond the standard tour.** A sunset sail around the caldera, a winery tour, a food walk through Athens.
+- **A trip designed around you.** How many days in each, and in which order, depends on what you love. We start there.
+- **Help while you're travelling.** If a ferry or flight changes, someone local rearranges the transfers for you.
 
 ## Which should you choose?
 
 Athens is where Greece began. Santorini is where most people fall in love with it. For a first trip, do both: our Athens itinerary and Santorini itinerary have day-by-day plans for each, and our guide on whether Athens is worth visiting explains why we'd always give it at least two days.
-
-Christos is Greek and plans trips like these every day, from the rooftop with the best Acropolis view to the quiet caldera hotel that isn't in Oia.
 
 Planning Athens, Santorini, or both? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

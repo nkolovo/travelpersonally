@@ -41,6 +41,8 @@ The landscape of Tuscan postcards, and proof that sometimes the postcard is not 
 
 Brunello di Montalcino is one of Italy's greatest red wines, made from Sangiovese grapes and discussed locally with the seriousness other places reserve for politics. Visit a family winery, booked ahead, for a tour of the cellars and a tasting with the people who make it.
 
+**We can arrange this:** a driver for a day of hill towns and family wineries, so everyone can taste, and a farmhouse cooking class or an autumn truffle hunt.
+
 ### Explore Chianti
 
 The hills between Florence and Siena are Chianti country: vineyards, olive groves, castles and villages like Greve, Panzano, Radda and Castellina. Taste Chianti Classico, look for the black rooster on the bottle, and stop at a butcher in Panzano for lunch.
@@ -68,6 +70,17 @@ Give Tuscany at least three or four days outside Florence. That's enough to see 
 ## When to visit Tuscany
 
 The best time to visit Tuscany is **May, June, September and October**. Spring is green and full of flowers, while autumn brings the grape harvest, truffles and new olive oil. July and August are hot, and many towns are busy. See our guide to the [best time to visit Italy](../best-time-to-visit-italy/) for more.
+
+
+## Why a local planner makes such a difference in Tuscany
+
+Tuscany is a region of small roads, family estates and long lunches, and it opens up to people who know it.
+
+- **The right hotels, not just available ones.** A farm stay with a great kitchen, a hill-town hotel with a view over the Val d'Orcia: chosen for your trip.
+- **The best local drivers and guides.** Drivers who know the hill towns and the family wineries, so everyone can taste.
+- **Experiences beyond the standard tour.** A farmhouse cooking class, an autumn truffle hunt, a tasting with the winemaker.
+- **A trip designed around you.** Wine, food, art or scenery: we plan the days around you.
+- **Help while you're travelling.** If a road closes or the weather turns, someone in Italy changes the plan.
 
 ## Planning your Tuscany trip
 

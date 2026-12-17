@@ -29,7 +29,7 @@ Season matters on both islands. Most ferries, beach clubs and seasonal tavernas 
 
 ## Beaches
 
-Mykonos wins on beaches, and it isn't close. Its south coast is a string of golden-sand bays with calm, clear water: Psarou and Platis Gialos for sunbeds and service, Ornos for an easy family swim, and Paradise and Super Paradise if you want music with your sea. For something quieter, head to Agrari, Lia or Fokos, or to Agios Sostis in the north, where there are no sunbeds at all.
+Mykonos wins on beaches, and it isn't close. Its south coast is a string of golden-sand bays with calm, clear water: Psarou and Platis Gialos for sunbeds and service, Ornos for an easy family swim, and Paradise and Super Paradise if you want music with your sea. Further east, Elia is a stunning, wide, sandy beach. For something quieter, head to Agrari, Lia or Fokos, or to Agios Sostis in the north, where there are no sunbeds at all.
 
 Santorini's beaches are dramatic rather than idyllic. Kamari, Perissa and Perivolos are long stretches of black volcanic sand with tavernas and sunbeds along the water. Vlychada, on the south coast, sits under wind-carved pale cliffs that look almost lunar. Red Beach is the famous one, but access is often restricted because of rockfall risk, so we usually suggest seeing it from the path above. The best way to swim on Santorini is from a boat: a caldera cruise stops at the hot springs by the volcano and at coves you can't reach by road.
 
@@ -55,6 +55,8 @@ Mykonos eats well too, just differently. Its signature is *kopanisti*, a peppery
 
 **A local tip:** on Mykonos, Kiki's Tavern above Agios Sostis beach doesn't take reservations, and people happily queue for the grilled meat and salads. Arrive before noon, order a carafe while you wait, and swim afterwards. On Santorini, skip the caldera restaurants for one dinner and eat in an inland village like Pyrgos or Megalochori, where the prices drop and the cooking is more homely.
 
+**We can arrange this:** a private boat on either island, and a wine tour on Santorini or a farm lunch and cooking class on Mykonos.
+
 ## How many days in Santorini?
 
 Three to four nights is the sweet spot for Santorini. Two nights feels rushed, because the island's best moments happen slowly: a morning walk, a long lunch, a sunset you don't have to race to.
@@ -66,7 +68,9 @@ Here's how we'd use four days:
 3. **Day 3:** A wine morning in the vineyards around Pyrgos and Megalochori, then lunch and a swim at Perissa or Vlychada.
 4. **Day 4:** A caldera boat trip with the volcano, the hot springs and a swim stop, then a final dinner in Oia or Ammoudi Bay.
 
-If you're combining islands, the fast ferry from Santorini to Mykonos takes around two hours, and the slower conventional ferries take about three. Ferries run regularly from spring to October. A popular plan is three or four nights on each island, with Athens at one end.
+**Tip:** a private island tour can combine Akrotiri, the village of Pyrgos, a winery and the countryside in half a day, leaving more time to enjoy the views from your own balcony.
+
+If you're combining islands, the fast ferry from Santorini to Mykonos takes around two hours, and the slower conventional ferries take about three. Ferries run regularly from spring to October. A popular plan is three or four nights on each island, with a night or two in Athens at the beginning.
 
 **A local tip:** Oia's sunset is beautiful, but the castle viewpoint gets packed an hour before. Watch from Imerovigli or Pyrgos instead, or book a table with a view and let the crowds come to you. Also check the cruise ship schedule: on busy days, Fira and Oia are much calmer before 10 am and after 6 pm.
 
@@ -80,6 +84,17 @@ Mykonos suits couples who like a bit of buzz. Days on the beach, a sunset drink 
 
 If you can't choose, do both. Start in Mykonos for the energy and finish in Santorini for the slow, romantic end to the trip. That's the order we usually recommend, because the last days set the mood you take home.
 
+
+## Why a local planner makes such a difference
+
+Whichever island you choose, where you stay and when you go matter as much as the island itself.
+
+- **The right hotels, not just available ones.** A cave suite in Oia and a family-run guesthouse in Pyrgos make two very different Santorinis, and the same is true of Mykonos Town and a quiet south-coast bay.
+- **The best local drivers and guides.** Licensed guides for Akrotiri or Delos, and private transfers on two islands where taxis are scarce.
+- **Experiences beyond the standard tour.** A day at sea on either island, a winery tour on Santorini, lunch on a family farm on Mykonos.
+- **A trip designed around you.** Sunsets or beach clubs, or both: we plan around you.
+- **Help while you're travelling.** If the wind cancels a boat day, someone local finds you a better plan.
+
 ## Which island should you choose?
 
 Choose **Santorini** if you're drawn to dramatic views, serious wine and slow, romantic evenings. It's the better pick for honeymoons, food lovers and anyone who would rather watch the sunset than dance until it comes back up.
@@ -88,6 +103,6 @@ Choose **Mykonos** if beaches come first. Its sandy coves and clear water beat S
 
 Choose **both** if you have a week or more. The two islands are about two hours apart by fast ferry, and three or four nights on each gives you the best of the Cyclades. Our Santorini itinerary and Mykonos itinerary have a day-by-day plan for each. If you want something calmer still, the quieter islands are worth a look too. Our guide to Naxos vs Paros covers two of our favourites.
 
-Whichever you choose, neither island has ever been accused of being ordinary. The right answer also depends on when you travel, where you stay and how you like to spend your days. A cave suite in Oia and a family-run guesthouse in Pyrgos make for two very different Santorinis, and the same is true of Mykonos Town versus a quiet bay on the south coast. That's exactly the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, grew up with these islands, and knows which hotels, tables and boat captains are worth your time.
+Whichever you choose, neither island has ever been accused of being ordinary. The right answer also depends on when you travel, where you stay and how you like to spend your days.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Santorini, your Mykonos, or both. The first conversation is free and there's no commitment.

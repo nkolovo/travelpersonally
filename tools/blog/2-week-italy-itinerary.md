@@ -64,6 +64,8 @@ Here the guidebook goes back in the bag. Pick up a rental car and head into the 
 
 Return the car in Florence or Chiusi and take the train to Rome.
 
+**We can arrange this:** a water taxi and a private boat to Murano and Burano in Venice, guides for the Uffizi and the Accademia, and a driver for a day of Tuscan wineries.
+
 ## Days 8 to 10: Rome
 
 The train from Florence to Rome takes about an hour and a half.
@@ -80,6 +82,8 @@ Take the fast train to Naples, about an hour and ten minutes, then continue to t
 
 Spend your days on a boat along the coast, walking the Path of the Gods high above the sea, and taking a day trip to Capri for the Blue Grotto and the views from Anacapri. Eat lemon everything, and finish with *limoncello*. Fly home from Naples on day 14.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican, a transfer from Rome to the coast, and a private boat day along the coast or to Capri.
+
 ## Other ways to spend 2 weeks in Italy
 
 The classic route isn't the only one. A few alternatives we love:
@@ -93,10 +97,19 @@ The classic route isn't the only one. A few alternatives we love:
 
 Italy's high-speed trains are fast, comfortable and right in the city centres. Venice, Florence, Rome and Naples are all connected directly. Book in advance for the best fares, especially in summer, and remember that you don't need a car until you reach the countryside. In the cities, a car is more trouble than help: many historic centres are restricted traffic zones with heavy fines.
 
+
+## Why a local planner makes such a difference in Italy
+
+Two weeks from Venice to the Amalfi Coast is a lot of trains, transfers and hotels. A planner who lives in Italy makes it feel effortless.
+
+- **The right hotels, not just available ones.** A canal-side room in Venice, a farm stay in Tuscany, a hotel on the coast with a view and a lift: chosen for how you travel.
+- **The best local drivers and guides.** Art historians who make Florence's masterpieces make sense, Roman guides who bring the ruins to life, and drivers who know the wine roads.
+- **Experiences beyond the standard tour.** Venice's lagoon islands by private boat, a cooking class with a local family, a day on the water along the coast or around Capri.
+- **A trip designed around you.** Art, food, scenery or the sea: we shape the fortnight around what you love.
+- **Help while you're travelling.** A train strike or a rough sea is easier when someone in Italy can change the plan for you.
+
 ## Is 2 weeks in Italy enough?
 
 Two weeks in Italy is enough to see the highlights of the classic route at a comfortable pace, or to explore one region in depth. You won't see everything, and you may leave with a weakness for fresh pasta, several bottles of wine and a sudden interest in Tuscan property listings. That's the best excuse to come back.
-
-The best 2 week Italy itinerary is the one shaped around you: your pace, your interests and when you travel. Our Italy planner lives in Italy and knows which hotels, guides and trattorias are worth your time, and how to avoid the queues.
 
 Ready to start planning? [Tell our Italy planner a little about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your two weeks in Italy. The first conversation is free and there's no commitment.

@@ -55,6 +55,8 @@ Most Puglia itineraries start in **Bari**, the region's capital and main airport
 
 **Ostuni**, the White City, rises on a hill above olive groves that run all the way to the sea. Walk up through its whitewashed lanes to the cathedral at the top, then spend the afternoon at the beaches of the coast below. Some of the olive trees between Ostuni and the sea are more than a thousand years old.
 
+**We can arrange this:** a guide for the trulli of Alberobello and the Sassi of Matera, an orecchiette class with a Pugliese family, and an olive oil tasting at a masseria.
+
 ## Days 5 to 7: Lecce and the Salento
 
 **Lecce** is called the Florence of the South, a comparison the people of Lecce accept graciously while privately considering it unfair to Lecce. It earns the name for its baroque churches carved in soft, golden local stone. See the **Basilica of Santa Croce**, the **Piazza del Duomo** and the half-buried Roman amphitheatre in the main square. Try a *pasticciotto*, a custard pastry, with an iced coffee with almond milk, a Lecce speciality.
@@ -72,6 +74,17 @@ The best time to visit Puglia is **May, June and September**, for warm sea, quie
 ## Getting around Puglia
 
 You need a car. Puglia's towns are spread out and public transport is slow outside Bari and Lecce. Roads are good and mostly flat. Park outside the old towns, which are mostly restricted traffic zones.
+
+
+## Why a local planner makes such a difference in Puglia
+
+Puglia's best places are spread out and not always signposted. Local knowledge makes the difference between a long drive and a perfect day.
+
+- **The right hotels, not just available ones.** The right masseria, with a pool, a kitchen and olive groves, or a palazzo in Lecce: chosen for your trip.
+- **The best local drivers and guides.** Guides who know the stories behind the trulli and the cave houses of Matera, and drivers who know the back roads between the towns.
+- **Experiences beyond the standard tour.** Making pasta with a Pugliese family, tasting new olive oil where it's pressed, a boat along the cliffs of Polignano.
+- **A trip designed around you.** Beaches, food, baroque towns or slow countryside: we plan the week around you.
+- **Help while you're travelling.** If the wind spoils one coast, someone in Italy points you to the calm one.
 
 ## Planning your Puglia trip
 

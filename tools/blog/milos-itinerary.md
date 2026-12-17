@@ -44,6 +44,8 @@ Stay in or near Plaka, the island's main village, high on a hill above the bay. 
 
 The west coast of Milos is almost roadless, and the best of it, Kleftiko, can only be reached by boat. It's a cove of white volcanic rock pierced with arches and caves, once a pirates' hideout, now a place to swim through tunnels in water so clear your shadow is on the seabed. Most boat trips leave from Adamas, the port, and spend the whole day sailing round the coast, with lunch on board. Choose a smaller boat if you can.
 
+**We can arrange this:** a private boat to Kleftiko instead of a shared one, leaving when you like, with lunch on board, and the ferry, car and transfers around it.
+
 ### Day 3: Sarakiniko and the north coast
 
 Sarakiniko is the most famous place on Milos: a cove of smooth, white, wind-carved rock that looks like the surface of the moon, if the moon had excellent swimming. Go at sunrise and you'll have it almost to yourself. Then follow the north coast east: Papafragas, a narrow sea inlet between cliffs, the little fishing village of Mandrakia, and Pollonia for lunch. In the late afternoon, swim in the tiny cove of Firopotamos and end the day in Klima for sunset.
@@ -58,7 +60,7 @@ The south coast has Milos's best sandy beaches: **Tsigrado**, a tiny cove reache
 
 - **3 days:** Plaka, the Kleftiko boat, and one day for Sarakiniko and the beaches.
 - **4 days:** the itinerary above, our favourite for a first visit.
-- **5 to 7 days:** slow down, add a day trip to the nearby island of Kimolos, or a second boat day.
+- **5 to 7 days:** slow down, add a day trip to the nearby island of Kimolos, or a second boat or sea kayaking day.
 
 ## Getting to and around Milos
 
@@ -66,12 +68,23 @@ Milos has a small airport with short flights from Athens, and ferries from Pirae
 
 **Where to stay:** Plaka and Trypiti for views and village life, Adamas for convenience, Pollonia for a quiet fishing-village feel and good restaurants.
 
-**When to go:** June and September are ideal. July and August are busiest. Many places close from late October to April. Our guide to the best time to visit Greece has all the details.
+**When to go:** June and September are ideal. July and August are busiest, though that matters less here because the island isn't overdeveloped. Many places close from late October to April. Our guide to the best time to visit Greece has all the details.
 
 Torn between islands? Our guide to Milos vs Santorini compares the two, and Milos is one of our best Greek islands for couples.
 
+
+## Why a local planner makes such a difference on Milos
+
+Milos is a small island with a wild coastline, and most of its magic is reached by boat or down a dirt road. Local knowledge makes all of it easy.
+
+- **The right hotels, not just available ones.** A room near the sunset in Plaka, a sea-view suite in Pollonia, a converted boathouse in Klima: chosen for your trip.
+- **The best local drivers and guides.** A skipper who still runs small trips to Kleftiko, and a driver for the island's rough roads to the wilder beaches.
+- **Experiences beyond the standard tour.** A private boat to Kleftiko with lunch on board, a visit to a small winery, a fish taverna the locals keep to themselves.
+- **A trip designed around you.** Beaches, exploring or simply slowing down: we plan the four days around you.
+- **Help while you're travelling.** On Milos the wind decides the beach. Someone local checks the forecast and moves your plans.
+
 ## Plan your Milos trip
 
-Milos is easy to love and surprisingly easy to get wrong: the wrong beach on a windy day, a boat trip that's crowded instead of quiet, a room nowhere near the sunset. Christos is Greek, plans Cycladic trips every day, and knows which boats, rooms and tavernas make Milos special.
+Milos is easy to love and surprisingly easy to get wrong: the wrong beach on a windy day, a boat trip that's crowded instead of quiet, a room nowhere near the sunset.
 
 Ready for Milos? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

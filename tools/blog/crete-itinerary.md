@@ -25,7 +25,7 @@ note: Do Knossos at opening time. By late morning the tour buses and the heat bo
 == Day 4 | Chania | The most beautiful <em>harbour in Crete</em>
 - 10:00 | Drive to Chania | About an hour. Check in to the old town.
 - 13:00 | The old town and the market | The Venetian harbour, the lighthouse walk and the covered market.
-- 20:00 | Dinner in Splantzia | The old Turkish quarter, under the plane tree.
+- 20:00 | Dinner in Splantzia | The old Ottoman quarter, under the plane tree.
 == Day 5 | Balos and Gramvousa | The lagoon <em>everyone photographs</em>
 - 09:00 | Boat from Kissamos | To the Venetian fort on Gramvousa and the lagoon of Balos.
 - 13:00 | Swim at Balos | Shallow turquoise water and pink-white sand.
@@ -49,11 +49,15 @@ Drive west, stopping at Arkadi Monastery, a symbol of Cretan resistance against 
 
 ### Days 4 to 7: Chania, Balos and Samaria
 
-Chania is the most beautiful town on Crete, built around a Venetian harbour with a lighthouse at the entrance and the White Mountains behind. Stay three nights in the old town and explore it on foot, especially the covered market and the old Turkish quarter of Splantzia.
+Chania is the most beautiful town on Crete, built around a Venetian harbour with a lighthouse at the entrance and the White Mountains behind. Stay three nights in the old town and explore it on foot, especially the covered market and the old Ottoman quarter of Splantzia.
 
 On day 5, take a boat from Kissamos to the islet of Gramvousa, with its Venetian fortress, and the lagoon of Balos, an impossibly turquoise shallow bay. On day 6, choose: walk the Samaria Gorge, 16 kilometres down between rock walls hundreds of metres high, ending at the Libyan Sea, where a ferry takes you to the bus back; or drive to Elafonisi, a lagoon of shallow water and pink-tinged sand at the island's south-west corner. On day 7, enjoy a last morning in Chania and fly home from Chania airport.
 
 **A local tip:** the Samaria Gorge is open from about May to October, and closes on days of heavy rain or high wind. Organised day trips from Chania handle the buses and the boat, which makes it much easier.
+
+Plan private guided tours for the most important sites: Knossos, the museum in Heraklion and the old town of Chania. And make time on your trip for Crete's wonderful wines and olive oils. Many wineries and mills offer tastings and tours, so ask your planner to fit them in.
+
+**We can arrange this:** a licensed guide for Knossos, a driver to the top of the Samaria Gorge at dawn, a boat to Balos, and a cooking class with winery and olive mill visits.
 
 ## 5 day Crete itinerary
 
@@ -82,7 +86,7 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 
 ## Tips for planning a Crete itinerary
 
-- **Rent a car.** Crete is too big for buses alone, and the best villages and beaches need wheels.
+- **Rent a car, or use private drivers between places.** Crete is too big and confusing for buses alone, and the best villages and beaches need wheels.
 - **Use two airports.** Flying into one and out of the other saves a long drive back.
 - **Don't underestimate the drive times.** On the map, Chania to Heraklion looks short. In August traffic, it is not.
 - **Eat the food.** Cretan cuisine is one of the best in Greece: dakos, wild greens, snails, lamb with stamnagathi, graviera cheese, and raki after every meal.
@@ -90,8 +94,19 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 
 Still choosing your island? Our guides to Crete vs Santorini, Corfu vs Crete and Rhodes vs Crete compare them.
 
+
+## Why a local planner makes such a difference on Crete
+
+Crete is so big that the hotel you choose decides half your trip, and the island's best villages, wineries and coves are rarely signposted.
+
+- **The right hotels, not just available ones.** A village hotel near Chania, a beach resort or a farm stay in the hills: chosen for where you'll spend your days.
+- **The best local drivers and guides.** Guides who make the Minoans come alive at Knossos, and drivers who get you to the gorges and beaches before the coaches arrive.
+- **Experiences beyond the standard tour.** A cooking class in a village, an olive mill or winery visit, a boat to Balos.
+- **A trip designed around you.** Beaches, hiking, history or food: we shape the route around what you love.
+- **Help while you're travelling.** If the gorge closes for wind or the boat can't sail, someone local rearranges the day.
+
 ## Plan your Crete trip
 
-Crete is big, varied and full of choices, and a week can feel too short or just right depending on how you use it. Christos is Greek, plans Crete trips every week, and knows which village hotel, which beach, and which mountain taverna will make your trip.
+Crete is big, varied and full of choices, and a week can feel too short or just right depending on how you use it.
 
 Ready for Crete? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your week on the island. The first conversation is free and there's no commitment.

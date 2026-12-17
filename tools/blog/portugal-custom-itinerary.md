@@ -81,6 +81,8 @@ Cross the Sado estuary to Comporta, a stretch of rice fields, pine woods and lon
 
 The Algarve's west is golden cliffs, sea stacks and coves, best seen from a small boat or a cliff path. Lagos and Carvoeiro make good bases. Further east, Tavira is a calm old town of churches and bridges, with island beaches reached by little ferries. Fly home from Faro.
 
+**We can arrange this:** your Pena Palace tickets and a guide for Sintra, a dolphin boat on the Sado, a winery lunch in the Alentejo, and a private boat along the Algarve's sea caves.
+
 ## Portugal custom itinerary 2: Porto to Lisbon
 
 Ten days in the north and centre, for wine lovers and history fans. It starts in Porto, spends two nights in the Douro Valley, then heads south through Coimbra and the walled town of Óbidos to Lisbon. Fly into Porto and home from Lisbon.
@@ -117,6 +119,8 @@ On the way south, stop in Coimbra, home to one of the oldest universities in Eur
 
 Finish in Lisbon, with Alfama and the castle, a day in Sintra or Belém, and a last plate of grilled fish before your flight. Want both routes? Put them together for a 14-day Portugal custom itinerary that runs from Porto all the way to the Algarve.
 
+**We can arrange this:** a port lodge tasting in Gaia, a night at a family quinta in the Douro with a private boat on the river, and a visit to Coimbra's baroque library.
+
 **A local tip:** don't rent a car in Lisbon or Porto. You won't need it, and you won't enjoy parking it. Pick it up on the day you leave the city.
 
 ## Ways to make it yours
@@ -143,18 +147,22 @@ Pick two bases and stay put: a quinta in the Douro and a farmhouse in the Alente
 
 Add Madeira for flowers, cliffs and levadas, or the Azores for crater lakes, whales and hot springs. Both are short flights from Lisbon.
 
-## What a local planner changes
-
-- **Timing.** Sintra, Belém and tram 28 are crowded by mid-morning. We put you there early, and book the timed tickets ahead.
-- **Transport.** Trains between the cities, a car or a driver for the valleys and the coast, and no car at all in Lisbon or Porto.
-- **Season.** The Douro's harvest, the jacaranda in Lisbon, the almond blossom in the Algarve and the Atlantic's cooler water all change the plan. We build around your dates.
-- **Tables.** Small fado houses, family quintas and fish restaurants by the sea fill up. We reserve the ones worth the trip.
-- **Pace.** Portugal looks small on the map, but the best of it is off the motorways. We keep drives short and give you whole days without one.
-
 ## When to go
 
 April to June and September to October are the best months for a Portugal custom itinerary: warm, sunny and calmer than high summer. July and August are hot inland and busy on the Algarve, though the north and the Atlantic coast stay fresher. Winter is mild in Lisbon and the Algarve, and quiet everywhere. Our [Portugal page](https://travelpersonally.com/portugal/) has more on the regions and the seasons.
 
-The best Portugal custom itinerary is the one shaped around you: your pace, your interests and when you can go. Our Portugal planner knows the country well, from which quinta to stay at in the Douro to which beach to choose on the day the Atlantic is wild.
+## Why a local planner makes such a difference in Portugal
+
+Portugal looks small on the map, but the best of it is off the motorways, behind a quinta gate or at a table with six seats.
+
+- **The right hotels, not just available ones.** A palace hotel in Lisbon, a quinta among the Douro's vines, a farmhouse in the Alentejo: in Portugal, where you sleep is half the trip.
+- **The best local drivers and guides.** A guide for Sintra's palaces, a driver for the Douro's switchbacks, a skipper for the Algarve's caves.
+- **Experiences beyond the standard tour.** A harvest day at a family quinta, wine from clay amphorae in the Alentejo, fado in a house with a few tables and no microphones.
+- **A trip designed around you.** City, wine or coast, train or car, one region or the whole country: we start with what you love and build the days around it.
+- **Help while you're travelling.** If Sintra is lost in fog or the Atlantic is too wild for the boat, someone in Portugal changes the plan.
+
+## Planning your Portugal trip
+
+The best Portugal custom itinerary is the one shaped around you: your pace, your interests and when you can go.
 
 Ready to plan your Portugal? [Tell our Portugal planner a little about your trip](https://travelpersonally.com/portugal/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

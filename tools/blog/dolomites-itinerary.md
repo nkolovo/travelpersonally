@@ -56,6 +56,8 @@ Some views are famous because they're photographed; this one is photographed bec
 
 The **Alpe di Siusi** (Seiser Alm in German) is the largest high-altitude meadow in Europe, a rolling green plateau ringed by peaks. Take the gondola up from Ortisei or Siusi and spend the day on its easy, mostly flat paths, between huts serving lunch on sunny terraces. It's perfect for families and for a rest day between bigger walks.
 
+**We can arrange this:** a private mountain guide for the hikes or a first via ferrata, and a driver between the valleys and the trailheads, so you never fight for parking.
+
 ## Day 4: Val di Funes and Lago di Braies
 
 Drive to the **Val di Funes** for the view of the little church of **St Johann in Ranui** in its meadow, with the Odle peaks behind. Then continue east to **Lago di Braies**, a lake of emerald water under a huge rock wall. Walk the path around the lake, about an hour, or rent one of the wooden rowing boats. Continue to Cortina for the night.
@@ -83,6 +85,17 @@ Winter, from December to March, is ski season, with the Sella Ronda circuit and 
 ## Getting around the Dolomites
 
 A car gives you the most freedom, but mountain passes can be busy in summer, and some are closed to cars at certain hours. Local buses and cable cars connect most of the main sights, and many hotels give you a mobility card for free public transport. Book your lifts as early in the day as you can.
+
+
+## Why a local planner makes such a difference in the Dolomites
+
+In the Dolomites, the weather decides the walk, and local knowledge decides whether you get the view or the cloud.
+
+- **The right hotels, not just available ones.** A mountain hotel with a great kitchen, in the valley that suits your walks.
+- **The best local drivers and guides.** Mountain guides who know which routes suit your legs and the weather, and drivers who know the passes and drop you right at the trailhead.
+- **Experiences beyond the standard tour.** A night in a mountain hut, a farm lunch, a cable car at the right time of day.
+- **A trip designed around you.** Gentle walks or big days: we match the routes to your legs and your interests.
+- **Help while you're travelling.** If a storm comes in, someone local can swap your days so you still see the best of it.
 
 ## Planning your Dolomites trip
 

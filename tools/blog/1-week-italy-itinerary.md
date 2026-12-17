@@ -50,6 +50,8 @@ The fast train from Rome to Florence takes about an hour and a half, which is ro
 
 Eat *bistecca alla fiorentina*, the thick Florentine T-bone, at least once, and have a glass of Chianti at a *vinaio*, one of the tiny wine windows and wine bars of the old centre.
 
+**We can arrange this:** private guides for the Colosseum, the Vatican and the Uffizi with every timed ticket booked, a cooking class in Florence, and a water taxi to your hotel's door in Venice.
+
 ## Days 6 and 7: Venice
 
 The train from Florence to Venice takes about two hours and arrives at Santa Lucia station, right on the Grand Canal, in a city that has never accepted that cities belong on land. Take vaporetto line 1 from the station to St Mark's: it's the best introduction to the city there is.
@@ -80,10 +82,19 @@ The three-city route isn't the only good week. If you've already seen the big ci
 
 You don't need a car for this 1 week Italy itinerary. The high-speed trains between Rome, Florence and Venice are fast and comfortable, and arrive in the city centres. Book them a few weeks ahead for the best fares, especially in summer. Inside the cities, walk: the historic centres are compact, and many are restricted traffic zones where driving brings a heavy fine.
 
+
+## Why a local planner makes such a difference in Italy
+
+A week in Italy leaves no time to waste on a badly placed hotel or a two-hour queue. That's where someone who lives there earns their place.
+
+- **The right hotels, not just available ones.** Rome, Florence and Venice each have neighbourhoods that make or break a short stay. We choose the hotel for its location and feel, not its photos.
+- **The best local drivers and guides.** Guides who can turn the Vatican or the Uffizi into a story, and the water taxi that takes you to your hotel's door in Venice.
+- **Experiences beyond the standard tour.** A pasta class in a Florentine kitchen, an early entry before the crowds, an evening in a wine bar only locals know.
+- **A trip designed around you.** Art, food, shopping or long lunches: we pick the three places and the pace that suit you.
+- **Help while you're travelling.** A train strike or a sudden downpour is easier when you have someone in Italy to call for a new plan.
+
 ## Is 1 week in Italy enough?
 
 One week in Italy is enough for two or three places, as long as you travel in one direction and accept that you'll want to come back. If you have more time, our [10 day Italy itinerary](../10-day-italy-itinerary/) adds Tuscany and the Amalfi Coast, and the [2 week Italy itinerary](../2-week-italy-itinerary/) covers the whole classic route from Venice to the south.
-
-The best week in Italy is the one shaped around you: your pace, your interests and the season you travel in. Our Italy planner lives there, knows which hotels, guides and trattorias are worth your time, and has an almost unreasonable talent for getting into the Vatican and the Uffizi without the queues.
 
 Ready to start planning? [Tell our Italy planner about your week in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your trip. The first conversation is free and there's no commitment.

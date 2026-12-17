@@ -57,6 +57,8 @@ In the afternoon, walk along the river to **Castel Sant'Angelo**, Hadrian's tomb
 
 **A local tip:** the Vatican Museums are closed most Sundays. On the last Sunday of the month entry is free, which makes it the busiest day of the month. Avoid it.
 
+**We can arrange this:** private guides for the Colosseum and the Vatican, with the entry times booked, and an evening food walk through Trastevere with a Roman.
+
 ## Day 3: the centro storico
 
 Your last day is for the historic centre, and it's all on foot. Start at the **Pantheon**, the best-preserved building of ancient Rome, under its great open dome. It has a small entry fee now, so book a ticket online and skip the line at the door. Then walk to **Piazza Navona**, with Bernini's Fountain of the Four Rivers, and on to **Campo de' Fiori**, with its morning market.
@@ -77,6 +79,17 @@ Stay central, so you can walk everywhere and rest in the afternoon. The best are
 - **Monti:** central, lively in the evening and a short walk from the Colosseum.
 - **Trastevere:** charming and full of restaurants, but noisier at night.
 - **Prati:** calm, elegant and close to the Vatican, a little further from the rest.
+
+
+## Why a local planner makes such a difference in Rome
+
+Three days in Rome go fast, and the difference between a great trip and an exhausting one is mostly local knowledge.
+
+- **The right hotels, not just available ones.** A hotel you can walk home from after dinner, in the neighbourhood that suits you, not just the one with a free room.
+- **The best local drivers and guides.** Guides who make ancient Rome and the Vatican come alive, with the entry times already booked.
+- **Experiences beyond the standard tour.** A Roman showing you where Romans eat, a pasta class, a quiet church most visitors walk past.
+- **A trip designed around you.** History, art or food first? Your three days are ordered around what matters to you.
+- **Help while you're travelling.** If a site closes unexpectedly or it pours, someone in Italy can rearrange your day.
 
 ## Making the most of 3 days in Rome
 

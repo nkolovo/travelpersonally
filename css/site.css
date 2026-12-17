@@ -644,6 +644,8 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;font-size:.86rem;color:var(--muted)}
 .post-meta img{width:34px;height:34px;border-radius:50%;object-fit:cover}
 .post-meta strong{color:var(--ink);font-weight:600}
+.post-meta a{color:inherit;text-decoration:none}
+.post-meta a:hover strong{text-decoration:underline}
 .post-hero{max-width:1100px;margin:0 auto 3rem;padding:0 24px}
 .post-hero img{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
 .post-hero figcaption,.post-fig figcaption{font-size:.76rem;color:var(--muted);margin-top:.6rem}
@@ -660,6 +662,12 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .post-body li::marker{color:var(--terracotta);font-weight:600}
 .post-body .tip{position:relative;background:var(--saffron-lt);border-radius:16px;padding:1.3rem 1.5rem 1.2rem 1.5rem;margin:1.8rem 0;color:var(--ink)}
 .post-body .tip strong:first-child{display:block;font-family:var(--hand);font-size:1.55rem;line-height:1;color:var(--terracotta-dk);margin-bottom:.4rem}
+/* "We can arrange this": what our planners book for you, with a link to the enquiry form */
+.post-body .arrange{background:var(--white);border-radius:16px;border-left:4px solid var(--terracotta);padding:1.2rem 1.5rem 1.1rem;margin:1.8rem 0;box-shadow:0 10px 30px -20px rgba(60,35,15,.35),0 0 0 1px var(--line)}
+.post-body .arrange-label{display:block;font-family:var(--hand);font-size:1.55rem;line-height:1;color:var(--terracotta-dk);margin-bottom:.45rem}
+.post-body .arrange p{margin-bottom:.7rem;color:var(--ink)}
+.post-body .arrange a.arrange-link{font-weight:600;font-size:.95rem;text-decoration:none;color:var(--terracotta-dk)}
+.post-body .arrange a.arrange-link:hover{color:var(--terracotta)}
 .post-fig{margin:2.2rem 0}
 .post-fig img{width:100%;border-radius:16px;aspect-ratio:3/2;object-fit:cover}
 

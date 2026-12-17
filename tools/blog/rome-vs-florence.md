@@ -49,6 +49,8 @@ Both cities eat very well, and both would be mildly offended by the comparison. 
 
 **Our verdict:** a tie. Rome for pasta, Florence for steak and wine.
 
+**We can arrange this:** private guides for the Vatican or the Uffizi, a food walk or cooking class in either city, and a driver for the day trips.
+
 ## Day trips
 
 From **Rome**, you can reach Tivoli's villas, ancient Ostia, the hill town of Orvieto and even Pompeii. From **Florence**, the whole of Tuscany is on your doorstep: Siena, Chianti, San Gimignano, Pisa and Lucca. If you want to combine city and countryside, Florence is the better base. See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/).
@@ -63,6 +65,17 @@ Rome and Florence are similarly priced for food. Florence hotels can be a little
 - **Florence:** two days for the highlights, three for a slower pace. See our [things to do in Florence](../things-to-do-in-florence/).
 
 If you have five days, spend three in Rome and two in Florence. With a week, add Venice, as in our [1 week Italy itinerary](../1-week-italy-itinerary/), or a few days in the Tuscan countryside.
+
+
+## Why a local planner makes such a difference
+
+Rome and Florence both reward local knowledge, from the right neighbourhood to the guide who makes a masterpiece make sense.
+
+- **The right hotels, not just available ones.** A hotel you can walk home to in either city: Monti or Trastevere in Rome, the Oltrarno or the centre in Florence.
+- **The best local drivers and guides.** Private guides for the Vatican or the Uffizi with the entries booked, and a driver for Tivoli, Siena or Chianti.
+- **Experiences beyond the standard tour.** Eating your way through a market with a local, a private visit to an artisan workshop or a hidden garden.
+- **A trip designed around you.** Art, history or food: we split your days between the two cities to suit you.
+- **Help while you're travelling.** If a museum closes or a train is cancelled, someone in Italy changes the plan.
 
 ## Rome vs Florence: which should you choose?
 

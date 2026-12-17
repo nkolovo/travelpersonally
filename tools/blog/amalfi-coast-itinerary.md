@@ -61,6 +61,8 @@ Take the ferry to Amalfi, the town that gave the coast its name and, for a few c
 
 In the afternoon, take the bus or a taxi up to Ravello. The gardens of Villa Cimbrone end at the Terrace of Infinity, a belvedere of marble busts high above the sea. Villa Rufolo, next to the main square, hosts concerts in summer. Stay for dinner: Ravello is at its most magical in the evening.
 
+**We can arrange this:** a private transfer from Naples to your hotel, a local guide and a drop-off for the Path of the Gods, and a private boat with a skipper for Capri or the coast.
+
 ## Day 4: Capri, or a day on a boat
 
 Capri is an hour away by fast ferry from Positano or Amalfi. Take a boat around the island to see the Faraglioni rocks and, if the sea is calm, the Blue Grotto, then go up to Anacapri and take the chairlift to Monte Solaro for the view.
@@ -95,6 +97,17 @@ Driving yourself isn't worth it. Parking is scarce and expensive, the road is na
 ## When to visit the Amalfi Coast
 
 The best months are **May, June and September**, when the sea is warm enough to swim and the ferries are running, without the peak crowds of July and August. Many hotels and restaurants close from November to March. Our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/) goes through it month by month.
+
+
+## Why a local planner makes such a difference on the Amalfi Coast
+
+The Amalfi Coast is one narrow road, a few thousand steps and a lot of people with the same plan. Local knowledge makes it relaxing.
+
+- **The right hotels, not just available ones.** Positano, Amalfi, Ravello or Praiano: we choose the base and the hotel, and check how many steps lie between it and the sea.
+- **The best local drivers and guides.** A driver waiting when you land in Naples, a walking guide who knows the coast's old mule paths, a skipper who knows which coves are calm today.
+- **Experiences beyond the standard tour.** A private boat to Capri or the hidden coves, a lemon grove lunch, a cooking class above the sea.
+- **A trip designed around you.** Beaches, walking or long lunches: your days follow what you came for.
+- **Help while you're travelling.** If the sea is too rough for the boats, someone local rearranges the day before you've finished breakfast.
 
 ## Planning your Amalfi Coast trip
 

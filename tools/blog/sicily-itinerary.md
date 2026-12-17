@@ -43,6 +43,8 @@ Spend day 3 at the sea: a boat trip along the coast to **Isola Bella**, a tiny i
 
 The heart of the city is **Ortigia**, a small island joined to the mainland by bridges. See the cathedral, built into the columns of a Greek temple, and the white marble Piazza Duomo, then explore the morning market, where you can taste the island's best street food. Swim off the rocks along the seafront in summer.
 
+**We can arrange this:** a volcano guide for Mount Etna and a winery on its slopes, a guide for Ortigia, and a private driver between the towns.
+
 ## Days 6 and 7: the Val di Noto
 
 The towns of the **Val di Noto** were rebuilt in golden baroque stone after an earthquake in 1693, and they're now a UNESCO World Heritage Site. **Noto** has the grandest cathedral and the best almond granita. **Modica** is famous for its gritty, cold-worked chocolate. **Ragusa Ibla**, on its own hilltop, is the most beautiful at dusk.
@@ -90,6 +92,17 @@ The best time to visit Sicily is **May, June, September and October**. The weath
 ## Getting around Sicily
 
 Rent a car. Trains in Sicily are slow and don't reach many of the best places, and buses are better between the big cities. The exceptions are Palermo to Cefalù and Catania to Taormina, which are easy by train. Avoid driving in central Palermo and Catania: park and walk.
+
+
+## Why a local planner makes such a difference in Sicily
+
+Sicily is big, and the best of it is often hidden: the farm stay, the winery, the trattoria with no sign.
+
+- **The right hotels, not just available ones.** A farm stay on the slopes of Etna, a palazzo in Ortigia, a baroque town house in Noto: chosen for your trip.
+- **The best local drivers and guides.** Guides who know the moods of Etna and the layers of Syracuse, and drivers who know Sicily's roads and its lunch stops.
+- **Experiences beyond the standard tour.** A winery on Etna's slopes, a cooking class with a Sicilian family, a boat along the coast.
+- **A trip designed around you.** Food, history, beaches or baroque towns: we plan the route around you.
+- **Help while you're travelling.** If Etna acts up or a road closes, someone in Italy changes the plan.
 
 ## Planning your Sicily trip
 
