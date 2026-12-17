@@ -17,7 +17,7 @@ Our Croatia planner, Robi, was born in Dubrovnik and grew up on the Pelješac pe
 
 ## Choosing your base: the Dalmatian Coast at a glance
 
-Most tailor-made Dalmatian Coast holidays use two to four bases. Here's what each one is like.
+Most tailor-made Dalmatian Coast holidays use two to four bases. Here's what each one is like. Robi chooses each hotel for where it is and how it feels, from a stone house on Vis to a villa with a pool on Brač, not because it had a room left.
 
 [[months]]
 
@@ -91,7 +91,7 @@ Korčula's old town sits on a small peninsula, with streets laid out like a fish
 
 ### Days 10 to 13: Dubrovnik
 
-Save Dubrovnik for the end. It's the most famous town on the coast and also the busiest, so timing matters. Walk the city walls early in the morning or late in the afternoon, take the cable car up Mount Srđ for sunset, kayak or take the little ferry to Lokrum island for a swim, and spend a slow day on the car-free Elafiti islands.
+Save Dubrovnik for the end. It's the most famous town on the coast and also the busiest, so timing matters. Walk the city walls early in the morning or late in the afternoon, take the cable car up Mount Srđ for sunset, kayak or take the little ferry to Lokrum island for a swim, and spend a slow day on the car-free Elafiti islands. Robi checks the cruise ship calendar and moves your walls to the quieter hours, and if the bora cancels a crossing on the way down, someone on the coast moves your day.
 
 **We can arrange this:** a private skipper from Hvar to Vis via the Blue Cave, a guide for Diocletian's Palace, a cellar tasting on Pelješac with oysters in Ston, and an early guided walk on Dubrovnik's walls.
 
@@ -128,7 +128,5 @@ The Dalmatian Coast is the heart of most trips, but not the whole country. If yo
 ## Planning your Dalmatian Coast holiday
 
 The best tailor-made Dalmatian Coast holiday is the one built around you: how you like to travel, what you want from the sea and when you can go. Get the order right and the coast does the rest.
-
-Robi can choose hotels for where they are and how they feel, not because they had a room left, from a stone house on Vis to a room above Korčula's harbour or a villa with a pool on Brač. Add a skipper who knows which anchorage is sheltered when the wind turns, a guide who makes Diocletian's Palace come alive, and a cellar on Pelješac with no sign outside. If the bora cancels a crossing or the cruise ships pile into Dubrovnik, someone on the coast moves your day.
 
 Ready to plan your coast? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

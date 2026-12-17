@@ -51,22 +51,20 @@ The palm-lined waterfront in front of the palace, where all of Split seems to go
 - **Omiš and the Cetina canyon:** rafting, canoeing and zip lines just south of Split.
 - **Klis Fortress:** a medieval fortress on a rock above the city.
 
-Still choosing a base? Our guide to Split vs Dubrovnik compares the two cities.
+Still choosing a base? Our guide to Split vs Dubrovnik compares the two cities. Robi can book a skipper for the islands, a driver for Krka or a morning rafting on the Cetina, and if the wind cancels your island day, the plan B is already waiting.
 
 **We can arrange this:** a private guide for the palace, a speedboat day to Hvar and the Pakleni islands, and a driver to Krka and Trogir with lunch at a family konoba.
 
 ## Where to eat in Split
 
-Eat in Varoš, the old fishermen's quarter below Marjan, or in the small konobas around the palace. Try pašticada, Dalmatian beef stewed in wine, black risotto, grilled fish and soparnik, a thin chard pie from the villages south of Split.
+Eat in Varoš, the old fishermen's quarter below Marjan, or in the small konobas around the palace. Try pašticada, Dalmatian beef stewed in wine, black risotto, grilled fish and soparnik, a thin chard pie from the villages south of Split. Robi knows the konobas in Varoš that the tour groups walk straight past.
 
 ## Things to do in Split at night
 
-Have a drink on the Riva, listen to a klapa group singing a cappella in the Peristyle's dome, the Vestibule, or follow the locals to the bars on the palace's narrow side streets.
+Have a drink on the Riva, listen to a klapa group singing a cappella in the Peristyle's dome, the Vestibule, or follow the locals to the bars on the palace's narrow side streets. Ask Robi about klapa singing in the Vestibule.
 
 ## Planning your days in Split
 
 Split rewards at least three days. Give it the time, and it gives you a lot back.
-
-Robi can book a guide for the palace, a skipper for the islands and a driver for Krka, find you a quiet room inside the palace walls or a terrace in Varoš, and add the extras, such as rafting on the Cetina or klapa singing in the Vestibule. If the wind cancels your island day, the plan B is already waiting.
 
 Ready to plan your trip? [Tell Robi a little about your days in Split](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.

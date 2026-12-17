@@ -25,7 +25,7 @@ Best for food, Roman and Byzantine history, a seafront city break and northern G
 
 ## Ancient and historic sights
 
-**Athens** has the Acropolis, one of the most important monuments in the world, plus the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum. For classical Greece, it has no rival.
+**Athens** has the Acropolis, one of the most important monuments in the world, plus the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum. For classical Greece, it has no rival. Private guides for the Acropolis or Thessaloniki's Roman and Byzantine monuments make the stones talk.
 
 **Thessaloniki** is a younger city, founded in 315 BC, and its strengths are Roman and Byzantine: the Arch of Galerius, the Rotunda, and fifteen early Christian and Byzantine monuments that together form a UNESCO World Heritage Site. Its Archaeological Museum holds the gold of the ancient Macedonians.
 
@@ -33,7 +33,7 @@ Best for food, Roman and Byzantine history, a seafront city break and northern G
 
 ## Food
 
-Both cities eat superbly. **Thessaloniki** has the stronger food reputation in Greece, shaped by its Ottoman, Jewish and refugee past: bougatsa for breakfast, the Kapani market, mezedes and ouzo in Ladadika, and sweets you won't find elsewhere. **Athens** has a wider range: classic tavernas, the Central Market, souvlaki in Monastiraki, seafood in Piraeus and the best modern Greek restaurants in the country.
+Both cities eat superbly. **Thessaloniki** has the stronger food reputation in Greece, shaped by its Ottoman, Jewish and refugee past: bougatsa for breakfast, the Kapani market, mezedes and ouzo in Ladadika, and sweets you won't find elsewhere. **Athens** has a wider range: classic tavernas, the Central Market, souvlaki in Monastiraki, seafood in Piraeus and the best modern Greek restaurants in the country. Christos can book a food walk through the Varvakios or Modiano market, or a tasting at a Macedonian winery.
 
 **Our verdict:** Thessaloniki, narrowly. Don't tell Athens.
 
@@ -45,7 +45,7 @@ Both cities eat superbly. **Thessaloniki** has the stronger food reputation in G
 
 ## Day trips
 
-From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of Hydra and Aegina. From **Thessaloniki**: the royal tombs of Vergina, Pella, Mount Olympus and Dion, and the beaches of Halkidiki.
+From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of Hydra and Aegina. From **Thessaloniki**: the royal tombs of Vergina, Pella, Mount Olympus and Dion, and the beaches of Halkidiki. A driver-guide makes Delphi, Vergina or Mount Olympus easy, and if a strike or a heatwave changes your plans, you'll have someone Greek to call.
 
 **Our verdict:** a draw. Athens for ancient sites and islands, Thessaloniki for Macedonia and beaches.
 
@@ -68,7 +68,5 @@ The train between Athens and Thessaloniki takes about four hours, and there are 
 - **Choose both** with a week or more on the mainland.
 
 Still unsure about the capital? Our guide on whether Athens is worth visiting explains why we'd always give it a proper chance.
-
-Whichever city you choose, the best of it is in the details: the right street to stay on, the taverna worth the walk, the guide who makes the stones talk. Christos can choose a hotel in the neighbourhood you'll enjoy coming home to, book private guides and a driver-guide for Delphi, Vergina or Mount Olympus, and add a market food walk or a Macedonian winery. If a strike or a heatwave changes your plans, you'll have someone Greek to call who knows both cities.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Athens, Thessaloniki, or both. The first conversation is free and there's no commitment.

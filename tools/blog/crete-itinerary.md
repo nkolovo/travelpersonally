@@ -41,7 +41,7 @@ note: Samaria is a full day and a long walk. If you'd rather swim, choose Elafon
 
 ### Days 1 and 2: Heraklion and Knossos
 
-Heraklion is Crete's capital and main airport. It's a busy, working city rather than a pretty one, but it has two of the most important sights in Greece. Visit Knossos at opening time: the great Minoan palace, with its red columns, frescoes and labyrinth of rooms, the probable origin of the myth of the Minotaur. Then see its treasures in the excellent Heraklion Archaeological Museum, including the famous frescoes and the bull's-head drinking vessel. In the evening, walk along the Venetian harbour to the Koules fortress.
+Heraklion is Crete's capital and main airport. It's a busy, working city rather than a pretty one, but it has two of the most important sights in Greece. Visit Knossos at opening time: the great Minoan palace, with its red columns, frescoes and labyrinth of rooms, the probable origin of the myth of the Minotaur. Then see its treasures in the excellent Heraklion Archaeological Museum, including the famous frescoes and the bull's-head drinking vessel. In the evening, walk along the Venetian harbour to the Koules fortress. Crete is so big that the hotel you choose decides half your trip, and Christos can choose a village hotel near Chania, a beach resort or a farm stay in the hills. A guide who makes the Minoans come alive turns Knossos from ruins into a palace.
 
 ### Day 3: Arkadi and Rethymno
 
@@ -49,7 +49,7 @@ Drive west, stopping at Arkadi Monastery, a symbol of Cretan resistance against 
 
 ### Days 4 to 7: Chania, Balos and Samaria
 
-Chania is the most beautiful town on Crete, built around a Venetian harbour with a lighthouse at the entrance and the White Mountains behind. Stay three nights in the old town and explore it on foot, especially the covered market and the old Ottoman quarter of Splantzia.
+Chania is the most beautiful town on Crete, built around a Venetian harbour with a lighthouse at the entrance and the White Mountains behind. Stay three nights in the old town and explore it on foot, especially the covered market and the old Ottoman quarter of Splantzia. A driver gets you to the gorge and the beaches before the coaches arrive, and if the gorge closes for wind or the boat can't sail, someone local rearranges the day.
 
 On day 5, take a boat from Kissamos to the islet of Gramvousa, with its Venetian fortress, and the lagoon of Balos, an impossibly turquoise shallow bay. On day 6, choose: walk the Samaria Gorge, 16 kilometres down between rock walls hundreds of metres high, ending at the Libyan Sea, where a ferry takes you to the bus back; or drive to Elafonisi, a lagoon of shallow water and pink-tinged sand at the island's south-west corner. On day 7, enjoy a last morning in Chania and fly home from Chania airport.
 
@@ -92,12 +92,10 @@ If you'd rather see Knossos, fly in to Heraklion instead: two nights in Heraklio
 - **Eat the food.** Cretan cuisine is one of the best in Greece: dakos, wild greens, snails, lamb with stamnagathi, graviera cheese, and raki after every meal.
 - **When to go.** Late April to June and September to October. Crete is the warmest of the islands and its season is longer than the Cyclades. Our guide to the best time to visit Greece goes through each month.
 
-Still choosing your island? Our guides to Crete vs Santorini and Rhodes vs Crete compare them.
+Still choosing your island? Our guides to Crete vs Santorini and Rhodes vs Crete compare them. The island's best villages, wineries and olive mills are rarely signposted, and Christos can add a village cooking class.
 
 ## Plan your Crete trip
 
 Crete is big, varied and full of choices, and a week can feel too short or just right depending on how you use it.
-
-Crete is so big that the hotel you choose decides half your trip, and its best villages, wineries and coves are rarely signposted. Christos can choose a village hotel near Chania, a beach resort or a farm stay in the hills, book guides who make the Minoans come alive and drivers who get you to the gorges before the coaches, and add a village cooking class or an olive mill. If the gorge closes for wind or the boat can't sail, someone local rearranges the day.
 
 Ready for Crete? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your week on the island. The first conversation is free and there's no commitment.

@@ -38,7 +38,7 @@ Start early, before the cruise ships unload, and wander through the lanes of Cho
 
 ### Day 2: Delos and the south-coast beaches
 
-Take the morning boat from the old harbour to Delos, the island where Apollo and Artemis were born, and for centuries the religious centre of the Aegean. It's an entire ancient city: temples, mosaics, theatres and the famous marble lions. Nobody lives there, and no one may stay the night, which gives it a still, slightly eerie quality. Back on Mykonos, spend the afternoon on a south-coast beach: Ornos and Agios Ioannis for calm water, Psarou and Paradise if you want the scene. Arriving by yacht? Our guide to sailing the Cyclades starts with Mykonos and Delos.
+Take the morning boat from the old harbour to Delos, the island where Apollo and Artemis were born, and for centuries the religious centre of the Aegean. It's an entire ancient city: temples, mosaics, theatres and the famous marble lions. Nobody lives there, and no one may stay the night, which gives it a still, slightly eerie quality. Back on Mykonos, spend the afternoon on a south-coast beach: Ornos and Agios Ioannis for calm water, Psarou and Paradise if you want the scene. Arriving by yacht? Our guide to sailing the Cyclades starts with Mykonos and Delos. A licensed guide makes Delos come alive, and if the wind cancels the boat, someone local swaps your days.
 
 **A local tip:** take water and a hat to Delos. There's almost no shade on the island, and the site is big. The boats don't run every day and stop in rough weather, so check before you plan.
 
@@ -57,13 +57,15 @@ Head inland to Ano Mera, the island's only other village, and sit in its square 
 - **Psarou and Platis Gialos:** the glamorous south coast, close to the beach clubs.
 - **Agios Stefanos:** north of town, quieter, with sunset views and the town a short drive away.
 
+Christos can choose the right base for the trip you want, from Mykonos Town to a quiet bay in the north.
+
 ### The best beaches on Mykonos
 
 The **south coast** is sheltered from the summer wind and has the famous beaches: **Psarou** and **Platis Gialos** for sunbeds and style, **Paradise** and **Super Paradise** for parties, **Ornos** for families. The **north coast** catches the meltemi wind but is wild and quiet: **Fokos**, **Agios Sostis** and **Panormos**. **Kalafatis** in the east is good for windsurfing.
 
 ### Getting around Mykonos
 
-Mykonos is small, but taxis are few and in high demand in summer. Book transfers in advance. Buses connect town to the main beaches, and water taxis run along the south coast from Platis Gialos. In town, walk: cars can't get into the old town. We wouldn't rent a car here: parking is too much hassle.
+Mykonos is small, but taxis are few and in high demand in summer. Book transfers in advance. Buses connect town to the main beaches, and water taxis run along the south coast from Platis Gialos. In town, walk: cars can't get into the old town. We wouldn't rent a car here: parking is too much hassle. Taxis are scarce in summer, so Christos books private transfers, and can add a farm lunch in the hills.
 
 ### How many days in Mykonos?
 
@@ -81,7 +83,5 @@ Our guide to the best time to visit Greece goes through each month.
 ## Plan your Mykonos trip
 
 Mykonos can be the best or the most frustrating island in Greece, and the difference is almost always in the planning: where you stay, which beach on which day, which tables to book weeks ahead and which tavernas never take bookings at all.
-
-Mykonos moves fast in summer, and rewards anyone who knows it from the inside. Christos can choose the right base for the trip you want, from Mykonos Town to a quiet bay in the north, book a licensed guide on Delos and private transfers on an island where taxis are scarce, and add a farm lunch in the hills. If the wind cancels the Delos boat, someone local swaps your days.
 
 Ready for Mykonos? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

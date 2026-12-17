@@ -45,7 +45,7 @@ Naoussa, on the north coast, is the prettiest village on the island: a little ha
 
 ### Day 3: Lefkes, the Byzantine path and the east coast
 
-Drive up to Lefkes, the old capital, hidden in the hills to keep it safe from pirates. Its marble lanes are among the most beautiful in the Cyclades. From the village, walk down the Byzantine path, an ancient marble-paved trail, to the village of Prodromos, about an hour downhill. Have lunch by the harbour in Piso Livadi, then spend the afternoon at Golden Beach or New Golden Beach, the windsurfing and kitesurfing centre of the island.
+Drive up to Lefkes, the old capital, hidden in the hills to keep it safe from pirates. Its marble lanes are among the most beautiful in the Cyclades. From the village, walk down the Byzantine path, an ancient marble-paved trail, to the village of Prodromos, about an hour downhill. Have lunch by the harbour in Piso Livadi, then spend the afternoon at Golden Beach or New Golden Beach, the windsurfing and kitesurfing centre of the island. Christos can book a guide for the path, with a driver waiting where it ends.
 
 **A local tip:** the Byzantine path is mostly downhill from Lefkes. Arrange a taxi back from Prodromos or have someone drop the car down for you, rather than climbing back up in the midday heat.
 
@@ -53,13 +53,15 @@ Drive up to Lefkes, the old capital, hidden in the hills to keep it safe from pi
 
 ### Day 4: Antiparos
 
-Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten minutes away. It's a smaller, sleepier island with a single village, a handful of beaches and the cave of Antiparos, a deep cavern full of stalactites where visitors have been carving their names since antiquity. Swim at one of the beaches near the village, and have dinner on Antiparos before the last ferry back. For the most memorable day, book a private sail or a rib boat cruise.
+Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten minutes away. It's a smaller, sleepier island with a single village, a handful of beaches and the cave of Antiparos, a deep cavern full of stalactites where visitors have been carving their names since antiquity. Swim at one of the beaches near the village, and have dinner on Antiparos before the last ferry back. For the most memorable day, book a private sail or a rib boat cruise. A day at sea along the coast is the best way there, and if the wind changes your plans, someone local finds a better one.
 
 ## How many days in Paros?
 
 - **3 days:** Parikia, Naoussa and the north, then Lefkes and the east coast.
 - **4 days:** the itinerary above, with Antiparos.
 - **5 to 7 days:** slow down, or add a few days on Naxos, half an hour away by fast ferry. Our guide to Naxos vs Paros compares the two, and our 10-day island hopping itinerary includes both.
+
+Christos can choose a harbour hotel in Naoussa or a village house near Lefkes, and add a tasting at a local winery.
 
 ## Paros travel tips
 
@@ -71,7 +73,5 @@ Take the little ferry from Pounta, on the west coast of Paros, to Antiparos, ten
 ## Plan your Paros trip
 
 Paros is easy to fall for and easy to overfill. The best of it is in the small choices: where to stay, which beach on which wind, which taverna in Naoussa still has a table at 9 pm in August.
-
-Christos can choose a harbour hotel in Naoussa or a village house near Lefkes, book a guide for the Byzantine path with a driver waiting where it ends, and add a day at sea to Antiparos or a tasting at a local winery. If the wind changes your plans, someone local finds a better one.
 
 Ready for Paros? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

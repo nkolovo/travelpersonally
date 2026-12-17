@@ -77,12 +77,12 @@ Waterfalls on your list? Swap Split for three nights in Zadar, with a day at the
 - **A car** is useful inland and for Plitvice, but you won't want one in Split's or Dubrovnik's old towns.
 - **A private driver** for the coast road is the easiest way between Split and Dubrovnik, with time to stop for lunch.
 
+Your planner books the seats and the transfers so every boat meets a car, and if the bora cancels a crossing or the cruise ships crowd Dubrovnik, someone local moves your day.
+
 Our Croatia island hopping guide explains the boats in more detail.
 
 ## Planning your Croatia itinerary
 
 A good Croatia itinerary is less about seeing everything and more about getting the order right, so the boats, the crowds and the weather work for you rather than against you.
-
-Robi can choose hotels for where they are and how they feel, from a room inside Split's palace walls to a terrace above Dubrovnik's old port, line up the guides, skippers and drivers, and add the experiences beyond the standard tour, such as a family winery on Pelješac or peka ordered the day before. And if the bora cancels a crossing or the cruise ships crowd Dubrovnik, someone local moves your day.
 
 Ready to plan your trip? [Tell Robi a little about your Croatia itinerary](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

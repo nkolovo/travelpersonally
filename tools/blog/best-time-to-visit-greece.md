@@ -57,7 +57,7 @@ The short version: go in **late May, June or September** for an island holiday, 
 
 ## Best time to visit the Greek islands
 
-The best time to visit the Greek islands is from late May to early October, when the season is fully open. Most island hotels, beach tavernas and fast ferries run from around Easter to the end of October. Outside those months, many smaller islands go quiet, and some close almost completely.
+The best time to visit the Greek islands is from late May to early October, when the season is fully open. Most island hotels, beach tavernas and fast ferries run from around Easter to the end of October. Outside those months, many smaller islands go quiet, and some close almost completely. Christos picks hotels that suit your dates, and times boat days for calm seas.
 
 **June** is our favourite month for the islands. Days are long, the sea has warmed up, and the summer crowds haven't arrived. **September** is a close second, with the warmest sea of the year and the start of the grape harvest on Santorini. Whether you're choosing between Santorini or Mykonos or somewhere quieter, both months give you the island at its best.
 
@@ -69,7 +69,7 @@ The best time to visit the Greek islands is from late May to early October, when
 
 ## Best time to visit Athens and the ancient sites
 
-For Athens and the ancient sites, the best time to visit Greece is spring (April and May) or autumn (October). You can climb to the Acropolis at midday without suffering, and the walks between sites are a pleasure.
+For Athens and the ancient sites, the best time to visit Greece is spring (April and May) or autumn (October). You can climb to the Acropolis at midday without suffering, and the walks between sites are a pleasure. Christos's guides know which hour each site is quietest.
 
 Summer in Athens is hot. Temperatures above 35°C are common in July and August, and during heatwaves the Acropolis has closed in the early afternoon for safety. If you're in Athens in summer, visit the big sites when they open in the morning and save the afternoon for the air-conditioned museums, like the Acropolis Museum and the National Archaeological Museum.
 
@@ -81,7 +81,7 @@ Winter is underrated in Athens, and Athenians are in no particular hurry to tell
 
 ### Spring: March to May
 
-Spring is green and full of flowers, especially on Crete, the Peloponnese and the larger islands. March is still cool and some island businesses haven't opened. April warms up, and May is one of the best months of the year for walking, sightseeing and a first swim for the brave.
+Spring is green and full of flowers, especially on Crete, the Peloponnese and the larger islands. March is still cool and some island businesses haven't opened. April warms up, and May is one of the best months of the year for walking, sightseeing and a first swim for the brave. Christos can add the seasonal extras, from Easter in a village in spring to a harvest visit in autumn, and tell you when a quieter week is worth a small change of plans.
 
 Greek Easter is the biggest celebration of the year, with candlelit processions on Saturday night, fireworks at midnight and lamb roasting on Sunday. It follows the Orthodox calendar, so it moves each year and often falls a week or more after Western Easter. It's a wonderful time to be in a village, but book early, and expect shops and some sites to close on the holiday days.
 
@@ -104,7 +104,5 @@ For a first trip with Athens and two or three islands, we usually recommend **th
 If you're planning a longer trip, like a two-week trip around the mainland and the islands, start in the cooler places and finish by the sea. In June, for example, spend the first days in Athens and Delphi, then head to the islands as the water warms up. If you'd like to go island hopping, our guide to planning a Greek islands trip has a full 10-day route.
 
 Every month in Greece has its admirers, and most of them are Greek. The right month also depends on where you'll stay and what you love doing.
-
-The right month is only half the answer; the other half is choosing places and plans that suit it. Christos picks hotels for your dates, times boat days for calm seas and site visits for the quietest hour, and can tell you when a quieter week is worth a small change of plans, whether that's a harvest visit in autumn or Easter in a village in spring. If a summer wind cancels a ferry, you'll have someone local to call.
 
 Still deciding when to go? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the right time and the right places. The first conversation is free and there's no commitment.

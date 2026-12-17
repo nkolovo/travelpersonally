@@ -33,15 +33,15 @@ Neither park allows swimming. Krka used to, at Skradinski buk, but swimming has 
 
 ## Walking and boats
 
-**Plitvice** is a walking park, with routes from two to eight hours, a boat across the largest lake and a little panoramic train. **Krka** is easier: a short loop around Skradinski buk, plus boats from Skradin up the river and out to the island monastery of Visovac.
+**Plitvice** is a walking park, with routes from two to eight hours, a boat across the largest lake and a little panoramic train. **Krka** is easier: a short loop around Skradinski buk, plus boats from Skradin up the river and out to the island monastery of Visovac. A guide who knows the quiet routes around the lakes keeps you off the busiest boardwalks.
 
 ## Crowds
 
-Both are busy in July and August, and Plitvice in particular can be crowded on its boardwalks by late morning. Go early, ideally at opening. In summer, book your Plitvice entry time ahead. Krka is quietest in the late afternoon.
+Both are busy in July and August, and Plitvice in particular can be crowded on its boardwalks by late morning. Go early, ideally at opening. In summer, book your Plitvice entry time ahead. Krka is quietest in the late afternoon. Robi books your entry for the quiet hours.
 
 ## Getting there
 
-**Plitvice** is inland, about two hours from Zagreb, an hour and a half from Zadar and about three hours from Split. It's best as a long day out from Zadar, or on the drive between Zagreb and the coast. **Krka** is about an hour from Split and twenty minutes from Šibenik, an easy day trip or a stop on the coast road.
+**Plitvice** is inland, about two hours from Zagreb, an hour and a half from Zadar and about three hours from Split. It's best as a long day out from Zadar, or on the drive between Zagreb and the coast. **Krka** is about an hour from Split and twenty minutes from Šibenik, an easy day trip or a stop on the coast road. A driver who knows the inland roads makes Plitvice an easy day.
 
 **We can arrange this:** a private driver from Zadar to Plitvice for an early guided walk, or a day at Krka with a boat to Visovac and lunch in Skradin.
 
@@ -58,7 +58,5 @@ Both are lovely from April to October. Spring is when the waterfalls are fullest
 ## Which should you choose?
 
 For the most spectacular lakes and a full day of walking, Plitvice. For an easy half day near Split, Krka.
-
-Robi can arrange a driver who knows the inland roads and a guide who knows the quiet routes around the lakes, fit one park or both into your route, and add Visovac by boat and Skradin's risotto at Krka. If a path is closed or the weather turns, someone local changes the plan.
 
 Ready to plan your trip? [Tell Robi a little about it](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

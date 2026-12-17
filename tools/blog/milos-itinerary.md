@@ -42,7 +42,7 @@ Stay in or near Plaka, the island's main village, high on a hill above the bay. 
 
 ### Day 2: a boat to Kleftiko
 
-The west coast of Milos is almost roadless, and the best of it, Kleftiko, can only be reached by boat. It's a cove of white volcanic rock pierced with arches and caves, once a pirates' hideout, now a place to swim through tunnels in water so clear your shadow is on the seabed. Most boat trips leave from Adamas, the port, and spend the whole day sailing round the coast, with lunch on board. Choose a smaller boat if you can.
+The west coast of Milos is almost roadless, and the best of it, Kleftiko, can only be reached by boat. It's a cove of white volcanic rock pierced with arches and caves, once a pirates' hideout, now a place to swim through tunnels in water so clear your shadow is on the seabed. Most boat trips leave from Adamas, the port, and spend the whole day sailing round the coast, with lunch on board. Choose a smaller boat if you can. Christos works with a skipper who still runs small trips, with lunch on board.
 
 **We can arrange this:** a private boat to Kleftiko instead of a shared one, leaving when you like, with lunch on board, and the ferry, car and transfers around it.
 
@@ -62,9 +62,11 @@ The south coast has Milos's best sandy beaches: **Tsigrado**, a tiny cove reache
 - **4 days:** the itinerary above, our favourite for a first visit.
 - **5 to 7 days:** slow down, add a day trip to the nearby island of Kimolos, or a second boat or sea kayaking day.
 
+Christos can find you a room near the sunset in Plaka or a converted boathouse in Klima.
+
 ## Getting to and around Milos
 
-Milos has a small airport with short flights from Athens, and ferries from Piraeus, around 3 to 7 hours depending on the boat, as well as from Santorini, Folegandros and Sifnos in season. You'll want a car or a quad to explore; roads to some beaches are unpaved.
+Milos has a small airport with short flights from Athens, and ferries from Piraeus, around 3 to 7 hours depending on the boat, as well as from Santorini, Folegandros and Sifnos in season. You'll want a car or a quad to explore; roads to some beaches are unpaved. A driver handles the rough roads to the wilder beaches, and since the wind decides the beach, someone local checks the forecast and moves your plans.
 
 **Where to stay:** Plaka and Trypiti for views and village life, Adamas for convenience, Pollonia for a quiet fishing-village feel and good restaurants.
 
@@ -75,7 +77,5 @@ Torn between islands? Our guide to Milos vs Santorini compares the two, and Milo
 ## Plan your Milos trip
 
 Milos is easy to love and surprisingly easy to get wrong: the wrong beach on a windy day, a boat trip that's crowded instead of quiet, a room nowhere near the sunset.
-
-Most of Milos's magic is reached by boat or down a dirt road. Christos can find you a room near the sunset in Plaka or a converted boathouse in Klima, book a skipper who still runs small trips to Kleftiko, with lunch on board, and a driver for the rough roads to the wilder beaches. On Milos the wind decides the beach, so someone local checks the forecast and moves your plans.
 
 Ready for Milos? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

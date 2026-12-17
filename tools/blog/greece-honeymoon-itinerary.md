@@ -36,7 +36,7 @@ planb: Meltemi blowing from the north? Your beaches move to the south coast that
 
 ## Honeymoon in Greece: where to begin
 
-Most honeymoons in Greece start in Athens, because that's where the international flights land. We'd give it two nights. That's enough to see the Acropolis at opening time, eat very well and watch one sunset over the city, without spending your honeymoon in museums. If your flight arrives late, or you'd rather head straight for the sea, one night is fine. Our Athens itinerary has the full two-day plan.
+Most honeymoons in Greece start in Athens, because that's where the international flights land. We'd give it two nights. That's enough to see the Acropolis at opening time, eat very well and watch one sunset over the city, without spending your honeymoon in museums. If your flight arrives late, or you'd rather head straight for the sea, one night is fine. Our Athens itinerary has the full two-day plan. Christos can arrange a private transfer and an Acropolis guide in Athens, so the trip starts effortlessly.
 
 ### Days 1 and 2: Athens
 
@@ -79,10 +79,10 @@ Our guide to the best time to visit Greece goes through it month by month.
 - **Tell the hotel.** Many family-run hotels will quietly leave something in your room. Greeks love a wedding.
 - **Leave days empty.** The best honeymoon days in Greece are the ones where the only decision is which taverna for lunch.
 
+Christos chooses the plunge pool on Santorini and the quiet hotel on Milos for privacy and romance, books a skipper who knows Milos's sea caves, and adds a winery tasting or a dinner on the sand. If the wind cancels a boat day, someone local finds you a better plan, so you never have to.
+
 ## Plan your Greece honeymoon
 
 A honeymoon is the one trip where every detail matters, from the room with the right view to the table at the right time for sunset.
-
-A honeymoon should feel effortless, and that takes someone local looking after the details. Christos can choose the plunge pool on Santorini and the quiet hotel on Milos for privacy and romance, arrange a private transfer and an Acropolis guide in Athens and a skipper who knows Milos's sea caves, and add a winery tasting or a dinner on the sand. If the wind cancels a boat day, someone local finds you a better plan, so you never have to.
 
 Planning your honeymoon? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands and where to stay. The first conversation is free and there's no commitment.

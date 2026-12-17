@@ -47,7 +47,7 @@ The west coast is a string of long sandy beaches with clear, shallow water: Agio
 
 ### Day 3: the mountain villages
 
-This is the day that makes Naxos different. Drive into the mountains to Halki, the old capital, and taste kitron, a liqueur made from citron leaves, at the Vallindras distillery. Continue to Filoti, on the slopes of Mount Zas, and to Apiranthos, a village built entirely in marble, with stone lanes, little museums and tavernas serving local meat and cheese. On the way back, stop at the kouros of Melanes, a marble statue more than five metres long that cracked in the quarry 2,600 years ago and was simply left there.
+This is the day that makes Naxos different. Drive into the mountains to Halki, the old capital, and taste kitron, a liqueur made from citron leaves, at the Vallindras distillery. Continue to Filoti, on the slopes of Mount Zas, and to Apiranthos, a village built entirely in marble, with stone lanes, little museums and tavernas serving local meat and cheese. On the way back, stop at the kouros of Melanes, a marble statue more than five metres long that cracked in the quarry 2,600 years ago and was simply left there. A driver-guide for the villages and Mount Zas makes this day, with a kitron tasting in Halki.
 
 **A local tip:** if you like walking, climb Mount Zas, the highest peak in the Cyclades, from Filoti. Allow about three hours there and back, and start early. For the best of the island without worrying about the roads, plan private island tours or guided hikes.
 
@@ -59,7 +59,7 @@ The south of Naxos is wilder: sand dunes, juniper and cedar forest, and empty co
 
 ### Day 5: a boat to Koufonisia
 
-From Naxos, take a rib boat cruise to the Small Cyclades, a group of tiny islands to the south-east. Koufonisia is the favourite: flat, white, and surrounded by water so clear it looks like a swimming pool. Go for the day, swim at Pori, and have lunch by the harbour. To spend several days around these little islands, see our guide to sailing the Cyclades.
+From Naxos, take a rib boat cruise to the Small Cyclades, a group of tiny islands to the south-east. Koufonisia is the favourite: flat, white, and surrounded by water so clear it looks like a swimming pool. Go for the day, swim at Pori, and have lunch by the harbour. To spend several days around these little islands, see our guide to sailing the Cyclades. Christos works with a skipper for the Small Cyclades, and if the wind keeps the boats in port, someone local swaps your days.
 
 ## Naxos travel guide
 
@@ -70,13 +70,15 @@ From Naxos, take a rib boat cruise to the Small Cyclades, a group of tiny island
 - **Plaka:** a long, quieter beach with a few hotels among the dunes.
 - **The mountain villages:** stay a night or two in Halki or Apiranthos for a very different Naxos.
 
+Christos can choose a beach studio at Plaka, a hotel by the old town or a village house in Halki.
+
 ### The best beaches on Naxos
 
 **Agios Prokopios** and **Agia Anna** for golden sand and calm water. **Plaka** for space. **Mikri Vigla** for kitesurfing and long walks. **Alyko** for wild coves. **Agios Georgios**, right by town, for small children.
 
 ### What to eat on Naxos
 
-Naxos has its own food culture: **graviera** and **arseniko** cheeses, the island's famous **potatoes**, slow-cooked **goat** and **rooster** in the mountain villages, and **kitron** liqueur to finish. Have lunch at least once in a village taverna in the mountains.
+Naxos has its own food culture: **graviera** and **arseniko** cheeses, the island's famous **potatoes**, slow-cooked **goat** and **rooster** in the mountain villages, and **kitron** liqueur to finish. Have lunch at least once in a village taverna in the mountains. Christos can add a cooking class or a visit to a cheesemaker.
 
 ### Getting around Naxos
 
@@ -93,7 +95,5 @@ Late May to June and September are ideal, with warm water and fewer visitors. Ju
 ## Plan your Naxos trip
 
 Naxos is a generous island, but it's big, and the best of it is spread out: the right village to sleep in, the beach the wind won't reach today, the mountain taverna where the owner's mother still does the cooking.
-
-Naxos has more to it than most visitors ever see. Christos can choose a beach studio at Plaka or a village house in Halki, book a driver-guide for the mountain villages and Mount Zas and a skipper for the Small Cyclades, and add a cheesemaker visit or a kitron tasting in Halki. If the wind keeps the boats in port, someone local swaps your days.
 
 Ready for Naxos? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

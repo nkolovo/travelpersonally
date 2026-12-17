@@ -17,7 +17,7 @@ So below are two complete 10 day Greece itineraries, the two our Greece planner,
 
 ## 10 day Greece itinerary 1: Athens and the islands
 
-This first route spends two nights in Athens, then four nights on Naxos and three on Santorini. Two islands rather than three means only two travel days, and long enough on each one to unpack properly.
+This first route spends two nights in Athens, then four nights on Naxos and three on Santorini. Two islands rather than three means only two travel days, and long enough on each one to unpack properly. Christos can match the hotels to you, from a beach hotel on Naxos to a caldera view on Santorini, and add a private boat to Koufonisia.
 
 [[itinerary]]
 title: Athens, Naxos and Santorini
@@ -59,7 +59,7 @@ Thinking of Mykonos instead? Our guide to Santorini vs Mykonos compares the two.
 
 ## 10 day Greece itinerary 2: Athens and the mainland
 
-The second route is a road trip, and the one we wish more people knew about. With more time, our two-week Greece road trip adds the mountains of Zagori and the Ionian coast. The ancient Greeks put their greatest sanctuaries on the mainland, and they were not people who did things by halves. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese.
+The second route is a road trip, and the one we wish more people knew about. With more time, our two-week Greece road trip adds the mountains of Zagori and the Ionian coast. The ancient Greeks put their greatest sanctuaries on the mainland, and they were not people who did things by halves. In ten days, you'll see the Acropolis, the Lion Gate of Mycenae, the theatre of Epidaurus, the birthplace of the Olympic Games, the oracle at Delphi and the monasteries of Meteora. In between are olive groves, mountain villages and the prettiest town in the Peloponnese. Christos lives near Delphi and works with licensed guides at the Acropolis, Mycenae and Delphi, plus a driver for the loop, a tasting in Nemea and a sunset tour of Meteora's monasteries.
 
 [[itinerary]]
 title: Athens and the mainland by car
@@ -136,10 +136,10 @@ You can, as long as you keep it simple. Spend two nights in Athens, then two nig
 - **Domestic flights.** Santorini, Naxos and many other islands have flights to Athens.
 - **When to go.** For the islands route, late May to early October. For the mainland, April to June and September to October, when it's warm but not too hot for ancient sites. Our guide to the best time to visit Greece goes through it month by month.
 
+If the wind cancels a ferry or a road closes, you have someone Greek to call, not a call centre.
+
 ## Is 10 days in Greece enough?
 
 Yes. Ten days in Greece is enough for a rich first trip, as long as you choose islands or mainland and don't try to rush both. You'll see Athens properly and either two islands or the mainland's greatest ancient sites, with time left over for long lunches and late swims. You won't see everything, and that's fine: Greece rather likes to leave a few things for next time, so that you'll come back. Our list of must-see things in Greece has plenty of ideas for the next trip.
-
-Ten days is enough for a great trip, but not enough to spend any of it on the wrong ferry or in the wrong hotel. Christos lives near Delphi and plans these routes every day: a caldera view on Santorini, a beach hotel on Naxos or a stone guesthouse below Meteora, licensed guides at the Acropolis, Mycenae and Delphi, and a skipper who knows the quiet coves. Add a private boat to Koufonisia, a tasting in Nemea or a sunset tour of Meteora's monasteries, and if the wind cancels a ferry, you have someone Greek to call, not a call centre.
 
 Ready to plan your ten days? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

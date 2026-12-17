@@ -29,7 +29,7 @@ Season matters on both islands. Most ferries, beach clubs and seasonal tavernas 
 
 ## Beaches
 
-Mykonos wins on beaches, and it isn't close. Its south coast is a string of golden-sand bays with calm, clear water: Psarou and Platis Gialos for sunbeds and service, Ornos for an easy family swim, and Paradise and Super Paradise if you want music with your sea. Further east, Elia is a stunning, wide, sandy beach. For something quieter, head to Agrari, Lia or Fokos, or to Agios Sostis in the north, where there are no sunbeds at all.
+Mykonos wins on beaches, and it isn't close. Its south coast is a string of golden-sand bays with calm, clear water: Psarou and Platis Gialos for sunbeds and service, Ornos for an easy family swim, and Paradise and Super Paradise if you want music with your sea. Further east, Elia is a stunning, wide, sandy beach. For something quieter, head to Agrari, Lia or Fokos, or to Agios Sostis in the north, where there are no sunbeds at all. On either island a day at sea is a highlight, and private transfers help on two islands where taxis are scarce. If the wind cancels a boat day, someone local finds you a better plan.
 
 Santorini's beaches are dramatic rather than idyllic. Kamari, Perissa and Perivolos are long stretches of black volcanic sand with tavernas and sunbeds along the water. Vlychada, on the south coast, sits under wind-carved pale cliffs that look almost lunar. Red Beach is the famous one, but access is often restricted because of rockfall risk, so we usually suggest seeing it from the path above. The best way to swim on Santorini is from a boat: a caldera cruise stops at the hot springs by the volcano and at coves you can't reach by road.
 
@@ -45,7 +45,7 @@ Santorini's nights are slower. The main event is the sunset, followed by a long 
 
 ## Food and wine
 
-This is where Santorini pulls ahead, and for many of our travellers it decides the whole question.
+This is where Santorini pulls ahead, and for many of our travellers it decides the whole question. Christos can book a winery tour on Santorini or lunch on a family farm on Mykonos.
 
 Santorini's vineyards are among the oldest in Europe, and the volcanic soil protected them from phylloxera, the pest that wiped out most of the continent's old vines. To survive the wind, growers weave the vines low to the ground into baskets called *kouloures*, with the grapes sheltered inside. The star is Assyrtiko: bone-dry, mineral and salty, with enough acidity to stand up to any seafood. Try Nychteri too, a richer, traditionally oak-aged style, and finish with Vinsanto, an amber dessert wine made from grapes dried in the sun. Estate Argyros, Santo Wines and Domaine Sigalas are good places to start, and a tasting at a smaller family winery is often the highlight of the trip.
 
@@ -59,7 +59,7 @@ Mykonos eats well too, just differently. Its signature is *kopanisti*, a peppery
 
 ## How many days in Santorini?
 
-Three to four nights is the sweet spot for Santorini. Two nights feels rushed, because the island's best moments happen slowly: a morning walk, a long lunch, a sunset you don't have to race to.
+Three to four nights is the sweet spot for Santorini. Two nights feels rushed, because the island's best moments happen slowly: a morning walk, a long lunch, a sunset you don't have to race to. Where you stay matters as much as the island: a cave suite in Oia and a family-run guesthouse in Pyrgos make two very different Santorinis.
 
 Here's how we'd use four days:
 
@@ -93,7 +93,5 @@ Choose **[Mykonos](../mykonos-itinerary/)** if beaches come first. Its sandy cov
 Choose **both** if you have a week or more. The two islands are about two hours apart by fast ferry, and three or four nights on each gives you the best of the Cyclades. If you want something calmer still, our guide to Naxos vs Paros covers two of our favourite quieter islands.
 
 Whichever you choose, neither island has ever been accused of being ordinary. The right answer also depends on when you travel, where you stay and how you like to spend your days.
-
-On either island, where you stay matters as much as the island itself: a cave suite in Oia and a family-run guesthouse in Pyrgos make two very different Santorinis. Christos can book licensed guides for Akrotiri or Delos, private transfers on two islands where taxis are scarce, and a winery tour or a farm lunch, and if the wind cancels a boat day, someone local finds you a better plan.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Santorini, your Mykonos, or both. The first conversation is free and there's no commitment.

@@ -76,7 +76,7 @@ Want more time in the cities? Our Croatia itinerary gives Split and Dubrovnik th
 
 ## The wind and the weather
 
-Two winds shape every island hopping trip in Croatia. The **bora** blows from the north-east, cold and gusty, and can stop catamarans and small boats for a day or more, even in summer. The **jugo** blows from the south-east, warm and damp, and brings bigger waves. The **maestral** is the friendly one, a light afternoon breeze in summer that sailors love.
+Two winds shape every island hopping trip in Croatia. The **bora** blows from the north-east, cold and gusty, and can stop catamarans and small boats for a day or more, even in summer. The **jugo** blows from the south-east, warm and damp, and brings bigger waves. The **maestral** is the friendly one, a light afternoon breeze in summer that sailors love. When the bora cancels a catamaran, Robi already has a plan B: a later boat, a car ferry, or a skipper who knows which anchorage is sheltered.
 
 
 ## When to island hop in Croatia
@@ -86,7 +86,5 @@ June and September are ideal: the boats are running, the sea is warm and the har
 ## Planning your island hopping trip
 
 The best Croatia island hopping trip is the one built around you: how many islands, how fast and how you like to travel between them.
-
-Island hopping is all logistics, and the logistics change every season. Robi works with skippers who know which anchorage is sheltered when the wind turns, can add the experiences beyond the standard tour, such as the Blue Cave at the quiet hour or a konoba that only takes guests who arrive by sea, and chooses catamarans, a private boat or a week under sail around your pace and your budget. If the bora cancels the catamaran, there's already a plan B.
 
 Ready to plan your islands? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

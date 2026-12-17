@@ -25,7 +25,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 ## History and towns
 
-**Rhodes** Old Town is a UNESCO World Heritage Site and a real walled medieval city, where people still live: the Street of the Knights, the Palace of the Grand Master, Ottoman mosques and lanes of pebble mosaics, all inside four kilometres of walls. **Lindos**, an hour south, is a white village below an ancient acropolis on a cliff above the sea. **Crete** has the palace of Knossos and the Minoans, Europe's oldest civilisation, the Heraklion Archaeological Museum, and the Venetian harbours of Chania and Rethymno.
+**Rhodes** Old Town is a UNESCO World Heritage Site and a real walled medieval city, where people still live: the Street of the Knights, the Palace of the Grand Master, Ottoman mosques and lanes of pebble mosaics, all inside four kilometres of walls. **Lindos**, an hour south, is a white village below an ancient acropolis on a cliff above the sea. **Crete** has the palace of Knossos and the Minoans, Europe's oldest civilisation, the Heraklion Archaeological Museum, and the Venetian harbours of Chania and Rethymno. Guides bring the Knights' city or the Minoans to life, and Christos can find a boutique hotel inside the Rhodes walls.
 
 **Our verdict:** Rhodes for medieval history, Crete for ancient. Both are excellent.
 
@@ -37,7 +37,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 ## Landscape and activities
 
-**Crete** has mountains over 2,400 metres, the Samaria Gorge and hundreds of hiking trails, mountain villages and plateaus. **Rhodes** is greener than you might expect, with the Valley of the Butterflies, wooded hills and little inland villages, but it's smaller and gentler.
+**Crete** has mountains over 2,400 metres, the Samaria Gorge and hundreds of hiking trails, mountain villages and plateaus. **Rhodes** is greener than you might expect, with the Valley of the Butterflies, wooded hills and little inland villages, but it's smaller and gentler. A driver makes Crete's long mountain roads easy, and Christos can add a cooking class or a family winery.
 
 **Our verdict:** Crete for hikers and road-trippers.
 
@@ -49,7 +49,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 ## Island hopping
 
-**Rhodes** is the hub of the Dodecanese, with ferries to Symi, an hour or so away with its harbour of colourful neoclassical houses, and to Kos, Kalymnos, Tilos and more. To see several of them by yacht, read our guide to sailing the Dodecanese. **Crete** is more of a destination in itself; Santorini is about two hours away by fast ferry in season.
+**Rhodes** is the hub of the Dodecanese, with ferries to Symi, an hour or so away with its harbour of colourful neoclassical houses, and to Kos, Kalymnos, Tilos and more. To see several of them by yacht, read our guide to sailing the Dodecanese. **Crete** is more of a destination in itself; Santorini is about two hours away by fast ferry in season. A day at sea to Symi or Balos is easy to add, and if the weather changes your plans, you'll have someone Greek to call.
 
 **Our verdict:** Rhodes for hopping to small islands, Crete for staying put.
 
@@ -72,7 +72,5 @@ Both have international airports with direct flights from much of Europe in summ
 Our guides to Crete vs Santorini and Corfu vs Crete compare Crete with other favourites.
 
 **A local tip:** on Rhodes, stay a few nights inside the Old Town walls. Once the day visitors leave, its lanes and squares are some of the most atmospheric places in Greece.
-
-Both islands reward a planner who knows where to stay and what's worth the drive. Christos can find you a boutique hotel inside the Rhodes walls or a village house in the Cretan mountains, book guides for the Knights' city or the Minoans and a driver for Crete's long mountain roads, and add a day at sea to Symi or Balos. If the weather changes your plans, you'll have someone Greek to call.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Rhodes, Crete or both. The first conversation is free and there's no commitment.

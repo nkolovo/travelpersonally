@@ -11,7 +11,7 @@ This guide covers how to plan your Greek islands trip, which islands suit friend
 
 ## How to plan a Greek islands trip
 
-The golden rule of a Greek islands trip: **fewer islands, longer stays.** Every ferry day costs you half a day of packing, checking out, waiting and checking in. For most trips, we suggest no more than one island for every three nights.
+The golden rule of a Greek islands trip: **fewer islands, longer stays.** Every ferry day costs you half a day of packing, checking out, waiting and checking in. For most trips, we suggest no more than one island for every three nights. Booking sites can show you a thousand rooms, but they can't tell you which beach fills up in August, which boat operator is good with children, or which guide makes Delos come alive. Christos matches the hotel to you, not the photos.
 
 A few other things to decide early:
 
@@ -73,7 +73,7 @@ The best choice depends on the kind of romance you have in mind. A honeymoon wit
 
 ## Greek island hopping itinerary: 10 days
 
-This is the 10-day route we recommend most often for a first Greek islands trip. It combines Athens with three islands that each feel different, in a straight line with short ferry hops.
+This is the 10-day route we recommend most often for a first Greek islands trip. It combines Athens with three islands that each feel different, in a straight line with short ferry hops. Christos can swap a crowded excursion for a private boat, a cooking lesson or a small winery.
 
 [[itinerary]]
 title: Athens and three Cycladic islands
@@ -144,10 +144,10 @@ With only a week, drop one stop. Spend one night in Athens, then three nights on
 - **On the islands.** On the bigger islands, a rental car makes a huge difference. On the smaller ones, local buses, taxis and boats may be enough. For mountain villages, wineries and ancient sites, a private driver is often the easiest way.
 - **Private transfers.** Don't underestimate a driver waiting at the port. After a ferry, with luggage or children, it makes the day much easier, especially where taxis are hard to find.
 
+Ferries run late and the wind cancels boat trips, so you'll have someone local to call, for a new plan or simply a good dinner nearby.
+
 ## Planning your trip
 
 The islands have been welcoming sailors for three thousand years and are in no hurry to change their habits for anyone's schedule. A good Greek islands trip comes down to the details: which ferry to take, which side of the island to stay on, which beach suits the children, which day to leave room for the wind. Our Greece planner, Christos, is Greek and plans island routes every day, from the classic Cyclades loop to quieter combinations most visitors never think of. If you also want to see the mainland, our two-week Greece itinerary adds Delphi and Meteora, and our 10 day Greece trip guide has a mainland road trip too.
-
-Booking sites can show you a thousand rooms, but they can't tell you which beach fills up in August, which boat operator is good with children, or which guide makes Delos come alive rather than reciting dates. Christos matches the hotel to you, not the photos, works with guides, drivers and skippers built up over years, and can swap a crowded excursion for a private boat, a cooking lesson or a small winery. Ferries run late and the wind cancels boat trips, so you'll have someone local to call, for a new plan or simply a good dinner nearby.
 
 Ready to start? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route, your islands, your hotels and the experiences that might suit you best. The first conversation is free and there's no commitment.

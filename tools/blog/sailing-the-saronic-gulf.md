@@ -29,7 +29,7 @@ The mainland coast adds another dimension, with Epidaurus, Nafplio, Mycenae and 
 
 ### Aegina: ancient temples and pistachio orchards
 
-Aegina is one of the most attractive islands in the Saronic Gulf and an excellent first stop when sailing from Athens.
+Aegina is one of the most attractive islands in the Saronic Gulf and an excellent first stop when sailing from Athens. A private driver and an archaeological guide from a suitable port to Mycenae or Epidaurus can turn an ordinary sailing stop into a memorable one.
 
 Its main town has a pleasant waterfront, traditional cafés, seafood restaurants and a lively local market.
 
@@ -113,7 +113,7 @@ The town also provides a convenient base for excursions to Mycenae, Tiryns and t
 
 ## A suggested 7-day sailing holiday in the Saronic Gulf
 
-*Starting from Athens · Aegina, Poros, Hydra, Spetses and Epidaurus*
+*Starting from Athens · Aegina, Poros, Hydra, Spetses and Epidaurus* A local planner can choose the right boat and harbours for your excursions ashore, and a hotel in Athens or Nafplio before or after.
 
 - **Day 1: Athens to Aegina.** Board your yacht and sail towards Aegina. Explore the harbour and enjoy dinner overlooking the sea.
 - **Day 2: Aegina.** Visit the Temple of Aphaia with a private archaeological guide, followed by a pistachio tasting and lunch in Perdika.
@@ -129,12 +129,10 @@ An alternative itinerary can include Nafplio and Mycenae, although this requires
 
 ## When to sail the Saronic and Argolic Gulfs
 
-The sailing season is particularly long, generally extending from April through October. May, June, September and October are excellent months, with pleasant temperatures and fewer visitors.
+The sailing season is particularly long, generally extending from April through October. May, June, September and October are excellent months, with pleasant temperatures and fewer visitors. Having someone available during the holiday to coordinate changes, transport and reservations lets you enjoy the journey.
 
 The region is relatively sheltered from the strong northerly winds that affect much of the Aegean, unlike sailing the Cyclades in high summer, although local weather conditions still need to be considered. Its convenient location, shorter passages and variety of sheltered harbours make it one of the best sailing areas in Greece for beginners and families. For the rest of the year, see our guide to the best time to visit Greece.
 
 ## Plan your Saronic sailing holiday
-
-This region is particularly rewarding when sailing and cultural exploration are planned together. A local planner can choose the right boat and the right harbours for your excursions ashore, such as a private driver and an archaeological guide to Mycenae or Epidaurus, with a hotel in Athens or Nafplio before or after the charter. Having someone available during the holiday to coordinate changes, transport and reservations lets you enjoy the journey without worrying about the details.
 
 Ready to sail through Greek history? [Tell Christos about your sailing plans](https://travelpersonally.com/greece/#start) and we'll help you combine beautiful sailing routes with the archaeological treasures, historic towns and local experiences of the Saronic and Argolic Gulfs. The first conversation is free, and there is no commitment.

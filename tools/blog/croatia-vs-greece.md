@@ -25,7 +25,7 @@ Best for ancient sites, sandy beaches, island hopping and a longer season.
 
 ## Islands
 
-**Croatia's** islands are close together and close to the mainland, green with pine and olive, and mostly rocky. They're perfect for sailing: you can hop between several in a day. **Greece** has many more islands, spread across several seas and with very different characters, from the white villages of the Cyclades to the green Ionian islands and the mountains of Crete. Ferries are longer, but the choice is bigger.
+**Croatia's** islands are close together and close to the mainland, green with pine and olive, and mostly rocky. They're perfect for sailing: you can hop between several in a day. **Greece** has many more islands, spread across several seas and with very different characters, from the white villages of the Cyclades to the green Ionian islands and the mountains of Crete. Ferries are longer, but the choice is bigger. We plan both, so we choose the stay for you: a stone house on a Croatian island with one of Robi's skippers for the coves, or a caldera view on Santorini with Christos's guides on hand.
 
 ## Beaches
 
@@ -37,13 +37,13 @@ Best for ancient sites, sandy beaches, island hopping and a longer season.
 
 ## Food and wine
 
-Both are excellent. **Greece** has tavernas, mezze, grilled fish and island cheeses. **Croatia** has seafood, black risotto, peka, Istrian truffles and Ston oysters. Both make wine worth discovering: Assyrtiko in Greece, Plavac Mali and Pošip in Croatia.
+Both are excellent. **Greece** has tavernas, mezze, grilled fish and island cheeses. **Croatia** has seafood, black risotto, peka, Istrian truffles and Ston oysters. Both make wine worth discovering: Assyrtiko in Greece, Plavac Mali and Pošip in Croatia. Either planner can take you to a family cellar on Pelješac or a village taverna on Naxos.
 
 **We can arrange this:** a sailing week with a skipper in Croatia, or island hopping with private transfers in Greece, and family-run wineries in both.
 
 ## Getting around
 
-**Croatia** is compact. You can drive the coast from Split to Dubrovnik in a few hours, and the islands are short boat rides away. **Greece** is bigger, and island hopping means longer ferries and sometimes flights. You see more variety, but you spend more time getting there.
+**Croatia** is compact. You can drive the coast from Split to Dubrovnik in a few hours, and the islands are short boat rides away. **Greece** is bigger, and island hopping means longer ferries and sometimes flights. You see more variety, but you spend more time getting there. In both countries, a local planner a message away matters most on the day the wind changes the ferries.
 
 ## Crowds and season
 
@@ -58,7 +58,5 @@ Both are busy in July and August. **Croatia's** season is a little shorter: many
 ## Which should you choose?
 
 For sailing, short distances and medieval towns, Croatia. For ancient history, sandy beaches and a longer season, Greece. Or, with two weeks, both.
-
-We plan both, so we can tell you honestly which suits you, and plan either one with someone local: in Croatia, a stone house on an island, Robi's skippers and a family cellar on Pelješac; in Greece, a caldera view on Santorini, Christos's guides and a village taverna on Naxos. Whichever you choose, your planner is a message away while you travel.
 
 Ready to decide? [Tell Robi a little about your Croatia trip](https://travelpersonally.com/croatia/#start), or [ask Christos about Greece](https://travelpersonally.com/greece/#start). The first conversation is free and there's no commitment.

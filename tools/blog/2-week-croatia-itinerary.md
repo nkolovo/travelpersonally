@@ -73,7 +73,7 @@ Korčula is the calmer island, with a walled old town laid out like a fishbone a
 
 ### Days 10 to 14: Dubrovnik
 
-From Korčula, cross to the Pelješac peninsula, stop for oysters in Ston, and drive on to Dubrovnik. Walk the city walls early, swim on Lokrum, spend a day on the car-free Elafiti islands, and take the cable car up Mount Srđ for sunset. With four nights, you also have time for Cavtat down the coast, or the Bay of Kotor in Montenegro.
+From Korčula, cross to the Pelješac peninsula, stop for oysters in Ston, and drive on to Dubrovnik. Walk the city walls early, swim on Lokrum, spend a day on the car-free Elafiti islands, and take the cable car up Mount Srđ for sunset. With four nights, you also have time for Cavtat down the coast, or the Bay of Kotor in Montenegro. Robi plans your walls morning around the cruise ship calendar, and can book a skipper for the Elafiti day.
 
 **We can arrange this:** a private driver for Plitvice and the drive from Zadar to Split via Krka, a guide for Diocletian's Palace, a skipper for the Hvar boat day, and a winery lunch on Pelješac.
 
@@ -85,12 +85,10 @@ Flying into Zagreb? It's a relaxed, green capital of Austro-Hungarian squares, a
 
 ## Is 2 weeks in Croatia enough?
 
-Yes. Two weeks is enough to see Croatia's highlights at a comfortable pace, from the lakes to the islands and Dubrovnik. If you only have a week, our Croatia itinerary focuses on the coast from Split to Dubrovnik.
+Yes. Two weeks is enough to see Croatia's highlights at a comfortable pace, from the lakes to the islands and Dubrovnik. If you only have a week, our Croatia itinerary focuses on the coast from Split to Dubrovnik. And if a ferry is cancelled by the wind, someone in Croatia already has the next boat or a driver lined up.
 
 ## Planning your two weeks in Croatia
 
 The best 2 week Croatia itinerary is the one built around your pace and your interests, with the boats, the drives and the crowds timed in your favour.
-
-Robi can choose the right hotel in each base, from a stone house on Korčula to a terrace above Dubrovnik's old port, line up the drivers, skippers and guides, and build the fourteen days around what you love, with more islands or more inland. And if a ferry is cancelled by the wind, someone in Croatia already has the next boat or a driver lined up.
 
 Ready to plan your two weeks? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

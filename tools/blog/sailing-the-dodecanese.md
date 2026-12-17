@@ -31,7 +31,7 @@ The sailing conditions vary considerably across the archipelago. Summer winds ar
 
 ### Rhodes: medieval grandeur and ancient civilisation
 
-Rhodes is the largest and most internationally known island of the Dodecanese, and a wonderful place to begin or end a sailing holiday.
+Rhodes is the largest and most internationally known island of the Dodecanese, and a wonderful place to begin or end a sailing holiday. A local planner can arrange specialist guides for the medieval city of Rhodes, the sponge-diving tradition of Kalymnos or the volcano on Nisyros.
 
 Its medieval old town is one of the best-preserved fortified towns in Europe and a UNESCO World Heritage Site. Walking through its cobbled streets is like stepping back into the age of the Knights of St John. The Palace of the Grand Master, the Street of the Knights and the imposing medieval fortifications are among its principal attractions.
 
@@ -129,7 +129,7 @@ These are the islands where a yacht becomes especially valuable. You can spend t
 
 ## A suggested 10-day sailing holiday in the Dodecanese
 
-*Starting from Rhodes or Kos · Rhodes, Symi, Tilos, Nisyros, Kos, Kalymnos, Leros and Patmos*
+*Starting from Rhodes or Kos · Rhodes, Symi, Tilos, Nisyros, Kos, Kalymnos, Leros and Patmos* A local planner can recommend the right starting point and boat, with a hotel inside the walls of Rhodes for the night before.
 
 The Dodecanese are spread over a considerable area, so a ten-day itinerary requires careful planning. The following route is an ambitious option, with the exact passages and overnight stops determined by weather, sailing experience and the yacht's capabilities.
 
@@ -150,14 +150,12 @@ This route is best suited to a longer charter and an experienced skipper. It is 
 
 ## When to sail the Dodecanese
 
-One of the great advantages of the Dodecanese is its long sailing season. The principal season generally runs from May through October, with particularly attractive conditions in June, September and October.
+One of the great advantages of the Dodecanese is its long sailing season. The principal season generally runs from May through October, with particularly attractive conditions in June, September and October. Having someone available on land is valuable if the weather requires a change of itinerary, or you need help with transport or reservations.
 
 September and early October are especially appealing. The sea remains warm, the summer crowds have diminished and the islands often return to a more relaxed rhythm.
 
 Summer winds are generally northerly, although their strength and direction vary across the region. Some passages can be exposed, and the longer distances between islands require sensible route planning. A knowledgeable local skipper is particularly valuable when navigating the more open stretches of the south-eastern Aegean. Our guide to the best time to visit Greece has the weather month by month.
 
 ## Plan your Dodecanese sailing holiday
-
-A local planner can recommend the right starting point, route and boat, with a hotel inside the walls of Rhodes for the night before, and arrange specialist guides for the medieval city, the sponge-diving tradition of Kalymnos or the volcano on Nisyros. Having someone available on land throughout the trip is valuable if the weather requires a change of itinerary, or you need help with transport, reservations or excursions.
 
 Ready to discover the Dodecanese? [Tell Christos about your sailing holiday](https://travelpersonally.com/greece/#start) and we'll help you design a journey that combines the right yacht, the right sailing route and the experiences that best suit your interests. The first conversation is free, and there is no commitment.

@@ -57,22 +57,20 @@ September is the other sweet spot, and for swimmers it's the best month of the y
 
 ## Croatia in summer: July and August
 
-July and August are hot, lively and busy. The sea is at its warmest, the beach bars and festivals are in full swing, and every boat is running. It's also when Dubrovnik is at its most crowded, Hvar's harbour is full of yachts, and hotels charge their highest prices. If you travel in summer, book early, stay somewhere with a pool or a beach, and see the famous sights first thing in the morning. Torn between Croatia and Greece for a summer trip? Our guide to Croatia vs Greece compares them.
+July and August are hot, lively and busy. The sea is at its warmest, the beach bars and festivals are in full swing, and every boat is running. It's also when Dubrovnik is at its most crowded, Hvar's harbour is full of yachts, and hotels charge their highest prices. If you travel in summer, book early, stay somewhere with a pool or a beach, and see the famous sights first thing in the morning. Torn between Croatia and Greece for a summer trip? Our guide to Croatia vs Greece compares them. In August, Robi looks for hotels with shade, a pool and a quiet terrace, and books skippers who know where to anchor when the wind turns.
 
 ## Croatia in spring and autumn
 
-April and October are quiet, mild and good for walking, food and wine. In April, the coast is green and the old towns are calm, but the sea is still cold. In October, the sea is warm for a while yet and the countryside is busy with the olive and grape harvest. Both months are ideal for Zagreb, Istria and Plitvice.
+April and October are quiet, mild and good for walking, food and wine. In April, the coast is green and the old towns are calm, but the sea is still cold. In October, the sea is warm for a while yet and the countryside is busy with the olive and grape harvest. Both months are ideal for Zagreb, Istria and Plitvice. Robi chooses the hotels that are actually open in May and October, and in September can add a day at the grape harvest with a family winery.
 
 ## Croatia in winter
 
-From November to March, the coast is quiet and the islands mostly sleep. Many hotels and restaurants close, and ferries run less often. But Zagreb's Advent market is one of the best in Europe, Plitvice is beautiful under snow, and Dubrovnik and Split are mild, empty and very local. It's a good time for a city break, not for a beach trip.
+From November to March, the coast is quiet and the islands mostly sleep. Many hotels and restaurants close, and ferries run less often. But Zagreb's Advent market is one of the best in Europe, Plitvice is beautiful under snow, and Dubrovnik and Split are mild, empty and very local. It's a good time for a city break, not for a beach trip. If the bora cancels a ferry, at any time of year, someone local moves your day.
 
 **We can arrange this:** a sailing week with a skipper in June or September, a harvest day at a family winery on Pelješac, or a quiet winter trip with a guide for Dubrovnik and Plitvice in the snow.
 
 ## So when should you go?
 
 For most travellers, the best time to visit Croatia is late May to mid-June, or September. Come in July and August for warm water and a lively coast, and in April or October for calm towns, walking and food.
-
-Whichever month you choose, Robi plans around it: in May and October, hotels that are actually open, and in August, ones with shade, a pool and a quiet terrace. Robi also knows when the extras are at their best, from the grape harvest in September to Plitvice when the waterfalls are fullest, and if the bora cancels a ferry, someone local moves your day.
 
 Ready to plan your trip? [Tell Robi when you'd like to go](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

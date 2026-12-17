@@ -25,7 +25,7 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 ## Views and landscape
 
-**Santorini** is one of the great views on earth: a ring of cliffs around a flooded volcano, with white villages balanced along the top. Every hotel terrace, restaurant and footpath looks out over it.
+**Santorini** is one of the great views on earth: a ring of cliffs around a flooded volcano, with white villages balanced along the top. Every hotel terrace, restaurant and footpath looks out over it. Christos can choose a caldera hotel on Santorini that deserves the splurge, or a quiet room by the sea in Pollonia or Klima.
 
 **Milos** is volcanic too, but its drama is at sea level: rocks in white, red, yellow and purple, sea caves and arches, little fishing villages with boathouses painted in bright colours. It doesn't have one big view. It has dozens of small ones.
 
@@ -33,7 +33,7 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 ## Beaches and swimming
 
-**Milos** wins, and it isn't close. It has more than seventy beaches: the lunar rocks of Sarakiniko, the sea caves of Kleftiko (by boat only), the cliff-ringed cove of Tsigrado, the long red-cliffed beach of Firiplaka. **Santorini**'s beaches are black and red volcanic sand and pebbles: interesting, but most visitors don't come for them.
+**Milos** wins, and it isn't close. It has more than seventy beaches: the lunar rocks of Sarakiniko, the sea caves of Kleftiko (by boat only), the cliff-ringed cove of Tsigrado, the long red-cliffed beach of Firiplaka. **Santorini**'s beaches are black and red volcanic sand and pebbles: interesting, but most visitors don't come for them. A skipper who still runs small trips to Kleftiko shows you the sea caves.
 
 **Our verdict:** Milos, easily.
 
@@ -47,7 +47,7 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 ## Food, wine and evenings
 
-**Santorini** has more fine-dining restaurants, cocktail bars with caldera views, and excellent wineries. **Milos** is simpler: fish tavernas by the water in Pollonia and Klima, village restaurants in Plaka, and a few relaxed bars. Neither is a party island. Milos does have a long history of winemaking, and a few great local wineries keep true to the tradition.
+**Santorini** has more fine-dining restaurants, cocktail bars with caldera views, and excellent wineries. **Milos** is simpler: fish tavernas by the water in Pollonia and Klima, village restaurants in Plaka, and a few relaxed bars. Neither is a party island. Milos does have a long history of winemaking, and a few great local wineries keep true to the tradition. Christos can book a tour of Santorini's volcanic vineyards or a licensed guide for Akrotiri, and if the wind cancels a boat day, find a better plan and a good table for dinner.
 
 **Our verdict:** a draw, kind of. Santorini for a special night out, Milos for long, easy dinners.
 
@@ -74,7 +74,5 @@ Comparing more islands? See our guide to Crete vs Santorini.
 ## Which should you choose?
 
 Santorini gives you the view you came for. Milos gives you the days you didn't know you wanted.
-
-Both islands are best with someone who knows them. Christos can choose a caldera hotel on Santorini that deserves the splurge, or a quiet room by the sea in Pollonia or Klima, book a skipper for Kleftiko and a licensed guide for Akrotiri, and add a sail around the caldera at dusk. If the wind cancels a boat day, someone local finds a better plan, and a good table for dinner.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Milos, Santorini, or both. The first conversation is free and there's no commitment.

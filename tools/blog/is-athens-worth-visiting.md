@@ -13,7 +13,7 @@ What it also has is the Acropolis, which is worth crossing the world for on its 
 
 ### The Acropolis, and everything around it
 
-The Parthenon is one of the most famous structures on earth, and seeing it in person, on its rock above the city, is still astonishing after 2,400 years. Around it is a whole ancient city you can walk through: the Ancient Agora where Socrates argued with anyone who'd stand still, the Temple of Olympian Zeus, Hadrian's Library, the Roman Agora and the theatre of Dionysus, where theatre was born. The Acropolis Museum, at the foot of the hill, is one of the best museums in the world.
+The Parthenon is one of the most famous structures on earth, and seeing it in person, on its rock above the city, is still astonishing after 2,400 years. Around it is a whole ancient city you can walk through: the Ancient Agora where Socrates argued with anyone who'd stand still, the Temple of Olympian Zeus, Hadrian's Library, the Roman Agora and the theatre of Dionysus, where theatre was born. The Acropolis Museum, at the foot of the hill, is one of the best museums in the world. A licensed guide turns the Acropolis from a ruin into a story.
 
 ### The food
 
@@ -36,6 +36,8 @@ Athens is a coastal city, which many visitors forget. The Athens Riviera, with i
 - **The crowds at the Acropolis.** In summer, the Acropolis is very busy. Book a private tour in advance and take the first slot of the day.
 - **Pickpockets.** As in any big city, watch your bag on the metro and in crowded places like Monastiraki.
 
+If the heat closes a site early or a strike hits the metro, you'll have someone Greek to call.
+
 ## Who might skip Athens?
 
 If you've been before, have only a week, and want nothing but beaches, you can fly straight to an island. Santorini, Mykonos, Crete, Rhodes, Corfu and many others have direct international flights in summer. But for a first trip to Greece, we'd always include at least a day or two. You can't really understand Greece without seeing where it started.
@@ -46,6 +48,8 @@ If you've been before, have only a week, and want nothing but beaches, you can f
 - **2 days:** our recommendation for most travellers. Add the Ancient Agora, the Central Market and the neighbourhoods. Our Athens itinerary has the full plan.
 - **3 to 5 days:** add day trips to Sounion, Delphi or Hydra, and more time to eat and wander.
 
+Christos can choose a neighbourhood that makes the city feel friendly, ideally with an Acropolis view from the roof, and add a food walk through the Central Market or a rooftop for sunset.
+
 ## Athens vs the islands, or Athens and the islands?
 
 Most of our travellers do both: two days in Athens, then the islands. Athens is the main ferry port and the hub for domestic flights, so it fits naturally at the start or end of a trip. Our guides to Athens vs Santorini and Athens vs Thessaloniki compare it with the alternatives.
@@ -53,7 +57,5 @@ Most of our travellers do both: two days in Athens, then the islands. Athens is 
 ## So, is Athens worth visiting?
 
 Yes. Not as a quick stop between the airport and the port, but as a place in its own right, for at least two days. Arrive with an open mind and good walking shoes, see the Acropolis at dawn, eat lunch at the market, find a rooftop at sunset, and let Athens do what it has been doing to visitors for three thousand years, which is to win them over gradually and then refuse to let them go.
-
-Athens wins people over gradually, and it helps to have someone who knows the city show you where to start. Christos can choose a neighbourhood that makes the city feel friendly, ideally with an Acropolis view from the roof, book a licensed guide who turns the Acropolis from a ruin into a story, and add a food walk through the Central Market or a rooftop for sunset. If the heat closes a site early or a strike hits the metro, you'll have someone Greek to call.
 
 Thinking about Athens? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days in the city and beyond. The first conversation is free and there's no commitment.

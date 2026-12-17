@@ -25,13 +25,13 @@ Best for couples, families, wine and a quieter old town.
 
 ## The towns
 
-**Hvar town** wraps around a harbour below a Spanish fortress, with a big Venetian square, a cathedral and an arsenal. It's beautiful by day and busy by night. Hvar also has **Stari Grad**, one of the oldest towns in Europe, and the fishing village of **Jelsa**, both much quieter.
+**Hvar town** wraps around a harbour below a Spanish fortress, with a big Venetian square, a cathedral and an arsenal. It's beautiful by day and busy by night. Hvar also has **Stari Grad**, one of the oldest towns in Europe, and the fishing village of **Jelsa**, both much quieter. Robi can find you a quiet bay outside Hvar town or a stone house inside Korčula's walls.
 
 **Korčula town** is a miniature walled city on a small peninsula, with streets laid out like a fishbone to let in the summer breeze and keep out the winter wind. Korčula claims Marco Polo as a son, a claim the Venetians dispute, and puts on the Moreška sword dance in summer.
 
 ## Beaches and swimming
 
-Neither island is famous for sand. **Hvar** has the **Pakleni islands** just off the harbour, with pine-shaded coves and beach clubs reached by water taxi, plus quiet bays on the south coast. **Korčula** has some of the few sandy beaches in Dalmatia near **Lumbarda**, and coves all along the island reached by small boat.
+Neither island is famous for sand. **Hvar** has the **Pakleni islands** just off the harbour, with pine-shaded coves and beach clubs reached by water taxi, plus quiet bays on the south coast. **Korčula** has some of the few sandy beaches in Dalmatia near **Lumbarda**, and coves all along the island reached by small boat. A skipper for the Pakleni islands reaches coves that only boats can.
 
 ## Nightlife
 
@@ -39,7 +39,7 @@ Neither island is famous for sand. **Hvar** has the **Pakleni islands** just off
 
 ## Food and wine
 
-Both are wine islands. **Hvar** grows Plavac Mali and Bogdanjuša and has the UNESCO-listed Stari Grad Plain, farmed since the ancient Greeks. **Korčula** is home to Pošip and to Grk, a rare white grown in the sandy soil of Lumbarda. Korčula is also next to the **Pelješac** peninsula, with its red wines and the oysters of Ston.
+Both are wine islands. **Hvar** grows Plavac Mali and Bogdanjuša and has the UNESCO-listed Stari Grad Plain, farmed since the ancient Greeks. **Korčula** is home to Pošip and to Grk, a rare white grown in the sandy soil of Lumbarda. Korčula is also next to the **Pelješac** peninsula, with its red wines and the oysters of Ston. Robi can arrange a Grk tasting in Lumbarda, or a night at the Moreška sword dance.
 
 **We can arrange this:** a private boat to the Pakleni islands from Hvar, a tasting in a family cellar in Lumbarda, and a day on Pelješac with oysters in Ston.
 
@@ -49,7 +49,7 @@ Both are wine islands. **Hvar** grows Plavac Mali and Bogdanjuša and has the UN
 
 ## Getting there
 
-**Hvar** is about an hour from Split by catamaran. **Korčula** is a little further, about two to three hours from Split, and about two hours from Dubrovnik by catamaran or road via Pelješac. That makes Korčula the natural last island before Dubrovnik.
+**Hvar** is about an hour from Split by catamaran. **Korčula** is a little further, about two to three hours from Split, and about two hours from Dubrovnik by catamaran or road via Pelješac. That makes Korčula the natural last island before Dubrovnik. If the wind cancels the catamaran, someone local has a boat or a driver ready.
 
 ## How to choose
 
@@ -60,7 +60,5 @@ Both are wine islands. **Hvar** grows Plavac Mali and Bogdanjuša and has the UN
 ## Which should you choose?
 
 For nightlife and boat days, Hvar. For a calm, beautiful island with wine and history, Korčula. With time, both.
-
-Robi can choose the right base on either island, from a quiet bay outside Hvar town to a stone house in Korčula's old town, book a skipper for the Pakleni islands, a Grk tasting in Lumbarda or a night at the Moreška sword dance, and keep a boat or a driver ready if the wind cancels the catamaran.
 
 Ready to choose? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

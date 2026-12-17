@@ -29,7 +29,7 @@ A tiny village on a narrow isthmus, joined to a headland crowned by a Venetian f
 
 ### 5. Spend an evening in Fiskardo
 
-The prettiest village on the island and one of the few that survived the earthquake: pastel Venetian houses around a harbour full of yachts. Come for dinner and stay for the people-watching. Walk out to the lighthouse and the ruined Norman church on the point. Arriving by boat? Fiskardo is a favourite stop when sailing the Ionian Islands.
+The prettiest village on the island and one of the few that survived the earthquake: pastel Venetian houses around a harbour full of yachts. Come for dinner and stay for the people-watching. Walk out to the lighthouse and the ruined Norman church on the point. Arriving by boat? Fiskardo is a favourite stop when sailing the Ionian Islands. Christos can find you a small hotel here, or a villa above Myrtos.
 
 ### 6. Swim at Antisamos
 
@@ -37,7 +37,7 @@ A bay of white pebbles below green hills near Sami, used as a location in *Capta
 
 ### 7. Take a boat to Ithaca
 
-Odysseus's island is a short ferry ride from Sami, and very different in mood: smaller, quieter and greener. Drive up to the mountain villages and have lunch in Kioni or Vathy. If you have a boat licence, or a skipper, sail across instead.
+Odysseus's island is a short ferry ride from Sami, and very different in mood: smaller, quieter and greener. Drive up to the mountain villages and have lunch in Kioni or Vathy. If you have a boat licence, or a skipper, sail across instead. A skipper for Ithaca and the north coast reaches the quiet coves, and if the wind changes the beach, someone local finds a better one.
 
 ### 8. Look for loggerhead turtles in Argostoli
 
@@ -45,7 +45,7 @@ The island's capital has a seafront where wild loggerhead turtles come right up 
 
 ### 9. Taste Robola wine
 
-Kefalonia makes one of Greece's best white wines from the Robola grape, grown high on the slopes of Mount Ainos. Visit a winery in the Omala valley, near the monastery of Saint Gerasimos, the island's patron saint.
+Kefalonia makes one of Greece's best white wines from the Robola grape, grown high on the slopes of Mount Ainos. Visit a winery in the Omala valley, near the monastery of Saint Gerasimos, the island's patron saint. Christos can arrange a visit to a family winery.
 
 **We can arrange this:** a private boat to Ithaca and the coves around Fiskardo, and a family winery visit for Robola, with a driver so everyone can taste.
 
@@ -63,7 +63,7 @@ On the Paliki peninsula near Lixouri, a long beach of red-gold sand below white 
 
 ## 3 days in Kefalonia
 
-Three days is enough for a first taste of the island, just about. Stay in the centre, near Sami or Agia Efimia, so that the north and south are both within reach.
+Three days is enough for a first taste of the island, just about. Stay in the centre, near Sami or Agia Efimia, so that the north and south are both within reach. The island's beaches and villages are far apart, and a driver for the mountain roads saves you hours.
 
 [[itinerary]]
 title: Three days on Kefalonia
@@ -98,7 +98,5 @@ Kefalonia has an airport with direct flights from much of Europe in summer, and 
 ## Plan your Kefalonia trip
 
 Kefalonia rewards travellers who know where to go and when: which beach in which wind, which cave at which hour, which village taverna still makes its own meat pie.
-
-Kefalonia's best beaches and villages are spread far apart, and knowing the island saves you hours in the car. Christos can find a small hotel in Fiskardo or a villa above Myrtos, book a driver for the mountain roads and a skipper for Ithaca and the north coast, and add a family winery for Robola. If the wind changes the beach, someone local finds a better one.
 
 Ready for Kefalonia? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days on the island. The first conversation is free and there's no commitment.

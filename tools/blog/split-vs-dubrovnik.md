@@ -25,7 +25,7 @@ Best for the old town, the walls, romance and the southern islands.
 
 ## The old towns
 
-**Dubrovnik's** old town is one of the most complete medieval walled towns in Europe: marble streets, baroque churches and two kilometres of walls, all wrapped around a little harbour. It's stunning, and almost entirely given over to visitors.
+**Dubrovnik's** old town is one of the most complete medieval walled towns in Europe: marble streets, baroque churches and two kilometres of walls, all wrapped around a little harbour. It's stunning, and almost entirely given over to visitors. A good guide makes either one far richer.
 
 **Split's** old town is Diocletian's Palace, a Roman emperor's palace that became a town. It's less polished and more alive, with people living, shopping and drinking coffee inside 1,700-year-old walls.
 
@@ -35,7 +35,7 @@ Neither city is a beach destination, but both have good swimming. **Dubrovnik** 
 
 ## Crowds
 
-**Dubrovnik** is the busier of the two, especially when cruise ships are in port, because the old town is small and everyone wants to be in it at once. **Split** is busy in summer too, but the crowds spread out over a bigger city and onto the ferries.
+**Dubrovnik** is the busier of the two, especially when cruise ships are in port, because the old town is small and everyone wants to be in it at once. **Split** is busy in summer too, but the crowds spread out over a bigger city and onto the ferries. Robi plans Dubrovnik days around the cruise ship calendar, so you walk the walls when the ships are away.
 
 ## Food and evenings
 
@@ -43,7 +43,7 @@ Both have excellent seafood. **Split** has more local life in the evenings, with
 
 ## Day trips and islands
 
-This is where **Split** wins. It's the main port for the central Dalmatian islands, with catamarans to Hvar, Brač, Vis and Korčula, and it's close to Trogir, Krka and the Cetina canyon. **Dubrovnik** has the Elafiti islands, Ston, Cavtat and the Bay of Kotor in Montenegro.
+This is where **Split** wins. It's the main port for the central Dalmatian islands, with catamarans to Hvar, Brač, Vis and Korčula, and it's close to Trogir, Krka and the Cetina canyon. **Dubrovnik** has the Elafiti islands, Ston, Cavtat and the Bay of Kotor in Montenegro. A driver or a private boat between the two cities, with oysters in Ston on the way, turns the transfer into a day out.
 
 **We can arrange this:** a private driver between Split and Dubrovnik with a stop in Ston for oysters, or a private boat that takes you down the coast via Hvar and Korčula instead.
 
@@ -60,7 +60,5 @@ Both cities have international airports. The drive between them takes about four
 ## Which should you choose?
 
 For a first trip with a few days, Dubrovnik. For a base and the islands, Split. With a week, both.
-
-Robi can find you a quiet room inside Split's palace or a terrace above Dubrovnik's old port, book a guide in each city and a driver or a boat between them, with oysters in Ston on the way. If the cruise ships crowd Dubrovnik or the wind stops the boats, someone local moves your day.
 
 Ready to decide? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.
