@@ -63,6 +63,17 @@ Both are among the sunniest places in Greece, with long seasons from April to Oc
 
 Both have international airports with direct flights from much of Europe in summer, and flights to Athens all year. Crete has two, Heraklion and Chania. There are a few seasonal flights and slow ferries between Rhodes and Crete, but for most trips you'd choose one.
 
+
+## Why a local planner makes such a difference
+
+Rhodes and Crete both reward a planner who knows where to stay and what's worth the drive.
+
+- **The right hotels, not just available ones.** A boutique hotel inside the Rhodes walls, a sea-view room in Lindos or a village house in the Cretan mountains.
+- **The best local drivers and guides.** Guides who bring the Knights' city or the Minoans to life, and drivers for Crete's long mountain roads.
+- **Experiences beyond the standard tour.** A day at sea to Symi or Balos, a cooking class, a family winery visit.
+- **A trip designed around you.** History, beaches, hiking or food: we plan the island around what you love.
+- **Help while you're travelling.** If the weather changes your plans, you'll have someone Greek to call.
+
 ## Which should you choose?
 
 - **Choose Rhodes** for a week of history and sunshine, the old town and Lindos, easy beach days and a trip to Symi.
@@ -72,7 +83,5 @@ Both have international airports with direct flights from much of Europe in summ
 Our Crete itinerary has a full week on the island, and our guides to Crete vs Santorini and Corfu vs Crete compare it with other favourites.
 
 **A local tip:** on Rhodes, stay a few nights inside the Old Town walls. Once the day visitors leave, its lanes and squares are some of the most atmospheric places in Greece.
-
-Christos is Greek and plans trips to both islands, from boutique hotels inside the Rhodes walls to village houses in the Cretan mountains.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Rhodes, Crete or both. The first conversation is free and there's no commitment.

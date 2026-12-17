@@ -67,6 +67,17 @@ The Milanese take their food as seriously as their tailoring. Try *risotto alla 
 - **Many restaurants close in August**, when the Milanese go to the sea.
 - **Use the metro:** it's fast and easy, and the city is bigger than it looks.
 
+
+## Why a local planner makes such a difference in Milan
+
+Milan rewards local knowledge, from the Last Supper tickets that sell out weeks ahead to the best day on Lake Como.
+
+- **The right hotels, not just available ones.** A hotel near the Duomo, in Brera or by the Navigli: chosen for how you like to spend your evenings.
+- **The best local drivers and guides.** A guide for the Last Supper and the Duomo, and a driver for Lake Como or Bergamo.
+- **Experiences beyond the standard tour.** A private boat on Lake Como, a fashion district guide, the aperitivo bars locals love.
+- **A trip designed around you.** Art, fashion, food or the lakes: we plan the days around you.
+- **Help while you're travelling.** If a train or a booking changes, you'll have someone in Italy to call.
+
 ## How long to spend in Milan
 
 Two days is enough to see the top 10 things to do in Milan without rushing. Add a third for a day trip to Lake Como or Bergamo. Milan is also a great start or end to a trip north: our [3 week Italy itinerary](../3-week-italy-itinerary/) passes through on the way to Lake Como, and our list of the [things to do in Italy](../things-to-do-in-italy/) has more ideas for the rest of the country.

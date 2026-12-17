@@ -97,12 +97,23 @@ September is the insider's summer: the sea is at its warmest, the crowds thin ou
 
 Winter is for Athens, Thessaloniki, the mainland and Crete, not for island beaches. It can be rainy and cool, but it's rarely cold in the south, and there's snow and even skiing in the mountains. Prices are at their lowest, and you'll have museums and many sites almost to yourself. Santorini is the exception to the rule: the views are spectacular, the mood is cloudy and romantic, and the crowds are... well, gone. It makes a serene and unusual winter getaway.
 
+
+## Why a local planner makes such a difference whenever you go
+
+The right month is only half the answer. The other half is choosing the places and plans that suit that month.
+
+- **The right hotels, not just available ones.** A quiet bay on Naxos and a cave suite on Santorini feel very different in August. We pick hotels that suit your dates.
+- **The best local drivers and guides.** Guides who know which hour each ancient site is quietest, and drivers who know the roads in every season.
+- **Experiences beyond the standard tour.** Boat days timed for calm seas, harvest visits in autumn, Easter in a village in spring.
+- **A trip designed around you.** Our Greece planner, Christos, can tell you when a quieter week is worth a small change of plans.
+- **Help while you're travelling.** If a summer wind cancels a ferry, you'll have someone local to call.
+
 ## When we recommend you go
 
 For a first trip with Athens and two or three islands, we usually recommend **the second half of May, June or September**. You get warm sea, long days and every ferry running, without the peak-season rush.
 
 If you're planning a longer trip, like a two-week trip around the mainland and the islands, start in the cooler places and finish by the sea. In June, for example, spend the first days in Athens and Delphi, then head to the islands as the water warms up. If you'd like to go island hopping, our guide to planning a Greek islands trip has a full 10-day route.
 
-Every month in Greece has its admirers, and most of them are Greek. The right month also depends on where you'll stay and what you love doing. A quiet bay on Naxos and a cave suite in Santorini feel very different in August. That's the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, knows when each island is at its best, and can tell you when a quieter week is worth a small change of plans.
+Every month in Greece has its admirers, and most of them are Greek. The right month also depends on where you'll stay and what you love doing.
 
 Still deciding when to go? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the right time and the right places. The first conversation is free and there's no commitment.

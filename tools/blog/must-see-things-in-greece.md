@@ -62,6 +62,17 @@ Some of the best things to see in Greece aren't places at all:
 - **Greek Easter**, the biggest celebration of the year, with candlelit processions and fireworks at midnight.
 - **Island hopping by ferry**, watching the next island appear on the horizon.
 
+
+## Why a local planner makes such a difference in Greece
+
+Greece has more must-sees than any one trip can hold. Choosing the right ones, and seeing them well, is where a local planner helps most.
+
+- **The right hotels, not just available ones.** A rooftop hotel in Athens, a stone guesthouse below Meteora, a quiet room on Naxos or a caldera view on Santorini: chosen for you.
+- **The best local drivers and guides.** Licensed guides at the Acropolis, Delphi and Knossos, and a driver-guide for Meteora and the Peloponnese.
+- **Experiences beyond the standard tour.** Cooking with a Greek family, a day at sea with a local skipper, tastings with the winemakers themselves.
+- **A trip designed around you.** History, beaches, food or hiking: we build your list around what you love, not a top-15 ranking.
+- **Help while you're travelling.** If a site closes or a ferry changes, you'll have someone Greek to call.
+
 ## How to see Greece's must-sees without rushing
 
 You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow travel. A good first trip combines one region of the mainland with two or three islands.
@@ -72,4 +83,4 @@ You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow tra
 
 When you go matters too, because even the gods, the ancient Greeks believed, preferred to visit in good weather. Spring and autumn are ideal for the ancient sites, while June to September is best for the islands. Our guide to the best time to visit Greece covers it month by month.
 
-The right list for you depends on what you love, whether that's history, beaches, food or hiking. Our Greece planner, Christos, is Greek and builds trips around the places that matter most to each traveller. [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the must-sees that suit you. The first conversation is free and there's no commitment.
+The right list for you depends on what you love, whether that's history, beaches, food or hiking. [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the must-sees that suit you. The first conversation is free and there's no commitment.

@@ -63,6 +63,17 @@ Best for beaches, lively seaside towns, Minoan history, gorges and hiking, food,
 
 Both islands have international airports with direct flights from much of Europe in summer, and short flights to Athens all year. Crete has two big airports, Heraklion and Chania. Corfu also has ferries to the mainland and to Italy. There's no practical direct connection between them, so you'd fly via Athens to combine them.
 
+
+## Why a local planner makes such a difference
+
+Corfu and Crete are both big, varied islands, and on both the right base and the right day trips make the difference.
+
+- **The right hotels, not just available ones.** Corfu's old town or a quiet bay on the northeast coast, a village house near Chania or a beach hotel on Crete's south coast: chosen for your trip.
+- **The best local drivers and guides.** A guide who brings Corfu's old town or the Palace of Knossos to life, and a driver for Crete's mountain roads.
+- **Experiences beyond the standard tour.** A private boat to Paxos or to Balos, a Cretan cooking class, an olive oil tasting or a family winery.
+- **A trip designed around you.** Relaxing, exploring, history or food: we plan the island, or the pair, around you.
+- **Help while you're travelling.** If the wind or the weather changes your plans, you'll have someone Greek to call.
+
 ## Which should you choose?
 
 - **Choose Corfu** for a relaxed week of green landscapes, an elegant old town and calm swimming, especially in June, July and August, or with young children.
@@ -72,7 +83,5 @@ Both islands have international airports with direct flights from much of Europe
 Our Corfu itinerary and Crete itinerary have day-by-day plans for each, and our guides to Crete vs Santorini and Rhodes vs Crete compare Crete with its other rivals.
 
 **A local tip:** on Corfu, stay in two places, the old town and one coast. On Crete, stay in at least two, and choose the west for a first visit.
-
-Christos is Greek and plans trips to both islands every week, from Corfu's best boat days to Crete's best village tavernas.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Corfu, Crete or another island entirely. The first conversation is free and there's no commitment.

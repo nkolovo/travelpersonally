@@ -109,10 +109,19 @@ A third option for history lovers swaps the islands for the Peloponnese: Nafplio
 
 **A local tip:** spend a little more for private tours of the Acropolis and the sites on the mainland. It really brings the history to life. You'll probably never visit Greece again, so make it memorable.
 
+
+## Why a local planner makes such a difference in Greece
+
+Two weeks in Greece means ferries, a drive to Delphi and Meteora and hotels in four or five places. A local planner makes all of it fit together.
+
+- **The right hotels, not just available ones.** A rooftop view of the Acropolis, a stone guesthouse in Kalambaka, a quiet beach hotel on Naxos: chosen for you, not just for availability.
+- **The best local drivers and guides.** Our Greece planner, Christos, lives near Delphi and knows the guides at the ancient sites and the drivers who make the mainland easy.
+- **Experiences beyond the standard tour.** A private boat to Koufonisia, a sunset sail on Santorini, a monastery tour at Meteora.
+- **A trip designed around you.** Ancient history, food, beaches or a bit of everything: the route follows your interests and your pace.
+- **Help while you're travelling.** Ferries change with the wind. You'll have someone local to call who can rearrange the next day.
+
 ## Is 2 weeks in Greece enough?
 
 Two weeks in Greece is enough for a rich first trip: one great city, the mainland highlights and two islands, without rushing. You won't see everything, and that's fine: Greece has had three thousand years to accumulate its wonders and doesn't expect you to manage them in a fortnight. Our list of must-see things in Greece has plenty of ideas for the next trip.
-
-The best 2 week Greece itinerary is the one built around you, though: how fast you like to travel, what you love, and when you can go. Our Greece planner, Christos, is Greek, lives near Delphi, and plans routes like this every day, from where to stop for lunch between Delphi and Meteora to which ferry is worth the early start.
 
 Ready to plan your two weeks? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

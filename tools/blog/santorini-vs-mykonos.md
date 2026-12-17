@@ -84,6 +84,17 @@ Mykonos suits couples who like a bit of buzz. Days on the beach, a sunset drink 
 
 If you can't choose, do both. Start in Mykonos for the energy and finish in Santorini for the slow, romantic end to the trip. That's the order we usually recommend, because the last days set the mood you take home.
 
+
+## Why a local planner makes such a difference
+
+Whichever island you choose, where you stay and when you go matter as much as the island itself.
+
+- **The right hotels, not just available ones.** A cave suite in Oia and a family-run guesthouse in Pyrgos make two very different Santorinis, and the same is true of Mykonos Town and a quiet south-coast bay.
+- **The best local drivers and guides.** Licensed guides for Akrotiri or Delos, and private transfers on two islands where taxis are scarce.
+- **Experiences beyond the standard tour.** A day at sea on either island, a winery tour on Santorini, lunch on a family farm on Mykonos.
+- **A trip designed around you.** Sunsets or beach clubs, or both: we plan around you.
+- **Help while you're travelling.** If the wind cancels a boat day, someone local finds you a better plan.
+
 ## Which island should you choose?
 
 Choose **Santorini** if you're drawn to dramatic views, serious wine and slow, romantic evenings. It's the better pick for honeymoons, food lovers and anyone who would rather watch the sunset than dance until it comes back up.
@@ -92,6 +103,6 @@ Choose **Mykonos** if beaches come first. Its sandy coves and clear water beat S
 
 Choose **both** if you have a week or more. The two islands are about two hours apart by fast ferry, and three or four nights on each gives you the best of the Cyclades. Our Santorini itinerary and Mykonos itinerary have a day-by-day plan for each. If you want something calmer still, the quieter islands are worth a look too. Our guide to Naxos vs Paros covers two of our favourites.
 
-Whichever you choose, neither island has ever been accused of being ordinary. The right answer also depends on when you travel, where you stay and how you like to spend your days. A cave suite in Oia and a family-run guesthouse in Pyrgos make for two very different Santorinis, and the same is true of Mykonos Town versus a quiet bay on the south coast. That's exactly the kind of choice our Greece planner, Christos, helps with every day. Christos is Greek, grew up with these islands, and knows which hotels, tables and boat captains are worth your time.
+Whichever you choose, neither island has ever been accused of being ordinary. The right answer also depends on when you travel, where you stay and how you like to spend your days.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your Santorini, your Mykonos, or both. The first conversation is free and there's no commitment.

@@ -50,10 +50,19 @@ If you've been before, have only a week, and want nothing but beaches, you can f
 
 Most of our travellers do both: two days in Athens, then the islands. Athens is the main ferry port and the hub for domestic flights, so it fits naturally at the start or end of a trip. Our guides to Athens vs Santorini and Athens vs Thessaloniki compare it with the alternatives.
 
+
+## Why a local planner makes such a difference in Athens
+
+Athens wins people over gradually. It helps to have someone who knows the city show you where to start.
+
+- **The right hotels, not just available ones.** Plaka, Koukaki or Pangrati: a neighbourhood and a hotel that make the city feel friendly, ideally with an Acropolis view from the roof.
+- **The best local drivers and guides.** A licensed guide who turns the Acropolis from a ruin into a story, and a driver to Cape Sounion or Delphi.
+- **Experiences beyond the standard tour.** A food walk through the Central Market with a local, a cooking lesson, a rooftop bar for sunset.
+- **A trip designed around you.** Ancient history, food, art or nightlife: two days or five, we plan them around you.
+- **Help while you're travelling.** If the summer heat closes a site early or a strike hits the metro, you'll have someone Greek to call.
+
 ## So, is Athens worth visiting?
 
 Yes. Not as a quick stop between the airport and the port, but as a place in its own right, for at least two days. Arrive with an open mind and good walking shoes, see the Acropolis at dawn, eat lunch at the market, find a rooftop at sunset, and let Athens do what it has been doing to visitors for three thousand years, which is to win them over gradually and then refuse to let them go.
-
-Christos is Greek and knows Athens the way only a local does: which hill for sunset, which taverna is worth the walk, which neighbourhood suits you best.
 
 Thinking about Athens? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your days in the city and beyond. The first conversation is free and there's no commitment.
