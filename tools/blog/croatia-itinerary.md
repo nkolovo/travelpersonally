@@ -29,7 +29,7 @@ Capital, lakes, coast and two islands. See our 2 week Croatia itinerary.
 
 ## 1 week Croatia itinerary: Split, Hvar and Dubrovnik
 
-Fly into Split and home from Dubrovnik. Both airports have flights from most of Europe in summer, and flying open-jaw saves you a long drive back up the coast.
+For a slower version with more islands, see our tailor-made Dalmatian Coast holidays. Fly into Split and home from Dubrovnik. Both airports have flights from most of Europe in summer, and flying open-jaw saves you a long drive back up the coast.
 
 [[itinerary]]
 title: One week in Croatia
@@ -96,6 +96,6 @@ On the Croatian coast, a good trip and a frustrating one are often the same rout
 
 ## Planning your Croatia itinerary
 
-A good Croatia itinerary is less about seeing everything and more about getting the order right, so the boats, the crowds and the weather work for you rather than against you. If you'd like to see more of the coast and its islands, our guide to tailor-made Dalmatian Coast holidays has more ideas.
+A good Croatia itinerary is less about seeing everything and more about getting the order right, so the boats, the crowds and the weather work for you rather than against you.
 
 Ready to plan your trip? [Tell Robi a little about your Croatia itinerary](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

@@ -13,7 +13,7 @@ Here are the things our Croatia planner, Robi, would do in Split, and the best d
 
 ### 1. Explore Diocletian's Palace
 
-The heart of the old town: a Roman palace turned into a maze of lanes, squares, shops and homes. See it with a guide, who will show you the details that are easy to walk past.
+The heart of the old town: a Roman palace turned into a maze of lanes, squares, shops and homes. See it with a guide, who will show you the details that are easy to walk past. Our Split itinerary puts it all into three days.
 
 ### 2. Stand in the Peristyle
 
@@ -51,6 +51,8 @@ The palm-lined waterfront in front of the palace, where all of Split seems to go
 - **Omiš and the Cetina canyon:** rafting, canoeing and zip lines just south of Split.
 - **Klis Fortress:** a medieval fortress on a rock above the city.
 
+Still choosing a base? Our guide to Split vs Dubrovnik compares the two cities.
+
 **We can arrange this:** a private guide for the palace, a speedboat day to Hvar and the Pakleni islands, and a driver to Krka and Trogir with lunch at a family konoba.
 
 ## Where to eat in Split
@@ -73,6 +75,6 @@ Split has more to it than a night between ferries, and a local planner knows whe
 
 ## Planning your days in Split
 
-Split rewards at least two or three days. Our Split itinerary puts these things in order, and our guide to Split vs Dubrovnik helps if you're still deciding where to stay.
+Split rewards at least two or three days. Give it the time, and it gives you a lot back.
 
 Ready to plan your trip? [Tell Robi a little about your days in Split](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.

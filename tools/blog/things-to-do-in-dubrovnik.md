@@ -13,7 +13,7 @@ Our Croatia planner, Robi, was born in Dubrovnik. These are the things Robi woul
 
 ### 1. Walk the city walls
 
-About two kilometres around the old town, with views into hidden courtyards, over the roofs and out to sea. Buy your ticket the day before and go when they open, or in the last couple of hours before closing.
+About two kilometres around the old town, with views into hidden courtyards, over the roofs and out to sea. Buy your ticket the day before and go when they open, or in the last couple of hours before closing. Our Dubrovnik itinerary puts this and the rest of the list into three days.
 
 ### 2. Walk the Stradun at night
 
@@ -50,6 +50,8 @@ Go through a small door in the walls to the rocks below the Buža bars, or to Ba
 - **Cavtat:** a pretty harbour town south of Dubrovnik, lovely by boat.
 - **The Bay of Kotor:** across the border in Montenegro, a fjord-like bay and the walled town of Kotor.
 
+With a week, our Croatia itinerary combines Dubrovnik with the rest of the coast and an island.
+
 **We can arrange this:** an early guided walk on the walls, a kayak tour with a local guide, a private boat to the Elafiti islands, and an afternoon of oysters and wine in Ston.
 
 ## Where to eat in Dubrovnik
@@ -74,6 +76,6 @@ Dubrovnik is small, famous and busy, so knowing when to do what matters more tha
 
 ## Planning your days in Dubrovnik
 
-These are the best things to do in Dubrovnik, and three days is enough for most of them. Our Dubrovnik itinerary puts them in order, and our Croatia itinerary shows how to combine Dubrovnik with Split and the islands.
+These are the best things to do in Dubrovnik, and three days is enough for most of them. The trick is doing them in the right order, at the right hour.
 
 Ready to plan your trip? [Tell Robi a little about your days in Dubrovnik](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.
