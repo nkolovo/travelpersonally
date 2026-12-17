@@ -58,7 +58,7 @@ The northeast coast faces Albania across a narrow channel, and its water is the 
 
 ### Day 5: Paxos and Antipaxos
 
-Spend the last day at sea. Boat trips leave Corfu Town and the south of the island for Paxos, a small island of olive groves and harbour villages, and Antipaxos, whose beaches have some of the clearest water in Greece. Swim at Voutoumi and you'll understand why.
+Spend the last day at sea. Boat trips leave Corfu Town and the south of the island for Paxos, a small island of olive groves and harbour villages, and Antipaxos, whose beaches have some of the clearest water in Greece. Swim at Voutoumi and you'll understand why. Want more than a day at sea? Our guide to sailing the Ionian Islands goes from Corfu and Paxos all the way down to Zakynthos.
 
 **A local tip:** stay in two places rather than one. Two nights in Corfu Town, then three on the northeast coast or at Paleokastritsa. Corfu is bigger than it looks, and the roads are slow.
 

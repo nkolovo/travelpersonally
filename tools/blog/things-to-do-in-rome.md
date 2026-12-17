@@ -55,7 +55,7 @@ The neighbourhood across the river, with cobbled lanes, ivy-covered houses and t
 
 ## 10 more things to do in Rome
 
-Once you've seen the classics, these are the things we'd do next:
+Once you've seen the classics, these are the things we'd do next. With a week, our [1 week Rome itinerary](../1-week-rome-itinerary/) fits them in, with day trips to Tivoli, Orvieto and Pompeii:
 
 - **Peek through the Aventine keyhole:** the gate of the Knights of Malta frames a perfect view of St Peter's dome.
 - **Walk the Appian Way:** the ancient road out of Rome, lined with tombs and catacombs. Best by bike on a Sunday.
@@ -89,6 +89,6 @@ Rome has more to do than any visitor can manage. Local knowledge helps you pick 
 
 ## Planning your days in Rome
 
-You can see the top 10 things to do in Rome in three busy days, or all twenty in a week. Rome, which has been called eternal for good reason, will still be there for the rest. Our [3 days in Rome](../3-days-in-rome/) plan puts the top ten in order, and the [1 week Rome itinerary](../1-week-rome-itinerary/) adds day trips to Tivoli, Orvieto and Pompeii. Still choosing between cities? See our guide to [Rome vs Florence](../rome-vs-florence/).
+You can see the top 10 things to do in Rome in three busy days, or all twenty in a week. Rome, which has been called eternal for good reason, will still be there for the rest. Our [3 days in Rome](../3-days-in-rome/) plan puts the top ten in order. Still choosing between cities? See our guide to [Rome vs Florence](../rome-vs-florence/).
 
 Ready to start planning? [Tell our Italy planner what you'd like to do in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make ancient Rome come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.

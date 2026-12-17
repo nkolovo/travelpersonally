@@ -25,7 +25,7 @@ Best for caldera views, sunsets, wine, honeymoons and slow days, with a little c
 
 ## Sights and history
 
-**Athens** is one of the great historic cities of the world. The Acropolis and the Parthenon, the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum would take most travellers a few days on their own. **Santorini** has Akrotiri, a Bronze Age town preserved under volcanic ash, and the hilltop ruins of Ancient Thira, both worth a visit, but history isn't the main reason to go.
+**[Athens](../athens-itinerary/)** is one of the great historic cities of the world. The Acropolis and the Parthenon, the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum would take most travellers a few days on their own. **[Santorini](../santorini-itinerary/)** has Akrotiri, a Bronze Age town preserved under volcanic ash, and the hilltop ruins of Ancient Thira, both worth a visit, but history isn't the main reason to go.
 
 **Our verdict:** Athens, without question.
 
@@ -85,6 +85,6 @@ Athens and Santorini are two very different trips, and each one is easy to get s
 
 ## Which should you choose?
 
-Athens is where Greece began. Santorini is where most people fall in love with it. For a first trip, do both: our Athens itinerary and Santorini itinerary have day-by-day plans for each, and our guide on whether Athens is worth visiting explains why we'd always give it at least two days.
+Athens is where Greece began. Santorini is where most people fall in love with it. For a first trip, do both, and give Athens at least two days: our guide on whether Athens is worth visiting explains why.
 
 Planning Athens, Santorini, or both? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

@@ -59,7 +59,7 @@ The south of Naxos is wilder: sand dunes, juniper and cedar forest, and empty co
 
 ### Day 5: a boat to Koufonisia
 
-From Naxos, take a rib boat cruise to the Small Cyclades, a group of tiny islands to the south-east. Koufonisia is the favourite: flat, white, and surrounded by water so clear it looks like a swimming pool. Go for the day, swim at Pori, and have lunch by the harbour.
+From Naxos, take a rib boat cruise to the Small Cyclades, a group of tiny islands to the south-east. Koufonisia is the favourite: flat, white, and surrounded by water so clear it looks like a swimming pool. Go for the day, swim at Pori, and have lunch by the harbour. To spend several days around these little islands, see our guide to sailing the Cyclades.
 
 ## Naxos travel guide
 

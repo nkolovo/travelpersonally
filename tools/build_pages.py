@@ -121,6 +121,7 @@ def nav(current=None):
       <li><a href="#itinerary">Example trip</a></li>
       <li><a href="#planners">Your planner</a></li>
       {dest_menu("../", current, "../#destinations")}
+      <li><a href="../blog/">Blog</a></li>
       <li><a href="#start" class="btn">Start my trip <span class="arrow">→</span></a></li>
     </ul>
   </div>
@@ -133,7 +134,7 @@ def face_of(p):
 
 
 def bio_html(bio, indent="          "):
-    return "\n".join(f'{indent}<p class="planner-bio">{esc(t.strip())}</p>' for t in bio.split("\n\n"))
+    return "\n".join(f'{indent}<p class="planner-bio">{esc(t.strip())}</p>' for t in bio.split("\n\n") if t.strip())
 
 
 def planner_cards(c):
@@ -147,8 +148,7 @@ def planner_cards(c):
         <div>
           <h3>{esc(p["name"])}</h3>
           <div class="planner-region">{esc(p["region"])}</div>
-{bio_html(p["bio"])}
-          <a href="#start" class="btn">Plan with {esc(p["name"])} <span class="arrow">→</span></a>
+{bio_html(p.get("bio", "")) + chr(10) if p.get("bio") else ""}          <a href="#start" class="btn">Plan with {esc(p["name"])} <span class="arrow">→</span></a>
         </div>
       </article>''')
     if not out:
@@ -659,6 +659,10 @@ def card_photos():
             continue
         im = c["images"][0]
         src = img_src(im, 900, "")
+        # The url() sits in a CSS variable used by css/site.css, so a relative
+        # path would resolve against css/ (404, black card). Make it root-relative.
+        if not src.startswith(("http:", "https:", "/")):
+            src = "/" + src
         pat = re.compile(r'(<a href="' + c["slug"] + r'/" class="poster [^"]*?)( has-img)?( reveal")(?: style="[^"]*")?')
         s, n = pat.subn(lambda m: f'{m.group(1)} has-img{m.group(3)} style="--card-img:url(&quot;{src}&quot;)"', s)
         if not n:

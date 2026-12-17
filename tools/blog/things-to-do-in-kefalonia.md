@@ -29,7 +29,7 @@ A tiny village on a narrow isthmus, joined to a headland crowned by a Venetian f
 
 ### 5. Spend an evening in Fiskardo
 
-The prettiest village on the island and one of the few that survived the earthquake: pastel Venetian houses around a harbour full of yachts. Come for dinner and stay for the people-watching. Walk out to the lighthouse and the ruined Norman church on the point.
+The prettiest village on the island and one of the few that survived the earthquake: pastel Venetian houses around a harbour full of yachts. Come for dinner and stay for the people-watching. Walk out to the lighthouse and the ruined Norman church on the point. Arriving by boat? Fiskardo is a favourite stop when sailing the Ionian Islands.
 
 ### 6. Swim at Antisamos
 

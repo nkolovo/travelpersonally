@@ -39,9 +39,21 @@ def inline(t):
 def add_links(md, links):
     """The first time each phrase appears in body text (not a heading, table or existing link), link it."""
     lines = md.split("\n")
+    # never inside an [[itinerary]]/[[months]] box, or in the closing paragraph (the CTA card
+    # takes its button from the first link there)
+    skip, inside = set(), False
+    for i, line in enumerate(lines):
+        if line.startswith("[[/"):
+            inside = False
+        if inside or line.startswith("[["):
+            skip.add(i)
+        if line.startswith("[[") and not line.startswith("[[/"):
+            inside = True
+    last = max((i for i, l in enumerate(lines) if l.strip()), default=-1)
+    skip.add(last)
     for phrase, slug in links:
         for i, line in enumerate(lines):
-            if line.startswith(("#", "|")) or phrase not in line:
+            if i in skip or line.startswith(("#", "|")) or phrase not in line:
                 continue
             # skip a phrase that's already inside [link text]
             pos = line.find(phrase)

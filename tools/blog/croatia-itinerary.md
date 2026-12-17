@@ -72,7 +72,7 @@ With ten days, start in Zagreb or Zadar and come down the coast. This version ad
 - **Day 3: Krka and Šibenik.** Drive back to the coast via the waterfalls of Krka and the stone cathedral of Šibenik, then on to Split.
 - **Days 4 to 10:** follow the one-week itinerary above, from Split to Dubrovnik.
 
-Waterfalls on your list? Our guide to Plitvice vs Krka explains which one to choose if you only have time for one.
+Waterfalls on your list? Our guide to Plitvice vs Krka explains which one to choose if you only have time for one. With two weeks, our 2 week Croatia itinerary adds Zagreb and a second island, Korčula.
 
 ## Getting around Croatia
 

@@ -59,13 +59,13 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 
 ## Who should choose which?
 
-- **Choose Santorini** for a honeymoon or a short, special trip of two to four days, especially as one stop on a Cycladic island-hopping route.
-- **Choose Crete** for a week or more, for families, for beaches, for road trips and hiking, or if you'd like one island to feel like a whole holiday.
+- **Choose [Santorini](../santorini-itinerary/)** for a honeymoon or a short, special trip of two to four days, especially as one stop on a Cycladic island-hopping route.
+- **Choose [Crete](../crete-itinerary/)** for a week or more, for families, for beaches, for road trips and hiking, or if you'd like one island to feel like a whole holiday.
 - **Choose both** if you have ten days or more. Fast ferries link Heraklion and Santorini in about two hours in season. Spend three nights on Santorini and a week in Crete.
 
 ## How to visit Crete and Santorini in one trip
 
-Start with three nights on Santorini, then take the fast ferry to Heraklion and spend five to seven nights on Crete, ending in Chania and flying home from there. Our Crete itinerary has a full week, and our Santorini itinerary covers three or four days on the caldera. If you're still weighing islands, our guides to Santorini vs Mykonos and Milos vs Santorini compare Santorini with its neighbours.
+Start with three nights on Santorini, then take the fast ferry to Heraklion and spend five to seven nights on Crete, ending in Chania and flying home from there. If you're still weighing islands, our guides to Santorini vs Mykonos and Milos vs Santorini compare Santorini with its neighbours.
 
 **A local tip:** do Santorini first and Crete second. If wind cancels the ferry, Crete has two international airports and many more flights out.
 

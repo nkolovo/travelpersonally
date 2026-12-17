@@ -63,7 +63,7 @@ The best time to visit the Greek islands is from late May to early October, when
 
 **July and August** are the peak. Expect the busiest ferries, the highest hotel prices and the liveliest nightlife. August is also Greece's own holiday month: on and around 15 August, the Feast of the Assumption, half of Athens heads to the islands. Book ferries and rooms early if you travel then.
 
-**A local tip:** the meltemi, a strong northerly wind, blows across the Aegean from June to August, sometimes for several days. It cools the heat, but it can make the sea rough and delay small ferries. If you're prone to seasickness, book the larger conventional ferries rather than the fast catamarans, and stay on the south-facing side of the island.
+**A local tip:** the meltemi, a strong northerly wind, blows across the Aegean from June to August, sometimes for several days. It cools the heat, but it can make the sea rough and delay small ferries. If you're prone to seasickness, book the larger conventional ferries rather than the fast catamarans, and stay on the south-facing side of the island. Planning to sail? Our guide to sailing the Cyclades explains how the meltemi shapes a route, while sailing the Ionian Islands or sailing the Saronic Gulf is gentler in high summer.
 
 **We can arrange this:** the ferries and boat days for your dates, the right islands for the shoulder months, and a private guide at the Acropolis or Delphi at opening time, before the summer heat.
 
