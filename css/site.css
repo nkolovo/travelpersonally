@@ -728,7 +728,9 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .post-body .post-cta a.btn{color:var(--white);text-decoration:none}
 .post-table:not(.cmp) td:first-child{white-space:nowrap}
 /* Month cards: the alternative to a month table (blog/best-time-to-visit-greece-sections/) */
-.month-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.8rem -80px 2rem}
+/* flex, not grid, so a row with fewer than 3 cards (e.g. 2 in a comparison) sits centred */
+.month-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin:1.8rem -80px 2rem}
+.month-grid>.month{flex:0 0 calc((100% - 2rem)/3);min-width:0}
 .month{background:var(--white);border-radius:16px;padding:1.1rem 1.2rem 1.15rem;box-shadow:0 0 0 1px var(--line),0 12px 30px -24px rgba(60,35,15,.45);border-top:4px solid var(--saffron)}
 .post-body .month h3{font-size:1.15rem;margin:0 0 .6rem}
 .post-body .month p{font-size:.92rem;line-height:1.55;margin:0}
@@ -738,8 +740,8 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .pill.crowd-calm{background:var(--olive-lt);color:var(--olive-dk)}
 .pill.crowd-busy{background:var(--saffron-lt);color:#8a5a06}
 .pill.crowd-peak{background:#F6D3C4;color:var(--terracotta-dk)}
-@media (max-width:1079px){.month-grid{margin-left:0;margin-right:0;grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.month-grid{grid-template-columns:1fr}}
+@media (max-width:1079px){.month-grid{margin-left:0;margin-right:0}.month-grid>.month{flex-basis:calc((100% - 1rem)/2)}}
+@media (max-width:560px){.month-grid>.month{flex-basis:100%}}
 /* Itinerary box inside a blog post (same .doc card as the homepage sample trip) */
 .post-body .post-doc{margin:2rem -80px 2.4rem;color:var(--ink)}
 .post-body .post-doc h3{margin:0}

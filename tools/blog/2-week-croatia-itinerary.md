@@ -1,118 +1,91 @@
 ---
-title: 2 week Croatia itinerary: Zagreb to Dubrovnik, lakes and islands
-meta_title: 2 Week Croatia Itinerary: Zagreb to Dubrovnik by Lakes & Islands
-description: A 2 week Croatia itinerary from our local planner: Zagreb, Plitvice Lakes, Zadar, Split, Hvar, Korčula and Dubrovnik, with an Istria alternative.
+title: 2 week Croatia itinerary: Zadar to Dubrovnik, lakes and islands
+meta_title: 2 Week Croatia Itinerary: Zadar to Dubrovnik by Lakes & Islands
+description: A 2 week Croatia itinerary from our local planner: Zadar, Plitvice, Split, Hvar, Korčula and Dubrovnik, with three nights or more in each base.
 keyword: 2 week croatia itinerary
 ---
 
-A 2 week Croatia itinerary is long enough to see the whole country properly: the capital, the lakes, the coast and two islands, at a pace that still leaves afternoons for swimming. This route runs from north to south, from Zagreb to Dubrovnik, so you never double back. Fly into Zagreb and home from Dubrovnik.
+A 2 week Croatia itinerary is long enough to see the country properly: the lakes, the coast and the islands, at a pace that still leaves afternoons for swimming. This route runs from north to south, from Zadar to Dubrovnik, so you never double back. Fly into Zadar and home from Dubrovnik.
 
-Two weeks in Croatia has a way of turning into a long list of "while we're here". The trick is to resist most of them. Below is the route our Croatia planner, Robi, suggests most often, with seven bases, short drives and only two ferries. Further down there's an alternative that swaps the north for Istria.
+Two weeks in Croatia has a way of turning into a long list of "while we're here". The trick is to resist most of them. Below is the route our Croatia planner, Robi, suggests most often: four bases, at least three nights in each, and day trips for everything else, so you unpack four times instead of seven. Further down there's an alternative that starts in Istria, and a note for anyone flying into Zagreb.
 
 ## 2 week Croatia itinerary at a glance
 
 [[months]]
 
-### Zagreb
-:: Stay 2 nights | Best for Cafés, markets, museums | Quiet
-An easy, green capital with a hilltop old town.
-
-### Plitvice Lakes
-:: Stay 1 night | Best for Waterfalls, walking | Busy by day
-Sixteen lakes and wooden boardwalks. Stay nearby and go early.
-
 ### Zadar
-:: Stay 2 nights | Best for Sunsets, Roman ruins, the Sea Organ | Moderate
-A seaside old town with the best sunsets on the coast.
+:: Stay 3 nights | Best for Sunsets, Roman ruins, Plitvice | Moderate
+A seaside old town with the best sunsets on the coast, and the lakes within reach.
 
 ### Split
-:: Stay 2 nights | Best for Roman history, food | Busy
-A city that lives inside an emperor's palace.
+:: Stay 3 nights | Best for Roman history, food, Hvar by boat | Busy
+A city that lives inside an emperor's palace, and the hub for the islands.
 
-### Hvar and Korčula
-:: Stay 2 nights each | Best for Islands, wine, swimming | Busy in August
-One lively island, one quieter one.
+### Korčula
+:: Stay 3 nights | Best for Wine, a walled old town, swimming | Busy in August
+The calmer island, with family vineyards and Pelješac across the channel.
 
 ### Dubrovnik
-:: Stay 2 nights | Best for The walls, Lokrum, the cable car | Peak in summer
-The finale, with a swim on Lokrum.
+:: Stay 4 nights | Best for The walls, Lokrum, the Elafiti islands | Peak in summer
+The finale, with time for a swim, a boat day and the cable car.
 
 [[/months]]
 
-## The route: 14 days from Zagreb to Dubrovnik
+## The route: 14 days from Zadar to Dubrovnik
 
 [[itinerary]]
 title: Two weeks in Croatia
-meta: 14 days · 13 nights · Zagreb 2, Plitvice 1, Zadar 2, Split 2, Hvar 2, Korčula 2, Dubrovnik 2
-== Days 1–2 | Zagreb | Cafés <em>and markets</em>
-- Day 1 | Arrive in Zagreb | Coffee on Tkalčićeva, dinner in the Upper Town.
-- Day 2 | Dolac market and the Upper Town | St Mark's Church, the funicular and a long lunch.
-note: Zagreb takes its coffee very seriously and very slowly. Join in.
-== Day 3 | Plitvice Lakes | Lakes <em>and waterfalls</em>
-- Morning | Drive to Plitvice | About two hours. Afternoon on the upper lakes.
-- Evening | Stay by the park | So you can be on the boardwalks at opening.
+meta: 14 days · 13 nights · Zadar 3, Split 3, Korčula 3, Dubrovnik 4
+== Days 1–3 | Zadar | Plitvice <em>and the Sea Organ</em>
+- Day 1 | Arrive in Zadar | The old town on its peninsula, then sunset at the Sea Organ.
+- Day 2 | A day at Plitvice Lakes | About an hour and a half inland. Be on the boardwalks at opening.
+- Day 3 | Zadar's old town | The Roman forum, St Donatus and a long seafood lunch.
 note: In summer, book your Plitvice entry time ahead. The early slots are the quiet ones.
-== Days 4–5 | Zadar | The Sea Organ <em>at sunset</em>
-- Day 4 | The lower lakes, then Zadar | About an hour and a half to the coast.
-- Day 5 | Zadar's old town | The Roman forum, St Donatus and sunset at the Sea Organ.
-== Days 6–7 | Split | Krka on the way, <em>then the palace</em>
-- Day 6 | Krka and Šibenik | The waterfalls, the stone cathedral, then on to Split.
-- Day 7 | Diocletian's Palace | A guided morning, a swim at Bačvice or off Marjan.
-== Days 8–11 | Hvar & Korčula | Two islands, <em>two moods</em>
-- Day 8 | Catamaran to Hvar | The fortress, the square and the Pakleni islands.
-- Day 9 | Hvar by boat or by car | Coves, or the lavender villages and Stari Grad.
-- Day 10 | Catamaran to Korčula | The old town at dusk.
-- Day 11 | Lumbarda and the vineyards | Grk wine, a sandy beach and a slow lunch.
-planb: Bora blowing? Your island days swap with land days until the sea calms down.
-== Days 12–14 | Dubrovnik | The <em>grand finale</em>
-- Day 12 | Via Pelješac and Ston | Oysters in Mali Ston, then on to Dubrovnik.
-- Day 13 | The city walls at opening | Lokrum in the afternoon, the cable car at sunset.
+== Days 4–6 | Split | Krka on the way, <em>then the palace</em>
+- Day 4 | Krka and Šibenik | The waterfalls, the stone cathedral, then on to Split.
+- Day 5 | Diocletian's Palace | A guided morning, a swim at Bačvice or off Marjan.
+- Day 6 | A boat day to Hvar | The fortress, the square and the Pakleni islands.
+planb: Bora blowing? The boat day swaps with a drive to Trogir and a winery inland.
+== Days 7–9 | Korčula | Walls, wine <em>and Grk</em>
+- Day 7 | Catamaran to Korčula | The old town at dusk, on its little peninsula.
+- Day 8 | Lumbarda and the vineyards | Grk wine, a sandy beach and a slow lunch.
+- Day 9 | Mljet or Pelješac | Saltwater lakes in a national park, or a family cellar across the channel.
+== Days 10–14 | Dubrovnik | The <em>grand finale</em>
+- Day 10 | Via Pelješac and Ston | Oysters in Mali Ston, then on to Dubrovnik.
+- Day 11 | The city walls at opening | Lokrum in the afternoon, the cable car at sunset.
+- Day 12 | The Elafiti islands | Koločep, Lopud and Šipan by boat, car-free and sleepy.
+- Day 13 | Cavtat or the Bay of Kotor | A quiet harbour town, or a day across the border in Montenegro.
 - Day 14 | Fly home | From Dubrovnik.
+note: Check the cruise ship calendar before you choose your walls day.
 [[/itinerary]]
 
-### Days 1 and 2: Zagreb
+### Days 1 to 3: Zadar and Plitvice Lakes
 
-Most visitors rush through Zagreb, and it doesn't seem to mind. It's a relaxed, green capital of Austro-Hungarian squares, a hilltop Upper Town and some of the best café culture in Europe. Shop at the Dolac market, ride the tiny funicular up to St Mark's Church with its tiled roof, and spend an evening on Tkalčićeva street.
+Zadar is one of the most likeable towns on the coast: a Roman forum where people sit on the ruins, the round church of St Donatus, and two pieces of art on the waterfront, the Sea Organ and the Greeting to the Sun, that make every sunset a small event. It's also the easiest base for Plitvice Lakes National Park, where sixteen lakes step down a valley in waterfalls, joined by wooden boardwalks over the water. Go with a driver who knows the inland roads and a guide who knows the quiet routes around the lakes, and you'll be walking the lower lakes and the Big Waterfall before the coaches arrive.
 
-### Day 3: Plitvice Lakes
+### Days 4 to 6: Krka, Šibenik and Split
 
-Drive about two hours south to Plitvice Lakes National Park, where sixteen lakes step down a valley in waterfalls, joined by wooden boardwalks over the water. Spend the afternoon on the upper lakes, sleep near the park, and walk the lower lakes and the Big Waterfall early the next morning, before the coaches arrive.
+On the drive south, stop at Krka National Park for its waterfalls (our guide to Plitvice vs Krka compares the two) and at Šibenik, whose stone cathedral is a UNESCO World Heritage Site. Then spend three nights in Split, in and around Diocletian's Palace, ideally in a room inside the walls that Robi knows is quiet at night. On your third day, take a boat out to Hvar, the lively island, with its harbour, fortress and the Pakleni islands just offshore.
 
-### Days 4 and 5: Zadar
+### Days 7 to 9: Korčula
 
-Zadar is one of the most likeable towns on the coast: a Roman forum where people sit on the ruins, the round church of St Donatus, and two pieces of art on the waterfront, the Sea Organ and the Greeting to the Sun, that make every sunset a small event.
+Korčula is the calmer island, with a walled old town laid out like a fishbone and family vineyards in Lumbarda, where they grow the rare white Grk. Three nights give you time for a day on Mljet, a national park with saltwater lakes and a monastery on an islet, or a cellar on Pelješac that has no sign outside. Our guide to Hvar vs Korčula goes into the differences between the two islands.
 
-### Days 6 and 7: Krka, Šibenik and Split
+### Days 10 to 14: Dubrovnik
 
-On the drive south, stop at Krka National Park for its waterfalls (our guide to Plitvice vs Krka compares the two) and at Šibenik, whose stone cathedral is a UNESCO World Heritage Site. Then spend two nights in Split, in and around Diocletian's Palace.
+From Korčula, cross to the Pelješac peninsula, stop for oysters in Ston, and drive on to Dubrovnik. Walk the city walls early, swim on Lokrum, spend a day on the car-free Elafiti islands, and take the cable car up Mount Srđ for sunset. With four nights, you also have time for Cavtat down the coast, or the Bay of Kotor in Montenegro. Robi plans your walls morning around the cruise ship calendar, and can book a skipper for the Elafiti day.
 
-### Days 8 to 11: Hvar and Korčula
-
-Two islands, two moods. Hvar is the lively one, with its harbour, fortress and lavender fields. Korčula is calmer, with a walled old town and family vineyards in Lumbarda. Our guide to Hvar vs Korčula goes into the differences.
-
-### Days 12 to 14: Dubrovnik
-
-From Korčula, cross to the Pelješac peninsula, stop for oysters in Ston, and drive on to Dubrovnik. Walk the city walls early, swim on Lokrum, and take the cable car up Mount Srđ for sunset.
-
-**We can arrange this:** a private driver from Zagreb to Split with stops at Plitvice and Krka, a guide for Diocletian's Palace, a private boat between the islands, and a winery lunch on Pelješac.
+**We can arrange this:** a private driver for Plitvice and the drive from Zadar to Split via Krka, a guide for Diocletian's Palace, a skipper for the Hvar boat day, and a winery lunch on Pelješac.
 
 ## An alternative: Istria and the coast
 
-If you've seen Zagreb before, or want more food and less sightseeing, start in Istria instead. Spend three nights in Rovinj, with its harbour and hill towns of Motovun and Grožnjan nearby, then drive to Plitvice and join the route above at Zadar. Istria is Croatia's truffle and olive oil country, and it eats extremely well.
+If you want more food and less sightseeing, start in Istria instead. Spend three nights in Rovinj, with its harbour and the hill towns of Motovun and Grožnjan nearby, then drive south, stopping at Plitvice on the way, and join the route above at Zadar. Istria is Croatia's truffle and olive oil country, and it eats extremely well. Robi can add a morning truffle hunting in the forest with a local family.
+
+Flying into Zagreb? It's a relaxed, green capital of Austro-Hungarian squares, a hilltop Upper Town and some of the best café culture in Europe, and it deserves three nights of its own. Add them at the start, and Plitvice becomes a stop on the drive down to Zadar.
 
 ## Is 2 weeks in Croatia enough?
 
-Yes. Two weeks is enough to see Croatia's highlights at a comfortable pace, from the capital and the lakes to the islands and Dubrovnik. If you only have a week, our Croatia itinerary focuses on the coast from Split to Dubrovnik.
-
-## Why a local planner makes such a difference in Croatia
-
-Two weeks means seven bases, two ferries and a lot of small decisions. Getting them right is the difference between a trip and a holiday.
-
-- **The right hotels, not just available ones.** A villa in the Upper Town, a lodge by the lakes, a stone house on Korčula: chosen for where it is and how it feels.
-- **The best local drivers, skippers and guides.** A driver who knows the inland roads, a guide for Split's palace, a skipper for the islands.
-- **Experiences beyond the standard tour.** Truffle hunting in Istria, a family cellar on Pelješac, Plitvice before the coaches arrive.
-- **A trip designed around you.** More islands or more inland, Istria or Zagreb: we build the fourteen days around what you love.
-- **Help while you're travelling.** If a ferry is cancelled by the wind, someone in Croatia already has the next boat or a driver lined up.
+Yes. Two weeks is enough to see Croatia's highlights at a comfortable pace, from the lakes to the islands and Dubrovnik. If you only have a week, our Croatia itinerary focuses on the coast from Split to Dubrovnik. And if a ferry is cancelled by the wind, someone in Croatia already has the next boat or a driver lined up.
 
 ## Planning your two weeks in Croatia
 

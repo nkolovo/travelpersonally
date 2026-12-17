@@ -46,7 +46,7 @@ The walk along the caldera rim from Fira to Oia is the best thing to do on Santo
 
 ### Day 3: Akrotiri, Red Beach, wine and a sunset sail
 
-Visit Akrotiri, a Bronze Age town buried in volcanic ash during the eruption and now excavated under a roof. It's sometimes called the Minoan Pompeii, which is unfair to Akrotiri, since it's older. Look at the Red Beach from the viewpoint above. Then taste the island's wine: Santorini's Assyrtiko grapes grow on vines trained into low baskets to protect them from the wind, in volcanic soil the phylloxera insect never reached, so some roots are centuries old. End the day on a boat around the caldera at sunset.
+Visit Akrotiri, a Bronze Age town buried in volcanic ash during the eruption and now excavated under a roof. It's sometimes called the Minoan Pompeii, which is unfair to Akrotiri, since it's older. Look at the Red Beach from the viewpoint above. Then taste the island's wine: Santorini's Assyrtiko grapes grow on vines trained into low baskets to protect them from the wind, in volcanic soil the phylloxera insect never reached, so some roots are centuries old. End the day on a boat around the caldera at sunset. A licensed guide for Akrotiri makes the Bronze Age town far easier to read.
 
 ### Day 4: Ancient Thira and the black-sand beaches
 
@@ -62,9 +62,11 @@ With a fourth day, drive up the switchbacks to Ancient Thira, the island's ancie
 - **Pyrgos and Megalochori:** traditional inland villages, calmer, close to the wineries.
 - **Kamari and Perissa:** beach towns on the east coast, without caldera views, good for families.
 
+Christos can find you a caldera view without the crowds, in Imerovigli, Firostefani or Pyrgos.
+
 ### Getting around Santorini
 
-Rent a car or a quad for a day or two to reach Akrotiri, the wineries and the beaches. Buses connect Fira with most villages and beaches. Parking in Oia and Fira is hard in summer. Taxis are few, so book transfers to the port and airport in advance.
+Rent a car or a quad for a day or two to reach Akrotiri, the wineries and the beaches. Buses connect Fira with most villages and beaches. Parking in Oia and Fira is hard in summer. Taxis are few, so book transfers to the port and airport in advance. A driver saves you the crowded buses and scarce parking, and if a ferry changes, someone local changes your plans.
 
 **We can arrange this:** a sunset sail on the caldera, and transfers and a driver, which save you the crowded buses and scarce parking.
 
@@ -74,7 +76,7 @@ Santorini is not exactly a beach island, and anyone who tells you otherwise is p
 
 ### Avoiding the crowds on Santorini
 
-Santorini has many visitors, and on busy summer days several cruise ships anchor in the caldera at once. Walk the caldera path early, see Oia in the morning, and plan your Fira visits for the evening, after the ships have left. Avoid the cable car and the donkey path to the old port at midday.
+Santorini has many visitors, and on busy summer days several cruise ships anchor in the caldera at once. Walk the caldera path early, see Oia in the morning, and plan your Fira visits for the evening, after the ships have left. Avoid the cable car and the donkey path to the old port at midday. Christos plans your days around the cruise ship timetable.
 
 ### How many days in Santorini?
 
@@ -87,17 +89,6 @@ Three days is right for most people. Four lets you slow down and see the south o
 - **November to March** is quiet and cool, with many hotels closed, but the caldera is all yours.
 
 Our guide to the best time to visit Greece goes through each month.
-
-
-## Why a local planner makes such a difference on Santorini
-
-Santorini is the most visited island in Greece, and the one where local knowledge makes the biggest difference.
-
-- **The right hotels, not just available ones.** A caldera view without the crowds, in Imerovigli, Firostefani or Pyrgos rather than the busiest corner of Oia.
-- **The best local drivers and guides.** A licensed guide for Akrotiri, and transfers and a driver instead of crowded buses and scarce parking.
-- **Experiences beyond the standard tour.** A sail around the caldera at dusk, a tour of the volcanic vineyards, a cooking class with local produce.
-- **A trip designed around you.** Views, wine, beaches or history: we plan the days around you, and around the cruise ship timetable.
-- **Help while you're travelling.** If a ferry changes or the wind picks up, someone local changes your plans.
 
 ## Plan your Santorini trip
 

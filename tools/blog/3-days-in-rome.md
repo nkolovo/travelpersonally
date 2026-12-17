@@ -1,98 +1,91 @@
 ---
 title: 3 days in Rome: a day-by-day itinerary for your first visit
 meta_title: 3 Days in Rome: A Day-by-Day Itinerary for First Timers
-description: How to spend 3 days in Rome: the Colosseum, the Vatican, the Pantheon and Trastevere, day by day, with booking tips, where to eat and what to skip.
+description: How to spend 3 days in Rome: ancient Rome, the Vatican, and the piazzas and fountains of the historic centre, day by day, with where to eat and stay.
 keyword: 3 days in rome
 ---
 
-Three days in Rome is enough to see the city's greatest sights at a comfortable pace: one day for ancient Rome, one for the Vatican, and one for the piazzas, fountains and neighbourhoods of the historic centre. This plan is the one we give most first-time visitors, with the bookings you need, where to eat, and the little things that make Rome feel less overwhelming.
+Three days in Rome is enough to see the city's greatest sights at a comfortable pace: one day for ancient Rome, one for the Vatican, and one for the piazzas, fountains and neighbourhoods of the historic centre. The secret is to group nearby attractions, arrange the important visits sensibly and leave the evenings free for eating and wandering.
 
-Rome has so much past that the present sometimes has to squeeze in between the ruins. The trick to 3 days in Rome is grouping sights that are close together, booking the big three in advance (the Colosseum, the Vatican and the Borghese Gallery), and leaving the evenings free to eat and wander.
+Rome has so much past that the present sometimes has to squeeze in between the ruins. The trick is not to attempt everything. Choose the highlights, allow time to enjoy them and remember that some of the city's greatest pleasures are found around a dinner table.
 
 ## 3 days in Rome at a glance
 
 [[itinerary]]
 title: Three days in Rome
-meta: 3 days · Ancient Rome, the Vatican, the centro storico
+meta: 3 days · Ancient Rome, the Vatican, the historic centre
 == Day 1 | Ancient Rome | Emperors and <em>gladiators</em>
-- 08:30 | The Colosseum | A timed entry at opening, before the heat and the groups.
-- 10:30 | The Roman Forum and the Palatine | The same ticket. Walk up for the view over the Circus Maximus.
-- 13:30 | Lunch in Monti | Rome's village-like neighbourhood behind the Forum.
-- 17:00 | Capitoline Hill | Michelangelo's square and the best free view of the Forum.
-- 20:30 | Dinner in Testaccio | Classic Roman cooking, away from the tourist menus.
+- Morning | The Colosseum | The most recognisable monument of the ancient world.
+- Late morning | The Roman Forum and the Palatine Hill | With a private archaeological guide.
+- Afternoon | Monti | Narrow lanes, independent shops and wine bars.
+- Evening | The Pantheon and the Trevi Fountain | Both particularly atmospheric after dark.
 == Day 2 | The Vatican | Michelangelo, <em>in person</em>
-- 08:00 | The Vatican Museums | The first entry of the day, straight to the Sistine Chapel.
-- 12:00 | St Peter's Basilica | The Pietà, then the dome climb if you have the legs.
-- 14:00 | Lunch in Prati | Pizza by the slice or a trattoria near the Vatican.
-- 17:00 | Castel Sant'Angelo | Then the walk across the bridge of angels.
-- 20:30 | Dinner in Trastevere | Cobbled lanes, ivy and the busiest evening in Rome.
+- Morning | The Vatican Museums and the Sistine Chapel | A private guide keeps you on the highlights.
+- Late morning | St Peter's Basilica | One of the most extraordinary churches in Christendom.
+- Lunch | Prati | Then Castel Sant'Angelo and across the Tiber.
+- Evening | Dinner in Trastevere | Cobbled lanes, small piazzas and traditional restaurants.
 note: Not on a Sunday: the Vatican Museums are closed most Sundays.
-planb: Vatican sold out? An early-entry guided visit is booked instead.
-== Day 3 | Centro storico | Piazzas, fountains and <em>gelato</em>
-- 09:00 | The Pantheon | A ticket booked online, early, before the queue.
-- 10:30 | Piazza Navona and Campo de' Fiori | Baroque fountains and the morning market.
-- 13:00 | Lunch near the Jewish Quarter | Fried artichokes in season.
-- 15:00 | The Borghese Gallery | A booked two-hour slot, then the gardens. It closes on Mondays, so swap days if you need to.
-- 19:00 | The Spanish Steps and Trevi | The fountain is most beautiful after dark.
-note: Romans eat dinner from about 8.30 pm. Book for 8.30 or 9 and you'll eat with locals.
+== Day 3 | The historic centre | Piazzas and <em>fountains</em>
+- Morning | The Pantheon, Piazza Navona and Campo de' Fiori | Bernini's Fountain of the Four Rivers on the way.
+- Lunch | The Jewish Quarter | Fried artichokes, if they are in season.
+- Afternoon | The Borghese Gallery | Bernini and Caravaggio, by timed reservation.
+- Evening | The Spanish Steps and Trevi | Or a final walk through the gardens of Villa Borghese.
 [[/itinerary]]
 
 ## Day 1: ancient Rome
 
-The Colosseum is a marvel of Roman engineering, built for an evening's entertainment that modern visitors are relieved to have missed. Start there as soon as it opens. The standard ticket also covers the **Roman Forum** and the **Palatine Hill**, so after the arena, walk through the ruins of the Forum, once the centre of the Roman world, and climb the Palatine, where the emperors built their palaces. From the top, you look down on the Circus Maximus, the ancient chariot-racing track.
+Begin with the **Colosseum**, the most recognisable monument of the ancient world. Built under the Flavian emperors, it was the stage for gladiatorial contests and public spectacles on a scale that still seems extraordinary.
 
-Have lunch in **Monti**, a small, lively neighbourhood of wine bars, vintage shops and trattorias just behind the Forum. In the late afternoon, walk up to the **Capitoline Hill**, Michelangelo's elegant square, and look out over the Forum from the terrace behind it as the sun goes down.
+Continue to the **Roman Forum** and the **Palatine Hill**. This was the political, religious and commercial heart of ancient Rome, and the ruins become much more meaningful when someone explains what stood where. A private archaeological guide is well worth arranging.
 
-For dinner, go to **Testaccio**, a working-class neighbourhood that's the home of classic Roman cooking. Order *cacio e pepe*, *carbonara*, *amatriciana* or *gricia*, Rome's four great pastas.
+Your guide can organise the necessary tickets and select the most suitable available visiting time, helping you avoid wasting valuable time in queues.
 
-**A local tip:** Colosseum tickets are named and timed, and they sell out weeks ahead in season. Buy them on the official site, not from resellers outside.
+After lunch, explore **Monti**, one of Rome's most appealing neighbourhoods. Its narrow lanes are filled with independent shops, wine bars and restaurants. In the evening, walk toward the **Pantheon** and the **Trevi Fountain**, both particularly atmospheric after dark.
 
 ## Day 2: the Vatican
 
-The smallest country in the world holds one of its greatest art collections. The tour of the **Vatican Museums** ends in the **Sistine Chapel**, with Michelangelo's ceiling and his Last Judgement. Book the first entry slot of the day, and you'll reach the chapel before it fills up.
+Dedicate the second day to Vatican City.
 
-Afterwards, walk to **St Peter's Basilica**. See Michelangelo's *Pietà* just inside the door, then climb the dome for a view over the whole city. Dress codes are strict: shoulders and knees covered for everyone.
+The **Vatican Museums** contain one of the world's great art collections, culminating in Michelangelo's **Sistine Chapel**. The collection is enormous, and a private guide can help you concentrate on the highlights rather than attempting to see every room.
 
-In the afternoon, walk along the river to **Castel Sant'Angelo**, Hadrian's tomb turned papal fortress, and cross the Ponte Sant'Angelo with its statues of angels. In the evening, head to **Trastevere**, across the river, for dinner and a walk through its ivy-covered lanes.
+Your planner or guide can arrange the tickets and choose the best available time for your visit. After the museums, continue to **St Peter's Basilica**, one of the most extraordinary churches in Christendom.
 
-**A local tip:** the Vatican Museums are closed most Sundays. On the last Sunday of the month entry is free, which makes it the busiest day of the month. Avoid it.
+Have lunch in the **Prati** neighbourhood, then walk toward **Castel Sant'Angelo** and cross the Tiber into the historic centre.
+
+If you have the energy, spend the evening in **Trastevere**. Its cobbled lanes, small piazzas and traditional restaurants make it one of the best places in Rome for dinner.
 
 **We can arrange this:** private guides for the Colosseum and the Vatican, with the entry times booked, and an evening food walk through Trastevere with a Roman.
 
-## Day 3: the centro storico
+## Day 3: piazzas, fountains and the historic centre
 
-Your last day is for the historic centre, and it's all on foot. Start at the **Pantheon**, the best-preserved building of ancient Rome, under its great open dome. It has a small entry fee now, so book a ticket online and skip the line at the door. Then walk to **Piazza Navona**, with Bernini's Fountain of the Four Rivers, and on to **Campo de' Fiori**, with its morning market.
+Start at the **Pantheon**, whose immense concrete dome remains one of the great achievements of Roman engineering. From there, continue to **Piazza Navona**, with Bernini's Fountain of the Four Rivers, and then to **Campo de' Fiori**.
 
-Have lunch in the **Jewish Quarter**, where Roman-Jewish cooking gives you *carciofi alla giudia*, crisp fried artichokes, in spring. In the afternoon, see the **Borghese Gallery**, a small museum of Bernini sculptures and Caravaggio paintings that you enter in booked two-hour slots, then walk through the gardens to the Pincio terrace.
+Explore the **Jewish Quarter**, one of Rome's most atmospheric districts. Try *carciofi alla giudia*, the famous deep-fried artichokes, if they are in season.
 
-Finish at the **Spanish Steps** and the **Trevi Fountain**. To go down to the edge of the basin, you need a small ticket from 9 am to 10 pm, so come back after 10 for the quietest, free view. Throw a coin over your shoulder: legend says it means you'll return to Rome.
+In the afternoon, visit the **Borghese Gallery**. It houses an extraordinary collection of sculpture and painting, including works by Bernini and Caravaggio. Entry is controlled and requires a timed reservation, so your guide can arrange the appropriate ticket and visiting time.
 
-## What to skip with 3 days in Rome
+Finish the day at the **Spanish Steps** and the **Trevi Fountain**, or enjoy a final walk through the gardens of Villa Borghese.
 
-With only three days, skip the queues rather than the sights. Don't wait in line for anything you could have booked, don't eat at restaurants with photo menus near the big monuments, and don't try to add a day trip. Pompeii, Tivoli and Orvieto are all wonderful, but they need a longer stay. Our [1 week Rome itinerary](../1-week-rome-itinerary/) adds them.
+## Where to eat in Rome
+
+Rome is a city of wonderfully direct food. Look for *cacio e pepe*, *carbonara*, *amatriciana* and *gricia*, all built around a handful of ingredients and an almost religious respect for technique.
+
+For a more traditional experience, explore Trastevere, Testaccio or the Jewish Quarter. Your local guide can suggest restaurants that suit your tastes rather than simply directing you toward the places with the largest queues.
 
 ## Where to stay for 3 days in Rome
 
-Stay central, so you can walk everywhere and rest in the afternoon. The best areas for a first visit:
+For a first visit, choose a hotel in the historic centre, ideally around the Pantheon, Piazza Navona or Campo de' Fiori. **Monti** is another excellent option, particularly if you want to be close to the Colosseum and enjoy a neighbourhood atmosphere.
 
-- **Centro storico** (around the Pantheon and Piazza Navona): the most convenient, and the busiest.
-- **Monti:** central, lively in the evening and a short walk from the Colosseum.
-- **Trastevere:** charming and full of restaurants, but noisier at night.
-- **Prati:** calm, elegant and close to the Vatican, a little further from the rest.
+A well-located hotel saves time every day. Your planner can help choose accommodation based on walking distances, atmosphere, room style and budget.
 
+## Getting around Rome
 
-## Why a local planner makes such a difference in Rome
+Much of central Rome is best explored on foot. The metro is useful for longer journeys, while private transfers are convenient for airport arrivals and departures, particularly when travelling with luggage.
 
-Three days in Rome go fast, and the difference between a great trip and an exhausting one is mostly local knowledge.
-
-- **The right hotels, not just available ones.** A hotel you can walk home from after dinner, in the neighbourhood that suits you, not just the one with a free room.
-- **The best local drivers and guides.** Guides who make ancient Rome and the Vatican come alive, with the entry times already booked.
-- **Experiences beyond the standard tour.** A Roman showing you where Romans eat, a pasta class, a quiet church most visitors walk past.
-- **A trip designed around you.** History, art or food first? Your three days are ordered around what matters to you.
-- **Help while you're travelling.** If a site closes unexpectedly or it pours, someone in Italy can rearrange your day.
+A private sightseeing guide can arrange tickets, organise the day's visits and help you move efficiently between the major attractions. You should not have to spend your holiday managing the logistics of every visit.
 
 ## Making the most of 3 days in Rome
 
-Three days in Rome goes by fast, and the difference between a great trip and an exhausting one is usually the bookings. The other difference is learning to sit down in a piazza and do nothing at all, which Romans consider an essential skill. If you're still choosing what to see, our list of the [things to do in Rome](../things-to-do-in-rome/) has the ten we'd never miss, and if Rome is part of a longer trip, see our [1 week Italy itinerary](../1-week-italy-itinerary/).
+Three days will leave you wanting more. That is not a failure of planning. It is simply Rome being Rome. If you can stay longer, our [1 week Rome itinerary](../1-week-rome-itinerary/) adds the best day trips, and if Rome is part of a longer trip, see our [1 week Italy itinerary](../1-week-italy-itinerary/).
 
 Ready to plan your trip? [Tell our Italy planner about your days in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make the Vatican come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.

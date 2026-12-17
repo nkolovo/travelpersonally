@@ -1,116 +1,114 @@
 ---
 title: Best time to visit the Amalfi Coast: a month-by-month guide
 meta_title: Best Time to Visit the Amalfi Coast, Month by Month
-description: The best time to visit the Amalfi Coast, month by month: weather, sea temperature, crowds, ferries and when hotels open, from our Italy travel team.
+description: The best time to visit the Amalfi Coast, month by month: weather, swimming, crowds, ferries and when hotels open, from our Italy travel team.
 keyword: best time to visit the amalfi coast
 ---
 
-The best time to visit the Amalfi Coast is late May to June or September. The sea is warm enough to swim, the ferries and beach clubs are all running, and you avoid the heat, prices and crowds of July and August. Early October is a lovely bonus month, with warm water and calmer villages, as long as you don't mind a few rainy days.
+The best time to visit the Amalfi Coast is generally May, June or September. The weather is warm, the sea is inviting, and the ferries, beach clubs and restaurants are operating. The villages are lively, but the intensity of the high summer season has not yet reached its peak, or has begun to subside.
 
-The Amalfi Coast is a seasonal place, and it keeps its seasons with great conviction. From around Easter to the end of October, it is one of the busiest and most glamorous stretches of coast in Europe. From November to March, many hotels and restaurants close, the ferries stop, and the villages quietly return to the people who live there. When you go changes everything about your trip.
+April and October are also attractive, particularly for walking, sightseeing and enjoying the countryside. July and August are the months for a full summer holiday, with hot weather, warm water and a great deal of activity.
 
-## Best time to visit the Amalfi Coast at a glance
+The right month depends on what you want from the coast. Here is what to expect throughout the year.
 
-Temperatures are typical daytime highs on the coast, and the sea is the average in the Gulf of Salerno.
+## January to March: the quiet season
 
-[[months]]
+The Amalfi Coast is very quiet during the winter months. Many hotels, restaurants and beach establishments close, and ferry services are limited or suspended.
 
-### Amalfi Coast in January and February
-:: High 14°C | Sea 14 to 15°C | Very quiet, many places closed
-Best for empty villages, walking and low prices, if you don't need a beach.
+This is not the season for a traditional beach holiday, but it can be an interesting time to experience the region without the summer crowds. Amalfi and the surrounding towns retain their character, and nearby Naples offers excellent museums, churches, food markets and restaurants.
 
-### Amalfi Coast in March
-:: High 16°C | Sea 14°C | Quiet, hotels start opening
-Best for walking the Path of the Gods and lemon blossom.
+If you visit during this period, check hotel and restaurant opening dates carefully and arrange private transfers where seasonal public transport is limited.
 
-### Amalfi Coast in April
-:: High 19°C | Sea 15 to 16°C | Busier around Easter
-Best for walking, gardens and sightseeing before the summer.
+## April: spring arrives
 
-### Amalfi Coast in May
-:: High 23°C | Sea 18 to 19°C | Moderate
-Best for boat days, walks and your first swims.
+April brings warmer days, flowering gardens and a renewed sense of activity along the coast.
 
-### Amalfi Coast in June
-:: High 27°C | Sea 22 to 23°C | Busy
-Best for swimming, beach clubs and long evenings.
+It is a particularly pleasant month for walking and sightseeing. The gardens of **Ravello** begin to look beautiful, and the **Path of the Gods** is generally more comfortable to walk than during the summer heat.
 
-### Amalfi Coast in July and August
-:: High 30°C+ | Sea 25 to 26°C | Peak crowds and prices
-Best for beach holidays and summer festivals, if you book early.
+The sea is still cool, so swimming may not be the main attraction. Easter can be a busy period, and accommodation should be arranged well in advance if your dates coincide with the holiday.
 
-### Amalfi Coast in September
-:: High 27°C | Sea 24 to 25°C | Busy early, easing later
-Best for the warmest sea and the grape harvest.
+## May: one of the best months
 
-### Amalfi Coast in October
-:: High 23°C | Sea 21 to 22°C | Quieter
-Best for walking, late swims and calmer villages.
+May is an excellent time to visit the Amalfi Coast.
 
-### Amalfi Coast in November and December
-:: High 15 to 18°C | Sea 16 to 19°C | Very quiet, many places closed
-Best for a Christmas visit to Amalfi and Naples, not for the beach.
+The landscape is green, flowers are in bloom and temperatures are generally comfortable. The sea begins to warm, and the seasonal ferries and beach establishments are increasingly active.
 
-[[/months]]
+It is an ideal month for combining sightseeing, walking and boat excursions. You can explore Positano, Amalfi and Ravello without the full intensity of the summer crowds.
 
-The short version: go in **late May, June or September** for swimming and boats, **April or October** for walking and quieter villages, and avoid **mid-November to mid-March** unless you just want to see the coast without the crowds.
-
-## Best time to visit the Amalfi Coast for swimming
-
-The sea on the Amalfi Coast warms slowly. In May it's refreshing, around 18 to 19°C. By late June it's comfortable for most people, and it stays warm until early October, peaking at about 25 to 26°C in August.
-
-**September** is our favourite month for swimming, and the locals' too, which tells you everything. The water is at its warmest, the August crowds have gone home and the beach clubs are still open. Most beach clubs, called *lidi*, open from May to the end of September or early October.
-
-## Best time to visit the Amalfi Coast for walking
-
-For the Path of the Gods and the other coastal paths, go in **April, May or October**. The summer sun is intense and the paths have very little shade, so in July and August you need to start at dawn. In spring, the hillsides are green and full of wildflowers, and the lemon terraces are in blossom.
+A private boat trip is particularly appealing in May, when the weather is often pleasant and the coastline is not yet at its busiest.
 
 **We can arrange this:** a private boat with a skipper for the coves you can only reach from the sea, and a local walking guide for the Path of the Gods, with a driver to the start.
 
-## When to avoid the Amalfi Coast
+## June: sunshine and long evenings
 
-**July and August** are the busiest months. Hotel prices are at their highest, the roads are jammed, and ferries and beaches are crowded. August is also Italy's own holiday month: on and around 15 August, Ferragosto, half of Naples heads for the coast. If summer is your only option, book months ahead, use the boats rather than the road, and plan beach days around a booked sunbed.
+June is another outstanding month. The days are long, the sea is warm enough for swimming and the coast is fully awake.
 
-**Mid-November to mid-March** is the other extreme. Many hotels, restaurants and beach clubs close for the season, regular ferries stop, and the weather can be wet and windy. The coast is still beautiful, and villages like Amalfi and Ravello stay alive, but it's a different, quieter trip.
+It is a wonderful time for a beach holiday, a private boat excursion or a combination of coastal sightseeing and walking.
 
-## The Amalfi Coast in spring, summer, autumn and winter
+The later part of June becomes busier, particularly around the most popular villages. Hotels with good locations and attractive views are in demand, so this is a month when advance planning is worthwhile.
 
-### Spring: March to May
+## July and August: the height of summer
 
-The season starts around Easter. The days are mild, the gardens of Ravello are in flower, and the villages are getting ready for the summer. Hotels are cheaper than in high season, and the walking is perfect. Some ferries run a reduced timetable until May.
+July and August bring the classic Mediterranean summer: hot sunshine, warm seas, beach clubs, festivals and long evenings.
 
-### Summer: June to August
+They are also the busiest months on the Amalfi Coast. Positano and Amalfi can become crowded, accommodation prices rise and journeys between towns take longer.
 
-Long days, warm sea and every boat, beach club and restaurant open. June is the best of the three months. July and August are the peak, with the highest prices and the biggest crowds. The Ravello Festival brings concerts to the gardens of Villa Rufolo through the summer.
+Ferries are often the most enjoyable way to move between coastal villages during this period. For airport and railway station connections, a pre-arranged private transfer is especially useful, as is allowing sufficient time for the journey.
 
-### Autumn: September and October
+If you visit in August, plan sightseeing for the morning, enjoy the beach or hotel pool during the hottest hours, and reserve evenings for dining.
 
-The sea is still warm, the light softens, and the crowds thin out week by week. September is still high season, but calmer than August. October brings the first rain and some early closures towards the end of the month, but also some of the year's best walking.
+## September: the ideal balance
 
-### Winter: November to February
+September is one of the best months of the year.
 
-Quiet, cool and authentic. Many hotels close, so choose your base carefully: Amalfi has the most open in winter. It's a good time to combine a few days on the coast with Naples, which is at its liveliest at Christmas.
+The sea is still warm after the summer, the days remain pleasant and the atmosphere gradually becomes more relaxed. The grape harvest begins in the surrounding countryside, making it an interesting time for food and wine experiences.
 
-## Events on the Amalfi Coast
+Early September can still be busy, but the second half of the month is often more peaceful.
 
-- **Easter:** processions in Amalfi, Positano and the villages.
-- **Late June:** the Feast of Sant'Andrea in Amalfi, with the saint's statue carried at a run up the cathedral steps.
-- **Summer:** the Ravello Festival of music and the arts.
-- **15 August:** Ferragosto, the peak of the Italian summer holidays, with fireworks over the sea.
+For many travellers, September offers the ideal combination of swimming, sightseeing, boat trips and comfortable weather.
 
+## October: quieter and more atmospheric
 
-## Why a local planner makes such a difference on the Amalfi Coast
+October is a lovely month for travellers who prefer walking, culture and food to a conventional beach holiday.
 
-On the Amalfi Coast, the season changes everything: which hotels are open, which boats run, how busy the road is.
+The temperature is generally more comfortable for exploring the villages and visiting Pompeii or other archaeological sites. Early October can still offer opportunities for swimming, although the weather becomes less predictable as the month progresses.
 
-- **The right hotels, not just available ones.** The right base for your month, with a view, a pool or a short walk to the sea.
-- **The best local drivers and guides.** Walking guides who know which paths are best in each season, a driver to the trailheads, a skipper who knows the coves.
-- **Experiences beyond the standard tour.** A private boat to the coves you can only reach from the sea, a cooking class among the lemon groves.
-- **A trip designed around you.** Swimming, walking or long lunches: we fit the days to your dates and pace.
-- **Help while you're travelling.** If the sea is too rough for the boats, someone local finds you a better plan.
+Some seasonal restaurants, hotels and boat services begin to close toward the end of the month, so check operating schedules before finalising your plans.
+
+## November and December: the coast slows down
+
+By November, much of the seasonal activity has ended. Many hotels and restaurants close, and boat services are reduced.
+
+The coast becomes peaceful, and the nearby city of Naples is an excellent destination for a winter cultural and culinary break.
+
+December brings Christmas decorations and local celebrations, particularly in the larger towns. It can be atmospheric, but it is not the time to expect the full summer experience.
+
+## So, what is the best time to visit the Amalfi Coast?
+
+[[months]]
+
+### May, June or September
+For the best overall combination of sunshine, swimming, sightseeing and boat excursions.
+
+### April or October
+For walking, culture and quieter villages.
+
+### July or August
+For a traditional summer beach holiday.
+
+### November to March
+For a quieter cultural visit, with the understanding that many seasonal services will be closed.
+
+[[/months]]
+
+## Planning your trip around the season
+
+The month you choose affects more than the weather. It also determines which hotels, restaurants, ferries, beach clubs and boat excursions are operating.
+
+A local travel planner can recommend the right village and hotel for your dates, arrange private transfers between Naples Airport or the railway station and your accommodation, and coordinate ferries, private boat excursions and guided sightseeing.
 
 ## Planning your trip
 
-Once you've picked your dates, choose a base and a pace. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has plans for 3, 4 and 7 days, and if you're combining the coast with the rest of the country, see the [best time to visit Italy](../best-time-to-visit-italy/).
+The Amalfi Coast is a place to enjoy at a leisurely pace. With the right season and a little thoughtful planning, it can be every bit as beautiful as the photographs suggest, and considerably more enjoyable. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has plans for 3, 4 and 7 days, and if you're combining the coast with the rest of the country, see the [best time to visit Italy](../best-time-to-visit-italy/).
 
 Not sure which month suits you? [Tell our Italy planner about your Amalfi Coast trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for when to go and where to stay. The first conversation is free and there's no commitment.

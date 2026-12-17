@@ -25,7 +25,7 @@ Best for food, Roman and Byzantine history, a seafront city break and northern G
 
 ## Ancient and historic sights
 
-**Athens** has the Acropolis, one of the most important monuments in the world, plus the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum. For classical Greece, it has no rival.
+**Athens** has the Acropolis, one of the most important monuments in the world, plus the Ancient Agora, the Temple of Olympian Zeus, the Acropolis Museum and the National Archaeological Museum. For classical Greece, it has no rival. Private guides for the Acropolis or Thessaloniki's Roman and Byzantine monuments make the stones talk.
 
 **Thessaloniki** is a younger city, founded in 315 BC, and its strengths are Roman and Byzantine: the Arch of Galerius, the Rotunda, and fifteen early Christian and Byzantine monuments that together form a UNESCO World Heritage Site. Its Archaeological Museum holds the gold of the ancient Macedonians.
 
@@ -33,7 +33,7 @@ Best for food, Roman and Byzantine history, a seafront city break and northern G
 
 ## Food
 
-Both cities eat superbly. **Thessaloniki** has the stronger food reputation in Greece, shaped by its Ottoman, Jewish and refugee past: bougatsa for breakfast, the Kapani market, mezedes and ouzo in Ladadika, and sweets you won't find elsewhere. **Athens** has a wider range: classic tavernas, the Central Market, souvlaki in Monastiraki, seafood in Piraeus and the best modern Greek restaurants in the country.
+Both cities eat superbly. **Thessaloniki** has the stronger food reputation in Greece, shaped by its Ottoman, Jewish and refugee past: bougatsa for breakfast, the Kapani market, mezedes and ouzo in Ladadika, and sweets you won't find elsewhere. **Athens** has a wider range: classic tavernas, the Central Market, souvlaki in Monastiraki, seafood in Piraeus and the best modern Greek restaurants in the country. Christos can book a food walk through the Varvakios or Modiano market, or a tasting at a Macedonian winery.
 
 **Our verdict:** Thessaloniki, narrowly. Don't tell Athens.
 
@@ -45,7 +45,7 @@ Both cities eat superbly. **Thessaloniki** has the stronger food reputation in G
 
 ## Day trips
 
-From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of Hydra and Aegina. From **Thessaloniki**: the royal tombs of Vergina, Pella, Mount Olympus and Dion, and the beaches of Halkidiki.
+From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of Hydra and Aegina. From **Thessaloniki**: the royal tombs of Vergina, Pella, Mount Olympus and Dion, and the beaches of Halkidiki. A driver-guide makes Delphi, Vergina or Mount Olympus easy, and if a strike or a heatwave changes your plans, you'll have someone Greek to call.
 
 **Our verdict:** a draw. Athens for ancient sites and islands, Thessaloniki for Macedonia and beaches.
 
@@ -60,17 +60,6 @@ From **Athens**: Cape Sounion, Delphi, Nafplio and Mycenae, and the islands of H
 The train between Athens and Thessaloniki takes about four hours, and there are short flights too. A good one-week mainland trip starts with two or three days in Athens, drives north via Delphi and Meteora, and ends with two days in Thessaloniki, flying home from there. Our Greece road trip covers the drive, and our guide to things to do in Thessaloniki has the best of the city.
 
 **A local tip:** if you go to Thessaloniki, eat the way the locals do: bougatsa at 9, a long lunch, the seafront at sunset and dinner no earlier than 9 pm.
-
-
-## Why a local planner makes such a difference
-
-Whichever city you choose, the best of it is in details a visitor rarely finds alone: the right street to stay on, the taverna worth the walk, the guide who makes the stones talk.
-
-- **The right hotels, not just available ones.** Plaka or Koukaki in Athens, the waterfront or Ano Poli in Thessaloniki: we choose the hotel for the neighbourhood you'll enjoy coming home to.
-- **The best local drivers and guides.** Private guides for the Acropolis or Thessaloniki's Roman and Byzantine monuments, and a driver-guide for Delphi, Vergina or Mount Olympus.
-- **Experiences beyond the standard tour.** A food walk through the Varvakios or Modiano market, a tasting at a Macedonian winery, sunset at Cape Sounion.
-- **A trip designed around you.** Ancient sites, food or nightlife, one city or both: we shape the days around what you came for.
-- **Help while you're travelling.** If a strike, a heatwave or a closed site changes your plans, you'll have someone Greek to call who knows both cities.
 
 ## Which should you choose?
 

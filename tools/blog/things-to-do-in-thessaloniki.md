@@ -13,7 +13,7 @@ Thessaloniki was founded in 315 BC and named after Alexander the Great's half-si
 
 ### 1. Walk the waterfront to the White Tower
 
-The seafront promenade runs for kilometres along the bay, and walking it at sunset is what Thessaloniki does every evening. Start at the White Tower, the city's symbol, a 15th-century Ottoman tower with a museum of the city's history inside and a view from the top. Continue east past the statue of Alexander the Great to George Zongolopoulos's sculpture of umbrellas.
+The seafront promenade runs for kilometres along the bay, and walking it at sunset is what Thessaloniki does every evening. Start at the White Tower, the city's symbol, a 15th-century Ottoman tower with a museum of the city's history inside and a view from the top. Continue east past the statue of Alexander the Great to George Zongolopoulos's sculpture of umbrellas. A guide for the Roman and Byzantine monuments makes plenty you'd walk past come alive.
 
 ### 2. See the Rotunda and the Arch of Galerius
 
@@ -69,24 +69,15 @@ The oldest Ottoman bathhouse in the city, built in 1444, with beautiful domes an
 
 **We can arrange this:** a private guide for the city's Roman and Byzantine monuments, and a driver-guide for Vergina or Mount Olympus.
 
+Christos works with drivers who know the roads to the royal tombs and the mountain.
+
 ## How many days in Thessaloniki?
 
-Two days is barely enough for the city's highlights and to eat very well. Three or four lets you add Vergina, Halkidiki or Mount Olympus. Thessaloniki has its own airport with direct flights from much of Europe, and is connected to Athens by train, about four hours, and by short flights. Our guide to Athens vs Thessaloniki compares the two cities if you're choosing between them.
+Two days is barely enough for the city's highlights and to eat very well. Three or four lets you add Vergina, Halkidiki or Mount Olympus. Thessaloniki has its own airport with direct flights from much of Europe, and is connected to Athens by train, about four hours, and by short flights. Our guide to Athens vs Thessaloniki compares the two cities if you're choosing between them. Christos can choose a hotel on the waterfront or in Ano Poli, add a food walk through the Modiano and Kapani markets, and if plans change, you'll have someone Greek to call.
 
 **A local tip:** Thessaloniki is a city of late dinners and long evenings. Do as the locals do: lunch late, rest, walk the seafront at sunset, and don't sit down to dinner before 9 pm. And plan a private walking tour of the traditional food markets: you won't regret it.
 
 **When to go:** spring and autumn are perfect. Summers are hot and many locals head for Halkidiki at weekends. Winter is mild and the city is at its most local, with cosy tavernas and Christmas lights. Our guide to the best time to visit Greece goes through each month.
-
-
-## Why a local planner makes such a difference in Thessaloniki
-
-Thessaloniki has two thousand years of history packed into one walkable city, and plenty of it is easy to walk straight past.
-
-- **The right hotels, not just available ones.** A hotel on the waterfront or a quieter one in Ano Poli: chosen for your trip.
-- **The best local drivers and guides.** A guide for the Roman and Byzantine monuments, and drivers who know the roads to the royal tombs and the mountain.
-- **Experiences beyond the standard tour.** A food walk through the Modiano and Kapani markets, a winery visit in Macedonia.
-- **A trip designed around you.** History, food or nightlife: we plan the days around you.
-- **Help while you're travelling.** If plans change, you'll have someone Greek to call.
 
 ## Plan your Thessaloniki trip
 

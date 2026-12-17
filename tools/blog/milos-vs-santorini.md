@@ -25,7 +25,7 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 ## Views and landscape
 
-**Santorini** is one of the great views on earth: a ring of cliffs around a flooded volcano, with white villages balanced along the top. Every hotel terrace, restaurant and footpath looks out over it.
+**Santorini** is one of the great views on earth: a ring of cliffs around a flooded volcano, with white villages balanced along the top. Every hotel terrace, restaurant and footpath looks out over it. Christos can choose a caldera hotel on Santorini that deserves the splurge, or a quiet room by the sea in Pollonia or Klima.
 
 **Milos** is volcanic too, but its drama is at sea level: rocks in white, red, yellow and purple, sea caves and arches, little fishing villages with boathouses painted in bright colours. It doesn't have one big view. It has dozens of small ones.
 
@@ -33,7 +33,7 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 ## Beaches and swimming
 
-**Milos** wins, and it isn't close. It has more than seventy beaches: the lunar rocks of Sarakiniko, the sea caves of Kleftiko (by boat only), the cliff-ringed cove of Tsigrado, the long red-cliffed beach of Firiplaka. **Santorini**'s beaches are black and red volcanic sand and pebbles: interesting, but most visitors don't come for them.
+**Milos** wins, and it isn't close. It has more than seventy beaches: the lunar rocks of Sarakiniko, the sea caves of Kleftiko (by boat only), the cliff-ringed cove of Tsigrado, the long red-cliffed beach of Firiplaka. **Santorini**'s beaches are black and red volcanic sand and pebbles: interesting, but most visitors don't come for them. A skipper who still runs small trips to Kleftiko shows you the sea caves.
 
 **Our verdict:** Milos, easily.
 
@@ -47,7 +47,7 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 ## Food, wine and evenings
 
-**Santorini** has more fine-dining restaurants, cocktail bars with caldera views, and excellent wineries. **Milos** is simpler: fish tavernas by the water in Pollonia and Klima, village restaurants in Plaka, and a few relaxed bars. Neither is a party island. Milos does have a long history of winemaking, and a few great local wineries keep true to the tradition.
+**Santorini** has more fine-dining restaurants, cocktail bars with caldera views, and excellent wineries. **Milos** is simpler: fish tavernas by the water in Pollonia and Klima, village restaurants in Plaka, and a few relaxed bars. Neither is a party island. Milos does have a long history of winemaking, and a few great local wineries keep true to the tradition. Christos can book a tour of Santorini's volcanic vineyards or a licensed guide for Akrotiri, and if the wind cancels a boat day, find a better plan and a good table for dinner.
 
 **Our verdict:** a draw, kind of. Santorini for a special night out, Milos for long, easy dinners.
 
@@ -70,17 +70,6 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 Comparing more islands? See our guide to Crete vs Santorini.
 
 **A local tip:** on Milos, choose your beach by the wind. When the summer meltemi blows from the north, swim in the south, and the other way round. It's the one thing that most changes a day on Milos.
-
-
-## Why a local planner makes such a difference
-
-Milos and Santorini are neighbours with very different personalities, and both are best with someone who knows them.
-
-- **The right hotels, not just available ones.** A caldera hotel on Santorini that deserves the splurge, or a quiet room by the sea in Pollonia or Klima on Milos.
-- **The best local drivers and guides.** A skipper who still runs small trips to Kleftiko, and a licensed guide for Akrotiri.
-- **Experiences beyond the standard tour.** A day at sea around Milos's sea caves, a sail around the caldera at dusk, a tour of the volcanic vineyards.
-- **A trip designed around you.** Views, beaches, wine or quiet: one island or both, planned around what you love.
-- **Help while you're travelling.** If the wind cancels a boat day, someone local finds a better plan, and a good table for dinner.
 
 ## Which should you choose?
 

@@ -49,11 +49,11 @@ note: Ask your planner about the Cetina river at Omiš if you like canyons and r
 
 ### Day 1: Diocletian's Palace, the Riva and Marjan
 
-Start with a guided walk through Diocletian's Palace, built around 300 AD and now home to cafés, shops, flats and the cathedral of St Domnius, which sits in what was the emperor's own mausoleum. Walk down into the cellars, where the palace's original layout survives, then come up to the Peristyle, the colonnaded courtyard at its heart. Have lunch near the Green Market, and climb the cathedral's bell tower for the view. In the evening, walk up Marjan hill, the wooded park at the end of the peninsula, for the sunset over the islands. Our list of things to do in Split has more ideas.
+Start with a guided walk through Diocletian's Palace, built around 300 AD and now home to cafés, shops, flats and the cathedral of St Domnius, which sits in what was the emperor's own mausoleum. Walk down into the cellars, where the palace's original layout survives, then come up to the Peristyle, the colonnaded courtyard at its heart. Have lunch near the Green Market, and climb the cathedral's bell tower for the view. In the evening, walk up Marjan hill, the wooded park at the end of the peninsula, for the sunset over the islands. Our list of things to do in Split has more ideas. A guide who knows the palace's secrets shows you the details that are easy to walk past.
 
 ### Day 2: an island day
 
-Split is the gateway to the central Dalmatian islands. Take a catamaran to **Brač**, for Zlatni Rat, the beach at Bol that changes shape with the wind, or to **Hvar**, for its harbour and the Pakleni islands. For something quieter, **Šolta** is half an hour away and barely visited. With a private boat you can see two islands in a day and swim in coves the ferries don't stop at.
+Split is the gateway to the central Dalmatian islands. Take a catamaran to **Brač**, for Zlatni Rat, the beach at Bol that changes shape with the wind, or to **Hvar**, for its harbour and the Pakleni islands. For something quieter, **Šolta** is half an hour away and barely visited. With a private boat you can see two islands in a day and swim in coves the ferries don't stop at. With a private boat and a skipper you choose the coves, and if the wind cancels your boat, your island day and your day trip simply swap places.
 
 ### Day 3: Trogir, Krka or Omiš
 
@@ -64,27 +64,19 @@ Split is the gateway to the central Dalmatian islands. Take a catamaran to **Bra
 
 **We can arrange this:** a private guide for Diocletian's Palace, a private boat to Brač and Hvar in one day, and a driver to Krka and Trogir with lunch at a family konoba.
 
+Robi can also add rafting on the Cetina or a winery on Brač.
+
 ## Where to stay in Split
 
 - **Inside the palace:** the most atmospheric choice, but expect stone stairs and some evening noise.
 - **Varoš:** the old fishermen's quarter below Marjan, quiet and charming.
 - **Bačvice and Firule:** near the city's sandy beach, a ten-minute walk from the palace.
 
-Still choosing a base for your trip? Our guide to Split vs Dubrovnik compares the two cities.
+Still choosing a base for your trip? Our guide to Split vs Dubrovnik compares the two cities. Robi knows the rooms inside the palace walls that are actually quiet at night, and the houses in Varoš with a terrace.
 
 ## Getting from Split to the islands and Dubrovnik
 
 Catamarans run from Split's harbour to Hvar, Brač, Vis and Korčula, and in summer down to Dubrovnik. Our Croatia island hopping guide explains the boats. For a full week on the coast, our Croatia itinerary goes from Split to Dubrovnik via Hvar.
-
-## Why a local planner makes such a difference in Split
-
-Split is easy to visit and easy to rush. A local planner makes it a base, not just a ferry stop.
-
-- **The right hotels, not just available ones.** A room inside the palace walls that is actually quiet at night, or a house in Varoš with a terrace.
-- **The best local drivers, skippers and guides.** A guide who knows the palace's secrets, and a skipper for a day on the islands.
-- **Experiences beyond the standard tour.** Rafting on the Cetina, a winery on Brač, a dinner in a konoba the tour groups don't know.
-- **A trip designed around you.** History, beaches or adventure: we plan your days in Split around what you love.
-- **Help while you're travelling.** If the wind cancels your boat, your island day moves and your day trip takes its place.
 
 ## Planning your days in Split
 

@@ -29,7 +29,7 @@ The region also has an extraordinary culinary identity. Venetian influences are 
 
 ### Corfu: Venetian elegance and Mediterranean grandeur
 
-Corfu is one of the most beautiful and historically interesting islands in Greece.
+Corfu is one of the most beautiful and historically interesting islands in Greece. Local guides, private boat excursions and winery visits can all be arranged around your sailing schedule.
 
 Its Old Town, recognised as a UNESCO World Heritage Site, is a wonderful mixture of Venetian fortresses, French-style arcades, British colonial buildings and traditional Greek architecture.
 
@@ -115,7 +115,7 @@ A guided wildlife excursion with a responsible local operator is an excellent wa
 
 ## A suggested 10-day sailing holiday in the Ionian
 
-*Starting from Lefkada · Lefkada, Meganisi, Ithaca, Kefalonia and Zakynthos*
+*Starting from Lefkada · Lefkada, Meganisi, Ithaca, Kefalonia and Zakynthos* A local planner can help you choose between a relaxed family route, a more adventurous one towards Zakynthos or a food-and-wine route, with the right boat and skipper for it.
 
 - **Day 1: Lefkada.** Board your yacht and explore Lefkada Town or enjoy an evening in Nidri.
 - **Day 2: Meganisi.** Sail to this beautiful little island, discovering its sheltered bays and traditional villages.
@@ -134,19 +134,9 @@ This route is best suited to a longer charter and needs careful planning, partic
 
 ## When to sail the Ionian Islands
 
-The sailing season generally runs from May to October. June and September are particularly attractive, with warm weather, pleasant sea temperatures and fewer visitors than during the peak summer months.
+The sailing season generally runs from May to October. June and September are particularly attractive, with warm weather, pleasant sea temperatures and fewer visitors than during the peak summer months. Should the weather or your preferences change, someone on land helps with the new arrangements.
 
 July and August are busier, but the Ionian's sheltered geography and relatively predictable afternoon breezes make it a popular choice for family sailing holidays. The region is particularly suitable for less experienced sailors, although an appropriate skipper and sensible route planning are always important. Our guide to the best time to visit Greece has the weather month by month.
-
-## Why a local planner makes such a difference on an Ionian sailing holiday
-
-The Ionian is wonderfully flexible, but the choice of islands makes a considerable difference to the character of the holiday.
-
-- **The right yacht and the right places to stay.** A local planner can help you choose between a relaxed family route, a more adventurous journey towards Zakynthos or a food-and-wine itinerary through Kefalonia and Corfu, and the right boat for it.
-- **The best local skippers, drivers and guides.** A skipper who knows the bays, and guides who bring Corfu's Venetian past and Ithaca's Homeric legends to life.
-- **Experiences beyond the standard tour.** Sea kayaking, guided walks, wine tasting, diving or archaeological excursions: the Ionian has enough variety to make every day different.
-- **A trip designed around you.** Local guides, private boat excursions, winery visits and countryside experiences can all be arranged around your sailing schedule.
-- **Help while you're travelling.** Should the weather or your preferences change, having someone available on land to help with arrangements makes the holiday considerably more relaxing.
 
 ## Plan your Ionian sailing holiday
 

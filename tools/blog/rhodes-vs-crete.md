@@ -25,7 +25,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 ## History and towns
 
-**Rhodes** Old Town is a UNESCO World Heritage Site and a real walled medieval city, where people still live: the Street of the Knights, the Palace of the Grand Master, Ottoman mosques and lanes of pebble mosaics, all inside four kilometres of walls. **Lindos**, an hour south, is a white village below an ancient acropolis on a cliff above the sea. **Crete** has the palace of Knossos and the Minoans, Europe's oldest civilisation, the Heraklion Archaeological Museum, and the Venetian harbours of Chania and Rethymno.
+**Rhodes** Old Town is a UNESCO World Heritage Site and a real walled medieval city, where people still live: the Street of the Knights, the Palace of the Grand Master, Ottoman mosques and lanes of pebble mosaics, all inside four kilometres of walls. **Lindos**, an hour south, is a white village below an ancient acropolis on a cliff above the sea. **Crete** has the palace of Knossos and the Minoans, Europe's oldest civilisation, the Heraklion Archaeological Museum, and the Venetian harbours of Chania and Rethymno. Guides bring the Knights' city or the Minoans to life, and Christos can find a boutique hotel inside the Rhodes walls.
 
 **Our verdict:** Rhodes for medieval history, Crete for ancient. Both are excellent.
 
@@ -37,7 +37,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 ## Landscape and activities
 
-**Crete** has mountains over 2,400 metres, the Samaria Gorge and hundreds of hiking trails, mountain villages and plateaus. **Rhodes** is greener than you might expect, with the Valley of the Butterflies, wooded hills and little inland villages, but it's smaller and gentler.
+**Crete** has mountains over 2,400 metres, the Samaria Gorge and hundreds of hiking trails, mountain villages and plateaus. **Rhodes** is greener than you might expect, with the Valley of the Butterflies, wooded hills and little inland villages, but it's smaller and gentler. A driver makes Crete's long mountain roads easy, and Christos can add a cooking class or a family winery.
 
 **Our verdict:** Crete for hikers and road-trippers.
 
@@ -49,7 +49,7 @@ Best for Minoan history, gorges and hiking, food, road trips and varied beaches.
 
 ## Island hopping
 
-**Rhodes** is the hub of the Dodecanese, with ferries to Symi, an hour or so away with its harbour of colourful neoclassical houses, and to Kos, Kalymnos, Tilos and more. To see several of them by yacht, read our guide to sailing the Dodecanese. **Crete** is more of a destination in itself; Santorini is about two hours away by fast ferry in season.
+**Rhodes** is the hub of the Dodecanese, with ferries to Symi, an hour or so away with its harbour of colourful neoclassical houses, and to Kos, Kalymnos, Tilos and more. To see several of them by yacht, read our guide to sailing the Dodecanese. **Crete** is more of a destination in itself; Santorini is about two hours away by fast ferry in season. A day at sea to Symi or Balos is easy to add, and if the weather changes your plans, you'll have someone Greek to call.
 
 **Our verdict:** Rhodes for hopping to small islands, Crete for staying put.
 
@@ -62,17 +62,6 @@ Both are among the sunniest places in Greece, with long seasons from April to Oc
 ## Getting there
 
 Both have international airports with direct flights from much of Europe in summer, and flights to Athens all year. Crete has two, Heraklion and Chania. There are a few seasonal flights and slow ferries between Rhodes and Crete, but for most trips you'd choose one.
-
-
-## Why a local planner makes such a difference
-
-Rhodes and Crete both reward a planner who knows where to stay and what's worth the drive.
-
-- **The right hotels, not just available ones.** A boutique hotel inside the Rhodes walls, a sea-view room in Lindos or a village house in the Cretan mountains.
-- **The best local drivers and guides.** Guides who bring the Knights' city or the Minoans to life, and drivers for Crete's long mountain roads.
-- **Experiences beyond the standard tour.** A day at sea to Symi or Balos, a cooking class, a family winery visit.
-- **A trip designed around you.** History, beaches, hiking or food: we plan the island around what you love.
-- **Help while you're travelling.** If the weather changes your plans, you'll have someone Greek to call.
 
 ## Which should you choose?
 
