@@ -448,10 +448,11 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
         if figs:
             print("  blog: no heading for figures", list(figs))
 
-    order = sorted(listed, key=lambda t: (t[0]["country"] != "greece", t[0]["country"]))
+    # newest first (ties keep blog_posts.py order); the country chips stay Greece first, then A-Z
+    order = sorted(listed, key=lambda t: t[0]["date"], reverse=True)
     cards = "\n".join(card(p, meta, "", img_src, "../") for p, meta, _ in order)
     counts = {}
-    for p, _, _ in order:
+    for p, _, _ in sorted(order, key=lambda t: (t[0]["country"] != "greece", t[0]["country"])):
         counts[p["country"]] = counts.get(p["country"], 0) + 1
     chips = "\n".join(
         [f'      <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All <span>{len(order)}</span></button>']
