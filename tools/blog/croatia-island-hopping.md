@@ -66,7 +66,7 @@ note: Order the peka the day before. It takes hours.
 - Day 6 | Lumbarda | Grk wine, a sandy beach and a long lunch.
 == Day 7 | Dubrovnik | <em>The finale</em>
 - Morning | Catamaran or drive via Pelješac | Oysters in Ston on the way.
-- Evening | The Stradun after dark | Before your flight home tomorrow, or a few more nights.
+- Evening | The Stradun after dark | Dinner in the old town, or stay on for a few more nights.
 [[/itinerary]]
 
 Want more time in the cities? Our Croatia itinerary adds two nights in Split and two in Dubrovnik to a shorter version of this route.
@@ -77,7 +77,6 @@ Want more time in the cities? Our Croatia itinerary adds two nights in Split and
 
 Two winds shape every island hopping trip in Croatia. The **bora** blows from the north-east, cold and gusty, and can stop catamarans and small boats for a day or more, even in summer. The **jugo** blows from the south-east, warm and damp, and brings bigger waves. The **maestral** is the friendly one, a light afternoon breeze in summer that sailors love.
 
-**A local tip:** never plan a crossing on the day you fly home. Spend your last night in the city your flight leaves from.
 
 ## When to island hop in Croatia
 

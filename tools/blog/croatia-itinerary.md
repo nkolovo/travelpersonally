@@ -83,7 +83,6 @@ Waterfalls on your list? Our guide to Plitvice vs Krka explains which one to cho
 
 Our Croatia island hopping guide explains the boats in more detail.
 
-**A local tip:** don't plan a ferry on the day you fly home. Wind can delay or cancel boats, so always spend your last night in the city you're flying out of.
 
 ## Why a local planner makes such a difference in Croatia
 
