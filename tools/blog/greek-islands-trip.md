@@ -25,13 +25,29 @@ A few other things to decide early:
 
 These are the island groups we plan trips around most often:
 
-| Island group | Islands | Best for |
-| --- | --- | --- |
-| Cyclades | Santorini, Mykonos, Paros, Naxos, Milos, Folegandros | Classic whitewashed villages, beaches, first trips |
-| Crete | Chania, Rethymno, Heraklion and the south coast | Food, road trips, history, long seasons, a week or more on one island |
-| Ionian | Corfu, Kefalonia, Zakynthos, Lefkada | Green landscapes, Venetian towns, sailing |
-| Dodecanese | Rhodes, Kos, Symi, Patmos | Medieval towns, history, island culture |
-| Saronic | Hydra, Aegina, Poros, Spetses | Short trips from Athens, weekends, sailing |
+[[months]]
+
+### Cyclades
+:: Best for first trips, beaches | Busy in summer
+Santorini, Mykonos, Paros, Naxos, Milos and Folegandros: the classic whitewashed villages.
+
+### Crete
+:: Best for a week or more on one island | Moderate
+Chania, Rethymno, Heraklion and the south coast, for food, road trips, history and a long season.
+
+### Ionian
+:: Best for green landscapes, sailing | Busy in August
+Corfu, Kefalonia, Zakynthos and Lefkada, with Venetian towns.
+
+### Dodecanese
+:: Best for history, island culture | Moderate
+Rhodes, Kos, Symi and Patmos, with medieval towns.
+
+### Saronic
+:: Best for short trips from Athens | Busy at weekends
+Hydra, Aegina, Poros and Spetses, for weekends and sailing.
+
+[[/months]]
 
 For a first trip, the Cyclades are hard to beat, by ferry or by yacht (see our guide to sailing the Cyclades). If you have more time, Santorini to Crete is another excellent combination, with seasonal fast ferries connecting the two. Our guide to Crete vs Santorini compares them.
 

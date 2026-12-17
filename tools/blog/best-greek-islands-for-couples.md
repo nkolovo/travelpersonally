@@ -11,15 +11,37 @@ Greece has more than 200 inhabited islands, which is generous of it, and the rig
 
 ## Best Greek islands for couples at a glance
 
-| Island | Why couples love it | Best for | Stay |
-| --- | --- | --- | --- |
-| Santorini | Caldera views, cave suites, wine | Honeymoons, first trips to Greece | 3 to 4 nights |
-| Milos | Wild beaches, boat trips, fishing villages | Couples who like to explore | 4 to 5 nights |
-| Folegandros | A cliff-top village with almost no crowds | Slowing right down | 3 to 4 nights |
-| Naxos | Sandy beaches, mountain villages, great food | Active couples, longer stays | 4 to 5 nights |
-| Paros | Harbour dinners and a bit of buzz | Couples who like evenings out | 3 to 4 nights |
-| Crete (Chania) | Venetian harbour, gorges, pink-sand beaches | Food, road trips, a longer stay | 5 to 7 nights |
-| Hydra | No cars, stone mansions, close to Athens | A short romantic escape | 2 to 3 nights |
+[[months]]
+
+### Santorini
+:: Stay 3 to 4 nights | Best for honeymoons, first trips | Peak in summer
+Caldera views, cave suites and wine.
+
+### Milos
+:: Stay 4 to 5 nights | Best for couples who explore | Busy in August
+Wild beaches, boat trips and fishing villages.
+
+### Folegandros
+:: Stay 3 to 4 nights | Best for slowing right down | Quiet
+A cliff-top village with almost no crowds.
+
+### Naxos
+:: Stay 4 to 5 nights | Best for active couples, longer stays | Moderate
+Sandy beaches, mountain villages and great food.
+
+### Paros
+:: Stay 3 to 4 nights | Best for evenings out | Busy
+Harbour dinners and a bit of buzz.
+
+### Crete (Chania)
+:: Stay 5 to 7 nights | Best for food, road trips | Busy in summer
+A Venetian harbour, gorges and pink-sand beaches.
+
+### Hydra
+:: Stay 2 to 3 nights | Best for a romantic escape | Busy at weekends
+No cars, stone mansions, and close to Athens.
+
+[[/months]]
 
 ## Santorini: the classic honeymoon island
 

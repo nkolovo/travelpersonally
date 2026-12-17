@@ -13,17 +13,21 @@ Below, our Greece team breaks down the differences that actually matter when you
 
 ## Santorini vs Mykonos at a glance
 
-If you only have a minute, this table covers the main differences. The short version: Santorini is for views, wine and slow evenings, and Mykonos is for beaches, energy and a great night out.
+If you only have a minute, these cards cover the main differences. The short version: Santorini is for views, wine and slow evenings, and Mykonos is for beaches, energy and a great night out.
 
-|  | Santorini | Mykonos |
-| --- | --- | --- |
-| Landscape | Volcanic cliffs above a sea-filled caldera | Rolling hills, windmills, golden coves |
-| Beaches | Black and red volcanic sand and pebbles | Soft golden sand, clear shallow water |
-| Nightlife | Wine bars, sunset cocktails, a few late bars in Fira | Beach clubs, late-night bars, world-class DJs |
-| Food and wine | Assyrtiko vineyards, Vinsanto, fava, tomato fritters | Kopanisti cheese, louza, seafood tavernas by the sea |
-| Best for | Couples, honeymoons, food and wine lovers | Friends, beach lovers, people who love to go out |
-| Ideal stay | 3 to 4 nights | 3 to 4 nights |
-| Getting there | Direct flights in season, or about 45 minutes from Athens | Direct flights in season, or about 45 minutes from Athens |
+[[months]]
+
+### Santorini
+:: Feel Volcanic cliffs and caldera | Stay 3 to 4 nights | Peak in summer
+Best for couples, honeymoons and food and wine lovers: black and red sand beaches, Assyrtiko vineyards, Vinsanto, fava and sunset cocktails.
+
+### Mykonos
+:: Feel Windmills and golden coves | Stay 3 to 4 nights | Peak in summer
+Best for friends, beach lovers and people who love to go out: soft sand, clear water, beach clubs, kopanisti cheese and seafood by the sea.
+
+[[/months]]
+
+Both have direct flights in season, or are about 45 minutes by plane from Athens.
 
 Season matters on both islands. Most ferries, beach clubs and seasonal tavernas run from late spring to October, and the islands are at their busiest in July and August. We cover the shoulder months in detail in our guide to the best time to visit Greece.
 
