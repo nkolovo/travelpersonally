@@ -60,10 +60,15 @@ CLEMENS = {"name": "Clemens", "initials": "C", "color": "p3", "region": "Austria
                   "interests and style. He specializes in Austria, Hungary, and Slovakia.\n\n"
                   "Everything from multi-destination trips and cultural tours to culinary journeys, winter magic and luxury "
                   "travel with private drivers and insider access."}
-# Maria's bio is on its way (Nik, Dec 17); until it lands her card shows photo, name and region only.
-MARIA = {"name": "Maria", "initials": "M", "color": "p2", "region": "Italy",
+MARIA = {"name": "Maria", "initials": "M", "color": "p2", "region": "Italy · based just outside Rome",
          "photo": "images/planners/maria.jpg", "face": "images/planners/maria-face.jpg",
-         "bio": ""}
+         "card_bio": "Lives just outside Rome. Over 30 years in travel, planning tailor-made trips in Italy.",
+         # Maria's own words as sent by Nik (Dec 17; light punctuation fixes only). Blank lines split paragraphs.
+         "bio": "Hi, I’m Maria. I live just outside of Rome and I’ve been in the travel industry for over 30 years!\n\n"
+                "I tailor every trip to my traveler’s interests, but somehow culture, food, romance and fun seem to be "
+                "part of every trip I’ve planned! Of course, offering 24/7 concierge assistance to all my travelers is "
+                "very important.\n\n"
+                "I’ll make your long awaited trip to Italy come true!"}
 INES = {"name": "Inês", "initials": "IS", "color": "p4", "region": "Portugal & Andalusia",
         "bio": "Lisbon-born, Alentejo at heart — wine country, cork forests and the Atlantic wild coast.",
         "secret": "Comporta's rice fields at golden hour, then fish on the grill."}
