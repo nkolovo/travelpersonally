@@ -57,7 +57,7 @@ The short version: go in **late May, June or September** for an island holiday, 
 
 ## Best time to visit the Greek islands
 
-The best time to visit the Greek islands is from late May to early October, when the season is fully open. Most island hotels, beach tavernas and fast ferries run from around Easter to the end of October. Outside those months, many smaller islands go quiet, and some close almost completely.
+The best time to visit the Greek islands is from late May to early October, when the season is fully open. Most island hotels, beach tavernas and fast ferries run from around Easter to the end of October. Outside those months, many smaller islands go quiet, and some close almost completely. Christos picks hotels that suit your dates, and times boat days for calm seas.
 
 **June** is our favourite month for the islands. Days are long, the sea has warmed up, and the summer crowds haven't arrived. **September** is a close second, with the warmest sea of the year and the start of the grape harvest on Santorini. Whether you're choosing between Santorini or Mykonos or somewhere quieter, both months give you the island at its best.
 
@@ -69,7 +69,7 @@ The best time to visit the Greek islands is from late May to early October, when
 
 ## Best time to visit Athens and the ancient sites
 
-For Athens and the ancient sites, the best time to visit Greece is spring (April and May) or autumn (October). You can climb to the Acropolis at midday without suffering, and the walks between sites are a pleasure.
+For Athens and the ancient sites, the best time to visit Greece is spring (April and May) or autumn (October). You can climb to the Acropolis at midday without suffering, and the walks between sites are a pleasure. Christos's guides know which hour each site is quietest.
 
 Summer in Athens is hot. Temperatures above 35°C are common in July and August, and during heatwaves the Acropolis has closed in the early afternoon for safety. If you're in Athens in summer, visit the big sites when they open in the morning and save the afternoon for the air-conditioned museums, like the Acropolis Museum and the National Archaeological Museum.
 
@@ -81,7 +81,7 @@ Winter is underrated in Athens, and Athenians are in no particular hurry to tell
 
 ### Spring: March to May
 
-Spring is green and full of flowers, especially on Crete, the Peloponnese and the larger islands. March is still cool and some island businesses haven't opened. April warms up, and May is one of the best months of the year for walking, sightseeing and a first swim for the brave.
+Spring is green and full of flowers, especially on Crete, the Peloponnese and the larger islands. March is still cool and some island businesses haven't opened. April warms up, and May is one of the best months of the year for walking, sightseeing and a first swim for the brave. Christos can add the seasonal extras, from Easter in a village in spring to a harvest visit in autumn, and tell you when a quieter week is worth a small change of plans.
 
 Greek Easter is the biggest celebration of the year, with candlelit processions on Saturday night, fireworks at midnight and lamb roasting on Sunday. It follows the Orthodox calendar, so it moves each year and often falls a week or more after Western Easter. It's a wonderful time to be in a village, but book early, and expect shops and some sites to close on the holiday days.
 
@@ -96,17 +96,6 @@ September is the insider's summer: the sea is at its warmest, the crowds thin ou
 ### Winter: December to February
 
 Winter is for Athens, Thessaloniki, the mainland and Crete, not for island beaches. It can be rainy and cool, but it's rarely cold in the south, and there's snow and even skiing in the mountains. Prices are at their lowest, and you'll have museums and many sites almost to yourself. Santorini is the exception to the rule: the views are spectacular, the mood is cloudy and romantic, and the crowds are... well, gone. It makes a serene and unusual winter getaway.
-
-
-## Why a local planner makes such a difference whenever you go
-
-The right month is only half the answer. The other half is choosing the places and plans that suit that month.
-
-- **The right hotels, not just available ones.** A quiet bay on Naxos and a cave suite on Santorini feel very different in August. We pick hotels that suit your dates.
-- **The best local drivers and guides.** Guides who know which hour each ancient site is quietest, and drivers who know the roads in every season.
-- **Experiences beyond the standard tour.** Boat days timed for calm seas, harvest visits in autumn, Easter in a village in spring.
-- **A trip designed around you.** Our Greece planner, Christos, can tell you when a quieter week is worth a small change of plans.
-- **Help while you're travelling.** If a summer wind cancels a ferry, you'll have someone local to call.
 
 ## When we recommend you go
 

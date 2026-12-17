@@ -40,7 +40,7 @@ note: Sit on the rocks just below the temple. Same sunset, half the people.
 
 ### Day 1: the Acropolis and the old town
 
-**Morning.** Start at the Acropolis as early as you can. It opens at 8 am, and the first hours are the coolest and calmest. Entry is by a timed ticket, so book your private tour for a morning slot. Allow about two hours for the Parthenon, the Erechtheion with its famous Caryatids, and the views over the city.
+**Morning.** Start at the Acropolis as early as you can. It opens at 8 am, and the first hours are the coolest and calmest. Entry is by a timed ticket, so book your private tour for a morning slot. Allow about two hours for the Parthenon, the Erechtheion with its famous Caryatids, and the views over the city. A licensed guide brings the Acropolis and the Agora to life, and a food walk through the Central Market or a cooking lesson with a local chef adds a different side of the city.
 
 **Midday.** Walk down to the Acropolis Museum, a few minutes from the south slope. The top floor displays the Parthenon sculptures in the same layout as the temple, with the real building visible through the glass walls. The museum café terrace is a good spot for lunch.
 
@@ -80,7 +80,7 @@ This also works as a weekend in Athens: the Acropolis and old town on Friday or 
 
 ## 5 days in Athens: add day trips
 
-With 5 days in Athens, use the city as a base and add two day trips:
+With 5 days in Athens, use the city as a base and add two day trips: Christos works with drivers who know the coast road to Sounion and the mountain road to Delphi.
 
 1. **Delphi.** The ancient sanctuary of the oracle sits high on the slopes of Mount Parnassus, about two and a half hours' drive from Athens. It's a long day, but one of the most memorable in Greece. You can also stay a night and continue to the monasteries of Meteora.
 2. **An island day.** Hydra, with no cars and a beautiful stone harbour, is about two hours away by fast ferry. Aegina is closer, about 40 minutes, and known for its pistachios and the Temple of Aphaia. With a week to spare, you can see them all by boat: our guide to sailing the Saronic Gulf has a route from Athens.
@@ -93,16 +93,7 @@ With 5 days in Athens, use the city as a base and add two day trips:
 - **Syntagma:** central and well connected, with direct metro to the airport.
 - **Kolonaki:** elegant and residential, with boutiques and smart restaurants, a short walk uphill from Syntagma.
 
-
-## Why a local planner makes such a difference in Athens
-
-Athens is a big, busy city, and the best of it is easy to miss without someone who lives there.
-
-- **The right hotels, not just available ones.** Plaka, Koukaki or Kolonaki: we choose the neighbourhood and the hotel for your trip, ideally with a view of the Acropolis.
-- **The best local drivers and guides.** A licensed guide who brings the Acropolis and the Agora to life, and drivers who know the coast road to Sounion and the mountain road to Delphi.
-- **Experiences beyond the standard tour.** A food walk through the Central Market, a cooking lesson with a local chef, a rooftop for sunset.
-- **A trip designed around you.** Ancient history, food, or simply wandering: your days follow what you love.
-- **Help while you're travelling.** If a site closes in the heat or a strike hits the metro, you have someone Greek to call.
+Christos can choose the neighbourhood and the hotel for your trip, ideally with a view of the Acropolis, and if a site closes in the heat or a strike hits the metro, you have someone Greek to call.
 
 ## Fitting Athens into your Greece itinerary
 

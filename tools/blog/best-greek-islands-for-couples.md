@@ -23,19 +23,19 @@ Greece has more than 200 inhabited islands, which is generous of it, and the rig
 
 ## Santorini: the classic honeymoon island
 
-There's a reason Santorini tops every list of romantic Greek islands. Its villages hang on cliffs above a flooded volcano, and many hotels have private terraces and plunge pools looking straight over the caldera. Add vineyard tastings, a sunset sail around the volcano and long dinners with a view, and the romance takes care of itself.
+There's a reason Santorini tops every list of romantic Greek islands. Its villages hang on cliffs above a flooded volcano, and many hotels have private terraces and plunge pools looking straight over the caldera. Add vineyard tastings, a sunset sail around the volcano and long dinners with a view, and the romance takes care of itself. Christos can choose a cave suite for privacy and view, and book a sunset sail for two.
 
 The catch is the crowds, especially in Oia at sunset and on cruise ship days. Stay in Imerovigli or Firostefani for the same views with more calm, and visit the busy spots early in the morning. If you're torn between Santorini and its party neighbour, our guide to Santorini vs Mykonos compares the two in detail.
 
 ## Milos: for couples who like to explore
 
-Milos is the island we recommend most to couples who have "done" Santorini or want something wilder. It has around 70 beaches, shaped by volcanoes into white rock, coloured cliffs and sea caves. Sarakiniko looks like the surface of the moon. Kleftiko, a group of sea arches and caves once used by pirates, is reachable only by boat, and a day sailing there is often the highlight of the trip.
+Milos is the island we recommend most to couples who have "done" Santorini or want something wilder. It has around 70 beaches, shaped by volcanoes into white rock, coloured cliffs and sea caves. Sarakiniko looks like the surface of the moon. Kleftiko, a group of sea arches and caves once used by pirates, is reachable only by boat, and a day sailing there is often the highlight of the trip. A skipper who knows the coves can take you around the island for the day, with lunch on board.
 
 In the evenings, watch the sunset from the castle above Plaka, then eat by the water in the fishing village of Klima, where the colourful boathouses sit right on the sea. Rent a car or an ATV: half the fun of Milos is finding your own cove. Our Milos itinerary has four days on the island.
 
 ## Folegandros: for slowing right down
 
-Folegandros is small, quiet and beautiful. Its main village, Chora, sits on the edge of a cliff 200 metres above the sea, with car-free squares shaded by trees and tavernas spilling into them. There are no big resorts and no cruise ships, and the island stays calm even in August.
+Folegandros is small, quiet and beautiful. Its main village, Chora, sits on the edge of a cliff 200 metres above the sea, with car-free squares shaded by trees and tavernas spilling into them. There are no big resorts and no cruise ships, and the island stays calm even in August. Christos knows the village houses with the quietest terraces.
 
 Walk up to the Panagia church above Chora at sunset, take a boat to Katergo beach, and spend the rest of your days doing very little. It's the island for couples who want to switch off completely. Folegandros pairs well with Santorini or Milos, both a short ferry ride away.
 
@@ -73,19 +73,8 @@ For the best honeymoon, though, combine two islands with different moods. Santor
 
 Timing matters too. June and September are the most romantic months on the islands: the sea is warm, the evenings are long and the crowds are lighter. Our guide to the best time to visit Greece goes through it month by month.
 
-
-## Why a local planner makes such a difference for couples
-
-For couples, the details are the trip: the quiet terrace, the sheltered beach, the right table at sunset.
-
-- **The right hotels, not just available ones.** A cave suite on Santorini or a village house on Folegandros: chosen for privacy, view and mood, not just availability.
-- **The best local drivers and guides.** A skipper who knows the coves of Milos, a driver for the Naxos mountains, a guide who makes Knossos come alive.
-- **Experiences beyond the standard tour.** A sunset sail for two, a day at sea around Milos with lunch on board, a winery tasting or a cooking class together.
-- **A trip designed around you.** Some couples want stillness, others want to explore. We plan around the two of you.
-- **Help while you're travelling.** If the wind changes your boat day, someone local finds you a better plan, and a good table for dinner.
-
 ## Planning a trip as a couple
 
-Romance, the Greeks will tell you, is mostly a matter of good light, good food and nowhere in particular to be. The right island depends on how you like to spend your days together, and on details that are hard to judge from home: which hotel has the quiet terrace, which beach is sheltered from the wind that week, which taverna is worth the drive.
+Romance, the Greeks will tell you, is mostly a matter of good light, good food and nowhere in particular to be. The right island depends on how you like to spend your days together, and on details that are hard to judge from home: which hotel has the quiet terrace, which beach is sheltered from the wind that week, which taverna is worth the drive. If the wind changes your boat day, someone local finds you a better plan, and a good table for dinner.
 
 Ready to plan? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for the islands that suit you both. The first conversation is free and there's no commitment.

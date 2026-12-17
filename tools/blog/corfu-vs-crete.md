@@ -37,13 +37,13 @@ Best for beaches, lively seaside towns, Minoan history, gorges and hiking, food,
 
 ## Towns and history
 
-**Corfu Town** is one of the most beautiful towns in Greece, a UNESCO World Heritage Site of Venetian lanes, French arcades and British palaces, never conquered by the Ottomans. **Crete** has Knossos and the Minoans, Europe's oldest civilisation, plus the Venetian harbours of Chania and Rethymno and dozens of Byzantine monasteries.
+**Corfu Town** is one of the most beautiful towns in Greece, a UNESCO World Heritage Site of Venetian lanes, French arcades and British palaces, never conquered by the Ottomans. **Crete** has Knossos and the Minoans, Europe's oldest civilisation, plus the Venetian harbours of Chania and Rethymno and dozens of Byzantine monasteries. A guide brings Corfu's old town or the Palace of Knossos to life.
 
 **Our verdict:** Corfu for its old town, Crete for history in depth.
 
 ## Food
 
-**Crete** is one of the great food regions of Greece: dakos, wild greens, lamb, snails, graviera cheese, olive oil and raki. **Corfu** has its own Venetian-influenced dishes found nowhere else in Greece: pastitsada, sofrito, bourdeto fish stew and kumquat liqueur.
+**Crete** is one of the great food regions of Greece: dakos, wild greens, lamb, snails, graviera cheese, olive oil and raki. **Corfu** has its own Venetian-influenced dishes found nowhere else in Greece: pastitsada, sofrito, bourdeto fish stew and kumquat liqueur. Christos can add a Cretan cooking class, an olive oil tasting or a family winery.
 
 **Our verdict:** Crete, though Corfu's pastitsada puts up a good fight.
 
@@ -57,22 +57,11 @@ Best for beaches, lively seaside towns, Minoan history, gorges and hiking, food,
 
 ## Size and getting around
 
-**Corfu** is small enough to explore from one or two bases, with no drive longer than about an hour and a half. **Crete** is a big island where you'll need a car, two or three bases and ideally two airports, flying into one and out of the other.
+**Corfu** is small enough to explore from one or two bases, with no drive longer than about an hour and a half. **Crete** is a big island where you'll need a car, two or three bases and ideally two airports, flying into one and out of the other. Christos can book a driver for Crete's mountain roads or a private boat to Paxos or Balos, and if the weather changes your plans, you'll have someone Greek to call.
 
 ## Getting there
 
 Both islands have international airports with direct flights from much of Europe in summer, and short flights to Athens all year. Crete has two big airports, Heraklion and Chania. Corfu also has ferries to the mainland and to Italy. There's no practical direct connection between them, so you'd fly via Athens to combine them.
-
-
-## Why a local planner makes such a difference
-
-Corfu and Crete are both big, varied islands, and on both the right base and the right day trips make the difference.
-
-- **The right hotels, not just available ones.** Corfu's old town or a quiet bay on the northeast coast, a village house near Chania or a beach hotel on Crete's south coast: chosen for your trip.
-- **The best local drivers and guides.** A guide who brings Corfu's old town or the Palace of Knossos to life, and a driver for Crete's mountain roads.
-- **Experiences beyond the standard tour.** A private boat to Paxos or to Balos, a Cretan cooking class, an olive oil tasting or a family winery.
-- **A trip designed around you.** Relaxing, exploring, history or food: we plan the island, or the pair, around you.
-- **Help while you're travelling.** If the wind or the weather changes your plans, you'll have someone Greek to call.
 
 ## Which should you choose?
 

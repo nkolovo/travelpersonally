@@ -13,7 +13,7 @@ Here are the 15 things our Croatia planner, Robi, would put on any first trip, f
 
 ### 1. Walk the walls of Dubrovnik
 
-Two kilometres of medieval walls around the old town, with views over the orange roofs and the Adriatic. Go when they open, before the heat and the cruise passengers. Our Dubrovnik itinerary has the full plan.
+Two kilometres of medieval walls around the old town, with views over the orange roofs and the Adriatic. Go when they open, before the heat and the cruise passengers. Our Dubrovnik itinerary has the full plan. A guide who makes the history come alive turns the walk into a story.
 
 ### 2. Explore Diocletian's Palace in Split
 
@@ -25,7 +25,7 @@ Sixteen lakes stepping down a valley in waterfalls, joined by wooden walkways ov
 
 ### 4. Sail the Dalmatian islands
 
-A day, or a week, on a boat between Hvar, Vis, Brač and Korčula, swimming in coves no road reaches. Our Croatia island hopping guide explains the options.
+A day, or a week, on a boat between Hvar, Vis, Brač and Korčula, swimming in coves no road reaches. Our Croatia island hopping guide explains the options. With a skipper who knows the coves, you swim where the day boats don't.
 
 ### 5. Swim at Stiniva on Vis
 
@@ -49,7 +49,7 @@ Lavender fields, the UNESCO-listed farmland of Stari Grad, a lively harbour town
 
 ### 10. Taste wine on Pelješac
 
-Steep vineyards of Plavac Mali, Croatia's best-known red grape, on the peninsula where Robi grew up. Look for Dingač and Postup.
+Steep vineyards of Plavac Mali, Croatia's best-known red grape, on the peninsula where Robi grew up. Look for Dingač and Postup. Robi knows the family cellars with no sign outside.
 
 ## 5 more things to do in Croatia
 
@@ -70,19 +70,11 @@ Steep vineyards of Plavac Mali, Croatia's best-known red grape, on the peninsula
 - **Truffles and olive oil** in Istria.
 - **Wine:** Plavac Mali and Pošip in Dalmatia, Malvazija and Teran in Istria.
 
+Peka has to be ordered the day before, which is exactly the kind of thing your planner sorts out for you.
+
 ## Things to do in Croatia with kids
 
 Sea kayaking, snorkelling in shallow bays, the boardwalks of Plitvice, the zip lines at Omiš and boat days with plenty of swimming stops. Sandy beaches are rare in Croatia, so bring water shoes for the pebbles.
-
-## Why a local planner makes such a difference in Croatia
-
-Croatia's best experiences are often small, seasonal and hidden behind the famous ones.
-
-- **The right hotels, not just available ones.** A stone house on an island, a room above an old harbour, a farmhouse in Istria.
-- **The best local drivers, skippers and guides.** Skippers who know the coves, guides who make the history come alive, and truffle hunters who know the forest.
-- **Experiences beyond the standard tour.** A family cellar with no sign, peka ordered a day ahead, a cove before the day boats.
-- **A trip designed around you.** Sailing, food, history or beaches: we build the route around what you love.
-- **Help while you're travelling.** If the wind or the crowds get in the way, someone local changes the plan.
 
 ## Planning your trip
 

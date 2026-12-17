@@ -11,7 +11,7 @@ This guide covers how to plan your Greek islands trip, which islands suit friend
 
 ## How to plan a Greek islands trip
 
-The golden rule of a Greek islands trip: **fewer islands, longer stays.** Every ferry day costs you half a day of packing, checking out, waiting and checking in. For most trips, we suggest no more than one island for every three nights.
+The golden rule of a Greek islands trip: **fewer islands, longer stays.** Every ferry day costs you half a day of packing, checking out, waiting and checking in. For most trips, we suggest no more than one island for every three nights. Booking sites can show you a thousand rooms, but they can't tell you which beach fills up in August, which boat operator is good with children, or which guide makes Delos come alive. Christos matches the hotel to you, not the photos.
 
 A few other things to decide early:
 
@@ -73,7 +73,7 @@ The best choice depends on the kind of romance you have in mind. A honeymoon wit
 
 ## Greek island hopping itinerary: 10 days
 
-This is the 10-day route we recommend most often for a first Greek islands trip. It combines Athens with three islands that each feel different, in a straight line with short ferry hops.
+This is the 10-day route we recommend most often for a first Greek islands trip. It combines Athens with three islands that each feel different, in a straight line with short ferry hops. Christos can swap a crowded excursion for a private boat, a cooking lesson or a small winery.
 
 [[itinerary]]
 title: Athens and three Cycladic islands
@@ -144,15 +144,7 @@ With only a week, drop one stop. Spend one night in Athens, then three nights on
 - **On the islands.** On the bigger islands, a rental car makes a huge difference. On the smaller ones, local buses, taxis and boats may be enough. For mountain villages, wineries and ancient sites, a private driver is often the easiest way.
 - **Private transfers.** Don't underestimate a driver waiting at the port. After a ferry, with luggage or children, it makes the day much easier, especially where taxis are hard to find.
 
-## Why a local planner makes such a difference
-
-Booking sites can show you a thousand rooms, but they can't tell you which beach fills up in August, which boat operator is good with children, or which guide makes Delos come alive rather than reciting dates. That's what a local planner is for.
-
-- **The right hotels, not just available ones.** A village boutique hotel on Naxos, a beachfront resort or a caldera suite: we match the location, atmosphere and room to you, not the photos.
-- **The best local drivers and guides.** A guide at the Acropolis, a driver for the Naxos mountains, a skipper who knows every cove on Milos. These are relationships built over years.
-- **Experiences beyond the standard tour.** A private boat instead of a crowded excursion, a cooking lesson, a small winery, a farm visit.
-- **A trip designed around you.** Not everyone wants three hours of ruins or every afternoon on a beach. We listen first, then build the islands around you.
-- **Help while you're travelling.** Ferries run late and the wind cancels boat trips. You'll have someone local to call, for a new plan or simply a good dinner nearby.
+Ferries run late and the wind cancels boat trips, so you'll have someone local to call, for a new plan or simply a good dinner nearby.
 
 ## Planning your trip
 

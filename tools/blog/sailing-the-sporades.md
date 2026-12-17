@@ -27,7 +27,7 @@ The region has an interesting maritime history too. The nearby port of Volos was
 
 ### Skiathos: beautiful beaches and Mamma Mia! memories
 
-Skiathos is the liveliest of the Sporades and an excellent place to begin a sailing holiday.
+Skiathos is the liveliest of the Sporades and an excellent place to begin a sailing holiday. A local planner can arrange the experiences that are hard to book alone, from a filming-location excursion on Skopelos to authorised diving around Alonissos.
 
 Its main town has a picturesque old harbour, narrow streets, attractive waterfront restaurants and a lively evening atmosphere. The island is famous for its beaches, with Koukounaries often considered among the finest in Greece.
 
@@ -79,7 +79,7 @@ Skyros is less developed as a conventional sailing destination than Skiathos, Sk
 
 ## A suggested 7-day sailing holiday in the Sporades
 
-*Starting from Volos or Skiathos · Skiathos, Skopelos, Alonissos and the surrounding islets*
+*Starting from Volos or Skiathos · Skiathos, Skopelos, Alonissos and the surrounding islets* A local planner can help you choose the departure point, yacht and a skipper who knows which bays are sheltered in a northerly, plus a hotel in Volos or Skiathos before you board.
 
 - **Day 1: Volos to Skiathos.** Board your yacht and sail towards Skiathos. Explore the old harbour and enjoy dinner in one of the waterfront restaurants.
 - **Day 2: Skiathos and Tsougria.** Enjoy swimming and relaxation around the nearby islets before returning to Skiathos for an evening ashore.
@@ -95,21 +95,11 @@ This is a suggested route rather than a fixed schedule. Weather, available ancho
 
 ## When to sail the Sporades
 
-The main sailing season runs from May to October. June and September are particularly attractive, with warm water, pleasant temperatures and fewer visitors than during the height of summer.
+The main sailing season runs from May to October. June and September are particularly attractive, with warm water, pleasant temperatures and fewer visitors than during the height of summer. Having someone available on land is reassuring if the weather requires a change of plans.
 
 July and August are busier, particularly around Skiathos and Skopelos, although the islands offer many quieter anchorages.
 
 The Sporades can be affected by northerly winds, particularly during the summer meltemi season, but their geography provides a number of more sheltered cruising options. An experienced local skipper can make a considerable difference when choosing the daily route and overnight stops. For the rest of the year, month by month, see our guide to the best time to visit Greece.
-
-## Why a local planner makes such a difference on a Sporades sailing holiday
-
-The Sporades are ideal for combining sailing with experiences that are difficult to arrange independently.
-
-- **The right yacht and the right places to stay.** A local planner can help you choose the most suitable departure point, yacht and skipper, and the right hotel in Volos or Skiathos before you board.
-- **The best local skippers, drivers and guides.** A skipper who knows which bays are sheltered in a northerly, and the island's best guides for the Mamma Mia! locations.
-- **Experiences beyond the standard tour.** A filming-location excursion on Skopelos, a culinary tour on Skiathos, authorised diving experiences around Alonissos.
-- **A trip designed around you.** Quiet anchorages, the famous film locations or the islands' traditional villages: the route is adjusted to the weather and the interests of your party.
-- **Help while you're travelling.** Having someone available on land is reassuring if weather conditions require a change of plans, or you need help with transport, restaurant reservations or an excursion.
 
 ## Plan your Sporades sailing holiday
 

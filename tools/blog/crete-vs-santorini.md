@@ -25,7 +25,7 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 
 ## Views and scenery
 
-**Santorini** has one of the most dramatic landscapes in the world. The villages of Oia, Imerovigli and Fira sit on cliffs 300 metres above a flooded volcanic crater, and every terrace looks across the caldera to the volcano. It's what most people picture when they think of the Greek islands.
+**Santorini** has one of the most dramatic landscapes in the world. The villages of Oia, Imerovigli and Fira sit on cliffs 300 metres above a flooded volcanic crater, and every terrace looks across the caldera to the volcano. It's what most people picture when they think of the Greek islands. Christos can find you a quiet caldera hotel in Imerovigli rather than crowded Oia, or a stone house in the hills above Chania.
 
 **Crete** has more variety: the White Mountains, the Samaria Gorge, palm-fringed beaches like Vai, the lagoons of Balos and Elafonisi, and the Venetian harbours of Chania and Rethymno. It's less concentrated, but there's simply more of it.
 
@@ -39,13 +39,13 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 
 ## History and culture
 
-**Crete** was home to the Minoans, Europe's first great civilisation. The palace of Knossos and the Heraklion Archaeological Museum are among the most important sights in Greece, and the island is also full of Venetian fortresses, Byzantine monasteries and mountain villages where Cretan music and dialect are still very much alive. **Santorini** has Akrotiri, a Bronze Age town buried by the volcano and beautifully preserved, and Ancient Thira on its hilltop.
+**Crete** was home to the Minoans, Europe's first great civilisation. The palace of Knossos and the Heraklion Archaeological Museum are among the most important sights in Greece, and the island is also full of Venetian fortresses, Byzantine monasteries and mountain villages where Cretan music and dialect are still very much alive. **Santorini** has Akrotiri, a Bronze Age town buried by the volcano and beautifully preserved, and Ancient Thira on its hilltop. Guides make the Minoans come alive at Knossos or Akrotiri.
 
 **Our verdict:** Crete for depth, Santorini for one remarkable site.
 
 ## Food and wine
 
-**Crete** has its own cuisine, and Greeks travel there to eat it: dakos, wild greens, snails, slow-cooked lamb, graviera cheese, excellent olive oil and raki offered at the end of every meal. **Santorini** is famous for its wine, especially crisp white Assyrtiko from ancient basket-shaped vines, and for fava, cherry tomatoes and white aubergines grown in volcanic soil. Santorini's restaurants have better views. Crete's tavernas have better food.
+**Crete** has its own cuisine, and Greeks travel there to eat it: dakos, wild greens, snails, slow-cooked lamb, graviera cheese, excellent olive oil and raki offered at the end of every meal. **Santorini** is famous for its wine, especially crisp white Assyrtiko from ancient basket-shaped vines, and for fava, cherry tomatoes and white aubergines grown in volcanic soil. Santorini's restaurants have better views. Crete's tavernas have better food. Christos can arrange a tour of Santorini's volcanic vineyards or a meal cooked with a Cretan family.
 
 **Our verdict:** Crete for eating, Santorini for wine with a view.
 
@@ -65,20 +65,9 @@ Best for caldera views, sunsets, honeymoons, wine and short stays.
 
 ## How to visit Crete and Santorini in one trip
 
-Start with three nights on Santorini, then take the fast ferry to Heraklion and spend five to seven nights on Crete, ending in Chania and flying home from there. If you're still weighing islands, our guides to Santorini vs Mykonos and Milos vs Santorini compare Santorini with its neighbours.
+Start with three nights on Santorini, then take the fast ferry to Heraklion and spend five to seven nights on Crete, ending in Chania and flying home from there. If you're still weighing islands, our guides to Santorini vs Mykonos and Milos vs Santorini compare Santorini with its neighbours. If the ferry between the two islands changes, someone local rearranges the transfers and the hotel nights.
 
 **A local tip:** do Santorini first and Crete second. If wind cancels the ferry, Crete has two international airports and many more flights out.
-
-
-## Why a local planner makes such a difference
-
-Crete and Santorini are very different islands, and each rewards someone who knows it well: which village to stay in, which beach to skip, which day to sail.
-
-- **The right hotels, not just available ones.** A quiet caldera hotel in Imerovigli rather than crowded Oia, or a stone village house in the hills above Chania.
-- **The best local drivers and guides.** Guides who make the Minoans come alive at Knossos or Akrotiri, and drivers for Crete's mountain roads and gorges.
-- **Experiences beyond the standard tour.** A tour of Santorini's volcanic vineyards, a meal cooked with a Cretan family, a sunset sail on the caldera.
-- **A trip designed around you.** One island or both, and in which order: we build the trip around what you love.
-- **Help while you're travelling.** If the ferry between the two islands changes, someone local rearranges the transfers and the hotel nights.
 
 ## Which should you choose?
 

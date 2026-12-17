@@ -11,7 +11,7 @@ This is our Greece team's list of 15 places we'd never let a first-time visitor 
 
 ## Must-see things in Athens
 
-**1. The Acropolis.** The Parthenon has stood above Athens for nearly 2,500 years, and seeing it in person is still breathtaking. Plan your private tour for opening time, when it's cooler and calmer.
+**1. The Acropolis.** The Parthenon has stood above Athens for nearly 2,500 years, and seeing it in person is still breathtaking. Plan your private tour for opening time, when it's cooler and calmer. A licensed guide makes the Acropolis far more than a photo stop.
 
 **2. The Acropolis Museum.** At the foot of the hill, this modern museum shows the Parthenon's sculptures on a glass top floor lined up with the temple itself. Seeing both on the same day makes each one more meaningful.
 
@@ -33,7 +33,7 @@ We cover how to fit all of these into two days in Athens in our Athens itinerary
 
 ## Must-see places on the mainland
 
-**9. Delphi.** The ancient Greeks believed Delphi was the centre of the world. The Sanctuary of Apollo, where the oracle spoke, climbs the slopes of Mount Parnassus above a sea of olive trees. It's about two and a half hours' drive from Athens. Plan a private tour with a long lunch and an olive oil tasting.
+**9. Delphi.** The ancient Greeks believed Delphi was the centre of the world. The Sanctuary of Apollo, where the oracle spoke, climbs the slopes of Mount Parnassus above a sea of olive trees. It's about two and a half hours' drive from Athens. Plan a private tour with a long lunch and an olive oil tasting. A driver-guide makes Delphi, Meteora and the Peloponnese easy, and Christos can find a stone guesthouse below Meteora.
 
 **10. Meteora.** Orthodox monasteries sit on top of giant sandstone pillars in central Greece, some rising hundreds of metres above the plain. It's one of the most extraordinary sights in Europe, especially at sunrise or sunset.
 
@@ -53,7 +53,7 @@ We cover how to fit all of these into two days in Athens in our Athens itinerary
 
 ## Must-try experiences in Greece
 
-Some of the best things to see in Greece aren't places at all:
+Some of the best things to see in Greece aren't places at all: Christos can arrange cooking with a Greek family, a day at sea with a local skipper, or tastings with the winemakers themselves.
 
 - **A long lunch at a seaside taverna**, with grilled fish, a Greek salad and a carafe of local wine.
 - **A sunset sail**, on Santorini, Milos or almost any island.
@@ -62,20 +62,9 @@ Some of the best things to see in Greece aren't places at all:
 - **Greek Easter**, the biggest celebration of the year, with candlelit processions and fireworks at midnight.
 - **Island hopping by ferry**, watching the next island appear on the horizon.
 
-
-## Why a local planner makes such a difference in Greece
-
-Greece has more must-sees than any one trip can hold. Choosing the right ones, and seeing them well, is where a local planner helps most.
-
-- **The right hotels, not just available ones.** A rooftop hotel in Athens, a stone guesthouse below Meteora, a quiet room on Naxos or a caldera view on Santorini: chosen for you.
-- **The best local drivers and guides.** Licensed guides at the Acropolis, Delphi and Knossos, and a driver-guide for Meteora and the Peloponnese.
-- **Experiences beyond the standard tour.** Cooking with a Greek family, a day at sea with a local skipper, tastings with the winemakers themselves.
-- **A trip designed around you.** History, beaches, food or hiking: we build your list around what you love, not a top-15 ranking.
-- **Help while you're travelling.** If a site closes or a ferry changes, you'll have someone Greek to call.
-
 ## How to see Greece's must-sees without rushing
 
-You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow travel. A good first trip combines one region of the mainland with two or three islands.
+You can't see all 15 in one trip, and you shouldn't try. Greece rewards slow travel. A good first trip combines one region of the mainland with two or three islands. If a site closes or a ferry changes, you'll have someone Greek to call.
 
 - **With 10 days,** combine Athens with two or three islands, as in our Greek islands trip guide, or follow the mainland road trip in our 10 day Greece trip guide.
 - **With two weeks,** add Delphi and Meteora, as in our 2 week Greece itinerary.

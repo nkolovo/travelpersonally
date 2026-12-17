@@ -50,7 +50,7 @@ note: On a big cruise ship day, this is the day to be out of town.
 
 ### Day 1: the walls, the Stradun and the cable car
 
-Start where everyone wants to start, but before everyone else. Walk the city walls when they open: about two kilometres around the old town, with views down into the courtyards, over the orange roofs and out to sea. Come down for lunch in a side street, then spend the afternoon in the old town's churches, monasteries and the Rector's Palace. At sunset, take the cable car up Mount Srđ for the view over the walls and the islands.
+Start where everyone wants to start, but before everyone else. Walk the city walls when they open: about two kilometres around the old town, with views down into the courtyards, over the orange roofs and out to sea. Come down for lunch in a side street, then spend the afternoon in the old town's churches, monasteries and the Rector's Palace. At sunset, take the cable car up Mount Srđ for the view over the walls and the islands. A guide who knows the stories behind the walls makes the first walk far richer.
 
 ### Day 2: Lokrum and Fort Lovrijenac
 
@@ -58,7 +58,7 @@ Take the little ferry from the old port to Lokrum, a wooded island ten minutes a
 
 ### Day 3: a day trip
 
-Use your third day to get out of the old town, especially if the cruise ships are in.
+Use your third day to get out of the old town, especially if the cruise ships are in. With a skipper, the islands become a slow day of coves, and if the sea is too rough, Robi has a plan B ready.
 
 - **Ston and Pelješac.** Oysters in Mali Ston Bay, the long medieval walls of Ston and the vineyards of Pelješac, where Robi grew up.
 - **The Elafiti islands.** Koločep, Lopud and Šipan, a short boat ride away, with sandy Šunj beach on Lopud.
@@ -75,23 +75,13 @@ Staying longer? Our list of things to do in Dubrovnik has more ideas.
 - **Ploče:** just east of the walls, with hotels above the sea and views back to the old town.
 - **Lapad and Gruž:** a short bus ride away, quieter and better value, with beaches and the port for the islands.
 
-Still choosing a base for your trip? Our guide to Split vs Dubrovnik compares the two cities.
+Still choosing a base for your trip? Our guide to Split vs Dubrovnik compares the two cities. Robi, who was born here, can find you a room in the old town without too many stairs, a terrace in Ploče or a quiet hotel by the sea in Lapad.
 
 ## When to visit Dubrovnik
 
-May, June, September and October are the best months: warm, sunny and calmer than high summer. July and August are hot and very busy. In winter, Dubrovnik is quiet and mild, and many restaurants close. Our guide to the best time to visit Croatia has the details.
+May, June, September and October are the best months: warm, sunny and calmer than high summer. July and August are hot and very busy. In winter, Dubrovnik is quiet and mild, and many restaurants close. Our guide to the best time to visit Croatia has the details. Whenever you come, Robi plans your days around the cruise ship schedule, not into it.
 
 **A local tip:** check the cruise ship schedule for your dates. A day with several big ships in port and a day with none are two very different towns.
-
-## Why a local planner makes such a difference in Dubrovnik
-
-Dubrovnik rewards good timing more than any other town on the coast.
-
-- **The right hotels, not just available ones.** A room in the old town with no stairs to climb, a terrace in Ploče, a quiet hotel by the sea in Lapad.
-- **The best local guides and skippers.** A guide who knows the stories behind the walls, and a skipper for the islands.
-- **Experiences beyond the standard tour.** The walls at opening, a konoba in Gruž, oysters straight from the bay in Ston.
-- **A trip designed around you.** Beaches, history or day trips: we plan your days around the cruise ship schedule, not into it.
-- **Help while you're travelling.** If the sea is too rough for the islands, someone local has a plan B ready.
 
 ## Planning your days in Dubrovnik
 

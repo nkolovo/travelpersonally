@@ -40,11 +40,11 @@ planb: Too windy for the boat? Swap with day 3 and keep Paxos for a calmer morni
 
 ### Day 1: Corfu Town
 
-The old town is a UNESCO World Heritage Site, and the most Italian-looking town in Greece. Start at the Old Fortress, on its own rocky headland, and climb to the lighthouse for the view. Then sit under the arcades of the Liston, built by the French to look like the Rue de Rivoli, facing the Spianada, the largest square in Greece. Spend the afternoon getting lost in the lanes behind it, where the churches are Orthodox, the houses Venetian and the street names often in Italian too. In the evening, eat Corfiot dishes you won't find elsewhere in Greece: *pastitsada*, beef or rooster braised with spices and served on pasta, and *sofrito*, veal in garlic and white wine.
+The old town is a UNESCO World Heritage Site, and the most Italian-looking town in Greece. Start at the Old Fortress, on its own rocky headland, and climb to the lighthouse for the view. Then sit under the arcades of the Liston, built by the French to look like the Rue de Rivoli, facing the Spianada, the largest square in Greece. Spend the afternoon getting lost in the lanes behind it, where the churches are Orthodox, the houses Venetian and the street names often in Italian too. In the evening, eat Corfiot dishes you won't find elsewhere in Greece: *pastitsada*, beef or rooster braised with spices and served on pasta, and *sofrito*, veal in garlic and white wine. A local guide shows you the Venetian lanes and fortresses that the coach tours walk past.
 
 ### Day 2: Kanoni, the Achilleion and the south
 
-Drive or take a taxi to Kanoni, just south of town, for the famous view of the little Vlacherna monastery on its causeway and the island of Pontikonisi behind it. Then visit the Achilleion, the palace Empress Elisabeth of Austria, Sisi, built in the 1890s and dedicated to Achilles, who would probably have found it a bit much. Spend the afternoon on a beach on the south-west coast.
+Drive or take a taxi to Kanoni, just south of town, for the famous view of the little Vlacherna monastery on its causeway and the island of Pontikonisi behind it. Then visit the Achilleion, the palace Empress Elisabeth of Austria, Sisi, built in the 1890s and dedicated to Achilles, who would probably have found it a bit much. Spend the afternoon on a beach on the south-west coast. A driver makes the Achilleion and the mountain villages easy.
 
 ### Day 3: Paleokastritsa and the west coast
 
@@ -58,7 +58,7 @@ The northeast coast faces Albania across a narrow channel, and its water is the 
 
 ### Day 5: Paxos and Antipaxos
 
-Spend the last day at sea. Boat trips leave Corfu Town and the south of the island for Paxos, a small island of olive groves and harbour villages, and Antipaxos, whose beaches have some of the clearest water in Greece. Swim at Voutoumi and you'll understand why. Want more than a day at sea? Our guide to sailing the Ionian Islands goes from Corfu and Paxos all the way down to Zakynthos.
+Spend the last day at sea. Boat trips leave Corfu Town and the south of the island for Paxos, a small island of olive groves and harbour villages, and Antipaxos, whose beaches have some of the clearest water in Greece. Swim at Voutoumi and you'll understand why. Want more than a day at sea? Our guide to sailing the Ionian Islands goes from Corfu and Paxos all the way down to Zakynthos. Christos can arrange a private boat without the crowd of day-trippers, and if the sea is too rough, moves your boat day.
 
 **A local tip:** stay in two places rather than one. Two nights in Corfu Town, then three on the northeast coast or at Paleokastritsa. Corfu is bigger than it looks, and the roads are slow.
 
@@ -83,20 +83,9 @@ Beyond the five days above, here are more of the best things to do in Corfu:
 - **5 days:** the itinerary above, which we think is right for a first visit.
 - **7 days or more:** slow down, add a second boat day and the Corfu Trail, or take the ferry to the mainland for Parga. Our Greece road trip passes nearby.
 
-Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: June, July and August are ideal, when the island is green, the sea is warm and everything is open. Our guide to the best time to visit Greece goes through each month.
+Corfu has its own international airport with direct flights from much of Europe in summer, and short flights to Athens all year. You'll need a car outside Corfu Town. When to go: June, July and August are ideal, when the island is green, the sea is warm and everything is open. Our guide to the best time to visit Greece goes through each month. Christos chooses the base to match, from the old town for evenings to the green northeast coast for calm swimming.
 
 Choosing between islands? Our guide to Corfu vs Crete compares the two.
-
-
-## Why a local planner makes such a difference on Corfu
-
-Corfu has been welcoming visitors since the Venetians, and its best corners still aren't on the coach-tour route. Someone who knows the island finds them for you.
-
-- **The right hotels, not just available ones.** The old town for evenings, the green northeast coast for calm swimming, the west for sunsets: we choose the base and the hotel to match.
-- **The best local drivers and guides.** A local guide for the Venetian lanes and fortresses of Corfu Town, and a driver for the mountain villages and the Achilleion.
-- **Experiences beyond the standard tour.** A private boat to Paxos and Antipaxos without the crowd of day-trippers, a tasting at an olive estate, a long lunch in a family taverna.
-- **A trip designed around you.** Lazy beach days, walking, history or food: the five days follow what you love.
-- **Help while you're travelling.** If the sea is too rough for Paxos, someone local moves your boat day and has a better plan ready.
 
 ## Plan your Corfu trip
 
