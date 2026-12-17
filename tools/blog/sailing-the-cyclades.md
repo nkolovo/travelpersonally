@@ -25,7 +25,7 @@ You might begin in the cosmopolitan atmosphere of Mykonos, visit the archaeologi
 
 Alternatively, you can explore the quieter western Cyclades, including Serifos, Sifnos, Milos, Kimolos and Folegandros, where traditional villages, beautiful anchorages and excellent food are the principal attractions. For those seeking something particularly special, the Small Cyclades, south of Naxos, offer a collection of small islands with remarkably clear water and a wonderfully unhurried atmosphere.
 
-It is important to remember that the Cyclades are more demanding to sail than some of Greece's sheltered cruising grounds. The summer meltemi winds can be strong, particularly in July and August. An experienced skipper and a route designed around the prevailing conditions are essential ingredients of a successful holiday.
+It is important to remember that the Cyclades are more demanding to sail than some of Greece's sheltered cruising grounds. The summer meltemi winds can be strong, particularly in July and August. An experienced skipper and a route designed around the prevailing conditions are essential ingredients of a successful holiday. For a gentler first sailing holiday, consider sailing the Ionian Islands or sailing the Saronic Gulf instead.
 
 ## The islands and what they have to offer
 
@@ -153,8 +153,6 @@ The main sailing season generally extends from May to October. June and Septembe
 July and August bring the famous meltemi, the strong northerly wind that sweeps across the Aegean. It can provide wonderful sailing conditions for experienced crews, but it can also produce challenging seas, particularly in the more exposed central Cyclades.
 
 For this reason, the Cyclades are not necessarily the best choice for inexperienced bareboat sailors during the height of summer. A professional skipper can make an enormous difference, adapting the itinerary and selecting sheltered anchorages according to the weather. Our guide to the best time to visit Greece has the islands month by month.
-
-Curious about the other seas? Read our guides to sailing the Ionian Islands, sailing the Saronic Gulf, sailing the Dodecanese and sailing the Sporades.
 
 ## Why a local planner makes such a difference on a Cyclades sailing holiday
 

@@ -57,7 +57,7 @@ The short version: go in **May, June or September** for a classic trip that mixe
 
 ## Best time to visit Italy's cities
 
-The best time to visit Rome, Florence and Venice is **spring (April and May)** and **autumn (October)**. Walking all day is a pleasure, and the queues are shorter than in summer. In July and August, Rome and Florence often pass 35°C, and the afternoon heat makes sightseeing hard work.
+The best time to visit Rome, Florence and Venice is **spring (April and May)** and **autumn (October)**. Walking all day is a pleasure, and the queues are shorter than in summer. In July and August, Rome and Florence often pass 35°C, and the afternoon heat makes sightseeing hard work. Our [1 week Italy itinerary](../1-week-italy-itinerary/) covers all three cities.
 
 **Winter** is underrated, and Italians would quite like to keep it that way. From November to February, except at Christmas and New Year, the museums are quiet, the hotels are cheaper and the cities belong to the people who live there. Venice in the winter fog is unforgettable, and the Carnival in February is one of the great festivals of Europe.
 
@@ -71,7 +71,7 @@ For the **Amalfi Coast**, **Sardinia**, **Puglia** and **Sicily**, the best time
 
 ## Best time to visit the Italian countryside
 
-For **Tuscany**, **Umbria** and the hill towns, go in **May, June, September or October**. In spring, the countryside is green and full of poppies. In autumn, it's the harvest: grapes in September and October, truffles and chestnuts in October and November, and the new olive oil in November. See our list of the [things to do in Tuscany](../things-to-do-in-tuscany/).
+For **Tuscany**, **Umbria** and the hill towns, go in **May, June, September or October**. In spring, the countryside is green and full of poppies. In autumn, it's the harvest: grapes in September and October, truffles and chestnuts in October and November, and the new olive oil in November. See our list of the [things to do in Tuscany](../things-to-do-in-tuscany/), or the [10 day Italy itinerary](../10-day-italy-itinerary/), which adds two nights in the countryside.
 
 **We can arrange this:** early-entry guides for the Vatican, the Colosseum and the Uffizi, and harvest-time winery visits and cooking classes, with a driver so nobody has to stay sober.
 
@@ -109,6 +109,6 @@ Once you know when to go, the next question is how to make the most of that seas
 
 ## Choosing your dates
 
-The best time to visit Italy is the one that matches where you're going. A first trip with cities and the coast is perfect in late May, June or September. Once you have your dates, see our [1 week Italy itinerary](../1-week-italy-itinerary/), [10 day Italy itinerary](../10-day-italy-itinerary/) or [2 week Italy itinerary](../2-week-italy-itinerary/) for a route, and our list of the [things to do in Italy](../things-to-do-in-italy/) for ideas.
+The best time to visit Italy is the one that matches where you're going. A first trip with cities and the coast is perfect in late May, June or September. Once you have your dates, our [2 week Italy itinerary](../2-week-italy-itinerary/) is a good place to start, and our list of the [things to do in Italy](../things-to-do-in-italy/) has more ideas.
 
 Not sure when to go? [Tell our Italy planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for the best time to visit Italy for you. The first conversation is free and there's no commitment.

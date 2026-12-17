@@ -9,7 +9,7 @@ There are few places in the Mediterranean better suited to a relaxed sailing hol
 
 Situated along the western coast of mainland Greece, the Ionian Islands include Corfu, Paxos, Lefkada, Ithaca, Kefalonia and Zakynthos, together with numerous smaller islands and islets.
 
-Unlike the dry, windswept landscapes of the Aegean, the Ionian is wonderfully green. Olive groves, vineyards, cypress trees and forests cover much of the countryside, while the architecture reveals a fascinating mixture of Greek, Venetian, French and British influences.
+Unlike the dry, windswept landscapes of the Aegean (see our guide to sailing the Cyclades), the Ionian is wonderfully green. Olive groves, vineyards, cypress trees and forests cover much of the countryside, while the architecture reveals a fascinating mixture of Greek, Venetian, French and British influences.
 
 For sailors, the region is particularly attractive because of its generally sheltered waters, relatively short passages between islands and abundance of beautiful anchorages. It is an excellent choice for families, couples and first-time charterers, as well as experienced sailors who simply want to enjoy the pleasure of being at sea without constantly battling the elements.
 
@@ -137,8 +137,6 @@ This route is best suited to a longer charter and needs careful planning, partic
 The sailing season generally runs from May to October. June and September are particularly attractive, with warm weather, pleasant sea temperatures and fewer visitors than during the peak summer months.
 
 July and August are busier, but the Ionian's sheltered geography and relatively predictable afternoon breezes make it a popular choice for family sailing holidays. The region is particularly suitable for less experienced sailors, although an appropriate skipper and sensible route planning are always important. Our guide to the best time to visit Greece has the weather month by month.
-
-Curious about the other seas? Read our guides to sailing the Cyclades, sailing the Saronic Gulf, sailing the Dodecanese and sailing the Sporades.
 
 ## Why a local planner makes such a difference on an Ionian sailing holiday
 

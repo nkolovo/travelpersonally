@@ -77,10 +77,10 @@ Rhodes and Crete both reward a planner who knows where to stay and what's worth 
 ## Which should you choose?
 
 - **Choose Rhodes** for a week of history and sunshine, the old town and Lindos, easy beach days and a trip to Symi.
-- **Choose Crete** for ten days or more, for more variety, for hiking and food, and for a road trip.
+- **Choose [Crete](../crete-itinerary/)** for ten days or more, for more variety, for hiking and food, and for a road trip.
 - **Can't decide?** Rhodes is easier for a shorter trip, Crete rewards a longer one.
 
-Our Crete itinerary has a full week on the island, and our guides to Crete vs Santorini and Corfu vs Crete compare it with other favourites.
+Our guides to Crete vs Santorini and Corfu vs Crete compare Crete with other favourites.
 
 **A local tip:** on Rhodes, stay a few nights inside the Old Town walls. Once the day visitors leave, its lanes and squares are some of the most atmospheric places in Greece.
 

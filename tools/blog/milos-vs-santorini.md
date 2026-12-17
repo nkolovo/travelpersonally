@@ -63,11 +63,11 @@ Best for caldera views, sunsets, honeymoons, wine and luxury hotels.
 
 ## How to choose
 
-- **Choose Santorini** for a honeymoon or anniversary, for the caldera views, for a short luxury stay, or if it's your first Greek island and you want the icon.
-- **Choose Milos** for swimming, boat trips and exploring, for a slower pace, or if you've already seen Santorini.
-- **Choose both** with a week: three nights on Santorini and four on Milos is our favourite Greek honeymoon route.
+- **Choose [Santorini](../santorini-itinerary/)** for a honeymoon or anniversary, for the caldera views, for a short luxury stay, or if it's your first Greek island and you want the icon.
+- **Choose [Milos](../milos-itinerary/)** for swimming, boat trips and exploring, for a slower pace, or if you've already seen Santorini.
+- **Choose both** with a week: three nights on Santorini and four on Milos is our favourite [Greek honeymoon route](../greece-honeymoon-itinerary/).
 
-Our Milos itinerary and Santorini itinerary have day-by-day plans for each island, and our Greece honeymoon itinerary combines them. Comparing more islands? See our guide to Crete vs Santorini.
+Comparing more islands? See our guide to Crete vs Santorini.
 
 **A local tip:** on Milos, choose your beach by the wind. When the summer meltemi blows from the north, swim in the south, and the other way round. It's the one thing that most changes a day on Milos.
 

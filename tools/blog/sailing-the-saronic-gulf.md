@@ -131,9 +131,7 @@ An alternative itinerary can include Nafplio and Mycenae, although this requires
 
 The sailing season is particularly long, generally extending from April through October. May, June, September and October are excellent months, with pleasant temperatures and fewer visitors.
 
-The region is relatively sheltered from the strong northerly winds that affect much of the Aegean, although local weather conditions still need to be considered. Its convenient location, shorter passages and variety of sheltered harbours make it one of the best sailing areas in Greece for beginners and families. For the rest of the year, see our guide to the best time to visit Greece.
-
-Curious about the other seas? Read our guides to sailing the Cyclades, sailing the Ionian Islands, sailing the Dodecanese and sailing the Sporades.
+The region is relatively sheltered from the strong northerly winds that affect much of the Aegean, unlike sailing the Cyclades in high summer, although local weather conditions still need to be considered. Its convenient location, shorter passages and variety of sheltered harbours make it one of the best sailing areas in Greece for beginners and families. For the rest of the year, see our guide to the best time to visit Greece.
 
 ## Why a local planner makes such a difference on a Saronic sailing holiday
 

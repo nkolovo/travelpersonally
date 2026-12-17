@@ -113,7 +113,7 @@ For sailors, Nisyros is an excellent stop between Kos and the southern islands, 
 
 ### Astypalaia: the butterfly of the Aegean
 
-Astypalaia occupies an interesting geographical position between the Cyclades and the Dodecanese, and its architecture reflects both influences.
+Astypalaia occupies an interesting geographical position between the [Cyclades](../sailing-the-cyclades/) and the Dodecanese, and its architecture reflects both influences.
 
 Its main town, Chora, is one of the most beautiful in the Aegean. Whitewashed houses rise towards the impressive Venetian castle, creating an extraordinary panorama. The island is quieter and less commercial than many of its neighbours, making it ideal for travellers looking for authentic Greek island life.
 
@@ -155,8 +155,6 @@ One of the great advantages of the Dodecanese is its long sailing season. The pr
 September and early October are especially appealing. The sea remains warm, the summer crowds have diminished and the islands often return to a more relaxed rhythm.
 
 Summer winds are generally northerly, although their strength and direction vary across the region. Some passages can be exposed, and the longer distances between islands require sensible route planning. A knowledgeable local skipper is particularly valuable when navigating the more open stretches of the south-eastern Aegean. Our guide to the best time to visit Greece has the weather month by month.
-
-Curious about the other seas? Read our guides to sailing the Cyclades, sailing the Ionian Islands, sailing the Saronic Gulf and sailing the Sporades.
 
 ## Why a local planner makes such a difference on a Dodecanese sailing holiday
 

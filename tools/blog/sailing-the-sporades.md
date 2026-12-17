@@ -7,7 +7,7 @@ keyword: sailing the sporades
 
 Sailing the Sporades is rather like discovering the Greece that everyone imagines exists somewhere beyond the crowded beaches and busy tourist resorts. Here, pine forests descend almost to the water's edge, little fishing harbours shelter beneath green hillsides, and secluded coves invite you to drop anchor and forget, for a while, that the rest of the world exists.
 
-Situated off the eastern coast of mainland Greece, the Northern Sporades are made up principally of Skiathos, Skopelos, Alonissos and Skyros, together with a scattering of smaller islands and uninhabited islets. They are among the greenest islands in the Aegean, with landscapes quite different from the dry, rocky scenery of the Cyclades.
+Situated off the eastern coast of mainland Greece, the Northern Sporades are made up principally of Skiathos, Skopelos, Alonissos and Skyros, together with a scattering of smaller islands and uninhabited islets. They are among the greenest islands in the Aegean, with landscapes quite different from the dry, rocky scenery of the [Cyclades](../sailing-the-cyclades/).
 
 And, of course, there is the cinema connection. The Sporades provided the backdrop for much of the famous 2008 musical Mamma Mia!, starring Meryl Streep, Pierce Brosnan and Amanda Seyfried. The fictional island of Kalokairi was brought to life through locations on Skopelos and Skiathos, as well as the spectacular coastal village of Damouchari on the nearby Pelion peninsula.
 
@@ -100,8 +100,6 @@ The main sailing season runs from May to October. June and September are particu
 July and August are busier, particularly around Skiathos and Skopelos, although the islands offer many quieter anchorages.
 
 The Sporades can be affected by northerly winds, particularly during the summer meltemi season, but their geography provides a number of more sheltered cruising options. An experienced local skipper can make a considerable difference when choosing the daily route and overnight stops. For the rest of the year, month by month, see our guide to the best time to visit Greece.
-
-Curious about the other seas? Read our guides to sailing the Ionian Islands, sailing the Saronic Gulf, sailing the Cyclades and sailing the Dodecanese.
 
 ## Why a local planner makes such a difference on a Sporades sailing holiday
 

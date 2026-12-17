@@ -25,7 +25,7 @@ The Renaissance in two museums: Botticelli's *Birth of Venus* and *Primavera* in
 
 ### 4. The Grand Canal, Venice
 
-Ride vaporetto line 1 from the station to St Mark's, past the palaces of the Grand Canal. Then get lost in the lanes, which is the whole point of Venice.
+Ride vaporetto line 1 from the station to St Mark's, past the palaces of the Grand Canal. Then get lost in the lanes, which is the whole point of Venice. Our [1 week Italy itinerary](../1-week-italy-itinerary/) pairs Venice with Rome and Florence.
 
 ### 5. The Last Supper, Milan
 
@@ -39,13 +39,13 @@ A Roman city buried by Vesuvius in 79 AD and frozen in time: streets, houses, ba
 
 ### 7. The Amalfi Coast by boat
 
-The coast is best seen from the water: a day on a boat, swimming in coves and stopping for lunch at a beach restaurant you can only reach by sea. See our [Amalfi Coast itinerary](../amalfi-coast-itinerary/).
+The coast is best seen from the water: a day on a boat, swimming in coves and stopping for lunch at a beach restaurant you can only reach by sea. See our [Amalfi Coast itinerary](../amalfi-coast-itinerary/), and go in June or September if you can: the [best time to visit Italy](../best-time-to-visit-italy/) explains why.
 
 **We can arrange this:** a private guide for the Colosseum and the Vatican, and a private boat with a skipper on the Amalfi Coast.
 
 ### 8. The Val d'Orcia, Tuscany
 
-Cypress-lined roads, golden hills and hilltop towns like Pienza and Montepulciano. Stay at a farm and do nothing at all for a day.
+Cypress-lined roads, golden hills and hilltop towns like Pienza and Montepulciano. Stay at a farm and do nothing at all for a day. Our [10 day Italy itinerary](../10-day-italy-itinerary/) gives the Tuscan countryside two nights.
 
 ### 9. The Cinque Terre
 
@@ -114,6 +114,6 @@ Italy has too many things to do for one trip. Choosing the right ones, and doing
 
 ## How to fit it all in
 
-You can't do everything on this list in one trip, and you shouldn't try. Italians have made an art of taking their time, and a visitor who rushes has rather missed the lesson. Most first visits combine two or three regions: see our [1 week Italy itinerary](../1-week-italy-itinerary/), the [10 day Italy itinerary](../10-day-italy-itinerary/) or the [2 week Italy itinerary](../2-week-italy-itinerary/) for routes, and the [best time to visit Italy](../best-time-to-visit-italy/) for when to go.
+You can't do everything on this list in one trip, and you shouldn't try. Italians have made an art of taking their time, and a visitor who rushes has rather missed the lesson. Most first visits combine two or three regions, and our [2 week Italy itinerary](../2-week-italy-itinerary/) shows how to fit the classics together.
 
 Not sure where to start? [Tell our Italy planner what you'd love to do in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for a trip built around it. The first conversation is free and there's no commitment.

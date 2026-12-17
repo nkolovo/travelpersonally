@@ -76,11 +76,11 @@ Corfu and Crete are both big, varied islands, and on both the right base and the
 
 ## Which should you choose?
 
-- **Choose Corfu** for a relaxed week of green landscapes, an elegant old town and calm swimming, especially in June, July and August, or with young children.
-- **Choose Crete** for a longer trip with more variety, for ancient history and hiking, for food lovers and for late-season sun.
+- **Choose [Corfu](../corfu-itinerary/)** for a relaxed week of green landscapes, an elegant old town and calm swimming, especially in June, July and August, or with young children.
+- **Choose [Crete](../crete-itinerary/)** for a longer trip with more variety, for ancient history and hiking, for food lovers and for late-season sun.
 - **Do both** only with two weeks or more, and fly between them via Athens.
 
-Our Corfu itinerary and Crete itinerary have day-by-day plans for each, and our guides to Crete vs Santorini and Rhodes vs Crete compare Crete with its other rivals.
+Our guides to Crete vs Santorini and Rhodes vs Crete compare Crete with its other rivals.
 
 **A local tip:** on Corfu, stay in two places, the old town and one coast. On Crete, stay in at least two, and choose the west for a first visit.
 

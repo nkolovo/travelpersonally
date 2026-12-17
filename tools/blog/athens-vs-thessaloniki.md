@@ -74,10 +74,10 @@ Whichever city you choose, the best of it is in details a visitor rarely finds a
 
 ## Which should you choose?
 
-- **Choose Athens** for a first trip to Greece, for the Acropolis and classical sites, and if you're heading on to the islands.
+- **Choose [Athens](../athens-itinerary/)** for a first trip to Greece, for the Acropolis and classical sites, and if you're heading on to the islands.
 - **Choose Thessaloniki** if you've already seen Athens, for a food-focused city break, or for northern Greece, Halkidiki and Mount Olympus.
 - **Choose both** with a week or more on the mainland.
 
-Our Athens itinerary has two days in the capital, and our guide on whether Athens is worth visiting explains why we'd always give it a proper chance.
+Still unsure about the capital? Our guide on whether Athens is worth visiting explains why we'd always give it a proper chance.
 
 Still deciding? [Tell Christos a little about your trip](https://travelpersonally.com/greece/#start) and you'll get back a few ideas for Athens, Thessaloniki, or both. The first conversation is free and there's no commitment.
