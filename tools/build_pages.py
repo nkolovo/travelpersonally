@@ -121,6 +121,7 @@ def nav(current=None):
       <li><a href="#itinerary">Example trip</a></li>
       <li><a href="#planners">Your planner</a></li>
       {dest_menu("../", current, "../#destinations")}
+      <li><a href="../blog/">Blog</a></li>
       <li><a href="#start" class="btn">Start my trip <span class="arrow">→</span></a></li>
     </ul>
   </div>
