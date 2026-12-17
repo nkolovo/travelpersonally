@@ -106,16 +106,6 @@ Your planner can recommend hotels in convenient locations, organise the intercit
 
 July and August are best for a dedicated beach holiday, although the cities and archaeological sites can become very hot.
 
-## Why a local planner makes such a difference in Sicily
-
-Sicily is big, and the best of it is often hidden: the farm stay, the winery, the trattoria with no sign.
-
-- **The right hotels, not just available ones.** A farm stay on the slopes of Etna, a palazzo in Ortigia, a baroque town house in Noto: chosen for your trip.
-- **The best local drivers and guides.** Guides who know the moods of Etna and the layers of Syracuse, and drivers who know Sicily's roads and its lunch stops.
-- **Experiences beyond the standard tour.** A winery on Etna's slopes, a cooking class with a Sicilian family, a boat along the coast.
-- **A trip designed around you.** Food, history, beaches or baroque towns: we plan the route around you.
-- **Help while you're travelling.** If Etna acts up or a road closes, someone in Italy changes the plan.
-
 ## Planning your Sicily trip
 
 Sicily is an island that deserves time. A well-planned week will give you a wonderful introduction, but ten days or more will reveal just how many different worlds it contains. If you want to combine Sicily with the mainland, our [3 week Italy itinerary](../3-week-italy-itinerary/) ends here.

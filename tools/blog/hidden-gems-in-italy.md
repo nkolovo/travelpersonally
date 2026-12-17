@@ -207,16 +207,6 @@ July and August are particularly lively along the Adriatic coast, especially in 
 
 Winter can also be rewarding, particularly in Bologna, Ravenna and Trieste, although some coastal attractions and seasonal excursions may operate on reduced schedules.
 
-## Why a local planner makes such a difference off the beaten path
-
-The less-visited corners of Italy are a joy precisely because fewer people know them, including most booking sites.
-
-- **The right hotels, not just available ones.** A historic-centre hotel in Rimini rather than a beach block, a palazzo in Ferrara, a café-side address in Trieste.
-- **The best local drivers and guides.** Guides who make Ravenna's mosaics and San Marino's history come alive, and drivers for the towns the trains don't reach.
-- **Experiences beyond the standard tour.** A boat in the Po Delta, a Collio winemaker's table, an evening in a Trieste café that writers once called home.
-- **A trip designed around you.** More art, more food or a few days by the sea on the Conero: the route bends to what you enjoy.
-- **Help while you're travelling.** If a train is cancelled or a site closes early, someone in Italy sorts out the day.
-
 ## Planning your journey beyond the familiar Italy
 
 There is nothing wrong with the great Italian classics. Venice, Florence and Rome are classics for a reason. But Italy is far too rich a country to be reduced to a handful of famous names.

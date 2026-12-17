@@ -131,16 +131,6 @@ There are train services between some of the principal towns, including connecti
 
 For longer journeys, a combination of rail travel and pre-arranged transfers can make the experience comfortable and straightforward. The important thing is to plan the logistics around the places you actually want to see, rather than spending precious holiday time trying to make inconvenient connections work.
 
-## Why a local planner makes such a difference in Sardinia
-
-Sardinia is bigger than most people expect, and the best of it is spread between the coast and a quiet interior.
-
-- **The right hotels, not just available ones.** A boutique hotel on the Costa Smeralda, a townhouse in Alghero or an agriturismo inland, chosen for the way you like to travel.
-- **The best local drivers and guides.** Drivers who know the island's long distances, and guides who bring the nuraghi and Alghero's Catalan past to life.
-- **Experiences beyond the standard tour.** A day with a shepherd's family, a tasting at a small Cannonau winery, a boat to the quietest coves of La Maddalena.
-- **A trip designed around you.** One region or two, beaches or history: the week is built around what you want to see.
-- **Help while you're travelling.** If the wind turns one coast rough, someone in Italy moves your boat day or points you to the sheltered side.
-
 ## Planning your Sardinia holiday
 
 Sardinia is an island of several personalities. The northeast offers glamorous marinas and spectacular beaches; Alghero brings history and Catalan character; the interior reveals ancient civilizations and strong rural traditions; and the south offers a more relaxed rhythm, with beautiful coastlines and an appealing capital city.

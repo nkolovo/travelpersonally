@@ -165,16 +165,6 @@ The museums generally operate throughout the year, although opening days, specia
 
 For Formula One fans, the official championship calendar should be the starting point. Once the race has been confirmed, accommodation, tickets and transfers should be arranged as early as possible.
 
-## Why a local planner makes such a difference in Motor Valley
-
-Motor Valley's best moments depend on timing and access, and much of it sits outside the city centres.
-
-- **The right hotels, not just available ones.** A boutique hotel in Modena or Bologna that keeps every museum within easy reach, so you don't change hotels every night.
-- **The best local drivers and guides.** Drivers who link the museums, factories and circuits smoothly, and guides who bring the history behind the cars to life.
-- **Experiences beyond the standard tour.** Factory visits where they're offered, a driving experience with an instructor, a morning at a family acetaia.
-- **A trip designed around you.** Ferrari only, a full tour of the marques, or a Grand Prix weekend: the five days follow your passion.
-- **Help while you're travelling.** If a factory tour or track day changes at short notice, someone in Italy finds you the best alternative.
-
 ## Planning your Motor Valley experience
 
 A five-day Motor Valley holiday can be designed in several ways. Ferrari enthusiasts may wish to concentrate on Maranello and Modena, adding Lamborghini and Pagani for comparison. Motorsport fans may prefer to combine the museums with a Grand Prix weekend at Imola or Monza. Those with a broader interest in automotive design and engineering can include Ducati, Maserati and the specialist collections.

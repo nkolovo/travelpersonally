@@ -55,16 +55,6 @@ For a first visit, allow at least three full days in Rome and two in Florence. F
 
 The high-speed train between the two cities takes approximately an hour and a half. It is an easy and efficient journey, with private transfers arranged between your hotel and the railway stations.
 
-## Why a local planner makes such a difference
-
-Rome and Florence both reward local knowledge, from the right neighbourhood to the guide who makes a masterpiece make sense.
-
-- **The right hotels, not just available ones.** A hotel you can walk home to in either city: Monti or Trastevere in Rome, the Oltrarno or the centre in Florence.
-- **The best local drivers and guides.** Private guides for the Vatican or the Uffizi with the entries booked, and a driver for Tivoli, Siena or Chianti.
-- **Experiences beyond the standard tour.** Eating your way through a market with a local, a private visit to an artisan workshop or a hidden garden.
-- **A trip designed around you.** Art, history or food: we split your days between the two cities to suit you.
-- **Help while you're travelling.** If a museum closes or a train is cancelled, someone in Italy changes the plan.
-
 ## Rome vs Florence: which should you choose?
 
 - **Choose Rome** if you are particularly interested in ancient history, archaeology, grand churches and the energy of a large city.

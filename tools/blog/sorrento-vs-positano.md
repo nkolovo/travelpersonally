@@ -89,16 +89,6 @@ You might also consider staying further along the coast: Amalfi for its central 
 
 **A local tip:** the coast road between Sorrento and Positano is narrow, winding and very busy in summer. In season, the ferry is often quicker and always more beautiful. Sit on the right-hand side of the bus when travelling east from Sorrento for the sea views.
 
-## Why a local planner makes such a difference
-
-Sorrento and Positano are close on the map but feel like different holidays, and both are easier with someone local.
-
-- **The right hotels, not just available ones.** A hotel in Sorrento near the station and the ferries, or one in Positano with the view and not too many steps.
-- **The best local drivers and guides.** A driver waiting when you land in Naples, drivers who know the coast road, and guides who bring Pompeii to life.
-- **Experiences beyond the standard tour.** A private boat to Capri, a tasting at a historic Ravello estate, a walk on the Path of the Gods.
-- **A trip designed around you.** Beaches, day trips or long lunches: we plan your base and your days around you.
-- **Help while you're travelling.** If traffic, weather or sea conditions change your plans, someone local adjusts them.
-
 ## Plan your Amalfi Coast trip
 
 The Amalfi Coast rewards a little thought before you arrive. The right hotel can save you a great deal of walking; a well-planned day can combine a coastal village with a boat excursion or a visit inland; and the best experiences are often the ones that suit your interests rather than a standard sightseeing schedule.

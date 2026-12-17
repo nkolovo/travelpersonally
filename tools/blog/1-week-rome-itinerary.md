@@ -104,16 +104,6 @@ For Tivoli, private transfers offer a comfortable door-to-door excursion. For Or
 
 A local travel planner can organise the hotel, rail tickets, airport transfers, private guides and day trips. Your guides can arrange attraction tickets and choose suitable visiting times, leaving you free to enjoy the city rather than spend time coordinating separate arrangements.
 
-## Why a local planner makes such a difference in Rome
-
-A week gives you time to see Rome properly, and to be in the wrong place for a lot of it. A local planner makes sure you aren't.
-
-- **The right hotels, not just available ones.** Monti, Trastevere or a quiet street near the Pantheon: we match the neighbourhood and the hotel to how you like to spend your evenings.
-- **The best local drivers and guides.** Guides who make the Colosseum and the Vatican come alive, and a driver for Tivoli, Orvieto or Pompeii, with the next guide waiting when you arrive.
-- **Experiences beyond the standard tour.** A pasta class, an evening food walk, a private visit to a villa or a garden most visitors walk past.
-- **A trip designed around you.** Ancient history, Renaissance art, or simply eating well: your week follows what you love, not a standard list.
-- **Help while you're travelling.** If a site closes or a day trip needs to move, someone in Italy sorts it out while you finish your coffee.
-
 ## Planning your week in Rome
 
 A week in Rome is a wonderful introduction to Italy. And if you still haven't seen enough, the city will be perfectly happy to have you back. For the hour-by-hour version of the city days, see our [3 days in Rome](../3-days-in-rome/) plan, and for more ideas, our list of the [things to do in Rome](../things-to-do-in-rome/).

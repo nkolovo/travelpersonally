@@ -57,16 +57,6 @@ A practical arrangement is to take the train to Florence or another convenient t
 
 Your planner can recommend an *agriturismo* or countryside hotel in the right location, arrange winery appointments and build each day around your interests.
 
-## Why a local planner makes such a difference in Tuscany
-
-Tuscany is a region of small roads, family estates and long lunches, and it opens up to people who know it.
-
-- **The right hotels, not just available ones.** A farm stay with a great kitchen, a hill-town hotel with a view over the Val d'Orcia: chosen for your trip.
-- **The best local drivers and guides.** Drivers who know the hill towns and the family wineries, so everyone can taste.
-- **Experiences beyond the standard tour.** A farmhouse cooking class, an autumn truffle hunt, a tasting with the winemaker.
-- **A trip designed around you.** Wine, food, art or scenery: we plan the days around you.
-- **Help while you're travelling.** If a road closes or the weather turns, someone in Italy changes the plan.
-
 ## Planning your Tuscany trip
 
 Tuscany is not improved by trying to see everything in one go. Pick a few places, leave room for a long lunch and let the landscape do its work. Still deciding where to stay? Read our guide to [Florence vs Tuscany](../florence-vs-tuscany/), and for a route that includes the countryside, our [10 day Italy itinerary](../10-day-italy-itinerary/).

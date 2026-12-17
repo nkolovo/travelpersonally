@@ -134,16 +134,6 @@ Inside the cities, walk. The historic centres are compact, and many are restrict
 
 Venice is the exception: a private water taxi can be one of the most convenient and enjoyable ways to reach your hotel.
 
-## Why a local planner makes such a difference in Italy
-
-A week in Italy leaves no time to waste on a badly placed hotel or a two-hour queue. That's where someone who lives there earns their place.
-
-- **The right hotels, not just available ones.** Rome, Florence and Venice each have neighbourhoods that make or break a short stay. We choose the hotel for its location and feel, not its photos.
-- **The best local drivers and guides.** Guides who can turn the Vatican or the Uffizi into a story, and the water taxi that takes you to your hotel's door in Venice.
-- **Experiences beyond the standard tour.** A pasta class in a Florentine kitchen, a food tour in Rome, an evening in a wine bar only locals know.
-- **A trip designed around you.** Art, food, shopping or long lunches: we pick the three places and the pace that suit you.
-- **Help while you're travelling.** A train strike or a sudden downpour is easier when you have someone in Italy to call for a new plan.
-
 ## Is 1 week in Italy enough?
 
 One week in Italy is enough for two or three places, as long as you travel in one direction and accept that you'll want to come back. If you have more time, our [10 day Italy itinerary](../10-day-italy-itinerary/) adds Tuscany and the Amalfi Coast, and our [2 week Italy itinerary](../2-week-italy-itinerary/) covers the whole classic route from Venice to the south.

@@ -83,16 +83,6 @@ A practical arrangement is to travel by train to a convenient station and have a
 
 Your planner can recommend the best base for your interests, arrange mountain guides, check seasonal lift operations and coordinate transfers.
 
-## Why a local planner makes such a difference in the Dolomites
-
-In the Dolomites, the weather decides the walk, and local knowledge decides whether you get the view or the cloud.
-
-- **The right hotels, not just available ones.** A mountain hotel with a great kitchen, in the valley that suits your walks.
-- **The best local drivers and guides.** Mountain guides who know which routes suit your legs and the weather, and drivers who know the passes and drop you right at the trailhead.
-- **Experiences beyond the standard tour.** A night in a mountain hut, a farm lunch, a cable car at the right time of day.
-- **A trip designed around you.** Gentle walks or big days: we match the routes to your legs and your interests.
-- **Help while you're travelling.** If a storm comes in, someone local can swap your days so you still see the best of it.
-
 ## Planning your Dolomites trip
 
 With the bases, guides and transfers arranged, you are free to concentrate on the mountains, which is really why you came. The Dolomites also pair beautifully with Venice and Lake Como: see our [3 week Italy itinerary](../3-week-italy-itinerary/) for how to fit them into a longer trip, or the [best time to visit Italy](../best-time-to-visit-italy/) for the rest of the country.

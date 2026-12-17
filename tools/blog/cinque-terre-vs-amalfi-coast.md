@@ -74,16 +74,6 @@ For Cinque Terre, trains are the natural way to travel between villages. Private
 
 Both regions can become very busy in July and August, so **May, June and September** are often better choices. See the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/) for a month-by-month guide, and if you're choosing a base there, our guide to [Sorrento vs Positano](../sorrento-vs-positano/).
 
-## Why a local planner makes such a difference
-
-Whichever coast you choose, both are crowded in season and both reward local knowledge.
-
-- **The right hotels, not just available ones.** A room with a sea view in Vernazza or a hotel in Ravello above the crowds: chosen for how you like to travel.
-- **The best local drivers and guides.** Walking guides who know which paths are open and quiet, drivers from Naples or La Spezia, skippers who know each coast.
-- **Experiences beyond the standard tour.** A day on the water away from the ferries, a winemaker's own terrace, a cooking class with lemons from the garden.
-- **A trip designed around you.** Hiking or relaxing, a short stop or a week: we plan the coast that suits you.
-- **Help while you're travelling.** If a trail closes or the boats stop, you'll have someone in Italy to call.
-
 ## Cinque Terre vs Amalfi Coast: our verdict
 
 A travel planner can recommend the right village and hotel, arrange rail journeys and private transfers, and coordinate walking guides or boat excursions. If you have enough time, both destinations can fit into a longer Italian itinerary, with Florence and Rome providing natural links between the two regions. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has plans for three to seven days.

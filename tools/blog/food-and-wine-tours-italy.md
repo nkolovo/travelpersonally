@@ -246,16 +246,6 @@ Perhaps the most exciting season for serious food lovers. Grape and olive harves
 A good time for hearty regional cooking, rich red wines, traditional soups and indoor cooking classes, and for cities such as Bologna, Florence and Turin without the summer crowds.
 [[/months]]
 
-## Why a local planner makes such a difference on a food and wine trip
-
-The best food experiences in Italy are rarely the ones with the biggest signs. They are the ones locals know about.
-
-- **The right hotels, not just available ones.** A farmhouse among the vines, a palazzo near the market or a country estate with its own kitchen, chosen around the food you came for.
-- **The best local drivers and guides.** Food guides who know which producers welcome visitors, and drivers so nobody has to skip the tasting.
-- **Experiences beyond the standard tour.** Cooking classes that are genuinely hands-on rather than demonstrations for photographs, and winemakers who pour their own wines.
-- **A trip designed around you.** Pasta, wine, cheese or truffles: one region done properly, or a journey from one culinary tradition to the next.
-- **Help while you're travelling.** A table where locals eat tonight, or a new tasting when the harvest moves the schedule.
-
 ## Planning your Italian food and wine holiday
 
 The beauty of a food and wine holiday in Italy is that it can be designed around almost any interest. You might spend several days learning to cook, exploring markets and meeting local producers. You might prefer to concentrate on wine, visiting historic estates and tasting the great regional varieties. Or you could combine cooking classes, food tours, olive oil tastings, vineyard visits and excellent restaurants in a journey that moves from one culinary tradition to another.

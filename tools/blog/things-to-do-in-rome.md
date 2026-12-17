@@ -74,16 +74,6 @@ Rome's historic centre is best explored on foot. Private transfers are useful fo
 
 Choose a hotel around the Pantheon, Piazza Navona or Campo de' Fiori if you want to be close to the historic centre. Monti is another excellent choice, particularly for ancient Rome.
 
-## Why a local planner makes such a difference in Rome
-
-Rome has more to do than any visitor can manage. Local knowledge helps you pick the right things and do them well.
-
-- **The right hotels, not just available ones.** A hotel you can walk home to, in Monti, Trastevere or near the Pantheon.
-- **The best local drivers and guides.** Guides who make the Colosseum and the Vatican come alive, rather than reciting dates.
-- **Experiences beyond the standard tour.** Eating your way through Trastevere with a Roman, a pasta class, a quiet church most visitors walk past.
-- **A trip designed around you.** History, art, food or a trip with children: we plan the days around you.
-- **Help while you're travelling.** If a site closes or it pours, someone in Italy rearranges your day.
-
 ## Planning your days in Rome
 
 Rome is not a city to conquer with a checklist. Leave space for a second coffee, an unexpected church and a dinner that lasts longer than intended. Our [3 days in Rome](../3-days-in-rome/) plan puts the top ten in order, and our [1 week Rome itinerary](../1-week-rome-itinerary/) adds the best day trips.

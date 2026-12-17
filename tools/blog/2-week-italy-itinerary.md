@@ -124,16 +124,6 @@ For this itinerary, we recommend trains between the cities and private transfers
 
 In the cities, a car is more trouble than help. Historic centres often have restricted traffic zones, and driving and parking can quickly become frustrating. We plan the transfers and train connections so that you can concentrate on enjoying the journey.
 
-## Why a local planner makes such a difference in Italy
-
-Two weeks from Venice to the Amalfi Coast is a lot of trains, transfers and hotels. A planner who lives in Italy makes it feel effortless.
-
-- **The right hotels, not just available ones.** A canal-side room in Venice, a farm stay in Tuscany, a hotel on the coast with a view and a lift: chosen for how you travel.
-- **The best local drivers and guides.** Art historians who make Florence's masterpieces make sense, Roman guides who bring the ruins to life, and drivers who know the wine roads.
-- **Experiences beyond the standard tour.** Venice's lagoon islands by private boat, a cooking class with a local family, a day on the water along the coast or around Capri.
-- **A trip designed around you.** Art, food, scenery or the sea: we shape the fortnight around what you love.
-- **Help while you're travelling.** A train strike or a rough sea is easier when someone in Italy can change the plan for you.
-
 ## Is two weeks in Italy enough?
 
 Fifteen nights gives you a comfortable introduction to five very different parts of Italy. You will see the major sights, enjoy some of the country's finest food and wine, and have enough time in each destination to experience more than its most famous photograph.

@@ -127,16 +127,6 @@ A local travel planner can help match the time of year to the route you have in 
 
 Private guides can arrange attraction tickets and choose suitable visiting times, while private drivers make winery visits, countryside excursions and destinations away from railway stations much easier.
 
-## Why a local planner makes such a difference in Italy
-
-Once you know when to go, the next question is how to make the most of that season. That's where local knowledge helps.
-
-- **The right hotels, not just available ones.** A sea-view hotel that's open in May, a farm stay with a fire in November: we choose for your dates.
-- **The best local drivers and guides.** Guides who know when each museum is quietest and how to be first through the door, and drivers for the countryside.
-- **Experiences beyond the standard tour.** Harvest-time winery visits, truffle hunts in autumn, a boat day on the coast in early summer.
-- **A trip designed around you.** Cities, coast, countryside or mountains: we match the route to the season and to you.
-- **Help while you're travelling.** If the weather turns or a festival closes the roads, someone in Italy can change the plan.
-
 ## Choosing your dates
 
 Italy is rewarding throughout the year, but choosing the right season, and arranging the practical details properly, can make an enormous difference to the experience. For the coast, see our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/), and once you have your dates, our [2 week Italy itinerary](../2-week-italy-itinerary/) is a good place to start.

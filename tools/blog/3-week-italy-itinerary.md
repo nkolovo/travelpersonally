@@ -153,16 +153,6 @@ This version offers more countryside, food and quiet, and can be particularly at
 - **Plan a slow day each week:** no major sights, no timetable, just a market, a long lunch and perhaps an afternoon nap.
 - **Choose the season carefully:** May, June and September are excellent months for this route. August is particularly hot and busy in many popular destinations. See the [best time to visit Italy](../best-time-to-visit-italy/).
 
-## Why a local planner makes such a difference in Italy
-
-Three weeks lets you see Italy from the Alps to Sicily, and the longer the trip, the more a planner who lives there is worth.
-
-- **The right hotels, not just available ones.** From Lake Como to Sicily, every base is chosen for its location, its feel and how it fits the route.
-- **The best local drivers and guides.** Guides in Venice, Florence and Rome who know their cities inside out, drivers who know the Tuscan back roads, and a guide who knows the moods of Etna.
-- **Experiences beyond the standard tour.** A private boat on Lake Como, a cooking class in a farmhouse, a sunset aperitivo on the Amalfi Coast.
-- **A trip designed around you.** Three weeks lets you go slower: we decide together where to linger and what to skip.
-- **Help while you're travelling.** Over three weeks something will change. You'll have someone in Italy to call when it does.
-
 ## Planning your 3 weeks in Italy
 
 A three-week itinerary has a lot of moving parts: trains, ferries, a flight to Sicily, private transfers and hotels in several destinations. This is where a local travel planner makes a real difference.

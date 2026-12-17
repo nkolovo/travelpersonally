@@ -109,16 +109,6 @@ Ferries are often the most pleasant way to travel between Positano, Amalfi and o
 
 For the arrival journey, your planner can arrange a private driver from Naples Airport or the railway station directly to your hotel. The same arrangement can be made for your departure, so you do not have to organise transport with luggage.
 
-## Why a local planner makes such a difference on the Amalfi Coast
-
-The Amalfi Coast is one narrow road, a few thousand steps and a lot of people with the same plan. Local knowledge makes it relaxing.
-
-- **The right hotels, not just available ones.** Positano, Amalfi, Ravello or Praiano: we choose the base and the hotel, and check how many steps lie between it and the sea.
-- **The best local drivers and guides.** A driver waiting when you land in Naples, a walking guide who knows the coast's old mule paths, a skipper who knows which coves are calm today.
-- **Experiences beyond the standard tour.** A private boat to Capri or the hidden coves, a lemon grove lunch, a cooking class above the sea.
-- **A trip designed around you.** Beaches, walking or long lunches: your days follow what you came for.
-- **Help while you're travelling.** If the sea is too rough for the boats, someone local rearranges the day before you've finished breakfast.
-
 ## Planning your Amalfi Coast holiday
 
 Choosing the right village and hotel is the first decision. The second is arranging the journeys between the airport, railway station, hotel and excursions. The aim is to spend your time enjoying the coast, not trying to work out how to get from one beautiful village to another. For when to go, see our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/), or compare it with Liguria in [Cinque Terre vs the Amalfi Coast](../cinque-terre-vs-amalfi-coast/).

@@ -110,16 +110,6 @@ You unpack only twice, settle into each destination and have more time to enjoy 
 
 The best months for this route are **May, June and September**. The Amalfi Coast is in season, the countryside is green or golden, and the cities are warm but not yet scorching. April and October can work well too, although some boats and coastal hotels may operate on reduced schedules. See our guide to the [best time to visit Italy](../best-time-to-visit-italy/) for the full month by month.
 
-## Why a local planner makes such a difference in Italy
-
-Ten days in Italy means three or four regions, and a lot of decisions about trains, transfers, boats and hotels. Getting them right is what makes the trip feel easy.
-
-- **The right hotels, not just available ones.** The farm stay with the best kitchen in the Val d'Orcia, the right base on the Amalfi Coast, a hotel in Rome you can walk home to.
-- **The best local drivers and guides.** Guides who make Rome's ruins feel like a story rather than a lecture, and drivers who know the Tuscan back roads and where to stop for lunch.
-- **Experiences beyond the standard tour.** Winemakers who pour their own wine, a cooking class in a farmhouse kitchen, a day at sea instead of on a crowded ferry.
-- **A trip designed around you.** Cities, countryside or coast: we balance the ten days to your pace and interests.
-- **Help while you're travelling.** A cancelled train or a stormy day on the coast is easier with someone in Italy to call.
-
 ## Planning your 10 days in Italy
 
 A good 10 day Italy itinerary comes down to a few important decisions: which regions to visit, how many hotel changes to make, where to stay and how to connect each destination without losing valuable holiday time.

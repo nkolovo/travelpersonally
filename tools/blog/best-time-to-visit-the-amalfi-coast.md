@@ -107,16 +107,6 @@ The month you choose affects more than the weather. It also determines which hot
 
 A local travel planner can recommend the right village and hotel for your dates, arrange private transfers between Naples Airport or the railway station and your accommodation, and coordinate ferries, private boat excursions and guided sightseeing.
 
-## Why a local planner makes such a difference on the Amalfi Coast
-
-On the Amalfi Coast, the season changes everything: which hotels are open, which boats run, how busy the road is.
-
-- **The right hotels, not just available ones.** The right base for your month, with a view, a pool or a short walk to the sea.
-- **The best local drivers and guides.** Walking guides who know which paths are best in each season, a driver to the trailheads, a skipper who knows the coves.
-- **Experiences beyond the standard tour.** A private boat to the coves you can only reach from the sea, a cooking class among the lemon groves.
-- **A trip designed around you.** Swimming, walking or long lunches: we fit the days to your dates and pace.
-- **Help while you're travelling.** If the sea is too rough for the boats, someone local finds you a better plan.
-
 ## Planning your trip
 
 The Amalfi Coast is a place to enjoy at a leisurely pace. With the right season and a little thoughtful planning, it can be every bit as beautiful as the photographs suggest, and considerably more enjoyable. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has plans for 3, 4 and 7 days, and if you're combining the coast with the rest of the country, see the [best time to visit Italy](../best-time-to-visit-italy/).

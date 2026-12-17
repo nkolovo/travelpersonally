@@ -105,16 +105,6 @@ These experiences are spread across a large country, so the best itinerary group
 
 Local guides can arrange attraction tickets and choose suitable visiting times. Your travel planner can also recommend hotels in the right locations and coordinate special experiences such as cooking classes, private boats and winery visits.
 
-## Why a local planner makes such a difference in Italy
-
-Italy has too many things to do for one trip. Choosing the right ones, and doing them well, is where a local planner helps.
-
-- **The right hotels, not just available ones.** A city hotel you can walk home to, a farm stay with a great kitchen, a sea-view room on the coast: chosen for your trip.
-- **The best local drivers and guides.** Guides who bring Rome's ruins to life, drivers for the wine country, skippers who know every cove.
-- **Experiences beyond the standard tour.** A cooking class in a farmhouse, a family winery, a local festival on your dates.
-- **A trip designed around you.** Art, food, landscapes or slow travel: we plan the route around you.
-- **Help while you're travelling.** If plans change, you'll have someone in Italy to call.
-
 ## How to fit it all in
 
 The best Italian holiday is not the one with the most stops. It is the one that leaves enough time to enjoy them. Most first visits combine two or three regions, and our [2 week Italy itinerary](../2-week-italy-itinerary/) shows how to fit the classics together.

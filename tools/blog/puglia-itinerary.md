@@ -81,16 +81,6 @@ The most efficient approach is to combine train journeys where they make sense w
 
 Your planner can arrange the route in one direction, arriving in Bari and departing from Brindisi, select well-located accommodation and coordinate local guides, food experiences and transfers.
 
-## Why a local planner makes such a difference in Puglia
-
-Puglia's best places are spread out and not always signposted. Local knowledge makes the difference between a long drive and a perfect day.
-
-- **The right hotels, not just available ones.** The right masseria, with a pool, a kitchen and olive groves, or a palazzo in Lecce: chosen for your trip.
-- **The best local drivers and guides.** Guides who know the stories behind the trulli and Lecce's baroque, and drivers who know the back roads between the towns.
-- **Experiences beyond the standard tour.** Making pasta with a Pugliese family, tasting new olive oil where it's pressed, a boat along the cliffs of Polignano.
-- **A trip designed around you.** Beaches, food, baroque towns or slow countryside: we plan the week around you.
-- **Help while you're travelling.** If the wind spoils one coast, someone in Italy points you to the calm one.
-
 ## Planning your Puglia trip
 
 Puglia is best enjoyed without rushing. Give yourself time for a long lunch, a walk through a whitewashed village and perhaps an extra glass of Primitivo. The region has a way of persuading you to stay longer. If you want to add Puglia to a longer trip, see the second route in our [3 week Italy itinerary](../3-week-italy-itinerary/).

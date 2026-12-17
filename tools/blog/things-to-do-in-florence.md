@@ -69,16 +69,6 @@ Florence is best explored on foot once you have arrived. Your planner can recomm
 
 For countryside excursions, a private driver makes it easy to combine wineries, hill towns and local food experiences without having to coordinate separate transport arrangements.
 
-## Why a local planner makes such a difference in Florence
-
-Florence is small, but its best things are easy to miss, or to see badly, without local knowledge.
-
-- **The right hotels, not just available ones.** A hotel you can walk home from, in the Oltrarno or near the Duomo, with the quiet room at the back.
-- **The best local drivers and guides.** Art historians who make the Uffizi make sense, and drivers who know the Chianti back roads.
-- **Experiences beyond the standard tour.** Shopping the market with a cook, an Oltrarno artisan workshop most visitors never see, a tasting in a wine bar.
-- **A trip designed around you.** Art, food or shopping: we plan the days around you.
-- **Help while you're travelling.** If a museum closes or a strike hits the trains, someone in Italy rearranges your day.
-
 ## How long to spend in Florence
 
 Give Florence at least two full days. Three is better, especially if you want to enjoy the city rather than hurry through its masterpieces. If you're deciding where to stay, see our comparison of [Florence vs Tuscany](../florence-vs-tuscany/), and if you're choosing between cities, our guide to [Rome vs Florence](../rome-vs-florence/).
