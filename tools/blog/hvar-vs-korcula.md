@@ -69,6 +69,6 @@ Two islands, one catamaran timetable and a lot of wind. A local planner knows ho
 
 ## Which should you choose?
 
-For nightlife and boat days, Hvar. For a calm, beautiful island with wine and history, Korčula. With time, both. Our Croatia island hopping guide shows how to link them.
+For nightlife and boat days, Hvar. For a calm, beautiful island with wine and history, Korčula. With time, both.
 
 Ready to choose? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

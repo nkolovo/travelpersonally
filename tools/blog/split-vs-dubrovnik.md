@@ -53,8 +53,8 @@ Both cities have international airports. The drive between them takes about four
 
 ## How to choose
 
-- **Choose Dubrovnik** if it's your first trip and you want the most beautiful old town, a romantic stay, or you're combining Croatia with Montenegro.
-- **Choose Split** if you want a base for the islands, more local life and better value, or you're coming with family and want beaches nearby.
+- **Choose Dubrovnik** if it's your first trip and you want the most beautiful old town, a romantic stay, or you're combining Croatia with Montenegro. Our Dubrovnik itinerary has three days there.
+- **Choose Split** if you want a base for the islands, more local life and better value, or you're coming with family and want beaches nearby. Our Split itinerary has three days there.
 - **Do both** if you have a week. Start in Split, spend a few days on the islands, and finish in Dubrovnik. Our Croatia itinerary does exactly this.
 
 ## Why a local planner makes such a difference
@@ -69,6 +69,6 @@ Split and Dubrovnik are both easy to love and easy to get wrong in summer.
 
 ## Which should you choose?
 
-For a first trip with a few days, Dubrovnik. For a base and the islands, Split. With a week, both. Our Split itinerary and Dubrovnik itinerary have three-day plans for each.
+For a first trip with a few days, Dubrovnik. For a base and the islands, Split. With a week, both.
 
 Ready to decide? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

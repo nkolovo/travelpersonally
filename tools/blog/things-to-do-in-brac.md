@@ -77,6 +77,6 @@ Brač is easy to reach and easy to stay on the surface of. A local planner takes
 
 ## Planning your time on Brač
 
-Two or three nights is the right amount of time for most of these things to do in Brač, and it's an easy addition to a few days in Split. Our Split itinerary shows how to fit in a day trip, and our Croatia itinerary shows the whole coast.
+Two or three nights is the right amount of time for most of these things to do in Brač, and it's an easy addition to a few days in Split.
 
 Ready to plan your trip? [Tell Robi a little about it](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

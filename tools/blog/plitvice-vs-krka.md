@@ -67,6 +67,6 @@ The waterfalls are beautiful. The car parks at eleven in the morning are not.
 
 ## Which should you choose?
 
-For the most spectacular lakes and a full day of walking, Plitvice. For an easy half day near Split, Krka. Our Croatia itinerary shows how to fit either into your trip.
+For the most spectacular lakes and a full day of walking, Plitvice. For an easy half day near Split, Krka.
 
 Ready to plan your trip? [Tell Robi a little about it](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

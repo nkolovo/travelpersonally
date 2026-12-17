@@ -57,7 +57,7 @@ September is the other sweet spot, and for swimmers it's the best month of the y
 
 ## Croatia in summer: July and August
 
-July and August are hot, lively and busy. The sea is at its warmest, the beach bars and festivals are in full swing, and every boat is running. It's also when Dubrovnik is at its most crowded, Hvar's harbour is full of yachts, and hotels charge their highest prices. If you travel in summer, book early, stay somewhere with a pool or a beach, and see the famous sights first thing in the morning.
+July and August are hot, lively and busy. The sea is at its warmest, the beach bars and festivals are in full swing, and every boat is running. It's also when Dubrovnik is at its most crowded, Hvar's harbour is full of yachts, and hotels charge their highest prices. If you travel in summer, book early, stay somewhere with a pool or a beach, and see the famous sights first thing in the morning. Torn between Croatia and Greece for a summer trip? Our guide to Croatia vs Greece compares them.
 
 ## Croatia in spring and autumn
 
@@ -81,6 +81,6 @@ Timing is everything on the Croatian coast, and the calendar is only half of it.
 
 ## So when should you go?
 
-For most travellers, the best time to visit Croatia is late May to mid-June, or September. Come in July and August for warm water and a lively coast, and in April or October for calm towns, walking and food. Whenever you go, our Croatia itinerary has a one-week route from Split to Dubrovnik.
+For most travellers, the best time to visit Croatia is late May to mid-June, or September. Come in July and August for warm water and a lively coast, and in April or October for calm towns, walking and food.
 
 Ready to plan your trip? [Tell Robi when you'd like to go](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

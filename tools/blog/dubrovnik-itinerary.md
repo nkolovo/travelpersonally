@@ -65,6 +65,8 @@ Use your third day to get out of the old town, especially if the cruise ships ar
 - **Cavtat.** A pretty harbour town just south of Dubrovnik, by boat or by car.
 - **The Bay of Kotor.** Across the border in Montenegro, a fjord-like bay with the walled town of Kotor. A long day, so leave early.
 
+Staying longer? Our list of things to do in Dubrovnik has more ideas.
+
 **We can arrange this:** an early walk on the walls with a guide who grew up inside them, a private boat to the Elafiti islands, and an oyster and wine afternoon in Ston with a local family.
 
 ## Where to stay in Dubrovnik
@@ -72,6 +74,8 @@ Use your third day to get out of the old town, especially if the cruise ships ar
 - **Inside the old town:** magical at night, but there are many steps and no cars.
 - **Ploče:** just east of the walls, with hotels above the sea and views back to the old town.
 - **Lapad and Gruž:** a short bus ride away, quieter and better value, with beaches and the port for the islands.
+
+Still choosing a base for your trip? Our guide to Split vs Dubrovnik compares the two cities.
 
 ## When to visit Dubrovnik
 
@@ -91,6 +95,6 @@ Dubrovnik rewards good timing more than any other town on the coast.
 
 ## Planning your days in Dubrovnik
 
-Three days is the right length for a Dubrovnik itinerary. If you'd like to see more of the city, our list of things to do in Dubrovnik has more ideas, and our Croatia itinerary shows how to combine it with Split and the islands.
+Three days is the right length for a Dubrovnik itinerary. Add a week on the coast and the islands, and you have the classic Croatia trip.
 
 Ready to plan your trip? [Tell Robi a little about your Dubrovnik itinerary](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.

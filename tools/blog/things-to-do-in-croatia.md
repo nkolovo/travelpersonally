@@ -86,6 +86,6 @@ Croatia's best experiences are often small, seasonal and hidden behind the famou
 
 ## Planning your trip
 
-You won't fit all of these into one trip, and you shouldn't try. Our Croatia itinerary shows how to combine the best of them in a week, and our guide to the best time to visit Croatia helps you choose when.
+You won't fit all of these into one trip, and you shouldn't try. Pick the ones that make you smile, and build the route around them.
 
 Ready to plan your trip? [Tell Robi which of these appeal to you](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

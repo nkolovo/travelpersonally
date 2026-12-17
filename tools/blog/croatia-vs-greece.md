@@ -67,6 +67,6 @@ We plan both, so we can tell you honestly which suits you, and plan either one w
 
 ## Which should you choose?
 
-For sailing, short distances and medieval towns, Croatia. For ancient history, sandy beaches and a longer season, Greece. Our Croatia itinerary and our 10 day Greece trip guide show what a week or ten days looks like in each.
+For sailing, short distances and medieval towns, Croatia. For ancient history, sandy beaches and a longer season, Greece. Or, with two weeks, both.
 
 Ready to decide? [Tell Robi a little about your Croatia trip](https://travelpersonally.com/croatia/#start), or [ask Christos about Greece](https://travelpersonally.com/greece/#start). The first conversation is free and there's no commitment.

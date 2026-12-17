@@ -69,7 +69,7 @@ note: Order the peka the day before. It takes hours.
 - Evening | The Stradun after dark | Dinner in the old town, or stay on for a few more nights.
 [[/itinerary]]
 
-Want more time in the cities? Our Croatia itinerary adds two nights in Split and two in Dubrovnik to a shorter version of this route.
+Want more time in the cities? Our Croatia itinerary adds two nights in Split and two in Dubrovnik to a shorter version of this route. For a slower route with more islands, see our tailor-made Dalmatian Coast holidays.
 
 **We can arrange this:** a skippered boat from Hvar to Vis via the Blue Cave, a sailing week from Split with a licensed skipper, and private transfers between every boat and your hotel.
 
@@ -94,6 +94,6 @@ Island hopping is all logistics, and the logistics change every season.
 
 ## Planning your island hopping trip
 
-The best Croatia island hopping trip is the one built around you: how many islands, how fast and how you like to travel between them. If you're torn between two islands, our guide to Hvar vs Korčula helps, and our guide to tailor-made Dalmatian Coast holidays has more routes.
+The best Croatia island hopping trip is the one built around you: how many islands, how fast and how you like to travel between them.
 
 Ready to plan your islands? [Tell Robi a little about your trip](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

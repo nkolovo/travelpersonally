@@ -49,7 +49,7 @@ note: Ask your planner about the Cetina river at Omiš if you like canyons and r
 
 ### Day 1: Diocletian's Palace, the Riva and Marjan
 
-Start with a guided walk through Diocletian's Palace, built around 300 AD and now home to cafés, shops, flats and the cathedral of St Domnius, which sits in what was the emperor's own mausoleum. Walk down into the cellars, where the palace's original layout survives, then come up to the Peristyle, the colonnaded courtyard at its heart. Have lunch near the Green Market, and climb the cathedral's bell tower for the view. In the evening, walk up Marjan hill, the wooded park at the end of the peninsula, for the sunset over the islands.
+Start with a guided walk through Diocletian's Palace, built around 300 AD and now home to cafés, shops, flats and the cathedral of St Domnius, which sits in what was the emperor's own mausoleum. Walk down into the cellars, where the palace's original layout survives, then come up to the Peristyle, the colonnaded courtyard at its heart. Have lunch near the Green Market, and climb the cathedral's bell tower for the view. In the evening, walk up Marjan hill, the wooded park at the end of the peninsula, for the sunset over the islands. Our list of things to do in Split has more ideas.
 
 ### Day 2: an island day
 
@@ -70,6 +70,8 @@ Split is the gateway to the central Dalmatian islands. Take a catamaran to **Bra
 - **Varoš:** the old fishermen's quarter below Marjan, quiet and charming.
 - **Bačvice and Firule:** near the city's sandy beach, a ten-minute walk from the palace.
 
+Still choosing a base for your trip? Our guide to Split vs Dubrovnik compares the two cities.
+
 ## Getting from Split to the islands and Dubrovnik
 
 Catamarans run from Split's harbour to Hvar, Brač, Vis and Korčula, and in summer down to Dubrovnik. Our Croatia island hopping guide explains the boats. For a full week on the coast, our Croatia itinerary goes from Split to Dubrovnik via Hvar.
@@ -86,6 +88,6 @@ Split is easy to visit and easy to rush. A local planner makes it a base, not ju
 
 ## Planning your days in Split
 
-Three days is the right length for a Split itinerary: enough for the palace, an island and a day trip. If you're still deciding where to base yourself, our guide to Split vs Dubrovnik compares the two cities, and our list of things to do in Split has more ideas.
+Three days is the right length for a Split itinerary: enough for the palace, an island and a day trip.
 
 Ready to plan your trip? [Tell Robi a little about your Split itinerary](https://travelpersonally.com/croatia/#start) and you'll get back a few ideas. The first conversation is free and there's no commitment.
