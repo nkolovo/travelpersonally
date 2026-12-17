@@ -78,7 +78,7 @@ planb: Cruise ships in port? Your planner checks the schedule and moves the wall
 
 ### Days 1 and 2: Split
 
-Split was built around the retirement home of the Roman emperor Diocletian, and nobody ever really moved out. Today there are cafés in the cellars, washing lines between the columns and a cathedral in the emperor's mausoleum, which is either the ultimate act of revenge or very good recycling. See it with a guide in the morning, then walk up Marjan hill for a swim and a view over the islands you're about to visit.
+Split was built around the retirement home of the Roman emperor Diocletian, and nobody ever really moved out. Today there are cafés in the cellars, washing lines between the columns and a cathedral in the emperor's mausoleum, which is either the ultimate act of revenge or very good recycling. See it with a guide in the morning, then walk up Marjan hill for a swim and a view over the islands you're about to visit. Our Split itinerary has three full days there.
 
 ### Days 3 to 6: Hvar and Vis
 
@@ -106,7 +106,7 @@ Fewer moves and more beach. Two bases are plenty: a villa on Brač or Korčula w
 
 ### For sailors
 
-A week on a private boat with a skipper turns the islands into one long, unhurried day. You sleep in a different harbour each night, swim in coves no road reaches and eat in konobas that only boats can get to. Robi is a licensed skipper, and knows which anchorages are sheltered when the wind turns.
+A week on a private boat with a skipper turns the islands into one long, unhurried day. You sleep in a different harbour each night, swim in coves no road reaches and eat in konobas that only boats can get to. Robi is a licensed skipper, and knows which anchorages are sheltered when the wind turns. Our Croatia island hopping guide explains the boats.
 
 ### For food and wine lovers
 
@@ -118,7 +118,7 @@ One island, one week. Vis or Korčula suits this best: rent a small boat, find a
 
 ## When to go
 
-May, June and September are the sweet spot: the sea is warm enough to swim, the boats are running and the towns are calmer than in high summer. July and August are hot, lively and busy, especially in Dubrovnik and Hvar. October is still lovely for walking and food, with the first places starting to close. Our [Croatia page](https://travelpersonally.com/croatia/) has more on the seasons.
+May, June and September are the sweet spot: the sea is warm enough to swim, the boats are running and the towns are calmer than in high summer. July and August are hot, lively and busy, especially in Dubrovnik and Hvar. October is still lovely for walking and food, with the first places starting to close. Our guide to the best time to visit Croatia goes through it month by month.
 
 ## Beyond the coast: a tailor-made Croatia vacation
 

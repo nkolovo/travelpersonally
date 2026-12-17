@@ -130,7 +130,7 @@ def itinerary_box(block, photos, planner, prefix, img_src, n=0):
         panels.append(f'<div class="day{" active" if on else ""}" role="tabpanel" id="{pre}d{i}" aria-labelledby="{pre}t{i}"{data}{"" if on else " hidden"}>'
                       f'<div class="day-head"><h3>{heading}</h3><span class="day-place">{esc(t["place"])}</span></div>'
                       f'<ol class="timeline">\n{lis}\n</ol>{extra}</div>')
-    cover = photos[0] if photos else None
+    cover = next((im for im in photos if im), None)  # a tab may have no photo yet (None)
     cover_html = (f'<div class="doc-cover"><img src="{esc(img_src(cover, 1200, prefix))}" alt="{esc(cover["alt"])}" loading="lazy"/></div>'
                   if cover else "")
     return f'''<div class="doc post-doc">
