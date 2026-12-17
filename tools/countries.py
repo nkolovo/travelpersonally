@@ -38,9 +38,6 @@ CHRIS = {"name": "Christos", "short": "Christos", "initials": "C", "color": "p1"
                 "I specialize in all things Greek! Whether it is for a romantic honeymoon, culinary delights, outdoor adventure, "
                 "some lazy fun in the sun, and especially for those who want to dig beneath the surface, and uncover the many "
                 "layers of this timeless and beautiful country, I will be delighted to show you Greece!"}
-MARCO = {"name": "Marco", "initials": "MR", "color": "p2", "region": "Amalfi Coast & Sicily",
-         "bio": "A Neapolitan who knows which lemon grove serves lunch and which boatman to call at dawn.",
-         "secret": "Skip Positano's beach — take the path to Fornillo."}
 # Real planners. "photo" lives in images/planners/. "card_bio" is the one line shown
 # when a visitor hovers the country's card on the homepage ("card_photo" optionally
 # replaces "photo" there); a country card shows
@@ -63,6 +60,10 @@ CLEMENS = {"name": "Clemens", "initials": "C", "color": "p3", "region": "Austria
                   "interests and style. He specializes in Austria, Hungary, and Slovakia.\n\n"
                   "Everything from multi-destination trips and cultural tours to culinary journeys, winter magic and luxury "
                   "travel with private drivers and insider access."}
+# Maria's bio is on its way (Nik, Dec 17); until it lands her card shows photo, name and region only.
+MARIA = {"name": "Maria", "initials": "M", "color": "p2", "region": "Italy",
+         "photo": "images/planners/maria.jpg", "face": "images/planners/maria-face.jpg",
+         "bio": ""}
 INES = {"name": "Inês", "initials": "IS", "color": "p4", "region": "Portugal & Andalusia",
         "bio": "Lisbon-born, Alentejo at heart — wine country, cork forests and the Atlantic wild coast.",
         "secret": "Comporta's rice fields at golden hour, then fish on the grill."}
@@ -164,7 +165,7 @@ COUNTRIES = [
       ("Sicily", "Taormina, Etna's vineyards and the baroque towns of the south-east."),
       ("The Lakes", "Como and Garda: villas, gardens and slow boat rides."),
     ],
-    "experts": [MARCO],
+    "experts": [MARIA],
     "itinerary": {
       "title": "Amalfi to the Val d'Orcia", "meta": "Example · 9 days · Amalfi Coast, Tuscany",
       "days": [
