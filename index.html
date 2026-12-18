@@ -122,7 +122,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,300..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/site.css?v=63d4f1b1"/>
+<link rel="stylesheet" href="css/site.css?v=c6b14674"/>
 </head>
 <body>
 
@@ -181,14 +181,14 @@
       </div>
     </div>
 
-    <!-- Photo frame: shows the planner for the rotating place when we have one, else the place.
-         Slides (and planners) live in the inline script at the end of this page. -->
+    <!-- Video frame: a short clip for the rotating place (a photo when the slide has no clip), plus the
+         planner bubble when we have one. Slides (and planners) live in the inline script at the end of this page. -->
     <div class="hero-visual" id="heroVisual">
       <div class="hero-sun" aria-hidden="true"></div>
       <div class="hero-frame">
-        <img class="hero-photo on" src="images/beautiful-view-oia-santorini-lit-up-ocean-background.jpg"
-             alt="Whitewashed village of Oia, Santorini, glowing at dusk above the Aegean"/>
-        <img class="hero-photo" alt="" aria-hidden="true"/>
+        <video class="hero-photo on" poster="videos/home/greek.jpg" muted playsinline loop preload="none"
+               role="img" aria-label="Blue-domed church above the caldera at Oia, Santorini"></video>
+        <video class="hero-photo" muted playsinline loop preload="none" role="img" aria-hidden="true"></video>
       </div>
       <div class="hero-chip"><span class="dot"></span><span id="heroPlace">Oia, Santorini</span></div>
       <a class="hero-planner" id="heroPlanner" href="#" hidden><img alt="" src="data:," /><span><b></b> · <span></span></span></a>
@@ -673,49 +673,52 @@
 </footer>
 
 <script>
-// Hero: rotating destination word, with a matching photo for each word.
-// Photos are the country pages' Wikimedia Commons images (credited on /credits/).
-// A slide with a `planner` also shows that planner's bubble (photo + name) on the photo.
+// Hero: rotating destination word, with a matching short clip for each word.
+// Clips are Christos's vertical videos, cut to 4:5 in videos/home/<name>.mp4 with a first-frame
+// poster <name>.jpg. A slide without a clip uses a photo (`src`) instead (credited on /credits/).
+// A slide with a `planner` also shows that planner's bubble (photo + name) on the frame.
 // To add a planner: put their photo in images/planners/ and add a planner:{...} to their slide.
-const C = 'https://commons.wikimedia.org/wiki/Special:FilePath/';
 const ROBI = {name:'Robi', role:'your Croatia specialist', photo:'images/planners/robi.jpg', link:'croatia/',
   bio:'Born in Dubrovnik, raised on Pelješac. Licensed guide, skipper and mountain rescuer.'};
 const CHRIS = {name:'Christos', role:'your Greece specialist', photo:'images/planners/chris-face.jpg', link:'greece/'};
 const CLEMENS = {name:'Clemens', role:'your Austria specialist', photo:'images/planners/clemens-face.jpg', link:'austria/'};
 const CLEMENS_HU = {...CLEMENS, role:'your Hungary specialist', link:'hungary/'};
+const V = name => `videos/home/${name}.mp4`;
 const slides = [
-  {word:'Greek',      place:"Oia, Santorini",             src:'images/beautiful-view-oia-santorini-lit-up-ocean-background.jpg', alt:"Whitewashed village of Oia, Santorini, glowing at dusk above the Aegean", planner:CHRIS},
-  {word:'Italian',    place:"The Colosseum, Rome",        src:'images/photos/colosseum-in-rome-italy-april-2007.jpg', alt:"The Colosseum in Rome under a blue sky"},
-  {word:'Dalmatian',  place:"Dubrovnik, Croatia",         src:'images/photos/dubrovnik-centre-fortificat.jpg', alt:"Dubrovnik's walled old town and harbour on the Adriatic", planner:ROBI},
-  {word:'Spanish',    place:"Sagrada Família, Barcelona", src:'images/photos/sagrada-familia-01.jpg', alt:"The spires of the Sagrada Família rising over Barcelona"},
-  {word:'Alpine',     place:"Hallstatt, Austria",         src:'images/photos/hallstatt-gesamtansicht.jpg', alt:"The lakeside village of Hallstatt under steep Alpine slopes", planner:CLEMENS},
-  {word:'French',     place:"The Eiffel Tower, Paris",    src:'images/photos/tour-eiffel-wikimedia-commons.jpg', alt:"The Eiffel Tower seen from the Champ de Mars, Paris"},
-  {word:'Aegean',     place:"Sarakiniko, Milos",          src:'images/photos/sarakiniko-beach-on-the-island-of-milos-greece.jpg', alt:"The white volcanic rocks of Sarakiniko beach on Milos above a turquoise sea", planner:CHRIS},
-  {word:'Tuscan',     place:"Val d'Orcia, Tuscany",       src:'images/photos/in-val-d-orcia.jpg', alt:"Rolling hills in the Val d'Orcia, Tuscany"},
-  {word:'Croatian',   place:"Hvar, Croatia",              src:'images/photos/hvar-grad.jpg', alt:"Hvar town and its harbour, with the Pakleni islands offshore", planner:ROBI},
-  {word:'Turkish',    place:"Hagia Sophia, Istanbul",     src:'images/photos/hagia-sophia-mars-2013.jpg', alt:"Hagia Sophia and its minarets in Istanbul"},
-  {word:'Andalusian', place:"Plaza de España, Seville",   src:'images/photos/plaza-de-espana-sevilla-01.jpg', alt:"The curved, tiled Plaza de España in Seville"},
-  {word:'Austrian',   place:"Schönbrunn Palace, Vienna",  src:'images/photos/schloss-schonbrunn-wien-2014-zuschnitt-1.jpg', alt:"The yellow facade of Schönbrunn Palace in Vienna", planner:CLEMENS},
+  {word:'Greek',      place:"Oia, Santorini",             video:V('greek'), alt:"Blue-domed church above the caldera at Oia, Santorini", planner:CHRIS},
+  {word:'Italian',    place:"Venice, Italy",              video:V('italian'), alt:"A gondola gliding down a narrow canal in Venice"},
+  {word:'Dalmatian',  place:"The Dalmatian coast",        video:V('dalmatian'), alt:"A sailing boat passing a green, village-lined shore on the Adriatic", planner:ROBI},
+  {word:'Spanish',    place:"Sagrada Família, Barcelona", video:V('spanish'), alt:"The carved facade and spires of the Sagrada Família in Barcelona"},
+  {word:'Alpine',     place:"The Alps",                   video:V('alpine'), alt:"Two hikers on a bench looking out at snowy Alpine peaks", planner:CLEMENS},
+  {word:'French',     place:"The Eiffel Tower, Paris",    video:V('french'), alt:"The Eiffel Tower seen past a Seine bridge, Paris"},
+  {word:'Aegean',     place:"The Cyclades, Greece",       video:V('aegean'), alt:"A whitewashed lane with café tables leading down to a turquoise sea", planner:CHRIS},
+  {word:'Tuscan',     place:"Tuscany, Italy",             video:V('tuscan'), alt:"Scooters parked on a cypress-lined road in Tuscany"},
+  {word:'Croatian',   place:"Dubrovnik, Croatia",         video:V('croatian'), alt:"Dubrovnik's city walls and red roofs above the Adriatic", planner:ROBI},
+  {word:'Turkish',    place:"Istanbul, Turkey",           video:V('turkish'), alt:"Gulls over the Golden Horn with a mosque on the Istanbul skyline"},
+  {word:'Andalusian', place:"The Alhambra, Granada",      video:V('andalusian'), alt:"The Court of the Myrtles reflected in its long pool at the Alhambra"},
+  {word:'Austrian',   place:"Hallstatt, Austria",         video:V('austrian'), alt:"A boat crossing the still lake in front of Hallstatt", planner:CLEMENS},
   {word:'Portuguese', place:"Tram 28, Lisbon",            src:'images/photos/tram-28-5833810313.jpg', alt:"A yellow number 28 tram climbing a narrow street in Lisbon"},
-  {word:'Provençal',  place:"Sénanque Abbey, Provence",   src:'images/photos/abbaye-de-senanque.jpg', alt:"Lavender in bloom in front of Sénanque Abbey in Provence"},
-  {word:'Hungarian',  place:"The Parliament, Budapest",   src:'images/photos/parliament-building-budapest-outside.jpg', alt:"The Hungarian Parliament lit up at dusk on the Danube", planner:CLEMENS_HU},
-  {word:'Timeless',   place:"The Acropolis, Athens",      src:'images/photos/attica-06-13-athens-50-view-from-philopappos-acropolis-hill.jpg', alt:"The Acropolis and the Parthenon seen from Philopappos Hill, Athens", planner:CHRIS},
-  {word:'Cappadocian',place:"Cappadocia, Turkey",         src:'images/photos/hot-air-balloons-over-cappadocia-1.jpg', alt:"Hot air balloons drifting over the rock formations of Cappadocia"},
-  {word:'Swiss',      place:"The Matterhorn, Zermatt",    src:'images/photos/matterhorn-riffelsee-2005-06-11.jpg', alt:"The Matterhorn reflected in the Riffelsee"},
-  {word:'Douro',      place:"The Douro, Porto",           src:'images/photos/rabelos-en-el-rio-duero-vila-nova-de-gaia-portugal-2012-05-09-dd-14.jpg', alt:"Traditional rabelo boats on the Douro River in Porto"},
-  {word:'Belgian',    place:"Bruges, Belgium",            src:'images/photos/bruegge-view-from-rozenhoedkaai.jpg', alt:"A Bruges canal with the Belfry tower behind"},
+  {word:'Provençal',  place:"Lavender fields, Provence",  video:V('provencal'), alt:"A butterfly over a field of lavender in Provence"},
+  {word:'Hungarian',  place:"The Parliament, Budapest",   video:V('hungarian'), alt:"The Hungarian Parliament on the Danube in Budapest", planner:CLEMENS_HU},
+  {word:'Timeless',   place:"The Parthenon, Athens",      video:V('timeless'), alt:"Crowds below the columns of the Parthenon on the Acropolis, Athens", planner:CHRIS},
+  {word:'Cappadocian',place:"Cappadocia, Turkey",         video:V('cappadocian'), alt:"Hot air balloons drifting over the rock formations of Cappadocia"},
+  {word:'Swiss',      place:"Chapel Bridge, Lucerne",     video:V('swiss'), alt:"The flower-hung wooden Chapel Bridge and water tower in Lucerne"},
+  {word:'Douro',      place:"The Douro, Porto",           video:V('douro'), alt:"Red rooftops of Porto's Ribeira running down to the Douro"},
+  {word:'Belgian',    place:"Grand-Place, Brussels",      video:V('belgian'), alt:"A street artist sketching in front of the town hall on the Grand-Place, Brussels"},
 ];
-const photoOf = sl => sl.src;
-const altOf = sl => sl.alt;
+// What a layer shows when it isn't playing: the clip's first frame, or the slide's photo.
+const posterOf = sl => sl.video ? sl.video.replace(/\.mp4$/, '.jpg') : sl.src;
 const rot = document.getElementById('rotWord');
 const place = document.getElementById('heroPlace');
 const visual = document.getElementById('heroVisual');
 const bio = document.getElementById('heroPlanner');
 const layers = [...document.querySelectorAll('.hero-photo')];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Reduced motion or Data Saver: no clips, just their first frames (and no rotation for reduced motion).
+const stills = reduced || !!(navigator.connection && navigator.connection.saveData);
 
-// Greece poster uses the same photo as the hero
-document.documentElement.style.setProperty('--greece-img', `url("${new URL(slides[0].src, location.href)}")`);
+// Greece destination card keeps its Oia photo
+document.documentElement.style.setProperty('--greece-img', `url("${new URL('images/beautiful-view-oia-santorini-lit-up-ocean-background.jpg', location.href)}")`);
 
 const setBio = p => {
   bio.hidden = !p;
@@ -727,25 +730,68 @@ const setBio = p => {
 };
 setBio(slides[0].planner);
 
-if (!reduced) {
-  // Preload every photo once the page has loaded; a slide whose photo isn't ready yet is skipped.
-  const ready = slides.map((_, i) => i === 0);
-  addEventListener('load', () => slides.forEach((sl, i) => {
-    if (i === 0) return;
+const playClip = v => { if (v.getAttribute('src')) { const p = v.play(); if (p) p.catch(() => {}); } };
+
+// Put slide i on a layer and call done(ok) once it can be shown without a blank frame.
+const loadSlide = (v, i, done) => {
+  const sl = slides[i];
+  let settled = false;
+  const finish = ok => { if (!settled) { settled = true; done(ok); } };
+  v.oncanplaythrough = v.onerror = null;
+  v.pause();
+  v.poster = posterOf(sl);
+  v.setAttribute('aria-label', sl.alt);
+  if (sl.video && !stills) {
+    v.src = sl.video;
+    v.preload = 'auto';
+    v.oncanplaythrough = () => finish(true);
+    v.onerror = () => finish(false);
+    v.load();
+    if (v.readyState >= 4) finish(true);
+  } else {
+    v.removeAttribute('src');
+    v.load();
     const im = new Image();
-    im.onload = () => (im.decode ? im.decode() : Promise.resolve()).catch(() => {}).then(() => { ready[i] = true; });
-    im.src = photoOf(sl);
-  }));
-  let cur = 0, front = 0, paused = false;
-  // Hovering (or focusing) the photo stops the rotation so the bio can be read.
+    im.onload = () => finish(true);
+    im.onerror = () => finish(false);
+    im.src = v.poster;
+  }
+};
+
+if (stills) {
+  layers[0].removeAttribute('src');
+} else {
+  layers[0].src = slides[0].video;
+  playClip(layers[0]);
+}
+
+if (!reduced) {
+  let cur = 0, front = 0, paused = false, next = -1, nextReady = false;
+  // Load the slide after `from` into the hidden layer (skipping any clip that fails to load).
+  const prepare = from => {
+    next = (from + 1) % slides.length;
+    nextReady = false;
+    const want = next;
+    loadSlide(layers[1 - front], want, ok => {
+      if (want !== next) return;
+      if (ok) nextReady = true;
+      else if (next !== cur) prepare(next);
+    });
+  };
+  // Start loading the second slide once the page itself has finished loading.
+  if (document.readyState === 'complete') prepare(0); else addEventListener('load', () => prepare(0));
+  // Hovering (or focusing) the frame stops the rotation so the bio can be read.
   ['mouseenter', 'focusin'].forEach(ev => visual.addEventListener(ev, () => { paused = true; }));
   ['mouseleave', 'focusout'].forEach(ev => visual.addEventListener(ev, () => { paused = false; }));
-  const show = i => {
-    const sl = slides[i];
+  const show = () => {
+    const sl = slides[next];
+    const back = layers[1 - front], old = layers[front];
+    cur = next;
     rot.classList.add('out');
     bio.classList.add('out');
-    const back = layers[1 - front];
-    back.src = photoOf(sl); back.alt = altOf(sl); back.removeAttribute('aria-hidden');
+    back.currentTime = 0;
+    playClip(back);
+    back.removeAttribute('aria-hidden');
     setTimeout(() => {
       rot.textContent = sl.word;
       place.textContent = sl.place;
@@ -754,19 +800,17 @@ if (!reduced) {
       rot.classList.remove('out'); rot.classList.add('in');
       requestAnimationFrame(() => requestAnimationFrame(() => rot.classList.remove('in')));
       back.classList.add('on');
-      layers[front].classList.remove('on');
-      layers[front].setAttribute('aria-hidden', 'true');
+      old.classList.remove('on');
+      old.setAttribute('aria-hidden', 'true');
       front = 1 - front;
+      // Once the old layer has faded out (1.1s), reuse it for the slide after this one.
+      setTimeout(() => prepare(cur), 1200);
     }, 600);
   };
-  // Each place stays up for 4 seconds.
+  // Each place stays up for 4 seconds (longer if the next clip is still loading).
   const tick = () => {
-    if (!document.hidden && !paused) {
-      let next = (cur + 1) % slides.length;
-      while (!ready[next] && next !== cur) next = (next + 1) % slides.length;
-      if (next !== cur) { cur = next; show(cur); }
-    }
-    setTimeout(tick, 4000);
+    if (!document.hidden && !paused && nextReady) { nextReady = false; show(); setTimeout(tick, 4000); }
+    else setTimeout(tick, 300);
   };
   setTimeout(tick, 4000);
 }
@@ -797,6 +841,6 @@ if (!reduced) {
   if (!reduced && items.length > 1) setInterval(() => { if (!paused && !document.hidden) go(i + 1); }, 7000);
 })();
 </script>
-<script src="js/site.js?v=63d4f1b1"></script>
+<script src="js/site.js?v=c6b14674"></script>
 </body>
 </html>
