@@ -596,3 +596,56 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
     open(os.path.join(root, "blog", "index.html"), "w", encoding="utf-8").write(index)
     print("wrote blog/index.html")
     return urls
+
+
+# Blog teasers on the homepage and the country pages, just above the "Let's start your trip"
+# form (after the reviews on the homepage, after "Or combine X with..." on country pages).
+# Homepage: the 3 newest posts. Country pages: COUNTRY_PICKS, else that country's newest
+# posts (up to 3); no section at all for a country with no posts yet.
+COUNTRY_PICKS = {
+    "greece": ["10-day-greece-trip", "best-time-to-visit-greece", "santorini-vs-mykonos"],
+    "italy": ["2-week-italy-itinerary", "best-time-to-visit-italy", "rome-vs-florence"],
+    "croatia": ["croatia-itinerary", "best-time-to-visit-croatia", "split-vs-dubrovnik"],
+}
+TEASER_COUNT = 3
+
+
+def _listed():
+    return sorted((p for p in BLOG_POSTS if not p.get("preview")), key=lambda p: p["date"], reverse=True)
+
+
+def teaser_html(posts, root, img_src, prefix, heading, all_href, all_label):
+    if not posts:
+        return ""
+    cards = "\n".join(card(p, read_post(p["slug"], root)[0], prefix + "blog/", img_src, prefix) for p in posts)
+    return f'''<section class="guides" id="guides">
+  <div class="wrap">
+    <div class="guides-head reveal">
+      <h2 class="h2">{heading}</h2>
+      <a href="{all_href}" class="link-arrow">{all_label} <span>→</span></a>
+    </div>
+    <div class="blog-grid guides-{min(len(posts), TEASER_COUNT)}">
+{cards}
+    </div>
+  </div>
+</section>
+'''
+
+
+def home_teaser(root, img_src):
+    return teaser_html(_listed()[:TEASER_COUNT], root, img_src, "",
+                       "Travel guides from <em>our local planners</em>", "blog/", "See all articles")
+
+
+def country_teaser(slug, name, root, img_src):
+    by_slug = {p["slug"]: p for p in _listed()}
+    picks = [by_slug[s] for s in COUNTRY_PICKS.get(slug, []) if s in by_slug]
+    for p in _listed():
+        if len(picks) >= TEASER_COUNT:
+            break
+        if p["country"] == slug and p not in picks:
+            picks.append(p)
+    n = sum(1 for p in by_slug.values() if p["country"] == slug)
+    label = f"See all {n} {esc(name)} guides" if n > 1 else "See all travel guides"
+    href = f"../blog/?country={slug}" if n > 1 else "../blog/"
+    return teaser_html(picks, root, img_src, "../", f"{esc(name)} travel <em>guides</em>", href, label)
