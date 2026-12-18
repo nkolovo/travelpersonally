@@ -3,7 +3,7 @@
 #
 # experts: list one or more planners per country. Leave the list empty to show
 #   the "planner coming soon" placeholder card. A planner can have a photo:
-#   put the file in images/planners/ and set "photo": "images/planners/chris.jpg".
+#   put the file in images/planners/ and set its path in the planner data below.
 # images: the first image is the page's hero; the rest form the gallery.
 #   "file" is the exact Wikimedia Commons file name (hot-linked for now).
 #   To use your own photo instead, set "src": "images/countries/greece-1.jpg"
@@ -28,9 +28,8 @@ LICENSES = {
 # Planners. "short" is the name used to sign itinerary notes; "face" is a square
 # close-up for the small round badges (falls back to "photo").
 CHRIS = {"name": "Christos", "short": "Christos", "initials": "C", "color": "p1", "region": "Greece · the mainland & the islands",
-         "photo": "images/planners/chris.jpg", "face": "images/planners/chris-face.jpg",
+         "photo": "images/planners/Chris-Greece.jpg", "face": "images/planners/chris-face.jpg",
          "card_bio": "Family roots below Mount Olympus and near Delphi. Planning tailor-made Greece trips for over 15 years.",
-         # Christos's own words (light punctuation fixes only). Blank lines split paragraphs.
          "bio": "My family’s roots can be traced centuries back to two beautiful mountain villages in Greece. "
                 "One side from a village in the shadow of Mount Olympus, and one very near Ancient Delphi on Mount Parnassos.\n\n"
                 "I’ve been employed in various aspects of the travel and hospitality industry since I was a teen, "
@@ -42,8 +41,8 @@ CHRIS = {"name": "Christos", "short": "Christos", "initials": "C", "color": "p1"
 # when a visitor hovers the country's card on the homepage ("card_photo" optionally
 # replaces "photo" there); a country card shows
 # its planner only once that planner has a photo.
-ROBI = {"name": "Robi", "initials": "R", "color": "p3", "region": "Dubrovnik & the Dalmatian Coast",
-        "photo": "images/planners/robi.jpg",
+ROBI = {"name": "Robi", "initials": "R", "color": "p3", "region": "Croatia · Dubrovnik & the Dalmatian Coast",
+        "photo": "images/planners/Robi-Croatia.jpg",
         "card_bio": "Born in Dubrovnik, raised on Pelješac. Licensed guide, skipper and mountain rescuer.",
         "bio": "Born in Dubrovnik and raised on Pelješac, Robi turned a childhood love of nature into a career "
                "guiding rafting and multi-sport tours after studying law and engineering. With licenses as a tour "
@@ -51,27 +50,88 @@ ROBI = {"name": "Robi", "initials": "R", "color": "p3", "region": "Dubrovnik & t
                "(Top Guide 2012), he and his wife are our local travel specialists. He treats travellers as "
                "friends, and delivers authentic, open-hearted Croatian experiences that support the local economy."}
 CLEMENS = {"name": "Clemens", "initials": "C", "color": "p3", "region": "Austria, Hungary & Slovakia · based in Vienna",
-           "photo": "images/planners/clemens.jpg", "face": "images/planners/clemens-face.jpg",
-           "card_photo": "images/planners/clemens-card.jpg",  # square crop framed like Robi's for the homepage card hover
+           "photo": "images/planners/Clemens-Austria-Hungary-Slovakia.jpg", "face": "images/planners/clemens-face.jpg",
+           "card_photo": "images/planners/clemens-card.jpg",
            "card_bio": "Lives and breathes Vienna. Over 12 years planning tailor-made trips in Austria, Hungary and Slovakia.",
-           # Clemens's bio as sent by Nik. Blank lines split paragraphs.
            "bio": "Clemens lives and breathes the city of Vienna!\n\n"
                   "With over 12 years of experience in the travel industry, he tailors every trip to each traveler's unique "
                   "interests and style. He specializes in Austria, Hungary, and Slovakia.\n\n"
                   "Everything from multi-destination trips and cultural tours to culinary journeys, winter magic and luxury "
                   "travel with private drivers and insider access."}
 MARIA = {"name": "Maria", "initials": "M", "color": "p2", "region": "Italy · based just outside Rome",
-         "photo": "images/planners/maria.jpg", "face": "images/planners/maria-face.jpg",
+         "photo": "images/planners/Maria-Italy.jpg", "face": "images/planners/maria-face.jpg",
          "card_bio": "Lives just outside Rome. Over 30 years in travel, planning tailor-made trips in Italy.",
-         # Maria's own words as sent by Nik (Dec 17; light punctuation fixes only). Blank lines split paragraphs.
          "bio": "Hi, I’m Maria. I live just outside of Rome and I’ve been in the travel industry for over 30 years!\n\n"
                 "I tailor every trip to my traveler’s interests, but somehow culture, food, romance and fun seem to be "
                 "part of every trip I’ve planned! Of course, offering 24/7 concierge assistance to all my travelers is "
                 "very important.\n\n"
                 "I’ll make your long awaited trip to Italy come true!"}
-INES = {"name": "Inês", "initials": "IS", "color": "p4", "region": "Portugal & Andalusia",
-        "bio": "Lisbon-born, Alentejo at heart — wine country, cork forests and the Atlantic wild coast.",
-        "secret": "Comporta's rice fields at golden hour, then fish on the grill."}
+NUNO = {"name": "Nuno", "initials": "N", "color": "p4", "region": "Portugal · based just outside Porto",
+        "photo": "images/planners/Nuno-Portugal.jpeg",
+        "bio": "Born and raised in Porto, my connection to this city has always been deeply personal. I was born, grew up, "
+               "studied, and built my professional life here. Today, I live in a nearby village, a small place rich in "
+               "culture, traditions, and Portuguese heritage.\n\n"
+               "Throughout my life, I have worked in several different fields, but my true passions have always been "
+               "history and tourism. Becoming a tour guide was a lifelong ambition, and since 2017, I have had the pleasure "
+               "of turning that dream into my profession.\n\n"
+               "I specialize in Portuguese history, cultural heritage, and religious heritage, with a particular fascination "
+               "for fascinating chapters of our past, such as the Knights Templar and the Portuguese Age of Discoveries.\n\n"
+               "As a destination specialist, I love sharing everything that makes Portugal so unique. From its rich "
+               "gastronomy, historic monuments, world-famous wines, and beautiful azulejo tiles to its sun-soaked beaches, "
+               "golf experiences, and diverse landscapes, I enjoy helping visitors discover the many faces of this remarkable "
+               "country.\n\n"
+               "Whether you're looking to explore Porto's historic streets, uncover the stories behind Portugal's most "
+               "iconic landmarks, discover its culinary traditions, or experience the country's coastal charm, I will be "
+               "delighted to show you Portugal through the eyes of someone who truly loves it!"}
+EMILIE = {"name": "Emilie", "initials": "E", "color": "p1", "region": "France · based in Beaujolais",
+          "photo": "images/planners/Emilie-France.jpeg",
+          "bio": "Bonjour! I'm Emilie, from the Beaujolais region in France. Having grown up exploring the country with my "
+                 "family, I've always loved discovering new places, local craftsmanship and gastronomy.\n\n"
+                 "Over the years, I've had the chance to explore so many different corners of France, from meeting "
+                 "glassblowing artisans in Brittany and flying over the Loire Valley châteaux in a hot air balloon to wine "
+                 "tasting in Burgundy and skiing in the Alps.\n\n"
+                 "My goal is to show just how diverse France is and how much each region has to offer. There's so much more "
+                 "to discover beyond the well-known destinations!"}
+VALENTINE = {"name": "Valentine", "initials": "V", "color": "p1",
+             "region": "Switzerland · between the French & Swiss Alps",
+             "photo": "images/planners/Valentine-Switzerland-Belgium.jpeg",
+             "bio": "Your local expert, a girl from the Alps!\n\n"
+                    "I grew up between the French and Swiss Alps, where my passion for mountains, nature, and travel began. "
+                    "With extensive experience designing tailor-made journeys across Switzerland, I love sharing my "
+                    "knowledge of this incredible country, whose breathtaking landscapes never cease to amaze me, no matter "
+                    "the season.\n\n"
+                    "My favorite regions are the Bernese Oberland and the Montreux Riviera, where the beauty of Lake Geneva "
+                    "meets the spectacular Alpine scenery. However, I am always exploring new destinations and uncovering "
+                    "hidden gems throughout Switzerland.\n\n"
+                    "I believe every journey should be as unique as the travelers themselves. I particularly love designing "
+                    "family vacations, carefully selecting experiences that suit every generation, from young children to "
+                    "teenagers and grandparents. I also enjoy creating journeys for senior travelers, with special attention "
+                    "to accessibility, comfort, seamless logistics, and a more relaxed pace.\n\n"
+                    "And of course, I have a soft spot for honeymoons! Switzerland is an incredibly romantic destination, "
+                    "with dreamy spa retreats, breathtaking mountain views, intimate boutique hotels, and unforgettable "
+                    "experiences for couples.\n\n"
+                    "Whether you are looking for authentic villages, cultural discoveries, scenic train journeys, gentle "
+                    "outdoor activities, or thrilling alpine adventures, I know how to tailor your itinerary to your "
+                    "interests, preferences, and fitness level.\n\n"
+                    "I am particularly passionate about selecting exceptional accommodations, from charming boutique hotels "
+                    "to beautiful alpine retreats. I believe the little details make all the difference in creating a truly "
+                    "memorable journey.\n\n"
+                    "As an avid traveler and naturally curious person, I am constantly discovering new places, unique "
+                    "experiences, and authentic local addresses to share with my travelers.\n\n"
+                    "I look forward to crafting your very own unforgettable Swiss experience!"}
+VALENTINE_BE = {**VALENTINE, "region": "Belgium · Switzerland & Belgium"}
+KORAY = {"name": "Koray", "initials": "K", "color": "p2", "region": "Turkey · Istanbul",
+         "photo": "images/planners/Koray-Turkey.jpeg",
+         "bio": "I live in magnificent Istanbul, the only city in the world where two continents meet. It’s a place where "
+                "East and West have blended for centuries and calling this timeless crossroads home is something that never "
+                "stops inspiring me.\n\n"
+                "With over 30 years of experience in travel and hospitality, I have had the privilege of welcoming guests "
+                "from all walks of life across Turkey, from romantic honeymooners to heads of state.\n\n"
+                "Turkey is a land shaped by countless civilizations over the ages, and its richness captures the imagination "
+                "of every kind of traveler. From ancient history to vibrant modern city life, unforgettable gastronomy to "
+                "astonishingly diverse landscapes, this country is full of unexpected “wow” moments waiting to be discovered.\n\n"
+                "Welcome to Turkey.\n\n"
+                "I would be delighted to help you create memories that will stay with you for a lifetime!"}
 
 def _p(file, alt, caption, author=None, license=None):
     d = {"file": file, "alt": alt, "caption": caption}
@@ -226,7 +286,7 @@ COUNTRIES = [
       ("The Basque Country", "San Sebastián's pintxos bars and Bilbao's Guggenheim."),
       ("The Balearics", "Mallorca's mountain villages and Menorca's quiet coves."),
     ],
-    "experts": [INES],
+    "experts": [],
     "itinerary": {
       "title": "Andalusia in spring", "meta": "Example · 8 days · Seville, Córdoba, Granada",
       "days": [
@@ -338,7 +398,7 @@ COUNTRIES = [
       ("The Alentejo", "Cork forests, white villages and Comporta's rice fields."),
       ("The Algarve", "Golden cliffs, sea caves and quiet fishing towns."),
     ],
-    "experts": [INES],
+    "experts": [NUNO],
     "itinerary": {
       "title": "Lisbon to the Douro", "meta": "Example · 9 days · Lisbon, Sintra, Porto, Douro Valley",
       "days": [
@@ -394,7 +454,7 @@ COUNTRIES = [
       ("The Côte d'Azur", "Nice, Èze, Saint-Paul-de-Vence and the coast to Monaco."),
       ("The Loire Valley", "Châteaux, vineyards and quiet cycling paths."),
     ],
-    "experts": [],
+    "experts": [EMILIE],
     "itinerary": {
       "title": "Provence &amp; the Riviera", "meta": "Example · 8 days · Luberon, Nice, Èze",
       "days": [
@@ -448,7 +508,7 @@ COUNTRIES = [
       ("The Turquoise Coast", "Gulet cruises, Kaş, Kalkan and the Lycian Way."),
       ("Ephesus & the Aegean", "One of the best-preserved ancient cities in the world."),
     ],
-    "experts": [],
+    "experts": [KORAY],
     "itinerary": {
       "title": "Istanbul to Cappadocia", "meta": "Example · 10 days · Istanbul, Cappadocia, Turquoise Coast",
       "days": [
@@ -560,7 +620,7 @@ COUNTRIES = [
       ("Lucerne & Central Switzerland", "The Chapel Bridge, lake steamers and Mount Pilatus."),
       ("Ticino & the Engadine", "Palm-lined Italian-speaking lakes and St. Moritz's high valley."),
     ],
-    "experts": [],
+    "experts": [VALENTINE],
     "itinerary": {
       "title": "Lakes, peaks &amp; panoramic trains", "meta": "Example · 8 days · Lucerne, Lauterbrunnen, Zermatt",
       "days": [
@@ -615,7 +675,7 @@ COUNTRIES = [
       ("Ghent & Antwerp", "The Ghent Altarpiece, the Graslei and Rubens' house."),
       ("The Ardennes", "Forests, castles and riverside towns like Dinant and Durbuy."),
     ],
-    "experts": [],
+    "experts": [VALENTINE_BE],
     "itinerary": {
       "title": "Flanders, slowly", "meta": "Example · 6 days · Brussels, Ghent, Bruges",
       "days": [
