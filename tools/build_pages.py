@@ -660,10 +660,12 @@ def card_photos():
             continue
         im = c["images"][0]
         src = img_src(im, 900, "")
-        # The url() sits in a CSS variable used by css/site.css, so a relative
-        # path would resolve against css/ (404, black card). Make it root-relative.
-        if not src.startswith(("http:", "https:", "/")):
-            src = "/" + src
+        # The url() sits in a CSS variable used by css/site.css, so browsers resolve it
+        # against css/, not the page: "images/x.jpg" 404s (black card, PR 62). Write it
+        # relative to css/ ("../images/x.jpg") so it works on the live site AND on preview
+        # links in a subfolder (raw.githack), where a root-relative "/images/" breaks.
+        if not src.startswith(("http:", "https:")):
+            src = "../" + src.lstrip("/")
         pat = re.compile(r'(<a href="' + c["slug"] + r'/" class="poster [^"]*?)( has-img)?( reveal")(?: style="[^"]*")?')
         s, n = pat.subn(lambda m: f'{m.group(1)} has-img{m.group(3)} style="--card-img:url(&quot;{src}&quot;)"', s)
         if not n:
