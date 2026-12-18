@@ -118,8 +118,8 @@ def nav(current=None):
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links">
       <li><a href="../#how">How it works</a></li>
-      <li><a href="#itinerary">Example trip</a></li>
       <li><a href="#planners">Your planner</a></li>
+      <li><a href="#itinerary">Example trip</a></li>
       {dest_menu("../", current, "../#destinations")}
       <li><a href="../blog/">Blog</a></li>
       <li><a href="#start" class="btn">Start my trip <span class="arrow">→</span></a></li>
