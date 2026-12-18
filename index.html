@@ -730,10 +730,10 @@ const setBio = p => {
 };
 setBio(slides[0].planner);
 
-const play = v => { if (v.getAttribute('src')) { const p = v.play(); if (p) p.catch(() => {}); } };
+const playClip = v => { if (v.getAttribute('src')) { const p = v.play(); if (p) p.catch(() => {}); } };
 
 // Put slide i on a layer and call done(ok) once it can be shown without a blank frame.
-const load = (v, i, done) => {
+const loadSlide = (v, i, done) => {
   const sl = slides[i];
   let settled = false;
   const finish = ok => { if (!settled) { settled = true; done(ok); } };
@@ -762,7 +762,7 @@ if (stills) {
   layers[0].removeAttribute('src');
 } else {
   layers[0].src = slides[0].video;
-  play(layers[0]);
+  playClip(layers[0]);
 }
 
 if (!reduced) {
@@ -772,7 +772,7 @@ if (!reduced) {
     next = (from + 1) % slides.length;
     nextReady = false;
     const want = next;
-    load(layers[1 - front], want, ok => {
+    loadSlide(layers[1 - front], want, ok => {
       if (want !== next) return;
       if (ok) nextReady = true;
       else if (next !== cur) prepare(next);
@@ -790,7 +790,7 @@ if (!reduced) {
     rot.classList.add('out');
     bio.classList.add('out');
     back.currentTime = 0;
-    play(back);
+    playClip(back);
     back.removeAttribute('aria-hidden');
     setTimeout(() => {
       rot.textContent = sl.word;
