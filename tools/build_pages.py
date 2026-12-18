@@ -453,6 +453,7 @@ def page(c, start, footer):
   </div>
 </section>
 
+{blog.country_teaser(c["slug"], c["name"], ROOT, img_src)}
 {start_c}
 
 {footer}
@@ -659,10 +660,12 @@ def card_photos():
             continue
         im = c["images"][0]
         src = img_src(im, 900, "")
-        # The url() sits in a CSS variable used by css/site.css, so a relative
-        # path would resolve against css/ (404, black card). Make it root-relative.
-        if not src.startswith(("http:", "https:", "/")):
-            src = "/" + src
+        # The url() sits in a CSS variable used by css/site.css, so browsers resolve it
+        # against css/, not the page: "images/x.jpg" 404s (black card, PR 62). Write it
+        # relative to css/ ("../images/x.jpg") so it works on the live site AND on preview
+        # links in a subfolder (raw.githack), where a root-relative "/images/" breaks.
+        if not src.startswith(("http:", "https:")):
+            src = "../" + src.lstrip("/")
         pat = re.compile(r'(<a href="' + c["slug"] + r'/" class="poster [^"]*?)( has-img)?( reveal")(?: style="[^"]*")?')
         s, n = pat.subn(lambda m: f'{m.group(1)} has-img{m.group(3)} style="--card-img:url(&quot;{src}&quot;)"', s)
         if not n:
@@ -673,6 +676,7 @@ def card_photos():
     if not n:
         print("no homepage nav Destinations")
     s = homepage_day_photos(s)
+    s = home_guides(s)
     s = localize_index(s)
     open(path, "w", encoding="utf-8").write(s)
     print("updated homepage card photos")
@@ -690,6 +694,17 @@ def homepage_day_photos(s):
         s, n = pat.subn(lambda m: m.group(1) + photo_attrs(im, ""), s)
         if not n:
             print("no homepage sample day", i)
+    return s
+
+
+def home_guides(s):
+    """The 3 newest blog posts, after the reviews and just above the form (between <!--guides--> markers)."""
+    block = "<!--guides-->\n" + blog.home_teaser(ROOT, img_src) + "<!--/guides-->\n\n"
+    s, n = re.subn(r"<!--guides-->.*?<!--/guides-->\n\n", lambda m: block, s, count=1, flags=re.S)
+    if not n:
+        s, n = re.subn(r"(?=<!-- START / CONTACT -->)", lambda m: block, s, count=1)
+    if not n:
+        print("no homepage form for the blog guides")
     return s
 
 

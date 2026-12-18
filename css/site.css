@@ -783,3 +783,14 @@ nav.on-photo:not(.scrolled):not(.open) .nav-toggle span,nav.on-photo:not(.scroll
 .blog-pages button.is-on{background:var(--ink);border-color:var(--ink);color:var(--white)}
 .blog-pages button:disabled{opacity:.35;cursor:default}
 @media(max-width:560px){.blog-pages .step span{display:none}}
+
+/* Blog teasers above the form (homepage + country pages, tools/blog.py teaser_html) */
+.guides{background:var(--sand);padding:6.5rem 0}
+.guides .wrap{max-width:1100px}
+.guides-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.guides-head .h2{margin:0}
+.guides .blog-grid{grid-template-columns:repeat(3,1fr)}
+.guides .guides-1{grid-template-columns:minmax(0,420px)}
+.guides .guides-2{grid-template-columns:repeat(2,minmax(0,420px))}
+@media (max-width:960px){.guides .blog-grid{grid-template-columns:1fr 1fr}.guides .blog-grid .blog-card:nth-child(3){display:none}}
+@media (max-width:760px){.guides{padding:4.5rem 0}.guides .blog-grid,.guides .guides-2{grid-template-columns:1fr}.guides .blog-grid .blog-card:nth-child(3){display:flex}}
