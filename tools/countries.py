@@ -129,7 +129,30 @@ VALENTINE = {"name": "Valentine", "initials": "V", "color": "p1",
                     "As an avid traveler and naturally curious person, I am constantly discovering new places, unique "
                     "experiences, and authentic local addresses to share with my travelers.\n\n"
                     "I look forward to crafting your very own unforgettable Swiss experience!"}
-VALENTINE_BE = {**VALENTINE, "region": "Belgium · Switzerland & Belgium"}
+MATHILDE = {"name": "Mathilde", "initials": "M", "color": "p2", "region": "Belgium · Brussels, Bruges, Ghent & Antwerp",
+            "photo": "images/planners/Mathilde-Belgium.jpg", "face": "images/planners/mathilde-face.jpg",
+            "bio": "Over the years, Belgium has become a destination I particularly love sharing with my travelers. "
+                   "Beyond its famous chocolate, waffles, and historic cities, Belgium is a country full of charm, "
+                   "character, and hidden gems waiting to be discovered!\n\n"
+                   "With my knowledge of Belgium and my passion for creating tailor-made journeys, I love helping "
+                   "travelers experience the country in a truly authentic and memorable way with some unique activities "
+                   "customized to the travelers’ wishes and personalities! From the elegant streets of Brussels to the "
+                   "medieval charm of Bruges and Ghent, the artistic atmosphere of Antwerp, each region has its own "
+                   "unique personality.\n\n"
+                   "I especially love creating journeys for families, carefully selecting experiences that appeal to "
+                   "every generation. Belgium has something for everyone: fun chocolate-making workshops and treasure "
+                   "hunts for younger children, engaging interactive museum visits, cycling tours, and outdoor "
+                   "adventures for teenagers, and guided cultural tours, wine and beer tastings, cooking classes for "
+                   "adults and grandparents. I believe the secret to a successful family vacation is finding the perfect "
+                   "balance between shared experiences and activities that allow everyone to enjoy the journey at their "
+                   "own pace!\n\n"
+                   "I can also arrange fascinating WWII history experiences in Belgium, from exploring the Battle of the "
+                   "Bulge sites in Bastogne to visiting historic battlefields, military museums, and memorials. Through "
+                   "expert-guided tours, I love helping travelers discover Belgium’s wartime heritage and the American "
+                   "role in the liberation of Europe.\n\n"
+                   "Whether you are dreaming of a cultural city break, a gastronomic escape, a family vacation, or a "
+                   "romantic journey through Belgium, I look forward to crafting your very own unforgettable Belgian "
+                   "experience!"}
 KORAY = {"name": "Koray", "initials": "K", "color": "p2", "region": "Turkey · Istanbul",
          "photo": "images/planners/Koray-Turkey.jpeg",
          "bio": "I live in magnificent Istanbul, the only city in the world where two continents meet. It’s a place where "
@@ -685,7 +708,7 @@ COUNTRIES = [
       ("Ghent & Antwerp", "The Ghent Altarpiece, the Graslei and Rubens' house."),
       ("The Ardennes", "Forests, castles and riverside towns like Dinant and Durbuy."),
     ],
-    "experts": [VALENTINE_BE],
+    "experts": [MATHILDE],
     "itinerary": {
       "title": "Flanders, slowly", "meta": "Example · 6 days · Brussels, Ghent, Bruges",
       "days": [

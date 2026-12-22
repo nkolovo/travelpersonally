@@ -122,7 +122,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,300..700&family=Caveat:wght@500;600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/site.css?v=c6b14674"/>
+<link rel="stylesheet" href="css/site.css?v=00b40795"/>
 </head>
 <body>
 
@@ -374,7 +374,7 @@
         </div>
       </a>
       <a href="switzerland/" class="planner big reveal">
-        <div class="portrait"><img src="images/planners/Valentine-Switzerland-Belgium.jpeg" alt="Valentine, Switzerland and Belgium specialist" loading="lazy"/></div>
+        <div class="portrait"><img src="images/planners/Valentine-Switzerland-Belgium.jpeg" alt="Valentine, Switzerland specialist" loading="lazy"/></div>
         <div>
           <h3>Valentine</h3>
           <div class="planner-region">Switzerland · between the French &amp; Swiss Alps</div>
@@ -382,6 +382,17 @@
           <p class="planner-bio">My favorite regions are the Bernese Oberland and the Montreux Riviera, where the beauty of Lake Geneva meets the spectacular Alpine scenery. However, I am always exploring new destinations and uncovering hidden gems throughout Switzerland.</p>
           <p class="planner-bio">I believe every journey should be as unique as the travelers themselves.</p>
           <span class="link-arrow">Plan with Valentine <span>→</span></span>
+        </div>
+      </a>
+      <a href="belgium/" class="planner big reveal">
+        <div class="portrait"><img src="images/planners/Mathilde-Belgium.jpg" alt="Mathilde, Belgium specialist" loading="lazy"/></div>
+        <div>
+          <h3>Mathilde</h3>
+          <div class="planner-region">Belgium · Brussels, Bruges, Ghent &amp; Antwerp</div>
+          <p class="planner-bio">Over the years, Belgium has become a destination I particularly love sharing with my travelers. Beyond its famous chocolate, waffles, and historic cities, Belgium is a country full of charm, character, and hidden gems waiting to be discovered!</p>
+          <p class="planner-bio">With my knowledge of Belgium and my passion for creating tailor-made journeys, I love helping travelers experience the country in a truly authentic and memorable way with some unique activities customized to the travelers’ wishes and personalities!</p>
+          <p class="planner-bio">I especially love creating journeys for families, carefully selecting experiences that appeal to every generation. I can also arrange fascinating WWII history experiences, from exploring the Battle of the Bulge sites in Bastogne to visiting historic battlefields, military museums, and memorials.</p>
+          <span class="link-arrow">Plan with Mathilde <span>→</span></span>
         </div>
       </a>
       <a href="turkey/" class="planner big reveal">
@@ -721,7 +732,8 @@ const CLEMENS = {name:'Clemens', role:'your Austria specialist', photo:'images/p
 const CLEMENS_HU = {...CLEMENS, role:'your Hungary specialist', link:'hungary/'};
 const MARIA = {name:'Maria', role:'your Italy specialist', photo:'images/planners/maria-face.jpg', link:'italy/'};
 const NUNO = {name:'Nuno', role:'your Portugal specialist', photo:'images/planners/Nuno-Portugal.jpeg', link:'portugal/'};
-const VALENTINE = {name:'Valentine', role:'your France specialist', photo:'images/planners/Valentine-Switzerland-Belgium.jpeg', link:'france/'};
+const VALENTINE = {name:'Valentine', role:'your Switzerland specialist', photo:'images/planners/Valentine-Switzerland-Belgium.jpeg', link:'switzerland/'};
+const MATHILDE = {name:'Mathilde', role:'your Belgium specialist', photo:'images/planners/mathilde-face.jpg', link:'belgium/'};
 const KORAY = {name:'Koray', role:'your Turkey specialist', photo:'images/planners/Koray-Turkey.jpeg', link:'turkey/'};
 const V = name => `videos/home/${name}.mp4`;
 const NUNO_ES = {...NUNO, role:'your Spain specialist', link:'spain/'};
@@ -745,7 +757,7 @@ const slides = [
   {word:'Cappadocian',place:"Cappadocia, Turkey",         video:V('cappadocian'), alt:"Hot air balloons drifting over the rock formations of Cappadocia", planner:KORAY},
   {word:'Swiss',      place:"Chapel Bridge, Lucerne",     video:V('swiss'), alt:"The flower-hung wooden Chapel Bridge and water tower in Lucerne", planner:VALENTINE},
   {word:'Douro',      place:"The Douro, Porto",           video:V('douro'), alt:"Red rooftops of Porto's Ribeira running down to the Douro", planner:NUNO},
-  {word:'Belgian',    place:"Grand-Place, Brussels",      video:V('belgian'), alt:"A street artist sketching in front of the town hall on the Grand-Place, Brussels", planner:VALENTINE},
+  {word:'Belgian',    place:"Grand-Place, Brussels",      video:V('belgian'), alt:"A street artist sketching in front of the town hall on the Grand-Place, Brussels", planner:MATHILDE},
 ];
 // What a layer shows when it isn't playing: the clip's first frame, or the slide's photo.
 const posterOf = sl => sl.video ? sl.video.replace(/\.mp4$/, '.jpg') : sl.src;
@@ -882,6 +894,6 @@ if (!reduced) {
   if (!reduced && items.length > 1) setInterval(() => { if (!paused && !document.hidden) go(i + 1); }, 7000);
 })();
 </script>
-<script src="js/site.js?v=c6b14674"></script>
+<script src="js/site.js?v=00b40795"></script>
 </body>
 </html>
