@@ -33,7 +33,7 @@ If there is one experience that explains Istanbul's geography, it is a boat trip
 
 ### 6. Lose yourself in the Grand Bazaar and Spice Bazaar
 
-The Grand Bazaar is one of the world's oldest and largest covered markets, a labyrinth of streets and passageways filled with carpets, ceramics, jewellery, textiles, antiques and souvenirs. It is easy to get lost, which is rather part of the attraction. Nearby, the Spice Bazaar is smaller but wonderfully atmospheric, with stalls selling saffron, Turkish delight, dried fruit, nuts, teas and colourful spice mixtures. Take your time, compare prices and enjoy the ritual of bargaining. A local guide can help distinguish genuine craftsmanship from mass-produced souvenirs.
+The Grand Bazaar is one of the world's oldest and largest covered markets, a labyrinth of streets and passageways filled with carpets, ceramics, jewellery, textiles, antiques and souvenirs. It is easy to get lost, which is rather part of the attraction. Nearby, the Spice Bazaar is smaller but wonderfully atmospheric, with stalls selling saffron, Turkish delight, dried fruit, nuts, teas and colourful spice mixtures. Take your time, compare prices and enjoy the ritual of bargaining. A local guide can help distinguish genuine craftsmanship from mass-produced souvenirs. For the old shops worth seeking out nearby, see what to buy in Istanbul.
 
 ### 7. Wander through the streets of Balat and Fener
 

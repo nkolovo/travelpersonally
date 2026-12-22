@@ -510,7 +510,62 @@ ILICA3 = _p("Altinkum Beaches 19 (October2009) - panoramio.jpg", "Shallow clear 
 BIRGI = _p("Birgi ve tarihi taş evler 11.jpg", "A cobbled street lined with trees and low houses in Birgi",
            "A street in Birgi", "Thecatcherintherye", "CC BY-SA 4.0")
 
+# Shopping posts (Dec 22, 2026). Licences checked on Commons on 2026-12-22.
+CASA_DIEGO = _p("Casa Diego - Puerta del Sol.JPG", "The Casa de Diego fan and umbrella shop in Madrid", "Casa de Diego, Puerta del Sol, Madrid", "Tamorlan", "CC BY-SA 3.0")
+STRADUN = _p("Dubrovnik, Stradun - červenec 2021.jpg", "The limestone-paved Stradun in Dubrovnik's Old Town", "The Stradun, Dubrovnik", "Vojtěch Dočkal", "CC BY-SA 4.0")
+LUXEMBURGERLI = _p("Macarons at sprungli confiserie.jpg", "A tower of coloured Luxemburgerli and gift boxes in a Confiserie Sprüngli window", "Luxemburgerli at Confiserie Sprüngli", "Misaochan", "CC BY-SA 4.0")
+MARKET_HALL = _p("Grand Market Hall interior from the gallery Budapest 2026.JPG", "The stalls and steel roof of Budapest's Great Market Hall, seen from the gallery", "The Great Market Hall, Budapest", "Mike is Michi", "CC BY-SA 4.0")
+# Already on the site
+CAFE_CENTRAL = _p("Café Central Interior1.jpg", "The vaulted, pillared interior of Café Central in Vienna", "Café Central, Vienna", "rboed", "CC BY 2.0")
+SACHERTORTE = _p("Sachertorte DSC03027.JPG", "A slice of Sachertorte with whipped cream at the Hotel Sacher", "Sachertorte at the Hotel Sacher, Vienna", "David Monniaux", "CC BY-SA 3.0")
+TOKAJ = _p("Tokaj.jpg", "The town of Tokaj on the river below its vineyard hills", "Tokaj", "Gorcsev1313", "CC0")
+OPERA = _p("Hungarian State Opera.jpg", "The façade of the Hungarian State Opera on Andrássy Avenue", "The Hungarian State Opera, Andrássy Avenue, Budapest", "Mmatwiejszyn", "CC BY-SA 4.0")
+GRAND_PLACE = _p("Belgique - Bruxelles - Grand-Place - Côté nord-est.jpg", "The ornate guildhalls of the Grand-Place in Brussels", "The Grand-Place, Brussels", "EmDee", "CC BY-SA 3.0")
+
+EIFFEL = _p("Tour Eiffel Wikimedia Commons.jpg", "The Eiffel Tower seen from the Champ de Mars, Paris", "The Eiffel Tower, Paris", "Benh Lieu Song", "Public domain")
+
 BLOG_POSTS = [
+    # Shopping posts (Nik's Google Doc, Dec 22)
+    {"slug": "e-dehillerin-paris", "country": "france", "date": "2026-12-22", "hero": EIFFEL,
+     "figures": [],
+     "links": [],
+     "related": ["what-to-buy-in-brussels", "what-to-buy-in-vienna", "what-to-buy-in-rome"]},
+    {"slug": "what-to-buy-in-istanbul", "country": "turkey", "date": "2026-12-22", "hero": SPICE,
+     "figures": [("The Grand Bazaar", GRAND_BAZAAR), ("Exploring the", LAMPS)],
+     "links": [("Istanbul", "things-to-do-in-istanbul"), ("Spice Bazaar", "istanbul-food-guide")],
+     "related": ["things-to-do-in-istanbul", "istanbul-food-guide", "what-to-buy-in-dubrovnik"]},
+    {"slug": "what-to-buy-in-vienna", "country": "austria", "date": "2026-12-21", "hero": SACHERTORTE,
+     "figures": [("Exploring the", CAFE_CENTRAL)],
+     "links": [],
+     "related": ["what-to-buy-in-budapest", "what-to-buy-in-zurich", "e-dehillerin-paris"]},
+    {"slug": "what-to-buy-in-brussels", "country": "belgium", "date": "2026-12-20", "hero": GRAND_PLACE,
+     "figures": [],
+     "links": [],
+     "related": ["e-dehillerin-paris", "what-to-buy-in-zurich", "what-to-buy-in-vienna"]},
+    {"slug": "what-to-buy-in-budapest", "country": "hungary", "date": "2026-12-20", "hero": MARKET_HALL,
+     "figures": [("Small gifts", TOKAJ), ("Combining shopping", OPERA)],
+     "links": [],
+     "related": ["what-to-buy-in-vienna", "what-to-buy-in-dubrovnik", "what-to-buy-in-brussels"]},
+    {"slug": "what-to-buy-in-dubrovnik", "country": "croatia", "date": "2026-12-19", "hero": STRADUN,
+     "figures": [("Stonework", DUBROVNIK_OLD), ("Olive oil, wine", STON)],
+     "links": [("Dubrovnik", "dubrovnik-itinerary")],
+     "related": ["things-to-do-in-dubrovnik", "dubrovnik-itinerary", "what-to-buy-in-istanbul"]},
+    {"slug": "what-to-buy-in-zurich", "country": "switzerland", "date": "2026-12-19", "hero": LUXEMBURGERLI,
+     "figures": [],
+     "links": [],
+     "related": ["what-to-buy-in-vienna", "what-to-buy-in-brussels", "e-dehillerin-paris"]},
+    {"slug": "what-to-buy-in-rome", "country": "italy", "date": "2026-12-18", "hero": NAVONA,
+     "figures": [("Antiques and Decorative", SPANISH_STEPS)],
+     "links": [("Rome", "things-to-do-in-rome")],
+     "related": ["things-to-do-in-rome", "3-days-in-rome", "what-to-buy-in-madrid"]},
+    {"slug": "what-to-buy-in-lisbon", "country": "portugal", "date": "2026-12-17", "hero": TRAM_28,
+     "figures": [("Something Sweet", PASTEL_NATA), ("Exploring the", ALFAMA)],
+     "links": [("Lisbon", "portugal-custom-itinerary")],
+     "related": ["portugal-custom-itinerary", "what-to-buy-in-madrid", "what-to-buy-in-rome"]},
+    {"slug": "what-to-buy-in-madrid", "country": "spain", "date": "2026-12-16", "hero": CASA_DIEGO,
+     "figures": [],
+     "links": [],
+     "related": ["tailor-made-holidays-coastal-andalucia", "what-to-buy-in-lisbon", "what-to-buy-in-rome"]},
     {"slug": "santorini-vs-mykonos", "country": "greece", "date": "2026-09-10", "hero": OIA,
      "figures": [("Nightlife", MYKONOS_WINDMILLS), ("Food and wine", SIGALAS)],
      "links": [("Athens", "athens-itinerary"), ("honeymoon", "greece-honeymoon-itinerary"), ("best time to visit Greece", "best-time-to-visit-greece"), ("Naxos vs Paros", "naxos-vs-paros")],
@@ -794,7 +849,7 @@ BLOG_POSTS = [
     {"slug": "things-to-do-in-rome", "country": "italy", "date": "2026-11-07", "hero": TREVI,
      "figures": [("1. The Colosseum", COLOSSEUM), ("2. The Roman Forum", FORUM), ("3. The Vatican Museums", VATICAN_STAIRS), ("4. St Peter", ST_PETERS),
                  ("5. The Pantheon", PANTHEON), ("7. Piazza Navona", NAVONA), ("Ten more", APPIAN), ("Planning your visits", SANT_ANGELO)],
-     "links": [],
+     "links": [("what to buy in Rome", "what-to-buy-in-rome")],
      "related": ["3-days-in-rome", "1-week-rome-itinerary", "rome-vs-florence"]},
     {"slug": "things-to-do-in-florence", "country": "italy", "date": "2026-11-10", "hero": FLORENCE,
      "figures": [("1. Visit the Duomo", FLORENCE_DOME), ("2. Explore the Uffizi", UFFIZI), ("4. Walk across the Ponte Vecchio", PONTE_VECCHIO),
@@ -840,7 +895,7 @@ BLOG_POSTS = [
     {"slug": "portugal-custom-itinerary", "country": "portugal", "date": "2026-12-14", "hero": PORTO_RIBEIRA,
      "figures": [("Days 1 to 3: Lisbon", PENA), ("Days 4 to 6", MONSARAZ), ("Days 7 to 10: the Algarve", MARINHA),
                  ("Days 6 and 7", OBIDOS), ("For food and wine lovers", PASTEL_NATA)],
-     "links": [],
+     "links": [("what to buy in Lisbon", "what-to-buy-in-lisbon")],
      # two itinerary boxes: the south (4 tabs), then Porto to Lisbon (4 tabs)
      "itinerary": [ALFAMA, CABO_ESPICHEL, MONSARAZ, MARINHA, PORTO_RABELOS, DOURO, OBIDOS, TRAM_28],
      "related": ["tailor-made-holidays-coastal-andalucia", "tailor-made-dalmatian-coast-holidays", "10-day-italy-itinerary"]},
@@ -875,7 +930,7 @@ BLOG_POSTS = [
      "related": ["croatia-itinerary", "things-to-do-in-dubrovnik", "things-to-do-in-split"]},
     {"slug": "things-to-do-in-dubrovnik", "country": "croatia", "date": "2026-11-23", "hero": DUBROVNIK_CENTRE,
      "figures": [("1. Walk the city walls", DUBROVNIK_WALLS), ("4 day trips", STON), ("Where to eat", SCAMPI)],
-     "links": [("Dubrovnik itinerary", "dubrovnik-itinerary"), ("Croatia itinerary", "croatia-itinerary")],
+     "links": [("what to buy in Dubrovnik", "what-to-buy-in-dubrovnik"), ("Dubrovnik itinerary", "dubrovnik-itinerary"), ("Croatia itinerary", "croatia-itinerary")],
      "related": ["dubrovnik-itinerary", "split-vs-dubrovnik", "croatia-itinerary"]},
     {"slug": "things-to-do-in-split", "country": "croatia", "date": "2026-11-26", "hero": SPLIT_PERISTYLE,
      "figures": [("Day trips from Split", TROGIR), ("Where to eat in Split", SCAMPI)],
@@ -924,7 +979,7 @@ BLOG_POSTS = [
      "related": ["things-to-do-in-istanbul", "turkey-food-tour", "10-day-turkey-trip"]},
     {"slug": "things-to-do-in-istanbul", "country": "turkey", "date": "2026-12-18", "hero": SULEYMANIYE,
      "figures": [("1. Visit Hagia", HAGIA_INTERIOR), ("4. Descend", CISTERN), ("5. Take a Bosphorus", BOSPHORUS), ("6. Lose yourself", GRAND_BAZAAR), ("10. Eat your way", DONER)],
-     "links": [("Kadıköy", "istanbul-food-guide"), ("Gallipoli", "troy-and-gallipoli-itinerary")],
+     "links": [("what to buy in Istanbul", "what-to-buy-in-istanbul"), ("Kadıköy", "istanbul-food-guide"), ("Gallipoli", "troy-and-gallipoli-itinerary")],
      "related": ["istanbul-food-guide", "10-day-turkey-trip", "things-to-do-in-turkey"]},
     {"slug": "things-to-do-in-turkey", "country": "turkey", "date": "2026-12-15", "hero": BALLOONS_VALLEY,
      "figures": [("1. Explore Istanbul", GALATA), ("3. Walk through", CELSUS), ("4. Marvel", PAMUKKALE), ("5. Discover the Med", ANTALYA), ("7. Explore the turq", KAPUTAS), ("9. Experience the culture", BALIKLIGOL2), ("10. Visit the mag", NEMRUT2)],

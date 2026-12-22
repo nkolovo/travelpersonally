@@ -39,7 +39,7 @@ Visit the fountain early in the morning or after dark, when the crowds are gener
 
 ### 7. Piazza Navona
 
-Built on the site of an ancient stadium, Piazza Navona is one of the city's most elegant squares. Bernini's Fountain of the Four Rivers is its centrepiece.
+Built on the site of an ancient stadium, Piazza Navona is one of the city's most elegant squares. Bernini's Fountain of the Four Rivers is its centrepiece. The lanes around it are good for old prints, books and antiques: see what to buy in Rome.
 
 ### 8. The Borghese Gallery
 
