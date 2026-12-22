@@ -341,10 +341,10 @@
         </div>
       </a>
       <a href="portugal/" class="planner big reveal">
-        <div class="portrait p4"><img src="images/planners/Nuno-Portugal.jpeg" alt="Nuno, Portugal specialist" loading="lazy"/></div>
+        <div class="portrait p4"><img src="images/planners/Nuno-Portugal.jpeg" alt="Nuno, Portugal and Spain specialist" loading="lazy"/></div>
         <div>
           <h3>Nuno</h3>
-          <div class="planner-region">Portugal · based just outside Porto</div>
+          <div class="planner-region">Portugal &amp; Spain · based just outside Porto</div>
           <p class="planner-bio">Born and raised in Porto, my connection to this city has always been deeply personal. I was born, grew up, studied, and built my professional life here. Today, I live in a nearby village, a small place rich in culture, traditions, and Portuguese heritage.</p>
           <p class="planner-bio">Throughout my life, I have worked in several different fields, but my true passions have always been history and tourism. Becoming a tour guide was a lifelong ambition, and since 2017, I have had the pleasure of turning that dream into my profession.</p>
           <p class="planner-bio">I specialize in Portuguese history, cultural heritage, and religious heritage.</p>
@@ -724,18 +724,19 @@ const NUNO = {name:'Nuno', role:'your Portugal specialist', photo:'images/planne
 const VALENTINE = {name:'Valentine', role:'your France specialist', photo:'images/planners/Valentine-Switzerland-Belgium.jpeg', link:'france/'};
 const KORAY = {name:'Koray', role:'your Turkey specialist', photo:'images/planners/Koray-Turkey.jpeg', link:'turkey/'};
 const V = name => `videos/home/${name}.mp4`;
+const NUNO_ES = {...NUNO, role:'your Spain specialist', link:'spain/'};
 const slides = [
   {word:'Greek',      place:"Oia, Santorini",             video:V('greek'), alt:"Blue-domed church above the caldera at Oia, Santorini", planner:CHRIS},
   {word:'Italian',    place:"Venice, Italy",              video:V('italian'), alt:"A gondola gliding down a narrow canal in Venice", planner:MARIA},
   {word:'Dalmatian',  place:"The Dalmatian coast",        video:V('dalmatian'), alt:"A sailing boat passing a green, village-lined shore on the Adriatic", planner:ROBI},
-  {word:'Spanish',    place:"Sagrada Família, Barcelona", video:V('spanish'), alt:"The carved facade and spires of the Sagrada Família in Barcelona"},
+  {word:'Spanish',    place:"Sagrada Família, Barcelona", video:V('spanish'), alt:"The carved facade and spires of the Sagrada Família in Barcelona", planner:NUNO_ES},
   {word:'Alpine',     place:"The Alps",                   video:V('alpine'), alt:"Two hikers on a bench looking out at snowy Alpine peaks", planner:CLEMENS},
   {word:'French',     place:"The Eiffel Tower, Paris",    video:V('french'), alt:"The Eiffel Tower seen past a Seine bridge, Paris", planner:EMILIE},
   {word:'Aegean',     place:"The Cyclades, Greece",       video:V('aegean'), alt:"A whitewashed lane with café tables leading down to a turquoise sea", planner:CHRIS},
   {word:'Tuscan',     place:"Tuscany, Italy",             video:V('tuscan'), alt:"Scooters parked on a cypress-lined road in Tuscany", planner:MARIA},
   {word:'Croatian',   place:"Dubrovnik, Croatia",         video:V('croatian'), alt:"Dubrovnik's city walls and red roofs above the Adriatic", planner:ROBI},
   {word:'Turkish',    place:"Istanbul, Turkey",           video:V('turkish'), alt:"Gulls over the Golden Horn with a mosque on the Istanbul skyline", planner:KORAY},
-  {word:'Andalusian', place:"The Alhambra, Granada",      video:V('andalusian'), alt:"The Court of the Myrtles reflected in its long pool at the Alhambra"},
+  {word:'Andalusian', place:"The Alhambra, Granada",      video:V('andalusian'), alt:"The Court of the Myrtles reflected in its long pool at the Alhambra", planner:NUNO_ES},
   {word:'Austrian',   place:"Hallstatt, Austria",         video:V('austrian'), alt:"A boat crossing the still lake in front of Hallstatt", planner:CLEMENS},
   {word:'Portuguese', place:"Tram 28, Lisbon",            src:'images/photos/tram-28-5833810313.jpg', alt:"A yellow number 28 tram climbing a narrow street in Lisbon", planner:NUNO},
   {word:'Provençal',  place:"Lavender fields, Provence",  video:V('provencal'), alt:"A butterfly over a field of lavender in Provence", planner:EMILIE},
