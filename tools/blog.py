@@ -16,9 +16,15 @@ esc = html.escape
 PLANNERS = {
     # country slug -> (planner name for the call to action, photo or None)
     "greece": ("Christos", "images/planners/chris-face.jpg"),
-    "italy": (None, None),  # no named Italy planner yet
-    "croatia": ("Robi", "images/planners/robi.jpg"),
-    # Spain and Portugal: no named planner yet
+    "italy": ("Maria", "images/planners/Maria-Italy.jpg"),
+    "croatia": ("Robi", "images/planners/Robi-Croatia.jpg"),
+    "portugal": ("Nuno", "images/planners/Nuno-Portugal.jpeg"),
+    "france": ("Emilie", "images/planners/Emilie-France.jpeg"),
+    "austria": ("Clemens", "images/planners/Clemens-Austria-Hungary-Slovakia.jpg"),
+    "hungary": ("Clemens", "images/planners/Clemens-Austria-Hungary-Slovakia.jpg"),
+    "switzerland": ("Valentine", "images/planners/Valentine-Switzerland-Belgium.jpeg"),
+    "belgium": ("Valentine", "images/planners/Valentine-Switzerland-Belgium.jpeg"),
+    "turkey": ("Koray", "images/planners/Koray-Turkey.jpeg"),
 }
 
 
