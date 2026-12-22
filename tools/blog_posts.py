@@ -8,7 +8,7 @@ Photos are Wikimedia Commons files (subject, photographer and licence checked on
 Commons on 2026-12-15). tools/fetch_photos.py also picks them up from here and saves
 local copies; until it has, the pages load them straight from Commons.
 """
-from countries import _p
+from countries import DAY_PHOTOS, STORY_PHOTOS, _p
 
 # Photos already used elsewhere on the site
 OIA = _p("Panoramic view of Oia, Santorini island (Thira), Greece.jpg", "Whitewashed houses and blue domes of Oia on the rim of the Santorini caldera",
@@ -354,6 +354,162 @@ SKIATHOS = _p("Skiathos Harbor, Greece (51695986703).jpg", "Skiathos Town and it
 # under that heading. "links": (exact words in the text, link) = the first time those words
 # appear they become a link. "related": three other posts shown at the end. "itinerary": one
 # cover photo per tab of the post's [[itinerary]] box, in tab order.
+# Turkey (Dec 22)
+# Stills from our own Turkey video (no credit needed)
+def _still(name, alt, caption):
+    return {"src": f"images/turkey/{name}.jpg", "alt": alt, "caption": caption}
+
+
+HAGIA_INTERIOR = _still("hagia-sophia-interior", "Sunlight falling through the windows under the dome of Hagia Sophia", "Inside Hagia Sophia, Istanbul")
+SULEYMANIYE = _still("suleymaniye", "The Süleymaniye Mosque from the air, with the Golden Horn behind it", "The Süleymaniye Mosque and the Golden Horn, Istanbul")
+GALATA = _still("galata", "Galata Tower rising above the rooftops, with the Bosphorus behind", "Galata Tower and the Bosphorus, Istanbul")
+FISHERMEN = _still("fishermen", "People fishing from the Galata Bridge, with Galata Tower in the distance", "Fishing from the Galata Bridge, Istanbul")
+FERRIES = _still("ferries", "Ferries crossing the water at dusk in front of the Istanbul skyline", "Ferries at dusk, Istanbul")
+BOSPHORUS = _still("bosphorus", "A waterside walk and a ferry under one of the Bosphorus bridges", "The Bosphorus, Istanbul")
+TRAM = _still("tram", "The red tram on İstiklal Avenue in the evening", "İstiklal Avenue, Beyoğlu")
+LAMPS = _still("lamps", "Coloured glass lamps hanging in an Istanbul shop", "A lamp shop in Istanbul")
+DONER = _still("doner", "A cook carving döner from the spit in Istanbul", "Döner, carved to order")
+BALLOONS = _still("balloons", "Hot-air balloons over the valleys of Cappadocia at sunrise", "Sunrise over Cappadocia")
+BALLOONS_VALLEY = _still("balloons-valley", "Hot-air balloons rising over the rock valleys of Cappadocia", "Balloons over the valleys of Cappadocia")
+HORSES = _still("horses", "Horses grazing below the fairy chimneys of Cappadocia", "Horses among the fairy chimneys, Cappadocia")
+# Already on the Turkey page
+CELSUS = STORY_PHOTOS["turkey"][1]
+TURKISH_BREAKFAST = STORY_PHOTOS["turkey"][3]
+TURKISH_TEA = STORY_PHOTOS["turkey"][5]
+GRAND_BAZAAR = DAY_PHOTOS["turkey"][1]
+SIMENA = DAY_PHOTOS["turkey"][3]
+# Wikimedia Commons
+IZMIR_CLOCK = _p("İzmir Clock Tower, 2026.jpg", "The İzmir Clock Tower in the middle of Konak Square",
+                 "The Clock Tower, Konak Square, İzmir", "Koray", "CC BY-SA 4.0")
+IZMIR_KORDON = _p("İzmir Kordon.jpg", "The Kordon waterfront promenade in Alsancak, İzmir",
+                  "The Kordon, İzmir", "raicem", "CC BY-SA 4.0")
+IZMIR_AGORA = _p("Izmir Agora Archs (6998765708).jpg", "Roman stone arches in the Agora of Smyrna, İzmir",
+                 "The Agora of Smyrna, İzmir", "Benh LIEU SONG", "CC BY-SA 2.0")
+SIRINCE = _p("Sirince Overview 2012.jpg", "The white hillside houses of Şirince among the trees",
+             "Şirince", "Cheyrek", "CC BY-SA 3.0")
+BODRUM_CASTLE = _p("Bodrum - Denizden görünümü 2015.jpg", "Gulets and sailing boats moored in Bodrum, seen from the sea",
+                   "Bodrum from the sea", "Hamdigumus", "CC0")
+MAUSOLEUM = _p("The ruins of the Mausoleum at Halicarnassus.jpg", "Ancient column drums at the ruins of the Mausoleum of Halicarnassus in Bodrum",
+               "The Mausoleum of Halicarnassus, Bodrum", "FollowingHadrian", "CC BY-SA 4.0")
+GUMUSLUK = _p("Gümüşlük, Bodrum.jpg", "Boats in the sheltered bay of Gümüşlük on the Bodrum peninsula",
+              "Gümüşlük, Bodrum peninsula", "Koray", "CC BY-SA 4.0")
+ALACATI = _p("Alaçatı sokak 04.jpg", "A stone house with dark green shutters on a lane in Alaçatı",
+             "A lane in Alaçatı", "Justinianus", "CC BY-SA 4.0")
+CESME_CASTLE = _p("Çeşme Castle.jpg", "The walls and towers of Çeşme Castle",
+                  "Çeşme Castle", "Nedim Ardoğa", "CC BY-SA 4.0")
+URLA = _p("Boat in Urla.jpg", "A small wooden fishing boat on calm water at Urla",
+          "A fishing boat at Urla", "Veyis Polat", "CC BY 2.0")
+MARMARIS_HARBOUR = _p("Marmaris (top view).JPG", "Marmaris and its bay seen from above",
+                      "Marmaris from above", "Kolchak1923", "CC0")
+MARMARIS_CASTLE = _p("Marmaris Castle 2021.jpg", "The walls of Marmaris Castle with boats in the bay beyond",
+                     "Marmaris Castle", "Stern1994", "CC0")
+MARMARIS_BAY = _p("Marmaris coastline waters (panoramic view), Muğla Province, southwest Turkey, Mediterranean.jpg", "A sailing boat in the bay at dusk, with layered mountains behind",
+                  "The coast at Marmaris", "Mstyslav Chernov", "CC BY-SA 3.0")
+DALYAN = _p("Lycian rock-cut tombs in Hellenistic style - Dalyan, Turkey.jpg", "Rock-cut tombs in the cliff above the river at Dalyan",
+            "The rock tombs of Kaunos, Dalyan", "Rev Stan", "CC BY 2.0")
+KAYAKOY = _p("Kayaköy hillside 01.jpg", "The roofless stone houses of Kayaköy on their hillside",
+             "The abandoned village of Kayaköy", "Hocu", "CC0")
+KAPUTAS = _p("Kaputas Beach.JPG", "The sand and rocky headland of Kaputaş Beach",
+             "Kaputaş Beach", "Wusel007", "CC BY-SA 3.0")
+KEKOVA = _p("KAL - Panoramic view of Kalekoy and Simena Castle, Turkey, 2021.jpg", "The village of Kaleköy along the water below Simena Castle",
+            "Kaleköy and Simena Castle, Kekova", "Josep M. Gracia", "CC BY-SA 4.0")
+PATARA = _p("Patara - the beach from the sand dunes - panoramio.jpg", "Sand dunes above the sea at Patara",
+            "Patara Beach", "Angela Stefanoni", "CC BY 3.0")
+MYRA = _p("Myra Kaya Mezarları.jpg", "Lycian tombs cut into the cliff at Myra",
+          "The rock tombs of Myra, Demre", "Thecatcherintherye", "CC BY-SA 4.0")
+YANARTAS = _p("Chimera flames at night-1.jpg", "The natural flames of Yanartaş burning at night",
+              "The flames of Yanartaş (Chimaera), Çıralı", "Alexey Komarov", "CC BY-SA 4.0")
+TROY = _p("Poppies among the ruins of Troy (May 2026).jpg", "Red poppies among the ruins of Troy",
+          "Poppies among the ruins of Troy", "Ben1152000", "CC BY-SA 4.0")
+CANAKKALE = _p("Kilitbahir, Çanakkale (26102024).jpg", "The Dardanelles seen from the hills above Kilitbahir, with Çanakkale across the water",
+               "The Dardanelles from Kilitbahir", "Kadı", "CC BY 4.0")
+ASSOS_HARBOUR = _p("Assos Antik Liman 2 (26072023).jpg", "Fishing boats in the old harbour of Assos at sunset",
+                   "The ancient harbour of Assos", "Kadı Kadı", "CC BY-SA 2.0")
+ANI = _p("Ani cathedral (1).jpg", "The medieval cathedral of Ani",
+         "The cathedral of Ani", "Jaba1977", "CC BY-SA 4.0")
+KARS2 = _p("Kars Kalesi - geniş açı.jpg", "Kars Castle on its hill above the city",
+           "Kars Castle", "Ozlmktv", "CC BY-SA 4.0")
+ERZURUM2 = _p("Erzurum Yakutiye Madrasah 10.jpg", "The Yakutiye Medrese in Erzurum",
+              "The Yakutiye Medrese, Erzurum", "Zeynel Cebeci", "CC BY-SA 4.0")
+ISHAK = _p("İshak Paşa Sarayı 01.jpg", "İshak Pasha Palace in silhouette against a hazy golden sky",
+           "İshak Pasha Palace, Doğubayazıt", "ErhanKalkandelen", "CC BY-SA 4.0")
+AKDAMAR = _p("Akdamar ve badem cicekleri.jpg", "The Armenian church on Akdamar Island framed by almond blossom",
+             "The church on Akdamar Island, Lake Van", "Rotadefterim", "CC BY-SA 4.0")
+SUMELA = _p("Sumela From Across Valley.JPG", "Sümela Monastery clinging to a cliff above the forest",
+            "Sümela Monastery", "Bjørn Christian Tørrissen", "CC BY-SA 3.0")
+SINOP = _p("Hamsilos Bay.jpg", "Pine trees above the water at Hamsilos Bay near Sinop",
+           "Hamsilos Bay, Sinop", "Nedim Ardoğa", "CC BY-SA 4.0")
+SAMSUN = _p("Bandırma Vapuru Samsun.jpg", "The replica of the ship Bandırma in Samsun",
+            "The Bandırma, Samsun", "Bilgiamiri", "CC BY-SA 4.0")
+ORDU = _p("Ordu-Boztepe.jpg", "The city of Ordu and the Black Sea seen from Boztepe",
+          "Ordu from Boztepe", "HaleYesil", "CC BY-SA 4.0")
+KONYA = _p("MevlanaMuseum2011.jpg", "The turquoise dome of the Mevlâna Museum in Konya",
+           "The Mevlâna Museum, Konya", "zolakoma", "CC BY 2.0")
+DERVISHES = _p("Sema ceremony dervishes.jpg", "Whirling dervishes during a Sema ceremony in Konya",
+               "A Sema ceremony, Konya", "Baltazar Faunbäck", "CC BY-SA 4.0")
+HATTUSA = _p("Lion Gate, Hattusa 01.jpg", "The Lion Gate in the walls of Hattuşa",
+             "The Lion Gate, Hattuşa", "Bernard Gagnon", "CC BY-SA 3.0")
+ANKARA = _p("Anıtkabir 2025.jpg", "The ceremonial plaza at Anıtkabir, the mausoleum of Atatürk, in Ankara",
+            "Anıtkabir, Ankara", "Nicoleon", "CC0")
+ANTEP_MARKET = _p("Spice Bazaar - Gaziantep City - Turkey (15767930209).jpg", "Strings of dried peppers and trays of spices at a market stall in Gaziantep",
+                  "A spice market in Gaziantep", "Esin Üstün", "CC BY 2.0")
+ANTEP_BAKLAVA2 = _p("Baklava sunumu.jpg", "Pistachio baklava served in Gaziantep",
+                    "Baklava, Gaziantep", "KediÇobanı", "CC BY 4.0")
+GYPSY = _p("Gaziantep Zeugma museum Gypsy Girl mosaic Gypsy mosaic in 2019 4110.jpg", "The Gypsy Girl mosaic from Zeugma",
+           "The Gypsy Girl, Zeugma Mosaic Museum", "Dosseman", "CC BY-SA 4.0")
+HALFETI = _p("Eski Halfeti.jpg", "A minaret rising from the water beside the old houses of Halfeti",
+             "Old Halfeti, on the Euphrates", "Rudi2805", "CC BY-SA 4.0")
+BALIKLIGOL2 = _p("Balıklıgöl view 3769.jpg", "The Balıklıgöl pool and its arcade in Şanlıurfa",
+                 "Balıklıgöl, Şanlıurfa", "Dosseman", "CC BY-SA 4.0")
+GOBEKLI = _p("Gobekli Tepe enclosures under the protective roof, Turkey, 2024.jpg", "Stone enclosures under the protective roof at Göbekli Tepe",
+             "Göbekli Tepe", "Middle East Minorities", "CC BY 4.0")
+MARDIN = _p("Balustrade over the Mesopotamian plain, Mardin, Turkey, 2019.jpg", "The stone houses of old Mardin",
+            "Old Mardin", "Middle East Minorities", "CC BY 4.0")
+SARDIS = _p("Greek gymnasium in Sardes from the side.jpg", "The restored two-storey façade of the bath-gymnasium complex at Sardis",
+            "The bath-gymnasium complex, Sardis", "Raicem", "CC BY-SA 4.0")
+PRIENE = _p("Athena temple at Priene.jpg", "The columns of the Temple of Athena at Priene",
+            "The Temple of Athena, Priene", "Zigomar", "CC BY-SA 3.0")
+APHRODISIAS = _p("Aphrodisias - Tetrapylon 01.jpg", "The columns and carved gables of the Tetrapylon at Aphrodisias",
+                 "The Tetrapylon, Aphrodisias", "Bernard Gagnon", "CC BY-SA 3.0")
+PAMUKKALE = _p("Hot springs of Pamukkale edit.JPG", "A visitor crossing the white travertine terraces of Pamukkale",
+               "The terraces of Pamukkale", "Brocken Inaglory, edit by Diliff", "CC BY-SA 3.0")
+ANTALYA = _p("2023-01-17 Old Town, Antalya 1.jpg", "A paved street of shops and cafés in Antalya's old town",
+             "Antalya's old town", "Maksym Kozlenko", "CC BY-SA 4.0")
+KIZKALESI = _p("Kızkalesi 2025-06-15.jpg", "The sea castle of Kızkalesi on its islet offshore",
+               "Kızkalesi", "Seyfettin33", "CC BY-SA 4.0")
+NARLIKUYU = _p("Narlıkuyu, Mersin Province, Turkey.JPG", "The small bay of Narlıkuyu among olive trees",
+               "Narlıkuyu", "Nedim Ardoğa", "CC BY-SA 3.0")
+BOGSAK = _p("Boğsak Koyu, Mersin.jpg", "Blue water and pine-covered shores at Boğsak Bay near Taşucu",
+            "Boğsak Bay", "Zeynel Cebeci", "CC BY-SA 4.0")
+ANEMURIUM = _p("Anemurium 7276.jpg", "The ruins of ancient Anemurium above the sea",
+               "Ancient Anemurium", "Dosseman", "CC BY-SA 4.0")
+SPICE = _p("Spice Bazaar, Istanbul (6167303596).jpg", "Sacks heaped with green spices in the Spice Bazaar in Istanbul",
+           "The Spice Bazaar, Istanbul", "William Neuheisel", "CC BY 2.0")
+CISTERN = _p("Basilica Cistern after restoration 2022 (7).jpg", "Columns reflected in the water of the Basilica Cistern",
+             "The Basilica Cistern, Istanbul", "Kurmanbek", "CC BY-SA 4.0")
+CUNDA = _p("Cunda Island, Ayvalık.jpg", "Boats moored along the waterfront of Cunda Island",
+           "Cunda Island, Ayvalık", "Maurice Flesier", "CC BY-SA 4.0")
+ADATEPE = _p("Adatepe Köyü (48907883512).jpg", "The stone houses of Adatepe on a pine-covered hillside",
+             "Adatepe", "faktor1komma5", "CC BY 2.0")
+SIGACIK = _p("Sığacık 01.jpg", "The harbour of Sığacık from the air",
+             "Sığacık from the air", "BSRF", "CC BY-SA 4.0")
+NEMRUT2 = _p("Mount Nemrut National Park Statues light.jpg", "A colossal stone head in front of the seated statues on Mount Nemrut",
+             "Mount Nemrut", "Nur Çağlar", "CC BY-SA 4.0")
+PERGAMON2 = _p("Acropolis columns of Pergamon.jpg", "White marble columns on the acropolis of Pergamon",
+               "The Temple of Trajan, Pergamon", "Antoloji", "CC BY-SA 4.0")
+BODRUM_CASTLE2 = _p("Bodrum Castle, Turkey.jpg", "Bodrum Castle beside the harbour",
+                    "Bodrum Castle", "Mustang Joe", "CC0")
+ANZAC2 = _p("Commonwealth war graves above the sea near Anzac Cove, Gallipoli (May 2026).jpg", "Commonwealth war graves above the sea near Anzac Cove",
+            "War graves near Anzac Cove, Gallipoli", "Ben1152000", "CC BY-SA 4.0")
+UZUNGOL2 = _p("TRABZON-UZUNGOL.jpg", "The lake and village of Uzungöl among green mountains",
+              "Uzungöl", "Muhammed Raşit Kızılkaya", "CC BY-SA 4.0")
+MERSIN3 = _p("Mersin Tarsus Şelalesi.jpg", "The wide, low waterfall on the Berdan River at Tarsus",
+             "The Tarsus waterfall", "Suatbezeng", "CC BY-SA 4.0")
+ILICA3 = _p("Altinkum Beaches 19 (October2009) - panoramio.jpg", "Shallow clear water on the sandy beach at Altınkum near Çeşme",
+            "Altınkum beach, Çeşme", "35_egeturk", "CC BY-SA 3.0")
+BIRGI = _p("Birgi ve tarihi taş evler 11.jpg", "A cobbled street lined with trees and low houses in Birgi",
+           "A street in Birgi", "Thecatcherintherye", "CC BY-SA 4.0")
+
 BLOG_POSTS = [
     {"slug": "santorini-vs-mykonos", "country": "greece", "date": "2026-09-10", "hero": OIA,
      "figures": [("Nightlife", MYKONOS_WINDMILLS), ("Food and wine", SIGALAS)],
@@ -750,4 +906,93 @@ BLOG_POSTS = [
      "figures": [("Brač or Hvar?", HVAR)],
      "links": [("Hvar vs Korčula", "hvar-vs-korcula"), ("Croatia island hopping guide", "croatia-island-hopping"), ("Split", "split-itinerary")],
      "related": ["hvar-vs-korcula", "split-itinerary", "croatia-island-hopping"]},
+    # Turkey posts
+    {"slug": "hidden-gems-in-turkey", "country": "turkey", "date": "2026-11-24", "hero": NEMRUT2,
+     "figures": [("Day 2: The imperial", FERRIES), ("Day 3: Gaziantep", ANTEP_BAKLAVA2), ("Day 4: Zeugma", GYPSY), ("Day 6: Şanlıurfa", GOBEKLI)],
+     "links": [("Istanbul", "things-to-do-in-istanbul"), ("Cappadocia", "cappadocia-itinerary"), ("Pamukkale", "10-day-turkey-trip"), ("Gaziantep", "turkey-food-tour"), ("Ephesus", "ancient-greek-cities-in-turkey")],
+     "itinerary": [ANTEP_MARKET, HALFETI, MARDIN],
+     "related": ["turkey-food-tour", "eastern-turkey-itinerary", "things-to-do-in-turkey"]},
+    {"slug": "turkey-food-tour", "country": "turkey", "date": "2026-12-03", "hero": ANTEP_MARKET,
+     "figures": [("Day 2: Markets", SPICE), ("Day 4: A full day", ANTEP_BAKLAVA2)],
+     "links": [("Istanbul", "istanbul-food-guide"), ("Gaziantep", "hidden-gems-in-turkey"), ("Cappadocia", "cappadocia-itinerary"), ("İzmir", "izmir-itinerary"), ("Urla", "western-turkey-itinerary")],
+     "itinerary": [FISHERMEN, ANTEP_BAKLAVA2, BALIKLIGOL2, MARDIN, URLA, BALLOONS],
+     "related": ["istanbul-food-guide", "hidden-gems-in-turkey", "western-turkey-itinerary"]},
+    {"slug": "istanbul-food-guide", "country": "turkey", "date": "2026-12-12", "hero": GALATA,
+     "figures": [("A Turkish Breakfast", TURKISH_BREAKFAST), ("Karaköy, Coffee", TURKISH_TEA), ("Eminönü and the Spice", LAMPS), ("The Galata Bridge", FISHERMEN), ("Lunch: A Traditional", DONER)],
+     "links": [("Istanbul", "things-to-do-in-istanbul"), ("Gaziantep", "turkey-food-tour")],
+     "itinerary": [SPICE, TRAM, FERRIES],
+     "related": ["things-to-do-in-istanbul", "turkey-food-tour", "10-day-turkey-trip"]},
+    {"slug": "things-to-do-in-istanbul", "country": "turkey", "date": "2026-12-18", "hero": SULEYMANIYE,
+     "figures": [("1. Visit Hagia", HAGIA_INTERIOR), ("4. Descend", CISTERN), ("5. Take a Bosphorus", BOSPHORUS), ("6. Lose yourself", GRAND_BAZAAR), ("10. Eat your way", DONER)],
+     "links": [("Kadıköy", "istanbul-food-guide"), ("Gallipoli", "troy-and-gallipoli-itinerary")],
+     "related": ["istanbul-food-guide", "10-day-turkey-trip", "things-to-do-in-turkey"]},
+    {"slug": "things-to-do-in-turkey", "country": "turkey", "date": "2026-12-15", "hero": BALLOONS_VALLEY,
+     "figures": [("1. Explore Istanbul", GALATA), ("3. Walk through", CELSUS), ("4. Marvel", PAMUKKALE), ("5. Discover the Med", ANTALYA), ("7. Explore the turq", KAPUTAS), ("9. Experience the culture", BALIKLIGOL2), ("10. Visit the mag", NEMRUT2)],
+     "links": [("Istanbul", "things-to-do-in-istanbul"), ("Cappadocia", "cappadocia-itinerary"), ("Ephesus", "ancient-greek-cities-in-turkey"), ("Pamukkale", "10-day-turkey-trip"), ("Gallipoli", "troy-and-gallipoli-itinerary"), ("Fethiye", "turquoise-coast-turkey-itinerary"), ("Gaziantep", "turkey-food-tour"), ("Mount Nemrut", "hidden-gems-in-turkey"), ("Trabzon", "2-week-turkey-itinerary"), ("eastern Turkey", "eastern-turkey-itinerary"), ("İzmir", "izmir-itinerary"), ("Şirince", "western-turkey-itinerary")],
+     "related": ["10-day-turkey-trip", "things-to-do-in-istanbul", "2-week-turkey-itinerary"]},
+    {"slug": "10-day-turkey-trip", "country": "turkey", "date": "2026-12-21", "hero": BALLOONS,
+     "figures": [("Days 4 to 6: Cappadocia", HORSES), ("Day 4: Gallipoli", ANZAC2), ("Days 5 and 6: Troy", TROY)],
+     "links": [("Istanbul", "things-to-do-in-istanbul"), ("Cappadocia", "cappadocia-itinerary"), ("Gallipoli", "troy-and-gallipoli-itinerary"), ("Pergamon", "ancient-greek-cities-in-turkey"), ("Kadıköy", "istanbul-food-guide"), ("Şirince", "western-turkey-itinerary"), ("Izmir", "izmir-itinerary"), ("Black Sea", "2-week-turkey-itinerary")],
+     "itinerary": [SULEYMANIYE, BALLOONS_VALLEY, ANTALYA, HAGIA_INTERIOR, PERGAMON2, CELSUS, PAMUKKALE],
+     "related": ["2-week-turkey-itinerary", "things-to-do-in-turkey", "cappadocia-itinerary"]},
+    {"slug": "2-week-turkey-itinerary", "country": "turkey", "date": "2026-12-09", "hero": SUMELA,
+     "figures": [("Day 3: The Bosphorus", BOSPHORUS)],
+     "links": [("Istanbul", "things-to-do-in-istanbul"), ("Cappadocia", "cappadocia-itinerary"), ("Kadıköy", "istanbul-food-guide")],
+     "itinerary": [GALATA, SINOP, SAMSUN, ORDU, UZUNGOL2],
+     "related": ["10-day-turkey-trip", "eastern-turkey-itinerary", "things-to-do-in-turkey"]},
+    {"slug": "cappadocia-itinerary", "country": "turkey", "date": "2026-12-06", "hero": HORSES,
+     "figures": [("Day 4: A balloon", BALLOONS), ("Day 6: Seljuk", DERVISHES)],
+     "links": [("Istanbul", "things-to-do-in-istanbul")],
+     "itinerary": [BALLOONS_VALLEY, KONYA, HATTUSA, ANKARA],
+     "related": ["10-day-turkey-trip", "things-to-do-in-turkey", "hidden-gems-in-turkey"]},
+    {"slug": "turquoise-coast-turkey-itinerary", "country": "turkey", "date": "2026-11-30", "hero": KEKOVA,
+     "figures": [("Day 10: A second", SIMENA)],
+     "links": [("Antalya", "10-day-turkey-trip"), ("Dalyan", "marmaris-itinerary")],
+     "itinerary": [KAYAKOY, KAPUTAS, PATARA, MYRA, YANARTAS],
+     "related": ["marmaris-itinerary", "bodrum-itinerary", "eastern-mediterranean-turkey"]},
+    {"slug": "troy-and-gallipoli-itinerary", "country": "turkey", "date": "2026-11-27", "hero": TROY,
+     "figures": [],
+     "links": [("Pergamon", "ancient-greek-cities-in-turkey"), ("İzmir", "izmir-itinerary"), ("Ayvalık", "western-turkey-itinerary")],
+     "itinerary": [CANAKKALE, ANZAC2, ASSOS_HARBOUR],
+     "related": ["ancient-greek-cities-in-turkey", "western-turkey-itinerary", "10-day-turkey-trip"]},
+    {"slug": "ancient-greek-cities-in-turkey", "country": "turkey", "date": "2026-11-21", "hero": PERGAMON2,
+     "figures": [("Day 7 – Ephesus", CELSUS), ("Day 9 – Aphrodisias", APHRODISIAS), ("Day 10 – Departure", PAMUKKALE)],
+     "links": [("Troy", "troy-and-gallipoli-itinerary"), ("Istanbul", "things-to-do-in-istanbul"), ("İzmir", "izmir-itinerary"), ("Pamukkale", "10-day-turkey-trip"), ("Cappadocia", "cappadocia-itinerary")],
+     "itinerary": [TROY, SARDIS, IZMIR_AGORA, PRIENE],
+     "related": ["troy-and-gallipoli-itinerary", "izmir-itinerary", "10-day-turkey-trip"]},
+    {"slug": "eastern-turkey-itinerary", "country": "turkey", "date": "2026-11-18", "hero": ANI,
+     "figures": [],
+     "links": [("Istanbul", "things-to-do-in-istanbul"), ("Trabzon", "2-week-turkey-itinerary")],
+     "itinerary": [KARS2, ERZURUM2, ISHAK, AKDAMAR],
+     "related": ["hidden-gems-in-turkey", "2-week-turkey-itinerary", "turkey-food-tour"]},
+    {"slug": "western-turkey-itinerary", "country": "turkey", "date": "2026-11-15", "hero": SIRINCE,
+     "figures": [],
+     "links": [("İzmir", "izmir-itinerary"), ("Ephesus", "ancient-greek-cities-in-turkey"), ("Çeşme", "cesme-itinerary")],
+     "itinerary": [CUNDA, ADATEPE, BIRGI, URLA, SIGACIK],
+     "related": ["cesme-itinerary", "izmir-itinerary", "turkey-food-tour"]},
+    {"slug": "eastern-mediterranean-turkey", "country": "turkey", "date": "2026-11-12", "hero": KIZKALESI,
+     "figures": [],
+     "links": [("Antalya", "10-day-turkey-trip"), ("Bodrum", "bodrum-itinerary"), ("Fethiye", "turquoise-coast-turkey-itinerary"), ("Istanbul", "things-to-do-in-istanbul")],
+     "itinerary": [MERSIN3, NARLIKUYU, BOGSAK, ANEMURIUM],
+     "related": ["turquoise-coast-turkey-itinerary", "hidden-gems-in-turkey", "marmaris-itinerary"]},
+    {"slug": "bodrum-itinerary", "country": "turkey", "date": "2026-11-09", "hero": BODRUM_CASTLE2,
+     "figures": [],
+     "links": [("Ephesus", "ancient-greek-cities-in-turkey")],
+     "itinerary": [MAUSOLEUM, GUMUSLUK, BODRUM_CASTLE],
+     "related": ["marmaris-itinerary", "turquoise-coast-turkey-itinerary", "cesme-itinerary"]},
+    {"slug": "izmir-itinerary", "country": "turkey", "date": "2026-11-06", "hero": IZMIR_CLOCK,
+     "figures": [("When to visit İzmir", CELSUS)],
+     "links": [("Ephesus", "ancient-greek-cities-in-turkey"), ("Çeşme", "cesme-itinerary"), ("Şirince", "western-turkey-itinerary")],
+     "itinerary": [IZMIR_KORDON, IZMIR_AGORA, SIRINCE],
+     "related": ["cesme-itinerary", "western-turkey-itinerary", "ancient-greek-cities-in-turkey"]},
+    {"slug": "marmaris-itinerary", "country": "turkey", "date": "2026-11-03", "hero": MARMARIS_HARBOUR,
+     "figures": [],
+     "links": [("Fethiye", "turquoise-coast-turkey-itinerary")],
+     "itinerary": [MARMARIS_CASTLE, MARMARIS_BAY, DALYAN],
+     "related": ["bodrum-itinerary", "turquoise-coast-turkey-itinerary", "cesme-itinerary"]},
+    {"slug": "cesme-itinerary", "country": "turkey", "date": "2026-10-31", "hero": ALACATI,
+     "figures": [],
+     "links": [("Urla", "western-turkey-itinerary"), ("İzmir", "izmir-itinerary"), ("Ephesus", "ancient-greek-cities-in-turkey")],
+     "itinerary": [CESME_CASTLE, ILICA3, URLA],
+     "related": ["izmir-itinerary", "western-turkey-itinerary", "bodrum-itinerary"]},
 ]
