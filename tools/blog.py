@@ -92,11 +92,12 @@ def slugify(t):
 
 def facts(line):
     """':: High 23°C | Sea 18 to 19°C | Moderate' -> a row of small fact pills.
-    The last pill is the crowd level, coloured calm / busy / peak."""
+    The last pill is the crowd level, coloured calm / busy / peak, unless it has a label
+    of its own (Best for ..., Pace ...)."""
     parts = [x.strip() for x in line[2:].split("|")]
     pills = []
     for i, x in enumerate(parts):
-        if i == len(parts) - 1:
+        if i == len(parts) - 1 and not x.startswith(("Best for ", "Pace ")):
             low = x.lower()
             level = "peak" if "peak" in low else "calm" if "quiet" in low else "busy"
             pills.append(f'<span class="pill crowd-{level}">{inline(x)}</span>')
@@ -472,7 +473,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Travel guides and itineraries | {brand}</title>
-<meta name="description" content="Itineraries, comparisons and when-to-go guides for Greece, Italy, Croatia, Spain and Portugal, written by our local trip planners."/>
+<meta name="description" content="Itineraries, comparisons and when-to-go guides for Greece, Italy, Croatia, Spain, Portugal and Turkey, written by our local trip planners."/>
 <link rel="canonical" href="{site}/blog/"/>
 <link rel="icon" href="../images/favicon.png"/>
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
@@ -613,6 +614,7 @@ COUNTRY_PICKS = {
     "greece": ["10-day-greece-trip", "best-time-to-visit-greece", "santorini-vs-mykonos"],
     "italy": ["2-week-italy-itinerary", "best-time-to-visit-italy", "rome-vs-florence"],
     "croatia": ["croatia-itinerary", "best-time-to-visit-croatia", "split-vs-dubrovnik"],
+    "turkey": ["10-day-turkey-trip", "things-to-do-in-turkey", "things-to-do-in-istanbul"],
 }
 TEASER_COUNT = 3
 
