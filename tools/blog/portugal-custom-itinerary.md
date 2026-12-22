@@ -117,7 +117,7 @@ On the way south, stop in Coimbra, home to one of the oldest universities in Eur
 
 ### Days 8 to 10: Lisbon
 
-Finish in Lisbon, with Alfama and the castle, a day in Sintra or Belém, and a last plate of grilled fish before your flight. Want both routes? Put them together for a 14-day Portugal custom itinerary that runs from Porto all the way to the Algarve. A palace hotel and an evening of fado in a house with a few tables and no microphones finish the trip well.
+Finish in Lisbon, with Alfama and the castle, a day in Sintra or Belém, and a last plate of grilled fish before your flight. If you have room in your suitcase, see what to buy in Lisbon. Want both routes? Put them together for a 14-day Portugal custom itinerary that runs from Porto all the way to the Algarve. A palace hotel and an evening of fado in a house with a few tables and no microphones finish the trip well.
 
 **We can arrange this:** a port lodge tasting in Gaia, a night at a family quinta in the Douro with a private boat on the river, and a visit to Coimbra's baroque library.
 

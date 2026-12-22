@@ -17,7 +17,7 @@ About two kilometres around the old town, with views into hidden courtyards, ove
 
 ### 2. Walk the Stradun at night
 
-The old town's main street, paved in limestone polished by centuries of feet. It's at its most beautiful after dark, when the day visitors have left and the lamps come on.
+The old town's main street, paved in limestone polished by centuries of feet. It's at its most beautiful after dark, when the day visitors have left and the lamps come on. Come back by day for the jewellers and craft shops: see what to buy in Dubrovnik.
 
 ### 3. Take the cable car up Mount Srđ
 
