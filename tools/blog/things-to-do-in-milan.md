@@ -67,7 +67,7 @@ This extraordinary cemetery is almost an open-air sculpture museum. Its elaborat
 
 Arrange the Last Supper first, as access is limited and tickets are in high demand. A private guide can add context to the painting and help coordinate the surrounding sights.
 
-Your planner can recommend a hotel near the Duomo or Brera, depending on the atmosphere you prefer, and arrange private transfers from the airport or railway station. Milan has an efficient metro system, and the central sights are easy to combine on foot and by public transport.
+Your travel planner can recommend a hotel near the Duomo or Brera, depending on the atmosphere you prefer, and arrange private transfers from the airport or railway station. Milan has an efficient metro system, and the central sights are easy to combine on foot and by public transport.
 
 For Lake Como, trains and ferries work very well, while a private boat can make the experience more flexible.
 
@@ -75,4 +75,4 @@ For Lake Como, trains and ferries work very well, while a private boat can make 
 
 Milan rewards the traveller who stays rather than simply passes through. Make time for an aperitivo, a proper *risotto alla milanese* and an evening stroll through the illuminated centre. Milan is also a great start or end to a trip north: our [3 week Italy itinerary](../3-week-italy-itinerary/) passes through on the way to Lake Como, and our list of the [things to do in Italy](../things-to-do-in-italy/) has more ideas for the rest of the country.
 
-Ready to start planning? [Tell our Italy planner about your trip to Milan](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your days in the city and the lakes. The first conversation is free and there's no commitment.
+Ready to start planning? [Tell our Italy travel planner about your trip to Milan](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your days in the city and the lakes. The first conversation is free and there's no commitment.

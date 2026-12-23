@@ -225,7 +225,7 @@ From Gaziantep onwards, a private driver is the most practical way to explore th
 
 Private local guides are particularly valuable at Göbekli Tepe, Zeugma, Mount Nemrut and the historic monasteries. These are places where understanding the historical context makes an enormous difference to the experience.
 
-Your local planner can also arrange boat excursions on the Euphrates, visits to traditional workshops, food experiences with local producers and carefully selected accommodation.
+Your local travel planner can also arrange boat excursions on the Euphrates, visits to traditional workshops, food experiences with local producers and carefully selected accommodation.
 
 The advantage of this approach is that you can enjoy the region without having to concern yourself with driving, navigation or transport logistics. It also gives you access to local experiences that are difficult to arrange independently.
 
@@ -251,4 +251,4 @@ Most importantly, you will discover places where the experience is less about fo
 
 You have seen the familiar Turkey. Now take another look.
 
-Ready to plan your trip? [Tell our Turkey planner which corners of the country you'd like to discover](https://travelpersonally.com/turkey/#start) and you'll get back a few ideas, from the ancient wonders of Göbekli Tepe to the stone streets of Mardin. Contact us now. There is no commitment until you are ready to book your trip!
+Ready to plan your trip? [Tell our Turkey travel planner which corners of the country you'd like to discover](https://travelpersonally.com/turkey/#start) and you'll get back a few ideas, from the ancient wonders of Göbekli Tepe to the stone streets of Mardin. Contact us now. There is no commitment until you are ready to book your trip!

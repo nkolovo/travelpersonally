@@ -1,7 +1,7 @@
 ---
 title: Corfu vs Crete: green Ionian island or big southern one?
 meta_title: Corfu vs Crete: Which Greek Island Should You Choose?
-description: Corfu vs Crete compared by our Greek planner: landscapes, beaches, towns, food, weather, size and getting there, with our verdict on which island suits whom.
+description: Corfu vs Crete compared by our Greek travel planner: landscapes, beaches, towns, food, weather, size and getting there, with our verdict on which island suits whom.
 keyword: corfu vs crete
 ---
 

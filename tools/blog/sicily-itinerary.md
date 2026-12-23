@@ -98,7 +98,7 @@ Sicily is a large island, and its attractions are spread over considerable dista
 
 A combination of trains and pre-arranged private transfers is often the most comfortable arrangement. Private drivers are especially useful for Mount Etna, wineries, the Valley of the Temples and the smaller baroque towns.
 
-Your planner can recommend hotels in convenient locations, organise the intercity journeys, arrange airport and station transfers, and coordinate specialist local guides.
+Your travel planner can recommend hotels in convenient locations, organise the intercity journeys, arrange airport and station transfers, and coordinate specialist local guides.
 
 ## When to visit Sicily
 
@@ -110,4 +110,4 @@ July and August are best for a dedicated beach holiday, although the cities and 
 
 Sicily is an island that deserves time. A well-planned week will give you a wonderful introduction, but ten days or more will reveal just how many different worlds it contains. If you want to combine Sicily with the mainland, our [3 week Italy itinerary](../3-week-italy-itinerary/) ends here.
 
-Ready to plan your trip? [Tell our Italy planner about your Sicily itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner about your Sicily itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

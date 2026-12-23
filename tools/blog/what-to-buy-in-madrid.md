@@ -7,7 +7,7 @@ keyword: what to buy in madrid
 
 If you want to know what to buy in Madrid, look first at what the city has been making and selling for more than a century. At Travel Personally, we like to introduce travellers to the places that make a city distinctive. Madrid is a wonderful destination for this kind of exploration. Its grand boulevards and department stores are only part of the story. Tucked between the cafés, plazas and historic streets are traditional shops that have been selling specialist products for generations.
 
-Our [Spain specialist](https://travelpersonally.com/spain/) Nuno recommends looking beyond the obvious shopping districts to discover these establishments. From handmade fans and Spanish capes to traditional espadrilles and the smallest sewing accessories, they offer a rather more interesting selection of Christmas gifts than the usual high-street merchandise.
+Our [Spain travel planner](https://travelpersonally.com/spain/) Nuno recommends looking beyond the obvious shopping districts to discover these establishments. From handmade fans and Spanish capes to traditional espadrilles and the smallest sewing accessories, they offer a rather more interesting selection of Christmas gifts than the usual high-street merchandise.
 
 ## Spanish Elegance: Casa de Diego
 
@@ -53,6 +53,6 @@ Nuno suggests combining the visits with a walk through the historic centre. The 
 
 Madrid has plenty of fashionable shops, but these traditional businesses offer something more enduring. A handmade fan, a pair of espadrilles, a beautifully tailored cape or even a handful of unusual craft materials can make a memorable gift.
 
-At Travel Personally, we believe that discovering these places is part of understanding a destination. Our Spain specialist Nuno recommends them for travellers who want to experience Madrid's traditions while finding Christmas presents with a little more personality.
+At Travel Personally, we believe that discovering these places is part of understanding a destination. Our Spain travel planner Nuno recommends them for travellers who want to experience Madrid's traditions while finding Christmas presents with a little more personality.
 
 Ready for Madrid? [Tell Nuno a little about your trip](https://travelpersonally.com/spain/#start) and you'll get back a few ideas for your days in the city. The first conversation is free and there's no commitment.

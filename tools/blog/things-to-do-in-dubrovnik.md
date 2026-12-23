@@ -1,13 +1,13 @@
 ---
 title: Things to do in Dubrovnik: 12 best, from a local
 meta_title: Things to Do in Dubrovnik: 12 Best, From a Local
-description: The best things to do in Dubrovnik from a planner born in the city: the walls, Lokrum, the cable car, kayaking, the best day trips and where to eat.
+description: The best things to do in Dubrovnik from a travel planner born in the city: the walls, Lokrum, the cable car, kayaking, the best day trips and where to eat.
 keyword: things to do in dubrovnik
 ---
 
 The best things to do in Dubrovnik start with the obvious ones, the city walls, the Stradun and the cable car, and then quickly head for the water. Dubrovnik is a town built to keep people out, which is ironic given how many people now come to look at it. The trick is to see the famous sights at the quiet hours and spend the busy ones swimming, sailing or on a day trip.
 
-Our Croatia planner, Robi, was born in Dubrovnik. These are the things Robi would do with a few days at home.
+Our Croatia travel planner, Robi, was born in Dubrovnik. These are the things Robi would do with a few days at home.
 
 ## Top 8 things to do in Dubrovnik
 

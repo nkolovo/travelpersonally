@@ -7,7 +7,7 @@ keyword: what to buy in brussels
 
 Ask what to buy in Brussels and most people will say chocolate, which is only the beginning. There are cities where shopping is largely a question of finding the right size, colour and price. Brussels is rather more interesting. Here, a shopping expedition can take you from a chocolate boutique whose history stretches back generations to a tiny lace shop preserving a craft that once adorned royal courts. Add a little Belgian comic-book culture, some traditional biscuits and a few beautifully made objects, and you have the ingredients for a rather more memorable collection of presents.
 
-At Travel Personally, we believe that discovering a destination means looking beyond its principal monuments. The shops, workshops and markets often tell their own stories about the people who live there and the traditions they have inherited. Our [Belgium specialist](https://travelpersonally.com/belgium/), Mathilde, recommends exploring Brussels with precisely this spirit of curiosity.
+At Travel Personally, we believe that discovering a destination means looking beyond its principal monuments. The shops, workshops and markets often tell their own stories about the people who live there and the traditions they have inherited. Our [Belgium travel planner](https://travelpersonally.com/belgium/), Mathilde, recommends exploring Brussels with precisely this spirit of curiosity.
 
 ## Chocolate: the essential Belgian gift
 
@@ -71,7 +71,7 @@ For the comic-book shops and murals, allow some additional time to wander throug
 
 A box of chocolates is always welcome, but a piece of handmade lace, a beautifully illustrated Belgian comic or a traditional biscuit from a long-established confectioner has a rather different character. These are gifts with a story attached.
 
-Our Belgium specialist, Mathilde, encourages travellers to make time for these smaller discoveries. They provide a glimpse of the traditions and skills that have helped shape the country, while offering a more personal alternative to the usual collection of souvenirs.
+Our Belgium travel planner, Mathilde, encourages travellers to make time for these smaller discoveries. They provide a glimpse of the traditions and skills that have helped shape the country, while offering a more personal alternative to the usual collection of souvenirs.
 
 At Travel Personally, we believe that the best journeys are built around experiences rather than checklists. A morning spent discovering the shops and workshops of Brussels can be just as memorable as an afternoon visiting its famous monuments. And, if you happen to return home with a little Belgian chocolate, nobody is likely to complain.
 

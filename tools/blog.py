@@ -131,7 +131,7 @@ def itinerary_box(block, photos, planner, prefix, img_src, n=0):
         elif line.startswith("planb: "):
             tabs[-1]["planb"] = line[7:]
     name, photo = planner
-    signer = name or "Your planner"
+    signer = name or "Your travel planner"
     face = f'<img src="{prefix}{photo}" alt=""/>' if photo else "TP"
     btns, panels = [], []
     pre = f"b{n + 1}-" if n else ""
@@ -236,8 +236,8 @@ def cta_card(last_p, country, planner, prefix):
     else:
         heading = f"Plan your {country.title()} trip" + (f" with {name}" if name else "")
         text = (before + " " + button + " " + after).strip()
-    img = f'<img src="{prefix}{photo}" alt="{esc(name)}, our {country.title()} planner"/>' if photo else ""
-    hand = f"Talk to {name}" if name else "Talk to a local planner"
+    img = f'<img src="{prefix}{photo}" alt="{esc(name)}, our {country.title()} travel planner"/>' if photo else ""
+    hand = f"Talk to {name}" if name else "Talk to a local travel planner"
     return f'''<aside class="post-cta{"" if photo else " no-photo"}">
   {img}
   <div>
@@ -281,7 +281,7 @@ def byline(country, brand, prefix):
     """The visible author line. Must name the same author as post_jsonld."""
     name = PLANNERS.get(country, (None, None))[0]
     if name:
-        return f'By <a href="{prefix}{country}/#planners"><strong>{esc(name)}</strong></a>, our {esc(country.title())} planner'
+        return f'By <a href="{prefix}{country}/#planners"><strong>{esc(name)}</strong></a>, our {esc(country.title())} travel planner'
     return f"By the <strong>{brand}</strong> {esc(country.title())} team"
 
 
@@ -298,7 +298,7 @@ def post_jsonld(p, meta, url, site, brand, img_src):
            "logo": {"@type": "ImageObject", "url": site + "/images/logo-512.png", "width": 512, "height": 512}}
     name = PLANNERS.get(p["country"], (None, None))[0]
     author = ({"@type": "Person", "name": name, "url": f"{site}/{p['country']}/#planners",
-               "jobTitle": f"{p['country'].title()} trip planner", "worksFor": {"@id": site + "/#org"}}
+               "jobTitle": f"{p['country'].title()} travel planner", "worksFor": {"@id": site + "/#org"}}
               if name else org)
     images = [absolute(img_src(p["hero"], 1920, ""), site)]
     images += [absolute(img_src(im, 1200, ""), site) for im in dict(p["figures"]).values()]
@@ -378,7 +378,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
             used[0] += sum(1 for l in b.split("\n") if l.startswith("== "))
             return itinerary_box(b, it_photos[start:used[0]], planner, prefix, img_src, n)
         ask = (f"https://travelpersonally.com/{p['country']}/#start",
-               f"Ask {planner[0]} about it" if planner[0] else "Ask our planner about it")
+               f"Ask {planner[0]} about it" if planner[0] else "Ask our travel planner about it")
         body = md_to_html(md, figure, box, ask).replace('href="https://travelpersonally.com/', f'href="{prefix}')
         hero = p["hero"]
         url = f"{site}/blog/{slug}/"
@@ -473,7 +473,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Travel guides and itineraries | {brand}</title>
-<meta name="description" content="Itineraries, comparisons and when-to-go guides for Greece, Italy, Croatia, Spain, Portugal, Turkey and more, written by our local trip planners."/>
+<meta name="description" content="Itineraries, comparisons and when-to-go guides for Greece, Italy, Croatia, Spain, Portugal, Turkey and more, written by our local travel planners."/>
 <link rel="canonical" href="{site}/blog/"/>
 <link rel="icon" href="../images/favicon.png"/>
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
@@ -488,7 +488,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
 
 <main class="blog-index">
   <div class="wrap">
-    <h1 class="h2">Travel guides from <em>our local planners</em></h1>
+    <h1 class="h2">Travel guides from <em>our local travel planners</em></h1>
     <p class="lede">Itineraries, island comparisons and when-to-go advice, written by the people who plan these trips every day.</p>
     <div class="blog-tools">
       <div class="blog-filter" role="group" aria-label="Filter guides by country">
@@ -505,7 +505,7 @@ def build(root, site, brand, head_extra, nav_html, footer, img_src, credit, asse
     </div>
     <div class="blog-empty" id="blogEmpty" hidden>
       <p>No guides match <strong id="blogEmptyQ"></strong> yet.</p>
-      <p>Try another place or a shorter word, or <a href="../#start">ask our planners</a> directly.</p>
+      <p>Try another place or a shorter word, or <a href="../#start">ask our travel planners</a> directly.</p>
       <button type="button" class="blog-clear" id="blogClear">Clear search</button>
     </div>
     <div class="blog-pages" id="blogPages" role="navigation" aria-label="Blog pages" hidden></div>
@@ -643,7 +643,7 @@ def teaser_html(posts, root, img_src, prefix, heading, all_href, all_label):
 
 def home_teaser(root, img_src):
     return teaser_html(_listed()[:TEASER_COUNT], root, img_src, "",
-                       "Travel guides from <em>our local planners</em>", "blog/", "See all articles")
+                       "Travel guides from <em>our local travel planners</em>", "blog/", "See all articles")
 
 
 def country_teaser(slug, name, root, img_src):

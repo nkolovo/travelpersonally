@@ -1,7 +1,7 @@
 ---
 title: Sailing the Saronic and Argolic Gulfs: ancient temples, elegant harbours and the historic Peloponnese
 meta_title: Sailing the Saronic Gulf: Hydra, Spetses, Aegina, Nafplio
-description: Sailing the Saronic Gulf from Athens with a local planner: Aegina, Poros, Hydra, Spetses, Epidaurus and Nafplio, a 7-day route and the best months to go.
+description: Sailing the Saronic Gulf from Athens with a local travel planner: Aegina, Poros, Hydra, Spetses, Epidaurus and Nafplio, a 7-day route and the best months to go.
 keyword: sailing the saronic gulf
 ---
 
@@ -113,7 +113,7 @@ The town also provides a convenient base for excursions to Mycenae, Tiryns and t
 
 ## A suggested 7-day sailing holiday in the Saronic Gulf
 
-*Starting from Athens · Aegina, Poros, Hydra, Spetses and Epidaurus* A local planner can choose the right boat and harbours for your excursions ashore, and a hotel in Athens or Nafplio before or after.
+*Starting from Athens · Aegina, Poros, Hydra, Spetses and Epidaurus* A local travel planner can choose the right boat and harbours for your excursions ashore, and a hotel in Athens or Nafplio before or after.
 
 - **Day 1: Athens to Aegina.** Board your yacht and sail towards Aegina. Explore the harbour and enjoy dinner overlooking the sea.
 - **Day 2: Aegina.** Visit the Temple of Aphaia with a private archaeological guide, followed by a pistachio tasting and lunch in Perdika.

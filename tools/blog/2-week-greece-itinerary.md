@@ -1,7 +1,7 @@
 ---
 title: 2 week Greece itinerary: Athens, the mainland and the islands
 meta_title: 2 Week Greece Itinerary: Athens, Mainland and Islands
-description: A 2 week Greece itinerary from our Greek planner: Athens, Delphi, Meteora, Naxos and Santorini in 14 days, plus an islands-and-Crete version.
+description: A 2 week Greece itinerary from our Greek travel planner: Athens, Delphi, Meteora, Naxos and Santorini in 14 days, plus an islands-and-Crete version.
 keyword: 2 week greece itinerary
 ---
 

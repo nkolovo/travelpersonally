@@ -9,7 +9,7 @@ What to buy in Dubrovnik is a question with some very old answers. Dubrovnik is 
 
 For travellers looking for something more personal than a conventional souvenir, Dubrovnik is a particularly rewarding place to shop. Its traditional jewellery is beautiful, its regional textiles are distinctive, and the surrounding countryside produces a range of food and wine that reflects the character of southern Croatia.
 
-Our [Croatia specialist](https://travelpersonally.com/croatia/), Robi, recommends looking for locally made objects and regional products rather than buying the same souvenirs that can be found in almost every Mediterranean resort. The difference is considerable: a handmade piece of traditional jewellery or a locally produced delicacy has a story that belongs to this part of Croatia.
+Our [Croatia travel planner](https://travelpersonally.com/croatia/), Robi, recommends looking for locally made objects and regional products rather than buying the same souvenirs that can be found in almost every Mediterranean resort. The difference is considerable: a handmade piece of traditional jewellery or a locally produced delicacy has a story that belongs to this part of Croatia.
 
 ## Dubrovnik's traditional jewellery: the art of filigree
 
@@ -91,7 +91,7 @@ If you have time beyond the city itself, a visit to Konavle offers a different p
 
 A piece of filigree jewellery, a traditional embroidered textile, a bottle of local olive oil or a wine from Pelješac is more than a souvenir. Each offers a small connection to the history and traditions of southern Croatia.
 
-Our Croatia specialist, Robi, recommends giving these local crafts and products a place in your journey. They provide an opportunity to meet the cultural side of Dubrovnik beyond its famous walls and to discover the skills that have been passed down through generations.
+Our Croatia travel planner, Robi, recommends giving these local crafts and products a place in your journey. They provide an opportunity to meet the cultural side of Dubrovnik beyond its famous walls and to discover the skills that have been passed down through generations.
 
 At Travel Personally, we believe that travel is at its most rewarding when it creates a connection with the places we visit. Sometimes that connection comes from a historic monument or a memorable meal. Sometimes it comes from a small handmade object that you take home and keep for years.
 

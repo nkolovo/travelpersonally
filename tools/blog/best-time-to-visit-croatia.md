@@ -7,7 +7,7 @@ keyword: best time to visit croatia
 
 The best time to visit Croatia, for most travellers, is May, June or September. The sea is warm enough to swim, the catamarans to the islands are running, and the coast is calmer than in July and August, when Dubrovnik and Hvar fill up and the heat rises. But "best" depends on what you want. Sailing, hiking, a city break and a beach week each have a different answer.
 
-Croatia has two seasons, really: the summer, when the whole of Europe seems to be on the coast, and the rest of the year, when Croatia gets its country back and is visibly relieved. Below, our Croatia planner, Robi, goes through the year month by month.
+Croatia has two seasons, really: the summer, when the whole of Europe seems to be on the coast, and the rest of the year, when Croatia gets its country back and is visibly relieved. Below, our Croatia travel planner, Robi, goes through the year month by month.
 
 ## Best time to visit Croatia at a glance
 

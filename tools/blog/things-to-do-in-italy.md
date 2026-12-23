@@ -109,4 +109,4 @@ Local guides can arrange attraction tickets and choose suitable visiting times. 
 
 The best Italian holiday is not the one with the most stops. It is the one that leaves enough time to enjoy them. Most first visits combine two or three regions, and our [2 week Italy itinerary](../2-week-italy-itinerary/) shows how to fit the classics together.
 
-Not sure where to start? [Tell our Italy planner what you'd love to do in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for a trip built around it. The first conversation is free and there's no commitment.
+Not sure where to start? [Tell our Italy travel planner what you'd love to do in Italy](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for a trip built around it. The first conversation is free and there's no commitment.

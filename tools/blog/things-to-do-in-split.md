@@ -1,13 +1,13 @@
 ---
 title: Things to do in Split: 12 best, plus day trips
 meta_title: Things to Do in Split, Croatia: 12 Best, Plus Day Trips
-description: The best things to do in Split from our local Croatia planner: Diocletian's Palace, Marjan, the beaches and markets, plus day trips to Trogir, Krka and the islands.
+description: The best things to do in Split from our local Croatia travel planner: Diocletian's Palace, Marjan, the beaches and markets, plus day trips to Trogir, Krka and the islands.
 keyword: things to do in split
 ---
 
 The best things to do in Split begin inside a Roman palace and end, more often than not, in the sea. Split is Croatia's second city and the main port for the Dalmatian islands, and it wears its history very casually. The emperor Diocletian built his retirement home here around 300 AD. Seventeen centuries later, people are still living in it, and hanging their washing out of its windows.
 
-Here are the things our Croatia planner, Robi, would do in Split, and the best day trips from it.
+Here are the things our Croatia travel planner, Robi, would do in Split, and the best day trips from it.
 
 ## Top 8 things to do in Split
 

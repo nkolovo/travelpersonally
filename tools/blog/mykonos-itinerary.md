@@ -1,7 +1,7 @@
 ---
 title: Mykonos itinerary: 3 days, plus our Mykonos travel guide
 meta_title: Mykonos Itinerary: 3 Days + a Local's Mykonos Travel Guide
-description: A 3-day Mykonos itinerary from our Greek planner, plus a Mykonos travel guide: where to stay, the best beaches, Delos, getting around and when to go.
+description: A 3-day Mykonos itinerary from our Greek travel planner, plus a Mykonos travel guide: where to stay, the best beaches, Delos, getting around and when to go.
 keyword: mykonos itinerary
 ---
 

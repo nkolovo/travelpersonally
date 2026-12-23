@@ -1,7 +1,7 @@
 ---
-title: Is Athens worth visiting? An honest answer from a Greek planner
+title: Is Athens worth visiting? An honest answer from a Greek travel planner
 meta_title: Is Athens Worth Visiting? An Honest Answer From a Local
-description: Is Athens worth visiting, or should you head straight to the islands? Our Greek planner's honest answer: what's worth it, what isn't, and how many days to spend.
+description: Is Athens worth visiting, or should you head straight to the islands? Our Greek travel planner's honest answer: what's worth it, what isn't, and how many days to spend.
 keyword: is athens worth visiting
 ---
 

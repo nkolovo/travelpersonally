@@ -1,13 +1,13 @@
 ---
 title: 10 day Greece trip: two itineraries, islands or mainland
 meta_title: 10 Day Greece Trip: 2 Itineraries (Islands or Mainland)
-description: Two 10 day Greece itineraries from our Greek planner: Athens plus Naxos and Santorini, or a road trip through Nafplio, Olympia, Delphi and Meteora.
+description: Two 10 day Greece itineraries from our Greek travel planner: Athens plus Naxos and Santorini, or a road trip through Nafplio, Olympia, Delphi and Meteora.
 keyword: 10 day greece trip
 ---
 
 A 10 day Greece trip is long enough to fall for the country properly, but only if you choose one direction and don't try to see everything. Ten days gives you Athens plus either a couple of islands or the mainland at an easy pace. Try to squeeze in both and you'll spend half your holiday on ferries and highways, getting to know Greece mostly through a window.
 
-So below are two complete 10 day Greece itineraries, the two our Greece planner, Christos, builds most often. The first is Athens and two Cycladic islands, for sea, sunsets and slow lunches. The second is a road trip through the mainland's great ancient sites, for history, mountains and very few crowds, in the company of gods who, it must be said, chose their real estate extremely well. Both start and end in Athens.
+So below are two complete 10 day Greece itineraries, the two our Greece travel planner, Christos, builds most often. The first is Athens and two Cycladic islands, for sea, sunsets and slow lunches. The second is a road trip through the mainland's great ancient sites, for history, mountains and very few crowds, in the company of gods who, it must be said, chose their real estate extremely well. Both start and end in Athens.
 
 ## Which 10 day Greece trip is right for you?
 

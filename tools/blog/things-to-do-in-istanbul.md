@@ -1,13 +1,13 @@
 ---
-title: 15 Best Things to Do in Istanbul, From a Local Planner
-meta_title: 15 Best Things to Do in Istanbul, From a Local Planner
+title: 15 Best Things to Do in Istanbul, From a Local Travel Planner
+meta_title: 15 Best Things to Do in Istanbul, From a Local Travel Planner
 description: The best things to do in Istanbul: Hagia Sophia, Topkapi Palace, the Basilica Cistern, a Bosphorus cruise, Balat, Kadıköy, food and day trips.
 keyword: things to do in istanbul
 ---
 
 The best things to do in Istanbul are a mixture of empires, extraordinary architecture and some of the finest eating in the Mediterranean world: Byzantine churches turned into mosques, Ottoman palaces overlooking the Bosphorus, ferries crossing between Europe and Asia, spice markets, rooftop restaurants and little neighbourhood streets where the smell of freshly baked bread competes with the call to prayer. Istanbul is not simply a city to visit. It is a city to experience, preferably with a good appetite and no particular hurry.
 
-Once Constantinople, capital of the Byzantine and later Ottoman Empires, Istanbul has been at the crossroads of Europe and Asia for more than 1,600 years. Its history is visible everywhere, from the great dome of Hagia Sophia to the magnificent courtyards of Topkapi Palace. Yet modern Istanbul is equally fascinating: a sprawling, energetic metropolis of more than fifteen million people, where fashionable cafés, contemporary galleries and lively neighbourhood markets sit alongside monuments that have witnessed the rise and fall of empires. Here's what our Turkey planner recommends for a first visit.
+Once Constantinople, capital of the Byzantine and later Ottoman Empires, Istanbul has been at the crossroads of Europe and Asia for more than 1,600 years. Its history is visible everywhere, from the great dome of Hagia Sophia to the magnificent courtyards of Topkapi Palace. Yet modern Istanbul is equally fascinating: a sprawling, energetic metropolis of more than fifteen million people, where fashionable cafés, contemporary galleries and lively neighbourhood markets sit alongside monuments that have witnessed the rise and fall of empires. Here's what our Turkey travel planner recommends for a first visit.
 
 ## The top 10 things to do in Istanbul
 
@@ -85,6 +85,6 @@ Istanbul has two international airports: Istanbul Airport on the European side a
 
 Istanbul is a city best explored with someone who understands its layers: which monuments need a guide, which neighbourhoods are worth wandering, where to find authentic Turkish food and how to make the most of the time you have.
 
-Our Turkey planner can create a tailor-made itinerary, arrange private guides and transfers, select hotels in the right neighbourhood and make sure you experience both the celebrated landmarks and the less obvious pleasures of the city.
+Our Turkey travel planner can create a tailor-made itinerary, arrange private guides and transfers, select hotels in the right neighbourhood and make sure you experience both the celebrated landmarks and the less obvious pleasures of the city.
 
 Ready for Istanbul? [Tell us a little about your trip](https://travelpersonally.com/turkey/#start) and we'll come back with a few ideas for your days in Istanbul. The first conversation is free and there's no commitment.

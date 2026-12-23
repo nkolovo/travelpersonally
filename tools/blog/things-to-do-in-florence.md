@@ -65,7 +65,7 @@ A food tour or cooking class can introduce you to Tuscan cooking beyond the rest
 
 The Uffizi, Accademia and major Duomo experiences require advance planning. Your private guide can arrange tickets and choose the most suitable available visiting times. A private art historian is particularly valuable at the Uffizi, where a little context transforms a crowded gallery into a coherent story.
 
-Florence is best explored on foot once you have arrived. Your planner can recommend a hotel within easy walking distance of the historic centre and arrange a private transfer from the airport or railway station.
+Florence is best explored on foot once you have arrived. Your travel planner can recommend a hotel within easy walking distance of the historic centre and arrange a private transfer from the airport or railway station.
 
 For countryside excursions, a private driver makes it easy to combine wineries, hill towns and local food experiences without having to coordinate separate transport arrangements.
 
@@ -73,4 +73,4 @@ For countryside excursions, a private driver makes it easy to combine wineries, 
 
 Give Florence at least two full days. Three is better, especially if you want to enjoy the city rather than hurry through its masterpieces. If you're deciding where to stay, see our comparison of [Florence vs Tuscany](../florence-vs-tuscany/), and if you're choosing between cities, our guide to [Rome vs Florence](../rome-vs-florence/).
 
-Ready to start planning? [Tell our Italy planner about your trip to Florence](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from an art historian for the Uffizi to the workshops worth visiting. The first conversation is free and there's no commitment.
+Ready to start planning? [Tell our Italy travel planner about your trip to Florence](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from an art historian for the Uffizi to the workshops worth visiting. The first conversation is free and there's no commitment.

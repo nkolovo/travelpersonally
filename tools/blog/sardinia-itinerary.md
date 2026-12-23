@@ -139,4 +139,4 @@ The best time to visit is generally May, June, September and early October, when
 
 A well-planned Sardinia holiday is about more than choosing a beautiful hotel. It means selecting the right region, arranging convenient transfers, choosing worthwhile excursions and making room for the experiences that reveal the island beyond its beaches. With the right balance, seven days can be a wonderful introduction to one of the Mediterranean's most rewarding destinations.
 
-Ready to plan your trip? [Tell our Italy planner about your Sardinia itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from boat days to wineries. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner about your Sardinia itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from boat days to wineries. The first conversation is free and there's no commitment.

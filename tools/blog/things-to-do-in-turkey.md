@@ -1,13 +1,13 @@
 ---
-title: 15 Best Things to Do in Turkey, From a Local Planner
-meta_title: 15 Best Things to Do in Turkey, From a Local Planner
+title: 15 Best Things to Do in Turkey, From a Local Travel Planner
+meta_title: 15 Best Things to Do in Turkey, From a Local Travel Planner
 description: The best things to do in Turkey: Istanbul, Cappadocia, Ephesus, Pamukkale, Antalya, Gallipoli and Troy, Fethiye, Pergamon and Mount Nemrut.
 keyword: things to do in turkey
 ---
 
 The best things to do in Turkey are an extraordinary mixture of ancient civilizations, spectacular landscapes and some of the most beautiful coastlines in the Mediterranean: Roman cities that once rivalled the great capitals of the ancient world, Byzantine churches carved into volcanic rock, Ottoman palaces, underground cities, turquoise bays, traditional bazaars and mountain villages where life seems to have changed very little in centuries. Add wonderful food, generous hospitality and a history that stretches back thousands of years, and you begin to understand why Turkey is one of the most rewarding countries in the world to explore.
 
-Officially known as Türkiye, the country occupies a fascinating position between Europe and Asia. Its territory has been home to Hittites, Greeks, Romans, Byzantines, Seljuks and Ottomans, each leaving behind an extraordinary architectural and cultural inheritance. From the ancient cities of the Aegean to the mountains of eastern Anatolia, from the Mediterranean beaches to the dramatic landscapes of Cappadocia, every region has its own character. And then there is Istanbul, a city so remarkable that it deserves a holiday of its own. Here's what our Turkey planner recommends for a first visit.
+Officially known as Türkiye, the country occupies a fascinating position between Europe and Asia. Its territory has been home to Hittites, Greeks, Romans, Byzantines, Seljuks and Ottomans, each leaving behind an extraordinary architectural and cultural inheritance. From the ancient cities of the Aegean to the mountains of eastern Anatolia, from the Mediterranean beaches to the dramatic landscapes of Cappadocia, every region has its own character. And then there is Istanbul, a city so remarkable that it deserves a holiday of its own. Here's what our Turkey travel planner recommends for a first visit.
 
 ## The top 10 things to do in Turkey
 

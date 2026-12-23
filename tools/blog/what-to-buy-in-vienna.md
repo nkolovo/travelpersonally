@@ -7,7 +7,7 @@ keyword: what to buy in vienna
 
 For anyone asking what to buy in Vienna, the answer begins with things that are still made by hand. At Travel Personally, we believe that some destinations are particularly suited to discovering beautiful objects and traditional craftsmanship. Vienna is certainly one of them. The Austrian capital has a long association with fine porcelain, crystal, silverware, tailoring and confectionery, and many of its historic businesses continue to operate in the heart of the city.
 
-Our [Austria specialist](https://travelpersonally.com/austria/) Clemens recommends exploring these establishments for a rather more memorable shopping experience than a visit to the usual international boutiques. Whether you are looking for a beautifully made porcelain ornament, fine crystal glasses, a handmade hat or an elegant box of Austrian chocolates, Vienna has plenty of possibilities.
+Our [Austria travel planner](https://travelpersonally.com/austria/) Clemens recommends exploring these establishments for a rather more memorable shopping experience than a visit to the usual international boutiques. Whether you are looking for a beautifully made porcelain ornament, fine crystal glasses, a handmade hat or an elegant box of Austrian chocolates, Vienna has plenty of possibilities.
 
 With Christmas approaching, the city's historic shopping streets and traditional coffee houses provide an especially attractive setting for finding gifts with a little imperial character.
 
@@ -73,6 +73,6 @@ Clemens suggests visiting in the late afternoon during the Christmas season, whe
 
 Vienna offers an exceptional selection of traditional gifts. Hand-painted porcelain, fine crystal, handmade hats, silverware and beautifully packaged confectionery all reflect the city's long association with craftsmanship and elegance.
 
-At Travel Personally, we believe that exploring these establishments is a wonderful way to discover the city's cultural identity. Our Austria specialist Clemens recommends them as places where visitors can find something genuinely special — and perhaps take home a little of Vienna's imperial charm for Christmas.
+At Travel Personally, we believe that exploring these establishments is a wonderful way to discover the city's cultural identity. Our Austria travel planner Clemens recommends them as places where visitors can find something genuinely special — and perhaps take home a little of Vienna's imperial charm for Christmas.
 
 Ready for Vienna? [Tell Clemens a little about your trip](https://travelpersonally.com/austria/#start) and you'll get back a few ideas for your days in the city. The first conversation is free and there's no commitment.

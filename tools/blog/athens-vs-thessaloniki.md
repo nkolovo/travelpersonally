@@ -1,7 +1,7 @@
 ---
 title: Athens vs Thessaloniki: which Greek city should you visit?
 meta_title: Athens vs Thessaloniki: Which Greek City Is Right for You?
-description: Athens vs Thessaloniki compared by our Greek planner: ancient sights, food, nightlife, size, day trips and cost, plus how to see both cities on one trip.
+description: Athens vs Thessaloniki compared by our Greek travel planner: ancient sights, food, nightlife, size, day trips and cost, plus how to see both cities on one trip.
 keyword: athens vs thessaloniki
 ---
 

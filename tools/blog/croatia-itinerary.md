@@ -1,13 +1,13 @@
 ---
 title: Croatia itinerary: one week from Split to Dubrovnik, plus 10 days
 meta_title: Croatia Itinerary: 1 Week Split to Dubrovnik, Plus 10 Days
-description: A Croatia itinerary for a first trip from our local planner: a week from Split to Dubrovnik with a Hvar boat day, plus 10 days with 3 nights on Hvar.
+description: A Croatia itinerary for a first trip from our local travel planner: a week from Split to Dubrovnik with a Hvar boat day, plus 10 days with 3 nights on Hvar.
 keyword: croatia itinerary
 ---
 
 This Croatia itinerary is built around one week, which is the right length for a first trip if you stay on the coast. It gives you three nights in Split and three in Dubrovnik, with a boat day out to Hvar and the Pakleni islands in between, so you unpack twice and never double back. Below that is a 10-day version that adds three nights on Hvar itself, for anyone who wants to wake up on an island.
 
-Croatia looks small on the map, and then you notice the thousand islands, the mountains standing right behind the coast and the ferry timetable. A good route keeps the travel short and the swimming long, and gives every base at least three nights, so you live in a place instead of passing through it. Our Croatia planner, Robi, was born in Dubrovnik and plans these trips every season, so this is the order Robi would do it in.
+Croatia looks small on the map, and then you notice the thousand islands, the mountains standing right behind the coast and the ferry timetable. A good route keeps the travel short and the swimming long, and gives every base at least three nights, so you live in a place instead of passing through it. Our Croatia travel planner, Robi, was born in Dubrovnik and plans these trips every season, so this is the order Robi would do it in.
 
 ## Croatia itinerary at a glance
 
@@ -77,7 +77,7 @@ Waterfalls on your list? Swap Split for three nights in Zadar, with a day at the
 - **A car** is useful inland and for Plitvice, but you won't want one in Split's or Dubrovnik's old towns.
 - **A private driver** for the coast road is the easiest way between Split and Dubrovnik, with time to stop for lunch.
 
-Your planner books the seats and the transfers so every boat meets a car, and if the bora cancels a crossing or the cruise ships crowd Dubrovnik, someone local moves your day.
+Your travel planner books the seats and the transfers so every boat meets a car, and if the bora cancels a crossing or the cruise ships crowd Dubrovnik, someone local moves your day.
 
 Our Croatia island hopping guide explains the boats in more detail.
 

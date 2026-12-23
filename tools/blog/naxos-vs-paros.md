@@ -1,7 +1,7 @@
 ---
 title: Naxos vs Paros: which Greek island should you choose?
 meta_title: Naxos vs Paros: Which Greek Island Is for You?
-description: Naxos vs Paros, compared by our Greek planner: beaches, villages, food, nightlife, how many days you need, and which island suits couples and families.
+description: Naxos vs Paros, compared by our Greek travel planner: beaches, villages, food, nightlife, how many days you need, and which island suits couples and families.
 keyword: naxos vs paros
 ---
 

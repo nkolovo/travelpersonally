@@ -55,10 +55,10 @@ Tuscany is a region of dispersed villages, wineries and countryside attractions.
 
 A practical arrangement is to take the train to Florence or another convenient town, then use private transfers to reach your countryside accommodation. A private driver for sightseeing days makes it possible to combine hill towns, wineries, thermal baths and local restaurants at a comfortable pace.
 
-Your planner can recommend an *agriturismo* or countryside hotel in the right location, arrange winery appointments and build each day around your interests.
+Your travel planner can recommend an *agriturismo* or countryside hotel in the right location, arrange winery appointments and build each day around your interests.
 
 ## Planning your Tuscany trip
 
 Tuscany is not improved by trying to see everything in one go. Pick a few places, leave room for a long lunch and let the landscape do its work. Still deciding where to stay? Read our guide to [Florence vs Tuscany](../florence-vs-tuscany/), and for a route that includes the countryside, our [10 day Italy itinerary](../10-day-italy-itinerary/).
 
-Ready to start planning? [Tell our Italy planner about your trip to Tuscany](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from farm stays to wineries. The first conversation is free and there's no commitment.
+Ready to start planning? [Tell our Italy travel planner about your trip to Tuscany](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from farm stays to wineries. The first conversation is free and there's no commitment.

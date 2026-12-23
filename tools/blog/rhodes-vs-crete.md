@@ -1,7 +1,7 @@
 ---
 title: Rhodes vs Crete: knights and castles, or Minoans and mountains?
 meta_title: Rhodes vs Crete: Which Greek Island Should You Choose?
-description: Rhodes vs Crete compared by our Greek planner: history, beaches, towns, food, size, weather and island hopping, with our verdict on which island suits whom.
+description: Rhodes vs Crete compared by our Greek travel planner: history, beaches, towns, food, size, weather and island hopping, with our verdict on which island suits whom.
 keyword: rhodes vs crete
 ---
 

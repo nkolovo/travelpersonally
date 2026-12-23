@@ -1,7 +1,7 @@
 ---
 title: Sailing the Cyclades: the iconic Greek islands, ancient civilisations and the magic of the Aegean
 meta_title: Sailing the Cyclades: Islands, Routes and the Meltemi
-description: Sailing the Cyclades with a local planner: Mykonos and Delos, Syros, Paros, Naxos, the Small Cyclades, Milos and Santorini, a 10-day route and the meltemi.
+description: Sailing the Cyclades with a local travel planner: Mykonos and Delos, Syros, Paros, Naxos, the Small Cyclades, Milos and Santorini, a 10-day route and the meltemi.
 keyword: sailing the cyclades
 ---
 
@@ -31,7 +31,7 @@ It is important to remember that the Cyclades are more demanding to sail than so
 
 ### Mykonos: cosmopolitan Greece and the ancient world
 
-Mykonos is perhaps the most internationally famous of the Greek islands. Its reputation for nightlife, fashionable beach clubs and sophisticated restaurants is well deserved, but there is considerably more to discover. A local planner can add an archaeological visit to Delos, a private food excursion on Naxos or a winery experience on Santorini.
+Mykonos is perhaps the most internationally famous of the Greek islands. Its reputation for nightlife, fashionable beach clubs and sophisticated restaurants is well deserved, but there is considerably more to discover. A local travel planner can add an archaeological visit to Delos, a private food excursion on Naxos or a winery experience on Santorini.
 
 The old town, with its narrow whitewashed streets, colourful balconies and famous windmills, is one of the most attractive in the Cyclades. Little Venice, where historic houses stand directly above the water, is particularly beautiful at sunset.
 
@@ -127,7 +127,7 @@ For sailors, a sunset excursion around the caldera, with views of the volcanic i
 
 ## A suggested 10-day sailing holiday in the Cyclades
 
-*Starting from Lavrio or Paros · Kea, Syros, Mykonos, Naxos, the Small Cyclades and Santorini* A specialist local planner can match the sailing distances to your experience and find the right hotel for the nights before or after.
+*Starting from Lavrio or Paros · Kea, Syros, Mykonos, Naxos, the Small Cyclades and Santorini* A local travel planner can match the sailing distances to your experience and find the right hotel for the nights before or after.
 
 The Cyclades offer many possible sailing routes. This is one suggested longer journey, designed to include both the famous islands and some quieter destinations. The route and order should be adapted to the prevailing winds and the crew's experience.
 

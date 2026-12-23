@@ -1,7 +1,7 @@
 ---
 title: Çeşme itinerary: 3 days in Çeşme, plus day trips
 meta_title: Çeşme Itinerary: 3 Days With Alaçatı, Beaches and Urla
-description: A Çeşme itinerary from our Turkey planner: 3 days with the castle, Alaçatı, Ilıca Beach, ancient Erythrai and the vineyards of Urla.
+description: A Çeşme itinerary from our Turkey travel planner: 3 days with the castle, Alaçatı, Ilıca Beach, ancient Erythrai and the vineyards of Urla.
 keyword: cesme itinerary
 ---
 

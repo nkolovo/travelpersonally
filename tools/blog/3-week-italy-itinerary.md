@@ -60,7 +60,7 @@ On the third day, take a boat to **Murano** for its famous glassmakers and conti
 
 ## Days 4 and 5: Lake Como
 
-Take the train from Venice via Milan to **Varenna**, on the eastern shore of **Lake Como**. The journey takes approximately three and a half hours, depending on the connection. Your planner can arrange a private transfer from the railway station to your hotel, making the arrival straightforward.
+Take the train from Venice via Milan to **Varenna**, on the eastern shore of **Lake Como**. The journey takes approximately three and a half hours, depending on the connection. Your travel planner can arrange a private transfer from the railway station to your hotel, making the arrival straightforward.
 
 Varenna is an excellent base. It is attractive, relatively compact and conveniently positioned for the lake's ferry network.
 
@@ -90,7 +90,7 @@ Visit **Siena**, with its extraordinary Piazza del Campo, and the hill towns of 
 
 Dedicate another day to **Montalcino** and its Brunello wineries. A private driver can take you between villages and arrange visits to family-run estates, where you can taste the wines and learn about the production process without having to worry about the journey afterwards.
 
-Your planner can organise the countryside excursions around your interests, whether you prefer wine, food, architecture, small villages or simply time to enjoy the landscape.
+Your travel planner can organise the countryside excursions around your interests, whether you prefer wine, food, architecture, small villages or simply time to enjoy the landscape.
 
 **We can arrange this:** a private boat on Lake Como and across the Venice lagoon, art and archaeological guides in Florence and Rome with the tickets arranged, a driver for the Tuscan wineries, and a volcano guide for Mount Etna.
 
@@ -157,8 +157,8 @@ This version offers more countryside, food and quiet, and can be particularly at
 
 A three-week itinerary has a lot of moving parts: trains, ferries, a flight to Sicily, private transfers and hotels in several destinations. This is where a local travel planner makes a real difference.
 
-Your planner can recommend hotels in the right locations, arrange the train journeys between cities, coordinate private transfers from airports and railway stations, and organise private drivers for the Tuscan countryside and other excursions. Local guides can arrange attraction tickets and select the best available times, while experiences such as winery visits, cooking classes and private boat trips can be built into the route.
+Your travel planner can recommend hotels in the right locations, arrange the train journeys between cities, coordinate private transfers from airports and railway stations, and organise private drivers for the Tuscan countryside and other excursions. Local guides can arrange attraction tickets and select the best available times, while experiences such as winery visits, cooking classes and private boat trips can be built into the route.
 
 The longer the trip, the more valuable it is to have someone coordinating the details and available to help if plans change. If you have a little less time, our [2 week Italy itinerary](../2-week-italy-itinerary/) covers the classic route from Venice to the Amalfi Coast.
 
-Ready to plan the big one? [Tell our Italy planner about your three weeks in Italy](https://travelpersonally.com/italy/#start) and you can begin shaping a route around your interests, preferred pace and budget. The first conversation is free, and there is no commitment.
+Ready to plan the big one? [Tell our Italy travel planner about your three weeks in Italy](https://travelpersonally.com/italy/#start) and you can begin shaping a route around your interests, preferred pace and budget. The first conversation is free, and there is no commitment.

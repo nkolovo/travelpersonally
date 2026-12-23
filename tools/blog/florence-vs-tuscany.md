@@ -61,16 +61,16 @@ If you are arriving from Rome or another major city, take the train to Florence.
 
 When you are ready to leave Florence, a private transfer can take you to your countryside accommodation. A driver for sightseeing days makes it easy to combine hill towns, wineries and rural restaurants.
 
-At the end of your stay, your planner can arrange a transfer to the appropriate railway station for your onward journey.
+At the end of your stay, your travel planner can arrange a transfer to the appropriate railway station for your onward journey.
 
 ## Where should you stay?
 
 Choose Florence if you want museums, restaurants and a lively historic centre. Choose the countryside if you want a pool, views, wine and a more relaxed pace.
 
-If you have the time, the combination is clearly the better choice. Your planner can help select the right hotel in Florence and a countryside property in a convenient location, then coordinate the transfers, winery visits and private sightseeing excursions.
+If you have the time, the combination is clearly the better choice. Your travel planner can help select the right hotel in Florence and a countryside property in a convenient location, then coordinate the transfers, winery visits and private sightseeing excursions.
 
 ## Florence vs Tuscany: our verdict
 
 The two experiences complement one another beautifully. Florence provides the art and architecture; Tuscany provides the space to slow down and enjoy the landscape. For ideas, see our [things to do in Florence](../things-to-do-in-florence/) and [things to do in Tuscany](../things-to-do-in-tuscany/), and if Florence is one of several cities on your list, our guide to [Rome vs Florence](../rome-vs-florence/).
 
-Still deciding between Florence and Tuscany? [Tell our Italy planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from the best farm stays to how to split your nights. The first conversation is free and there's no commitment.
+Still deciding between Florence and Tuscany? [Tell our Italy travel planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from the best farm stays to how to split your nights. The first conversation is free and there's no commitment.

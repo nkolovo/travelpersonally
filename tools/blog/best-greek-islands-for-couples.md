@@ -1,7 +1,7 @@
 ---
 title: Best Greek islands for couples: 7 romantic islands and who they suit
 meta_title: Best Greek Islands for Couples: 7 Romantic Islands
-description: The best Greek islands for couples, chosen by our Greek planner: Santorini, Milos, Folegandros, Naxos, Paros, Crete and Hydra, and which suits you best.
+description: The best Greek islands for couples, chosen by our Greek travel planner: Santorini, Milos, Folegandros, Naxos, Paros, Crete and Hydra, and which suits you best.
 keyword: best greek islands for couples
 ---
 
