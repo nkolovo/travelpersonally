@@ -49,7 +49,7 @@ One of Milan's oldest and most important churches, **Sant'Ambrogio** offers a fa
 
 ### 9. Explore the fashion district
 
-The **Quadrilatero della Moda** is the centre of Milan's luxury fashion world. Even if shopping is not on your agenda, the elegant streets and window displays are worth seeing.
+The **Quadrilatero della Moda** is the centre of Milan's luxury fashion world. Even if shopping is not on your agenda, the elegant streets and window displays are worth seeing. For historic pastry shops and stationers, see what to buy in Milan.
 
 ### 10. Visit the Cimitero Monumentale
 

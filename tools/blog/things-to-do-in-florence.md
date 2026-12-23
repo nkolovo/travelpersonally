@@ -57,7 +57,7 @@ The neighbourhood across the river is known for its artisan workshops, small gal
 
 ## Where locals go
 
-Visit the **Sant'Ambrogio market** for produce and local food, or try a *lampredotto* sandwich from a traditional street-food stall. Spend time in the **Oltrarno**, where craftsmen continue to work in leather, paper, wood and other traditional materials.
+Visit the **Sant'Ambrogio market** for produce and local food, or try a *lampredotto* sandwich from a traditional street-food stall. Spend time in the **Oltrarno**, where craftsmen continue to work in leather, paper, wood and other traditional materials. For the workshops and historic shops we like best, see what to buy in Florence.
 
 A food tour or cooking class can introduce you to Tuscan cooking beyond the restaurant menu. If you have another day, consider an excursion to Chianti, Siena or San Gimignano. See our guide to the [things to do in Tuscany](../things-to-do-in-tuscany/) for more.
 
