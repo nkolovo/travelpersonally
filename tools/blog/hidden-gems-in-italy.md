@@ -215,4 +215,4 @@ In this corner of the northeast, you will find imperial history, Renaissance art
 
 Most importantly, you will discover places where the experience is less about following the crowds and more about finding your own rhythm. A quiet piazza, a conversation with a local wine producer, a long lunch beside a canal or an unexpected view from a medieval tower can become the memories that stay with you longest. You have seen the must-see Italy. Now take another look.
 
-Ready to plan your trip? [Tell our Italy planner which corners of Italy you'd like to discover](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from Ravenna to Trieste. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner which corners of Italy you'd like to discover](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from Ravenna to Trieste. The first conversation is free and there's no commitment.

@@ -1,7 +1,7 @@
 ---
 title: Crete vs Santorini: which Greek island is right for you?
 meta_title: Crete vs Santorini: Which Greek Island Should You Choose?
-description: Crete vs Santorini compared by our Greek planner: size, beaches, views, food, history, crowds and how many days you need, plus how to visit both in one trip.
+description: Crete vs Santorini compared by our Greek travel planner: size, beaches, views, food, history, crowds and how many days you need, plus how to visit both in one trip.
 keyword: crete vs santorini
 ---
 

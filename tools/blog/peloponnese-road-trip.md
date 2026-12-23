@@ -1,13 +1,13 @@
 ---
 title: Peloponnese road trip: 9 days of castles, coves and the wild Mani
 meta_title: Peloponnese Road Trip: A 9-Day Itinerary From Athens
-description: A 9-day Peloponnese road trip from our Greek planner: Nafplio, Mycenae, Monemvasia, the Mani, Kardamyli, Voidokilia and Olympia, with drive times and tips.
+description: A 9-day Peloponnese road trip from our Greek travel planner: Nafplio, Mycenae, Monemvasia, the Mani, Kardamyli, Voidokilia and Olympia, with drive times and tips.
 keyword: peloponnese road trip
 ---
 
 A Peloponnese road trip is the trip we'd give anyone who says they've "done Greece". The Peloponnese is the big peninsula south-west of Athens, technically an island since someone cut the Corinth Canal through it, and it holds more of Greek history per square kilometre than anywhere else in the country: Mycenae, Epidaurus, Olympia, Byzantine Mystras, Venetian Nafplio. It also has some of the emptiest beaches in Greece, and the Mani, a stony peninsula of tower houses whose residents spent several centuries feuding with each other with real enthusiasm.
 
-This is the nine-day loop our Greece planner, Christos, builds most often. It starts and ends in Athens and runs anticlockwise: Nafplio, Monemvasia, the Mani, Kardamyli, the Messinian coast and Olympia. No drive is longer than about four hours, and most are much shorter.
+This is the nine-day loop our Greece travel planner, Christos, builds most often. It starts and ends in Athens and runs anticlockwise: Nafplio, Monemvasia, the Mani, Kardamyli, the Messinian coast and Olympia. No drive is longer than about four hours, and most are much shorter.
 
 ## Peloponnese road trip at a glance
 

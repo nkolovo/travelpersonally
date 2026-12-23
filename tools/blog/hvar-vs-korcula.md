@@ -1,7 +1,7 @@
 ---
 title: Hvar vs Korčula: which Croatian island to choose
 meta_title: Hvar vs Korčula: Which Croatian Island Is Right for You?
-description: Hvar vs Korčula compared by our local Croatia planner: towns, beaches, nightlife, wine, crowds and getting there, with our verdict and how to see both.
+description: Hvar vs Korčula compared by our local Croatia travel planner: towns, beaches, nightlife, wine, crowds and getting there, with our verdict and how to see both.
 keyword: hvar vs korcula
 ---
 

@@ -1,13 +1,13 @@
 ---
 title: What to Buy in Istanbul: Unique Christmas Gifts and Traditional Treasures
 meta_title: What to Buy in Istanbul: Gifts and Historic Shops
-description: What to buy in Istanbul, from lokum at Hacı Bekir and fresh Turkish coffee to old books, ceramics and Christmas gifts, with tips from our Turkey planner.
+description: What to buy in Istanbul, from lokum at Hacı Bekir and fresh Turkish coffee to old books, ceramics and Christmas gifts, with tips from our Turkey travel planner.
 keyword: what to buy in istanbul
 ---
 
 If you are wondering what to buy in Istanbul, start with the shops that have been there longest. At Travel Personally, we believe that some of the best discoveries in a city are made when you step away from the familiar shopping streets and follow the recommendations of someone who knows the place well. Istanbul is particularly rewarding in this respect. Behind its grand bazaars and fashionable shopping avenues lies a wonderful collection of traditional businesses, some of which have been serving the city for generations.
 
-Our [Turkey specialist](https://travelpersonally.com/turkey/) Koray suggests exploring a few of these establishments for a rather different kind of shopping experience. Whether you are searching for something to put under the Christmas tree, a delicious present to take home or simply a souvenir with a little more character than the usual tourist trinket, these shops offer a fascinating introduction to Istanbul's commercial and cultural traditions.
+Our [Turkey travel planner](https://travelpersonally.com/turkey/) Koray suggests exploring a few of these establishments for a rather different kind of shopping experience. Whether you are searching for something to put under the Christmas tree, a delicious present to take home or simply a souvenir with a little more character than the usual tourist trinket, these shops offer a fascinating introduction to Istanbul's commercial and cultural traditions.
 
 ## A Taste of Old Istanbul: Hacı Bekir
 
@@ -51,6 +51,6 @@ Koray recommends allowing time to wander rather than rushing from one shop to an
 
 Istanbul offers an extraordinary variety of gifts, from traditional sweets and coffee to old books, ceramics and handcrafted objects. The best purchases are often the simplest: a box of lokum, a packet of freshly roasted coffee or a book discovered in a market that has served generations of readers.
 
-At Travel Personally, we think these are precisely the kinds of experiences that make a city memorable. Our Turkey specialist Koray recommends looking beyond the obvious tourist shops and discovering the businesses that preserve Istanbul's traditions. You may arrive looking for a Christmas present, but leave with a much richer impression of the city.
+At Travel Personally, we think these are precisely the kinds of experiences that make a city memorable. Our Turkey travel planner Koray recommends looking beyond the obvious tourist shops and discovering the businesses that preserve Istanbul's traditions. You may arrive looking for a Christmas present, but leave with a much richer impression of the city.
 
 Ready for Istanbul? [Tell Koray what you'd love to see and bring home](https://travelpersonally.com/turkey/#start) and you'll get back a few ideas for your days in the city. The first conversation is free and there's no commitment.

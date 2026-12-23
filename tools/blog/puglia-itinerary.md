@@ -71,7 +71,7 @@ A good arrangement is one night in Bari, two nights in the Itria Valley and thre
 
 The masseria experience is particularly worthwhile. These historic farm estates offer a connection with the agricultural traditions of the region, often with excellent local food and wine.
 
-Your planner can recommend accommodation based on location, character and the kind of holiday you want.
+Your travel planner can recommend accommodation based on location, character and the kind of holiday you want.
 
 ## Getting around Puglia
 
@@ -79,10 +79,10 @@ Regional trains are useful between larger towns, particularly Bari, Monopoli, Os
 
 The most efficient approach is to combine train journeys where they make sense with private transfers between hotels and stations. A private driver for sightseeing days makes it possible to explore the villages, olive oil producers and wineries at a comfortable pace.
 
-Your planner can arrange the route in one direction, arriving in Bari and departing from Brindisi, select well-located accommodation and coordinate local guides, food experiences and transfers.
+Your travel planner can arrange the route in one direction, arriving in Bari and departing from Brindisi, select well-located accommodation and coordinate local guides, food experiences and transfers.
 
 ## Planning your Puglia trip
 
 Puglia is best enjoyed without rushing. Give yourself time for a long lunch, a walk through a whitewashed village and perhaps an extra glass of Primitivo. The region has a way of persuading you to stay longer. If you want to add Puglia to a longer trip, see the second route in our [3 week Italy itinerary](../3-week-italy-itinerary/).
 
-Ready to plan your trip? [Tell our Italy planner about your Puglia itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from masserie to boat trips. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner about your Puglia itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from masserie to boat trips. The first conversation is free and there's no commitment.

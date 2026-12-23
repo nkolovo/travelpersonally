@@ -1,7 +1,7 @@
 ---
 title: Plitvice vs Krka: which Croatian waterfalls to visit
 meta_title: Plitvice vs Krka: Which Croatian Waterfalls Should You Visit?
-description: Plitvice vs Krka compared by our local Croatia planner: the waterfalls, walking, crowds, getting there and the best time to go, with our verdict.
+description: Plitvice vs Krka compared by our local Croatia travel planner: the waterfalls, walking, crowds, getting there and the best time to go, with our verdict.
 keyword: plitvice vs krka
 ---
 

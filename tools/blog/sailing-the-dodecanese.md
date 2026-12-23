@@ -1,7 +1,7 @@
 ---
 title: Sailing the Dodecanese: medieval castles, timeless harbours and the warm waters of the south-east Aegean
 meta_title: Sailing the Dodecanese: Rhodes, Symi, Patmos and Beyond
-description: Sailing the Dodecanese with a local planner: Rhodes, Symi, Kos, Kalymnos, Leros, Patmos, Nisyros and the small islands, a 10-day route and when to go.
+description: Sailing the Dodecanese with a local travel planner: Rhodes, Symi, Kos, Kalymnos, Leros, Patmos, Nisyros and the small islands, a 10-day route and when to go.
 keyword: sailing the dodecanese
 ---
 
@@ -31,7 +31,7 @@ The sailing conditions vary considerably across the archipelago. Summer winds ar
 
 ### Rhodes: medieval grandeur and ancient civilisation
 
-Rhodes is the largest and most internationally known island of the Dodecanese, and a wonderful place to begin or end a sailing holiday. A local planner can arrange specialist guides for the medieval city of Rhodes, the sponge-diving tradition of Kalymnos or the volcano on Nisyros.
+Rhodes is the largest and most internationally known island of the Dodecanese, and a wonderful place to begin or end a sailing holiday. A local travel planner can arrange specialist guides for the medieval city of Rhodes, the sponge-diving tradition of Kalymnos or the volcano on Nisyros.
 
 Its medieval old town is one of the best-preserved fortified towns in Europe and a UNESCO World Heritage Site. Walking through its cobbled streets is like stepping back into the age of the Knights of St John. The Palace of the Grand Master, the Street of the Knights and the imposing medieval fortifications are among its principal attractions.
 
@@ -129,7 +129,7 @@ These are the islands where a yacht becomes especially valuable. You can spend t
 
 ## A suggested 10-day sailing holiday in the Dodecanese
 
-*Starting from Rhodes or Kos · Rhodes, Symi, Tilos, Nisyros, Kos, Kalymnos, Leros and Patmos* A local planner can recommend the right starting point and boat, with a hotel inside the walls of Rhodes for the night before.
+*Starting from Rhodes or Kos · Rhodes, Symi, Tilos, Nisyros, Kos, Kalymnos, Leros and Patmos* A local travel planner can recommend the right starting point and boat, with a hotel inside the walls of Rhodes for the night before.
 
 The Dodecanese are spread over a considerable area, so a ten-day itinerary requires careful planning. The following route is an ambitious option, with the exact passages and overnight stops determined by weather, sailing experience and the yacht's capabilities.
 

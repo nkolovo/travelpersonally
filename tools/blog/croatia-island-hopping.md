@@ -1,11 +1,11 @@
 ---
 title: Croatia island hopping: routes, boats and a 7-day itinerary
 meta_title: Croatia Island Hopping: Routes, Boats & a 7-Day Itinerary
-description: Croatia island hopping explained by our local planner, a licensed skipper: which islands, catamarans vs private boats, the wind, and a 7-day route from Split.
+description: Croatia island hopping explained by our local travel planner, a licensed skipper: which islands, catamarans vs private boats, the wind, and a 7-day route from Split.
 keyword: croatia island hopping
 ---
 
-Croatia island hopping is one of the great pleasures of the Mediterranean. The Dalmatian islands sit close together, a short hop from each other and from the coast, so you can wake up on one, swim off a second at lunchtime and have dinner on a third. Our Croatia planner, Robi, is a licensed skipper who grew up on these waters, so this guide comes with opinions about boats.
+Croatia island hopping is one of the great pleasures of the Mediterranean. The Dalmatian islands sit close together, a short hop from each other and from the coast, so you can wake up on one, swim off a second at lunchtime and have dinner on a third. Our Croatia travel planner, Robi, is a licensed skipper who grew up on these waters, so this guide comes with opinions about boats.
 
 The catch is that the boats run to timetables, the timetables change with the seasons, and the wind has its own plans. Here's how to island hop in Croatia without spending your holiday at a ticket window.
 

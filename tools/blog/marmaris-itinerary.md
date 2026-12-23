@@ -1,7 +1,7 @@
 ---
 title: Marmaris itinerary: 3 days in Marmaris, plus day trips
 meta_title: Marmaris Itinerary: 3 Days, Boat Trips and Dalyan
-description: A Marmaris itinerary from our Turkey planner: 3 days with the castle and old town, a boat day around the bays, and a day trip to Dalyan and Kaunos.
+description: A Marmaris itinerary from our Turkey travel planner: 3 days with the castle and old town, a boat day around the bays, and a day trip to Dalyan and Kaunos.
 keyword: marmaris itinerary
 ---
 

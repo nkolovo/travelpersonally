@@ -1,7 +1,7 @@
 ---
 title: Split vs Dubrovnik: which Croatian city to choose
 meta_title: Split vs Dubrovnik: Which Croatian City Should You Choose?
-description: Split vs Dubrovnik compared by a local planner: the old towns, beaches, crowds, food, day trips and islands, with our verdict and how to see both.
+description: Split vs Dubrovnik compared by a local travel planner: the old towns, beaches, crowds, food, day trips and islands, with our verdict and how to see both.
 keyword: split vs dubrovnik
 ---
 

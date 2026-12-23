@@ -1,11 +1,11 @@
 ---
 title: Croatia vs Greece: which is better for your trip?
 meta_title: Croatia vs Greece: Which Is Better for Your Trip?
-description: Croatia vs Greece compared by our local planners: islands, beaches, history, food, crowds, getting around and the best time to go, with our verdict.
+description: Croatia vs Greece compared by our local travel planners: islands, beaches, history, food, crowds, getting around and the best time to go, with our verdict.
 keyword: croatia vs greece
 ---
 
-Croatia vs Greece is a question we're well placed to answer, because we plan trips to both. Our Croatia planner, Robi, was born in Dubrovnik, and our Greece planner, Christos, has family roots below Mount Olympus. Both countries have warm seas, hundreds of islands, ancient towns and long lunches by the water. But they're very different trips, and the right one depends on what you want from yours.
+Croatia vs Greece is a question we're well placed to answer, because we plan trips to both. Our Croatia travel planner, Robi, was born in Dubrovnik, and our Greece travel planner, Christos, has family roots below Mount Olympus. Both countries have warm seas, hundreds of islands, ancient towns and long lunches by the water. But they're very different trips, and the right one depends on what you want from yours.
 
 The short answer: choose Croatia for a compact coast, sailing, green islands and medieval towns; choose Greece for ancient history, sandy beaches, whitewashed islands and a longer season.
 
@@ -37,13 +37,13 @@ Best for ancient sites, sandy beaches, island hopping and a longer season.
 
 ## Food and wine
 
-Both are excellent. **Greece** has tavernas, mezze, grilled fish and island cheeses. **Croatia** has seafood, black risotto, peka, Istrian truffles and Ston oysters. Both make wine worth discovering: Assyrtiko in Greece, Plavac Mali and Pošip in Croatia. Either planner can take you to a family cellar on Pelješac or a village taverna on Naxos.
+Both are excellent. **Greece** has tavernas, mezze, grilled fish and island cheeses. **Croatia** has seafood, black risotto, peka, Istrian truffles and Ston oysters. Both make wine worth discovering: Assyrtiko in Greece, Plavac Mali and Pošip in Croatia. Either travel planner can take you to a family cellar on Pelješac or a village taverna on Naxos.
 
 **We can arrange this:** a sailing week with a skipper in Croatia, or island hopping with private transfers in Greece, and family-run wineries in both.
 
 ## Getting around
 
-**Croatia** is compact. You can drive the coast from Split to Dubrovnik in a few hours, and the islands are short boat rides away. **Greece** is bigger, and island hopping means longer ferries and sometimes flights. You see more variety, but you spend more time getting there. In both countries, a local planner a message away matters most on the day the wind changes the ferries.
+**Croatia** is compact. You can drive the coast from Split to Dubrovnik in a few hours, and the islands are short boat rides away. **Greece** is bigger, and island hopping means longer ferries and sometimes flights. You see more variety, but you spend more time getting there. In both countries, a local travel planner a message away matters most on the day the wind changes the ferries.
 
 ## Crowds and season
 

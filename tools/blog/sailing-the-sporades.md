@@ -1,7 +1,7 @@
 ---
 title: Sailing the Sporades: the real Mamma Mia! islands, emerald waters and a Mediterranean paradise
 meta_title: Sailing the Sporades: The Real Mamma Mia! Islands
-description: Sailing the Sporades with a local planner: Skiathos, Skopelos and the Mamma Mia! chapel, the Alonissos marine park, a 7-day route and when to go.
+description: Sailing the Sporades with a local travel planner: Skiathos, Skopelos and the Mamma Mia! chapel, the Alonissos marine park, a 7-day route and when to go.
 keyword: sailing the sporades
 ---
 
@@ -27,7 +27,7 @@ The region has an interesting maritime history too. The nearby port of Volos was
 
 ### Skiathos: beautiful beaches and Mamma Mia! memories
 
-Skiathos is the liveliest of the Sporades and an excellent place to begin a sailing holiday. A local planner can arrange the experiences that are hard to book alone, from a filming-location excursion on Skopelos to authorised diving around Alonissos.
+Skiathos is the liveliest of the Sporades and an excellent place to begin a sailing holiday. A local travel planner can arrange the experiences that are hard to book alone, from a filming-location excursion on Skopelos to authorised diving around Alonissos.
 
 Its main town has a picturesque old harbour, narrow streets, attractive waterfront restaurants and a lively evening atmosphere. The island is famous for its beaches, with Koukounaries often considered among the finest in Greece.
 
@@ -79,7 +79,7 @@ Skyros is less developed as a conventional sailing destination than Skiathos, Sk
 
 ## A suggested 7-day sailing holiday in the Sporades
 
-*Starting from Volos or Skiathos · Skiathos, Skopelos, Alonissos and the surrounding islets* A local planner can help you choose the departure point, yacht and a skipper who knows which bays are sheltered in a northerly, plus a hotel in Volos or Skiathos before you board.
+*Starting from Volos or Skiathos · Skiathos, Skopelos, Alonissos and the surrounding islets* A local travel planner can help you choose the departure point, yacht and a skipper who knows which bays are sheltered in a northerly, plus a hotel in Volos or Skiathos before you board.
 
 - **Day 1: Volos to Skiathos.** Board your yacht and sail towards Skiathos. Explore the old harbour and enjoy dinner in one of the waterfront restaurants.
 - **Day 2: Skiathos and Tsougria.** Enjoy swimming and relaxation around the nearby islets before returning to Skiathos for an evening ashore.

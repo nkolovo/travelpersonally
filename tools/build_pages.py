@@ -118,7 +118,7 @@ def nav(current=None):
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links">
       <li><a href="../#how">How it works</a></li>
-      <li><a href="#planners">Your planner</a></li>
+      <li><a href="#planners">Your travel planner</a></li>
       <li><a href="#itinerary">Example trip</a></li>
       {dest_menu("../", current, "../#destinations")}
       <li><a href="../blog/">Blog</a></li>
@@ -141,7 +141,7 @@ def planner_cards(c):
     """One big card per planner: photo, full bio and a "Plan with <name>" button."""
     out = []
     for p in c["experts"]:
-        portrait = (f'<img src="../{esc(p["photo"])}" alt="{esc(p["name"])}, {esc(c["name"])} specialist" loading="lazy"/>'
+        portrait = (f'<img src="../{esc(p["photo"])}" alt="{esc(p["name"])}, {esc(c["name"])} travel planner" loading="lazy"/>'
                     if p.get("photo") else f'<span class="initials">{esc(p["initials"])}</span>')
         out.append(f'''      <article class="planner big solo reveal">
         <div class="portrait {p["color"]}">{portrait}</div>
@@ -155,9 +155,9 @@ def planner_cards(c):
         out.append(f'''      <article class="planner big solo placeholder reveal">
         <div class="portrait"><span class="initials">?</span></div>
         <div>
-          <h3>Your {esc(c["name"])} planner</h3>
+          <h3>Your {esc(c["name"])} travel planner</h3>
           <div class="planner-region">Introduced personally</div>
-          <p class="planner-bio">Tell us about your trip and a planner who knows {esc(c["name"])} inside out will reply to you personally.</p>
+          <p class="planner-bio">Tell us about your trip and a travel planner who knows {esc(c["name"])} inside out will reply to you personally.</p>
           <a href="#start" class="btn">Plan my {esc(c["name"])} trip <span class="arrow">→</span></a>
         </div>
       </article>''')
@@ -171,7 +171,7 @@ def hero_planner(c):
     if not p:
         return ""
     return (f'\n    <a class="c-hero-planner" href="#planners"><img src="../{esc(face_of(p))}" alt=""/>'
-            f'<span><small>Your {esc(c["name"])} specialist</small><b>{esc(p["name"])}</b></span></a>')
+            f'<span><small>Your {esc(c["name"])} travel planner</small><b>{esc(p["name"])}</b></span></a>')
 
 
 def story(c):
@@ -217,7 +217,7 @@ def itinerary(c):
     it = c["itinerary"]
     days = it["days"]
     first = c["experts"][0] if c["experts"] else None
-    signer = (first.get("short") or first["name"]) if first else "Your planner"
+    signer = (first.get("short") or first["name"]) if first else "Your travel planner"
     face = (f'<img src="../{esc(face_of(first))}" alt=""/>' if first and first.get("photo")
             else esc(first["initials"]) if first else "TP")
     photos = day_photos(c)
@@ -241,7 +241,7 @@ def itinerary(c):
   <div class="wrap sample-grid">
     <div class="sample-copy reveal">
       <h2 class="h2">This is what <br/><em>“personally planned”</em> <br/>actually looks like</h2>
-      <p class="lede">This is your final itinerary. <br/>A complete and detailed plan, <br/>annotated by your travel specialist who created it <br/><strong>for you.</strong> <br/>Everything you need to make <br/>your dream trip come true.</p>
+      <p class="lede">This is your final itinerary. <br/>A complete and detailed plan, <br/>annotated by your travel planner who created it <br/><strong>for you.</strong> <br/>Everything you need to make <br/>your dream trip come true.</p>
       <a href="#start" class="btn sample-cta-wide">Plan my {esc(c["name"])} trip <span class="arrow">→</span></a>
     </div>
     <div class="doc reveal">
@@ -426,7 +426,7 @@ def page(c, start, footer):
       <dl>
 {glance}
       </dl>
-      <a href="#start" class="btn">Ask {article(c["name"])} {esc(c["name"])} planner <span class="arrow">→</span></a>
+      <a href="#start" class="btn">Ask {article(c["name"])} {esc(c["name"])} travel planner <span class="arrow">→</span></a>
     </aside>
   </div>
 </section>
@@ -434,7 +434,7 @@ def page(c, start, footer):
 {story(c)}<section class="planners c-planners" id="planners">
   <div class="wrap">
     <div class="planners-head reveal">
-      <h2 class="h2">Meet <em>your</em> {esc(c["name"])} specialist{"s" if multi else ""}</h2>
+      <h2 class="h2">Meet <em>your</em> {esc(c["name"])} travel planner{"s" if multi else ""}</h2>
     </div>
     <div class="planner-grid{" bigs" if multi else ""}">
 {planner_cards(c)}
@@ -468,7 +468,7 @@ def subpage_nav():
     """The country-page nav, pointed back at the homepage, for pages with no hero photo."""
     return (nav().replace('<nav id="nav" class="on-photo">', '<nav id="nav">')
             .replace('href="#itinerary"', 'href="../#sample"').replace('Example trip', 'Sample trip')
-            .replace('href="#planners">Your planner', 'href="../#planners">Our planners')
+            .replace('href="#planners">Your travel planner', 'href="../#planners">Our travel planners')
             .replace('href="#start" class="btn"', 'href="../#start" class="btn"'))
 
 

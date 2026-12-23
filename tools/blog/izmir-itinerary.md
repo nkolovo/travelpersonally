@@ -1,7 +1,7 @@
 ---
 title: İzmir itinerary: 3 days in İzmir, plus day trips
 meta_title: İzmir Itinerary: 3 Days in the City, Plus Day Trips
-description: An İzmir itinerary from our Turkey planner: 3 days with Kemeraltı Bazaar, the Agora, Asansör and the Kordon, plus a day trip to Ephesus and Şirince.
+description: An İzmir itinerary from our Turkey travel planner: 3 days with Kemeraltı Bazaar, the Agora, Asansör and the Kordon, plus a day trip to Ephesus and Şirince.
 keyword: izmir itinerary
 ---
 

@@ -76,7 +76,7 @@ note: Stay the night in Ronda. After the day trippers leave, the old town is you
 
 ### Days 1 and 2: Jerez and Sanlúcar
 
-Start where Spain's most misunderstood wine is made. Sherry is not your grandmother's sweet drink. Most of it is dry, salty and brilliant with food, as a guided tasting in a Jerez bodega will quickly prove. On day 2, drive half an hour to Sanlúcar de Barrameda, where manzanilla is aged by the sea air and the langostinos are famous. In the evening, watch the sun go down over the Doñana National Park across the river. Our Spain planner can arrange a sherry expert in Jerez, and flamenco in a local bar rather than a dinner show.
+Start where Spain's most misunderstood wine is made. Sherry is not your grandmother's sweet drink. Most of it is dry, salty and brilliant with food, as a guided tasting in a Jerez bodega will quickly prove. On day 2, drive half an hour to Sanlúcar de Barrameda, where manzanilla is aged by the sea air and the langostinos are famous. In the evening, watch the sun go down over the Doñana National Park across the river. Our Spain travel planner can arrange a sherry expert in Jerez, and flamenco in a local bar rather than a dinner show.
 
 ### Days 3 and 4: Cádiz
 
@@ -84,7 +84,7 @@ The Phoenicians founded Cádiz about three thousand years ago, and the city stil
 
 ### Days 5 to 7: Vejer and the Costa de la Luz
 
-Vejer de la Frontera is a white town on a hill, a short drive from the coast, and the best base for the Costa de la Luz. From here, the beaches run south: Caños de Meca, Zahara de los Atunes and Bolonia, where a Roman fish-salting town lies on the sand beside one of the largest dunes in Europe. Tarifa is half an hour further on, with the wind, the kitesurfers and, on a clear day, Africa across the water. Our planner can find a small hotel in a white town, a farmhouse among the cork oaks or a house by the dunes, and if the levante blows for three days, your beach days move to the sheltered side.
+Vejer de la Frontera is a white town on a hill, a short drive from the coast, and the best base for the Costa de la Luz. From here, the beaches run south: Caños de Meca, Zahara de los Atunes and Bolonia, where a Roman fish-salting town lies on the sand beside one of the largest dunes in Europe. Tarifa is half an hour further on, with the wind, the kitesurfers and, on a clear day, Africa across the water. Our travel planner can find a small hotel in a white town, a farmhouse among the cork oaks or a house by the dunes, and if the levante blows for three days, your beach days move to the sheltered side.
 
 **We can arrange this:** a guided sherry tasting in a Jerez bodega, a guide for Cádiz's old town, a whale and dolphin trip from Tarifa, and a private driver for the white villages on the way to Ronda.
 
@@ -118,10 +118,10 @@ Go east to Cabo de Gata in Almería, a volcanic natural park with empty coves an
 
 ## When to go
 
-May, June, September and early October are ideal: warm, sunny and calm enough for beaches and towns. July and August are hot and busy, especially on the Costa del Sol, though the Atlantic breeze keeps the Costa de la Luz fresher. Málaga stays mild enough for walking and eating outside even in winter, when the rest of Europe is grey. Our planner also watches for a horse fair, a fiesta or the tuna season in Barbate that happens to fall on your dates.
+May, June, September and early October are ideal: warm, sunny and calm enough for beaches and towns. July and August are hot and busy, especially on the Costa del Sol, though the Atlantic breeze keeps the Costa de la Luz fresher. Málaga stays mild enough for walking and eating outside even in winter, when the rest of Europe is grey. Our travel planner also watches for a horse fair, a fiesta or the tuna season in Barbate that happens to fall on your dates.
 
 ## Planning your coastal Andalucía holiday
 
 The best tailor-made holiday in coastal Andalucía is the one built around you: how much beach, how much history, how late you like to eat.
 
-Ready to plan your Andalucía? [Tell our Spain planner a little about your trip](https://travelpersonally.com/spain/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.
+Ready to plan your Andalucía? [Tell our Spain travel planner a little about your trip](https://travelpersonally.com/spain/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

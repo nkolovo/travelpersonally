@@ -71,11 +71,11 @@ note: The western Algarve is wilder, the eastern side calmer and warmer. Choose 
 
 ### Days 1 to 3: Lisbon and Sintra
 
-Lisbon is built on seven hills, and makes you climb every one of them, but rewards each climb with a viewpoint and a café. Walk Alfama's lanes on your first evening and end at a small fado house. On day 2, go west to Belém for the Jerónimos Monastery and the pastries that made the neighbourhood famous. Spend day 3 in Sintra, where the kings of Portugal built their summer palaces in a forest that looks borrowed from a fairy tale. Our Portugal planner can book a guide for Sintra's palaces, and if Sintra is lost in fog, swap the day.
+Lisbon is built on seven hills, and makes you climb every one of them, but rewards each climb with a viewpoint and a café. Walk Alfama's lanes on your first evening and end at a small fado house. On day 2, go west to Belém for the Jerónimos Monastery and the pastries that made the neighbourhood famous. Spend day 3 in Sintra, where the kings of Portugal built their summer palaces in a forest that looks borrowed from a fairy tale. Our Portugal travel planner can book a guide for Sintra's palaces, and if Sintra is lost in fog, swap the day.
 
 ### Days 4 to 6: Comporta and the Alentejo
 
-Cross the Sado estuary to Comporta, a stretch of rice fields, pine woods and long empty beaches that the Portuguese kept quiet about for as long as they could. Then head inland to Évora, a walled town with a Roman temple in the middle of it and a chapel lined, rather startlingly, with human bones. The Alentejo is Portugal's slowest region, and it's very good at it. In Portugal, where you sleep is half the trip: our planner can find a farmhouse in the Alentejo, and add a tasting of wine made in clay amphorae.
+Cross the Sado estuary to Comporta, a stretch of rice fields, pine woods and long empty beaches that the Portuguese kept quiet about for as long as they could. Then head inland to Évora, a walled town with a Roman temple in the middle of it and a chapel lined, rather startlingly, with human bones. The Alentejo is Portugal's slowest region, and it's very good at it. In Portugal, where you sleep is half the trip: our travel planner can find a farmhouse in the Alentejo, and add a tasting of wine made in clay amphorae.
 
 ### Days 7 to 10: the Algarve
 
@@ -155,4 +155,4 @@ April to June and September to October are the best months for a Portugal custom
 
 The best Portugal custom itinerary is the one shaped around you: your pace, your interests and when you can go.
 
-Ready to plan your Portugal? [Tell our Portugal planner a little about your trip](https://travelpersonally.com/portugal/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.
+Ready to plan your Portugal? [Tell our Portugal travel planner a little about your trip](https://travelpersonally.com/portugal/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

@@ -9,7 +9,7 @@ Working out what to buy in Budapest is one of the pleasures of a visit. Budapest
 
 The city's shops and markets offer a particularly interesting selection of gifts. Some are beautifully made objects that reflect regional traditions; others are delicious reminders of the country's distinctive culinary culture. And, of course, there is something rather appealing about bringing home a tin of Hungarian paprika or a box of traditional chocolates instead of yet another generic souvenir.
 
-At Travel Personally, we like to encourage travellers to explore beyond the familiar attractions. Our [Hungary specialist](https://travelpersonally.com/hungary/), Clemens, recommends making time for the city's traditional craft shops and food markets, where the country's character is often expressed in the smallest details.
+At Travel Personally, we like to encourage travellers to explore beyond the familiar attractions. Our [Hungary travel planner](https://travelpersonally.com/hungary/), Clemens, recommends making time for the city's traditional craft shops and food markets, where the country's character is often expressed in the smallest details.
 
 ## Hungarian folk art: the treasures of Folkart
 
@@ -89,7 +89,7 @@ Gerbeaud, on Vörösmarty Square, is particularly convenient for a stop during a
 
 Budapest offers far more than the standard collection of magnets and miniature monuments. A piece of embroidered linen, a small Herend ornament, a tin of good paprika or a box of Gerbeaud chocolates can all tell a much more interesting story.
 
-Our Hungary specialist, Clemens, recommends approaching the city's shops as another way of discovering the country. The best purchases are not necessarily the most expensive ones; they are the objects and flavours that reveal something about Hungarian craftsmanship, history and everyday life.
+Our Hungary travel planner, Clemens, recommends approaching the city's shops as another way of discovering the country. The best purchases are not necessarily the most expensive ones; they are the objects and flavours that reveal something about Hungarian craftsmanship, history and everyday life.
 
 At Travel Personally, we believe that a journey should leave you with more than photographs. Sometimes the most memorable souvenirs are the ones that bring a little of the destination back into your home.
 

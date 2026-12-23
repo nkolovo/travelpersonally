@@ -20,7 +20,7 @@ meta: 5 to 7 days · Val Gardena, Seceda, Alpe di Siusi, Val di Funes, Lago di B
 == Day 3 | Val di Funes and Braies | Churches and <em>emerald water</em>
 - Morning | St Johann in Ranui | The little church beneath the Odle peaks.
 - Afternoon | Lago di Braies | A walk along the shore, or a wooden boat in season.
-note: In summer, access and parking at some popular sites can be regulated. Your planner checks the current rules.
+note: In summer, access and parking at some popular sites can be regulated. Your travel planner checks the current rules.
 == Days 4–5 | Cortina and Tre Cime | The great <em>towers</em>
 - Day 4 | Tre Cime di Lavaredo | The circular walk around the three rock towers.
 - Day 5 | The Cinque Torri | Dramatic scenery and the First World War positions, with a local guide.
@@ -31,7 +31,7 @@ note: In summer, access and parking at some popular sites can be regulated. Your
 
 ## Days 1 and 2: Val Gardena and Seceda
 
-Arrive via Venice, Verona or Innsbruck and arrange a private transfer to **Ortisei** or another village in **Val Gardena**. Your planner can help choose a hotel that is convenient for the lifts, restaurants and walking trails.
+Arrive via Venice, Verona or Innsbruck and arrange a private transfer to **Ortisei** or another village in **Val Gardena**. Your travel planner can help choose a hotel that is convenient for the lifts, restaurants and walking trails.
 
 Spend your first day exploring Ortisei, a handsome mountain village with a strong woodcarving tradition. The following morning, take the cable car to **Seceda**. The views from the ridge, with its dramatic line of limestone peaks, are among the most recognisable in the Dolomites.
 
@@ -45,7 +45,7 @@ Begin in **Val di Funes**, where the little church of **St Johann in Ranui** sta
 
 Continue to **Lago di Braies**, whose emerald water and surrounding mountains make it one of the region's most beautiful lakes. Walk along the shore or take a traditional wooden boat when services are operating.
 
-In summer, visitor access and parking arrangements at some popular sites can be regulated. Your planner can check current access requirements and arrange the most suitable transfer and arrival time.
+In summer, visitor access and parking arrangements at some popular sites can be regulated. Your travel planner can check current access requirements and arrange the most suitable transfer and arrival time.
 
 **We can arrange this:** a private mountain guide for the hikes, and a driver between the valleys and the trailheads, with the arrival times worked out for the busiest lakes.
 
@@ -81,10 +81,10 @@ The Dolomites cover a large mountainous area, divided into several valleys. Trai
 
 A practical arrangement is to travel by train to a convenient station and have a private driver meet you for the transfer to your hotel. Private drivers are also useful for selected sightseeing days, particularly when you want to visit several valleys or reach a trailhead without depending on infrequent connections.
 
-Your planner can recommend the best base for your interests, arrange mountain guides, check seasonal lift operations and coordinate transfers.
+Your travel planner can recommend the best base for your interests, arrange mountain guides, check seasonal lift operations and coordinate transfers.
 
 ## Planning your Dolomites trip
 
 With the bases, guides and transfers arranged, you are free to concentrate on the mountains, which is really why you came. The Dolomites also pair beautifully with Venice and Lake Como: see our [3 week Italy itinerary](../3-week-italy-itinerary/) for how to fit them into a longer trip, or the [best time to visit Italy](../best-time-to-visit-italy/) for the rest of the country.
 
-Ready to plan your trip? [Tell our Italy planner about your Dolomites itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your walks and where to stay. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner about your Dolomites itinerary](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your walks and where to stay. The first conversation is free and there's no commitment.

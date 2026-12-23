@@ -1,13 +1,13 @@
 ---
 title: Corfu itinerary: 5 days, plus the best things to do in Corfu
 meta_title: Corfu Itinerary: 5 Days and the Best Things to Do in Corfu
-description: A 5-day Corfu itinerary from our Greek planner, plus the best things to do in Corfu: the old town, Paleokastritsa, the northeast coast and a boat to Paxos.
+description: A 5-day Corfu itinerary from our Greek travel planner, plus the best things to do in Corfu: the old town, Paleokastritsa, the northeast coast and a boat to Paxos.
 keyword: corfu itinerary
 ---
 
 This Corfu itinerary gives you five days on the greenest island in Greece: one day in the old town, then a day for each side of the island, and a day at sea. Corfu doesn't look like the Greece on the postcards. There are no whitewashed cubes or blue domes. Instead there are cypress-covered hills, olive groves planted by the Venetians, cricket on the town square (a British habit Corfu kept, along with ginger beer) and a sea so green and clear it looks lit from below.
 
-Corfu has been ruled by Venetians, French and British, and was never conquered by the Ottomans, so it has the elegant, slightly confused air of an island that took a little of everyone's style and kept the best bits. Below is the five-day plan our Greece planner, Christos, builds most often, and after it a longer list of things to do in Corfu if you have more time.
+Corfu has been ruled by Venetians, French and British, and was never conquered by the Ottomans, so it has the elegant, slightly confused air of an island that took a little of everyone's style and kept the best bits. Below is the five-day plan our Greece travel planner, Christos, builds most often, and after it a longer list of things to do in Corfu if you have more time.
 
 ## Corfu itinerary at a glance
 

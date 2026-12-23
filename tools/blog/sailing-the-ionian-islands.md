@@ -1,7 +1,7 @@
 ---
 title: Sailing the Ionian Islands: Venetian harbours, emerald waters and the home of Odysseus
 meta_title: Sailing the Ionian Islands: Routes, Islands and When to Go
-description: Sailing the Ionian Islands with a local planner: Corfu, Paxos, Lefkada, Ithaca, Kefalonia and Zakynthos, a 10-day route from Lefkada and when to go.
+description: Sailing the Ionian Islands with a local travel planner: Corfu, Paxos, Lefkada, Ithaca, Kefalonia and Zakynthos, a 10-day route from Lefkada and when to go.
 keyword: sailing the ionian islands
 ---
 
@@ -115,7 +115,7 @@ A guided wildlife excursion with a responsible local operator is an excellent wa
 
 ## A suggested 10-day sailing holiday in the Ionian
 
-*Starting from Lefkada · Lefkada, Meganisi, Ithaca, Kefalonia and Zakynthos* A local planner can help you choose between a relaxed family route, a more adventurous one towards Zakynthos or a food-and-wine route, with the right boat and skipper for it.
+*Starting from Lefkada · Lefkada, Meganisi, Ithaca, Kefalonia and Zakynthos* A local travel planner can help you choose between a relaxed family route, a more adventurous one towards Zakynthos or a food-and-wine route, with the right boat and skipper for it.
 
 - **Day 1: Lefkada.** Board your yacht and explore Lefkada Town or enjoy an evening in Nidri.
 - **Day 2: Meganisi.** Sail to this beautiful little island, discovering its sheltered bays and traditional villages.

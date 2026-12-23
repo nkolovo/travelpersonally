@@ -1,13 +1,13 @@
 ---
 title: Things to do in Kefalonia: 12 favourites and a 3-day plan
 meta_title: 12 Best Things to Do in Kefalonia (Plus a 3-Day Plan)
-description: The best things to do in Kefalonia, from Myrtos beach and Melissani cave to Fiskardo and a day on Ithaca, with a 3-day plan from our Greek planner.
+description: The best things to do in Kefalonia, from Myrtos beach and Melissani cave to Fiskardo and a day on Ithaca, with a 3-day plan from our Greek travel planner.
 keyword: things to do in kefalonia
 ---
 
 The best things to do in Kefalonia are mostly outdoors: swimming at Myrtos, rowing across the underground lake of Melissani, walking through fir forests on Mount Ainos and eating slowly in the harbour of Fiskardo. Kefalonia is the largest of the Ionian islands, mountainous and green, with beaches of white pebbles that turn the sea an almost unreasonable shade of blue. It's an island for people who like a little space. Even in August, you can drive for half an hour and meet nobody but goats, who regard the roads as theirs and are, legally speaking, correct.
 
-Most of the island was rebuilt after the great earthquake of 1953, so its villages are newer than on other islands. Fiskardo, in the north, survived and still has its old Venetian houses. What Kefalonia lacks in old towns, it makes up for in landscape. Here are the twelve things our Greece planner, Christos, sends every first-time visitor to do, followed by a three-day plan.
+Most of the island was rebuilt after the great earthquake of 1953, so its villages are newer than on other islands. Fiskardo, in the north, survived and still has its old Venetian houses. What Kefalonia lacks in old towns, it makes up for in landscape. Here are the twelve things our Greece travel planner, Christos, sends every first-time visitor to do, followed by a three-day plan.
 
 ## The best things to do in Kefalonia
 

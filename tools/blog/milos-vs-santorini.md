@@ -1,7 +1,7 @@
 ---
 title: Milos vs Santorini: views, beaches and which island to choose
 meta_title: Milos vs Santorini: Which Greek Island Is Right for You?
-description: Milos vs Santorini compared by our Greek planner: views, beaches, sunsets, food, crowds and getting there, with our verdict and how to combine the two islands.
+description: Milos vs Santorini compared by our Greek travel planner: views, beaches, sunsets, food, crowds and getting there, with our verdict and how to combine the two islands.
 keyword: milos vs santorini
 ---
 

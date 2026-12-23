@@ -1,13 +1,13 @@
 ---
 title: Things to do in Croatia: 15 best experiences, from a local
 meta_title: Things to Do in Croatia: 15 Best Experiences From a Local
-description: The best things to do in Croatia, picked by our local planner: Dubrovnik's walls, Plitvice Lakes, Split, the islands, sailing, wine and the food worth travelling for.
+description: The best things to do in Croatia, picked by our local travel planner: Dubrovnik's walls, Plitvice Lakes, Split, the islands, sailing, wine and the food worth travelling for.
 keyword: things to do in croatia
 ---
 
 The best things to do in Croatia are mostly about the sea: walking the walls of Dubrovnik above it, sailing between its islands, swimming in its coves and eating what comes out of it. But Croatia also has waterfall lakes, Roman palaces, truffle forests and some excellent wine that the Croatians have been quietly keeping to themselves.
 
-Here are the 15 things our Croatia planner, Robi, would put on any first trip, from the famous ones to the ones most visitors miss.
+Here are the 15 things our Croatia travel planner, Robi, would put on any first trip, from the famous ones to the ones most visitors miss.
 
 ## Top 10 things to do in Croatia
 
@@ -70,7 +70,7 @@ Steep vineyards of Plavac Mali, Croatia's best-known red grape, on the peninsula
 - **Truffles and olive oil** in Istria.
 - **Wine:** Plavac Mali and Pošip in Dalmatia, Malvazija and Teran in Istria.
 
-Peka has to be ordered the day before, which is exactly the kind of thing your planner sorts out for you.
+Peka has to be ordered the day before, which is exactly the kind of thing your travel planner sorts out for you.
 
 ## Things to do in Croatia with kids
 

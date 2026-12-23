@@ -1,13 +1,13 @@
 ---
 title: Things to do in Brač: Zlatni Rat, stone villages and quiet coves
 meta_title: Things to Do in Brač, Croatia: Beaches, Villages & Hidden Coves
-description: The best things to do in Brač from our local Croatia planner: Zlatni Rat, Vidova Gora, the Blaca hermitage, stone villages and quiet harbours, plus Brač or Hvar.
+description: The best things to do in Brač from our local Croatia travel planner: Zlatni Rat, Vidova Gora, the Blaca hermitage, stone villages and quiet harbours, plus Brač or Hvar.
 keyword: things to do in brac
 ---
 
 The best things to do in Brač go well beyond its famous beach. Yes, Zlatni Rat is here: the long tongue of pebbles at Bol that changes shape with the wind and appears on half the postcards in Croatia. But Brač is also a big, quiet island of stone villages, olive groves, a hermitage built into a cliff and the white stone that ended up in buildings far beyond Croatia. It has been quarried for so long that you could argue half of Dalmatia is made of it.
 
-Brač is the largest island in central Dalmatia and the closest to Split, less than an hour by ferry. That makes it the easy island: no long crossings, plenty of space, and a calmer, more family-friendly feel than its neighbour Hvar. Here's what our Croatia planner, Robi, would do there.
+Brač is the largest island in central Dalmatia and the closest to Split, less than an hour by ferry. That makes it the easy island: no long crossings, plenty of space, and a calmer, more family-friendly feel than its neighbour Hvar. Here's what our Croatia travel planner, Robi, would do there.
 
 ## Top 8 things to do in Brač
 

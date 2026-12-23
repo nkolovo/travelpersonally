@@ -7,7 +7,7 @@ keyword: what to buy in rome
 
 Deciding what to buy in Rome is easier once you leave the souvenir stands behind. At Travel Personally, we often encourage visitors to leave a little room in their sightseeing plans for the unexpected. Rome is a city where this advice is particularly rewarding. Its historic streets are full of small specialist businesses, antique shops, food emporiums and old establishments that offer a glimpse of a very different kind of retail world.
 
-Our [Italy specialist](https://travelpersonally.com/italy/) Maria recommends exploring some of these places when visiting the Eternal City. They are ideal for travellers looking for unusual Christmas presents, especially those who appreciate Italian craftsmanship, history, literature and food.
+Our [Italy travel planner](https://travelpersonally.com/italy/) Maria recommends exploring some of these places when visiting the Eternal City. They are ideal for travellers looking for unusual Christmas presents, especially those who appreciate Italian craftsmanship, history, literature and food.
 
 ## A Cabinet of Curiosities: Antica Libreria Cascianelli
 
@@ -59,6 +59,6 @@ In December, the streets around Piazza Navona take on a particularly festive atm
 
 Rome offers a wonderful variety of presents for those willing to look beyond the familiar souvenir shops. A rare book, an antique print, a gourmet food hamper or even a visit to a historic apothecary can make a trip more memorable.
 
-At Travel Personally, we believe that these discoveries are part of the pleasure of travelling. Our Italy specialist Maria recommends leaving time for the city's smaller establishments, where history, craftsmanship and everyday Roman life come together. You may find the perfect Christmas present, but you will certainly discover a little more of Rome.
+At Travel Personally, we believe that these discoveries are part of the pleasure of travelling. Our Italy travel planner Maria recommends leaving time for the city's smaller establishments, where history, craftsmanship and everyday Roman life come together. You may find the perfect Christmas present, but you will certainly discover a little more of Rome.
 
 Ready for Rome? [Tell Maria a little about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your days in the city. The first conversation is free and there's no commitment.

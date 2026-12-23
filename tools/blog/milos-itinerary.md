@@ -1,7 +1,7 @@
 ---
 title: Milos itinerary: 4 days on the island of a hundred colours
-meta_title: Milos Itinerary: 4 Days on Milos, From a Greek Planner
-description: A 4-day Milos itinerary from our Greek planner: Plaka, the boat to Kleftiko, Sarakiniko at sunrise, the fishing villages and the best beaches for each wind.
+meta_title: Milos Itinerary: 4 Days on Milos, From a Greek Travel Planner
+description: A 4-day Milos itinerary from our Greek travel planner: Plaka, the boat to Kleftiko, Sarakiniko at sunrise, the fishing villages and the best beaches for each wind.
 keyword: milos itinerary
 ---
 
@@ -54,7 +54,7 @@ Sarakiniko is the most famous place on Milos: a cove of smooth, white, wind-carv
 
 The south coast has Milos's best sandy beaches: **Tsigrado**, a tiny cove reached by a rope and a wooden ladder down the cliff; **Firiplaka**, a long beach below red and white cliffs; and **Paleochori**, where the sand is warmed by the volcano underneath, and tavernas once cooked food in it.
 
-**A local tip:** on Milos, the wind decides the beach. In summer, the meltemi blows from the north, so swim on the south coast. On a southerly day, go north. A good planner checks the forecast every morning and moves your days around.
+**A local tip:** on Milos, the wind decides the beach. In summer, the meltemi blows from the north, so swim on the south coast. On a southerly day, go north. A good travel planner checks the forecast every morning and moves your days around.
 
 ## How many days in Milos?
 
