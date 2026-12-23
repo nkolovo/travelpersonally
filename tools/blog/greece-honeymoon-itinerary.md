@@ -1,13 +1,13 @@
 ---
 title: Greece honeymoon itinerary: 10 nights of caldera, coves and long dinners
 meta_title: Greece Honeymoon Itinerary: 10 Nights, Athens to Milos
-description: A Greece honeymoon itinerary from our Greek planner: Athens, Santorini and Milos in 10 nights, with where to stay, when to go and how to keep it romantic.
+description: A Greece honeymoon itinerary from our Greek travel planner: Athens, Santorini and Milos in 10 nights, with where to stay, when to go and how to keep it romantic.
 keyword: greece honeymoon itinerary
 ---
 
 A Greece honeymoon itinerary does two things at once: it puts you in the right place and the right mood, and it leaves you enough time for the romance. Greece is very good at both. It has had several thousand years of practice at romance, most of it, admittedly, involving gods behaving badly, but the scenery has held up beautifully.
 
-This is the honeymoon our Greece planner, Christos, builds most often: two nights in Athens, four on Santorini and four on Milos. Santorini for the caldera, the sunsets and the hotel with the private plunge pool. Milos for the beaches, the boat days and the feeling that you've found somewhere the rest of the world hasn't quite noticed yet. Further down are shorter and slower versions, and the honeymoon islands we'd swap in.
+This is the honeymoon our Greece travel planner, Christos, builds most often: two nights in Athens, four on Santorini and four on Milos. Santorini for the caldera, the sunsets and the hotel with the private plunge pool. Milos for the beaches, the boat days and the feeling that you've found somewhere the rest of the world hasn't quite noticed yet. Further down are shorter and slower versions, and the honeymoon islands we'd swap in.
 
 ## Greece honeymoon itinerary at a glance
 

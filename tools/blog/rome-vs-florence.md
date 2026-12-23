@@ -66,4 +66,4 @@ Your travel planner can recommend well-located hotels in both cities, arrange th
 
 It is a very good problem to have: choosing between two cities that have helped define the history of Western civilisation.
 
-Still torn between Rome and Florence? [Tell our Italy planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for how to split your time. The first conversation is free and there's no commitment.
+Still torn between Rome and Florence? [Tell our Italy travel planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for how to split your time. The first conversation is free and there's no commitment.

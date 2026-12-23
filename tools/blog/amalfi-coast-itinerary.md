@@ -55,7 +55,7 @@ In the evening, find a terrace for an aperitivo and watch the lights come on acr
 
 The *Sentiero degli Dei*, or **Path of the Gods**, is the most famous walk on the coast. It runs from Bomerano, in the hills above Amalfi, to Nocelle, above Positano. The walk is approximately eight kilometres and usually takes around three hours, with extraordinary views of the coastline and sea.
 
-Your planner can arrange a private transfer to Bomerano and coordinate your return from Nocelle. A local hiking guide is a good idea if you would like to learn more about the landscape and villages along the route.
+Your travel planner can arrange a private transfer to Bomerano and coordinate your return from Nocelle. A local hiking guide is a good idea if you would like to learn more about the landscape and villages along the route.
 
 Wear proper walking shoes and bring plenty of water. The path is rocky and has very little shade, so an early start is advisable, particularly in summer.
 
@@ -65,7 +65,7 @@ After the walk, spend the afternoon swimming or relaxing at your hotel.
 
 Take a ferry to **Amalfi** when services are operating. Approaching the town from the water is a wonderful experience, and it is also a pleasant way to avoid the busiest road connections.
 
-Visit the cathedral and the paper museum, then continue up to **Ravello**. A private driver can take you directly from Amalfi to the hilltop town, or your planner can arrange suitable local transport.
+Visit the cathedral and the paper museum, then continue up to **Ravello**. A private driver can take you directly from Amalfi to the hilltop town, or your travel planner can arrange suitable local transport.
 
 In Ravello, visit **Villa Cimbrone** and its famous Terrace of Infinity, followed by **Villa Rufolo**. Both offer remarkable gardens and views across the coastline.
 
@@ -97,7 +97,7 @@ With a full week, you can enjoy the coast at a much more relaxed pace.
 
 Spend your first three days following the itinerary above. Then add a full day on Capri, another boat excursion, and a day exploring quieter villages such as **Cetara** and **Vietri sul Mare**.
 
-You might also include **Pompeii**, ideally with a private archaeological guide who can bring the ancient city to life. Your planner can coordinate the private transfer and arrange the guide and tickets.
+You might also include **Pompeii**, ideally with a private archaeological guide who can bring the ancient city to life. Your travel planner can coordinate the private transfer and arrange the guide and tickets.
 
 Leave at least one day without a fixed programme. Enjoy the beach, take a long lunch and perhaps visit a local winery or lemon grove.
 
@@ -107,10 +107,10 @@ The coast is beautiful but geographically challenging. The villages are built al
 
 Ferries are often the most pleasant way to travel between Positano, Amalfi and other coastal towns when services are operating. Private transfers are useful for airport and railway station connections, journeys to Ravello, and excursions to places that are not conveniently reached by boat.
 
-For the arrival journey, your planner can arrange a private driver from Naples Airport or the railway station directly to your hotel. The same arrangement can be made for your departure, so you do not have to organise transport with luggage.
+For the arrival journey, your travel planner can arrange a private driver from Naples Airport or the railway station directly to your hotel. The same arrangement can be made for your departure, so you do not have to organise transport with luggage.
 
 ## Planning your Amalfi Coast holiday
 
 Choosing the right village and hotel is the first decision. The second is arranging the journeys between the airport, railway station, hotel and excursions. The aim is to spend your time enjoying the coast, not trying to work out how to get from one beautiful village to another. For when to go, see our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/), or compare it with Liguria in [Cinque Terre vs the Amalfi Coast](../cinque-terre-vs-amalfi-coast/).
 
-Ready to start planning? [Tell our Italy planner about your Amalfi Coast trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your days on the coast. The first conversation is free and there's no commitment.
+Ready to start planning? [Tell our Italy travel planner about your Amalfi Coast trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your days on the coast. The first conversation is free and there's no commitment.

@@ -48,7 +48,7 @@ Dedicate the second day to Vatican City.
 
 The **Vatican Museums** contain one of the world's great art collections, culminating in Michelangelo's **Sistine Chapel**. The collection is enormous, and a private guide can help you concentrate on the highlights rather than attempting to see every room.
 
-Your planner or guide can arrange the tickets and choose the best available time for your visit. After the museums, continue to **St Peter's Basilica**, one of the most extraordinary churches in Christendom.
+Your travel planner or guide can arrange the tickets and choose the best available time for your visit. After the museums, continue to **St Peter's Basilica**, one of the most extraordinary churches in Christendom.
 
 Have lunch in the **Prati** neighbourhood, then walk toward **Castel Sant'Angelo** and cross the Tiber into the historic centre.
 
@@ -76,7 +76,7 @@ For a more traditional experience, explore Trastevere, Testaccio or the Jewish Q
 
 For a first visit, choose a hotel in the historic centre, ideally around the Pantheon, Piazza Navona or Campo de' Fiori. **Monti** is another excellent option, particularly if you want to be close to the Colosseum and enjoy a neighbourhood atmosphere.
 
-A well-located hotel saves time every day. Your planner can help choose accommodation based on walking distances, atmosphere, room style and budget.
+A well-located hotel saves time every day. Your travel planner can help choose accommodation based on walking distances, atmosphere, room style and budget.
 
 ## Getting around Rome
 
@@ -88,4 +88,4 @@ A private sightseeing guide can arrange tickets, organise the day's visits and h
 
 Three days will leave you wanting more. That is not a failure of planning. It is simply Rome being Rome. If you can stay longer, our [1 week Rome itinerary](../1-week-rome-itinerary/) adds the best day trips, and if Rome is part of a longer trip, see our [1 week Italy itinerary](../1-week-italy-itinerary/).
 
-Ready to plan your trip? [Tell our Italy planner about your days in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make the Vatican come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner about your days in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make the Vatican come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.

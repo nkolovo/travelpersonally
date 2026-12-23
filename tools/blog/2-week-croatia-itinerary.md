@@ -1,13 +1,13 @@
 ---
 title: 2 week Croatia itinerary: Zadar to Dubrovnik, lakes and islands
 meta_title: 2 Week Croatia Itinerary: Zadar to Dubrovnik by Lakes & Islands
-description: A 2 week Croatia itinerary from our local planner: Zadar, Plitvice, Split, Hvar, Korčula and Dubrovnik, with three nights or more in each base.
+description: A 2 week Croatia itinerary from our local travel planner: Zadar, Plitvice, Split, Hvar, Korčula and Dubrovnik, with three nights or more in each base.
 keyword: 2 week croatia itinerary
 ---
 
 A 2 week Croatia itinerary is long enough to see the country properly: the lakes, the coast and the islands, at a pace that still leaves afternoons for swimming. This route runs from north to south, from Zadar to Dubrovnik, so you never double back. Fly into Zadar and home from Dubrovnik.
 
-Two weeks in Croatia has a way of turning into a long list of "while we're here". The trick is to resist most of them. Below is the route our Croatia planner, Robi, suggests most often: four bases, at least three nights in each, and day trips for everything else, so you unpack four times instead of seven. Further down there's an alternative that starts in Istria, and a note for anyone flying into Zagreb.
+Two weeks in Croatia has a way of turning into a long list of "while we're here". The trick is to resist most of them. Below is the route our Croatia travel planner, Robi, suggests most often: four bases, at least three nights in each, and day trips for everything else, so you unpack four times instead of seven. Further down there's an alternative that starts in Istria, and a note for anyone flying into Zagreb.
 
 ## 2 week Croatia itinerary at a glance
 

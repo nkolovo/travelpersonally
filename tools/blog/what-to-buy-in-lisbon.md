@@ -7,7 +7,7 @@ keyword: what to buy in lisbon
 
 The best answer to what to buy in Lisbon is often found in its oldest shops. At Travel Personally, we are always looking for the places that reveal the personality of a destination. Lisbon is full of them. Beyond the grand avenues, fashionable boutiques and familiar souvenir shops, the Portuguese capital has a remarkable collection of traditional establishments where old crafts and family businesses continue to flourish.
 
-Our [Portugal specialist](https://travelpersonally.com/portugal/) Nuno recommends setting aside some time for these historic shops. They offer everything from handmade gloves and candles to beautifully packaged fish conserves and traditional Portuguese sweets. For Christmas shopping, they are particularly appealing: the gifts are distinctive, often beautifully presented and connected to the city's history.
+Our [Portugal travel planner](https://travelpersonally.com/portugal/) Nuno recommends setting aside some time for these historic shops. They offer everything from handmade gloves and candles to beautifully packaged fish conserves and traditional Portuguese sweets. For Christmas shopping, they are particularly appealing: the gifts are distinctive, often beautifully presented and connected to the city's history.
 
 ## A Shop for the Perfect Pair: Luvaria Ulisses
 
@@ -61,6 +61,6 @@ Nuno suggests taking time to enjoy the surrounding streets, with their tiled fa�
 
 From handmade gloves and traditional candles to colourful tins of Portuguese seafood and festive cakes, Lisbon offers plenty of gifts that are both unusual and rooted in local culture.
 
-At Travel Personally, we believe that the best souvenirs are often those that tell a story. Our Portugal specialist Nuno recommends these historic shops as a way to discover the city beyond its monuments — and perhaps find a Christmas present that will be remembered long after the decorations have been put away.
+At Travel Personally, we believe that the best souvenirs are often those that tell a story. Our Portugal travel planner Nuno recommends these historic shops as a way to discover the city beyond its monuments — and perhaps find a Christmas present that will be remembered long after the decorations have been put away.
 
 Ready for Lisbon? [Tell Nuno a little about your trip](https://travelpersonally.com/portugal/#start) and you'll get back a few ideas for your days in the city. The first conversation is free and there's no commitment.

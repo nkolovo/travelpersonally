@@ -111,4 +111,4 @@ A local travel planner can recommend the right village and hotel for your dates,
 
 The Amalfi Coast is a place to enjoy at a leisurely pace. With the right season and a little thoughtful planning, it can be every bit as beautiful as the photographs suggest, and considerably more enjoyable. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has plans for 3, 4 and 7 days, and if you're combining the coast with the rest of the country, see the [best time to visit Italy](../best-time-to-visit-italy/).
 
-Not sure which month suits you? [Tell our Italy planner about your Amalfi Coast trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for when to go and where to stay. The first conversation is free and there's no commitment.
+Not sure which month suits you? [Tell our Italy travel planner about your Amalfi Coast trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for when to go and where to stay. The first conversation is free and there's no commitment.

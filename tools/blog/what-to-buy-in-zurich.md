@@ -9,7 +9,7 @@ Travellers wondering what to buy in Zurich are rarely short of choices. Switzerl
 
 Zurich is an excellent place to explore this tradition. Its historic centre and elegant shopping streets contain confectioners with histories stretching back almost two centuries, specialist shops selling Swiss-made products and stores where traditional craftsmanship meets modern design.
 
-For travellers looking for something more distinctive than a conventional souvenir, the city offers plenty of possibilities. Our [Switzerland specialist](https://travelpersonally.com/switzerland/), Valentine, recommends taking the time to look beyond the best-known brands and discover the stories behind the objects themselves.
+For travellers looking for something more distinctive than a conventional souvenir, the city offers plenty of possibilities. Our [Switzerland travel planner](https://travelpersonally.com/switzerland/), Valentine, recommends taking the time to look beyond the best-known brands and discover the stories behind the objects themselves.
 
 ## Confiserie Sprüngli: a Zurich chocolate institution
 
@@ -87,7 +87,7 @@ For a convenient final stop, the main railway station's visitor information cent
 
 A Swiss gift does not have to be extravagant. It might be a box of Luxemburgerli, a small wooden animal, a personalised pocket knife or a carefully chosen watch. What these objects have in common is an emphasis on quality, practicality and thoughtful design.
 
-Our Switzerland specialist, Valentine, recommends treating shopping as another way of understanding the country. Switzerland's reputation was built not simply on luxury, but on generations of makers who placed enormous importance on precision and reliability.
+Our Switzerland travel planner, Valentine, recommends treating shopping as another way of understanding the country. Switzerland's reputation was built not simply on luxury, but on generations of makers who placed enormous importance on precision and reliability.
 
 At Travel Personally, we believe that the most rewarding journeys include these smaller discoveries. A visit to a historic confectioner or a specialist workshop can reveal as much about a destination as a museum or monument — and sometimes it produces a rather better souvenir.
 

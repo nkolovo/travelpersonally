@@ -47,7 +47,7 @@ ROBI = {"name": "Robi", "initials": "R", "color": "p3", "region": "Croatia · Du
         "bio": "Born in Dubrovnik and raised on Pelješac, Robi turned a childhood love of nature into a career "
                "guiding rafting and multi-sport tours after studying law and engineering. With licenses as a tour "
                "guide, mountain rescuer, bike guide and skipper, plus experience with companies like REI "
-               "(Top Guide 2012), he and his wife are our local travel specialists. He treats travellers as "
+               "(Top Guide 2012), he and his wife are our local travel planners. He treats travellers as "
                "friends, and delivers authentic, open-hearted Croatian experiences that support the local economy."}
 CLEMENS = {"name": "Clemens", "initials": "C", "color": "p3", "region": "Austria, Hungary & Slovakia · based in Vienna",
            "photo": "images/planners/Clemens-Austria-Hungary-Slovakia.jpg", "face": "images/planners/clemens-face.jpg",
@@ -76,7 +76,7 @@ NUNO = {"name": "Nuno", "initials": "N", "color": "p4", "region": "Portugal & Sp
                "of turning that dream into my profession.\n\n"
                "I specialize in Portuguese history, cultural heritage, and religious heritage, with a particular fascination "
                "for fascinating chapters of our past, such as the Knights Templar and the Portuguese Age of Discoveries.\n\n"
-               "As a destination specialist, I love sharing everything that makes Portugal so unique. From its rich "
+               "As a travel planner, I love sharing everything that makes Portugal so unique. From its rich "
                "gastronomy, historic monuments, world-famous wines, and beautiful azulejo tiles to its sun-soaked beaches, "
                "golf experiences, and diverse landscapes, I enjoy helping visitors discover the many faces of this remarkable "
                "country.\n\n"
@@ -105,7 +105,7 @@ EMILIE = {"name": "Emilie", "initials": "E", "color": "p1", "region": "France ·
 VALENTINE = {"name": "Valentine", "initials": "V", "color": "p1",
              "region": "Switzerland · between the French & Swiss Alps",
              "photo": "images/planners/Valentine-Switzerland-Belgium.jpeg",
-             "bio": "Your local expert, a girl from the Alps!\n\n"
+             "bio": "Your local travel planner, a girl from the Alps!\n\n"
                     "I grew up between the French and Swiss Alps, where my passion for mountains, nature, and travel began. "
                     "With extensive experience designing tailor-made journeys across Switzerland, I love sharing my "
                     "knowledge of this incredible country, whose breathtaking landscapes never cease to amaze me, no matter "
@@ -185,7 +185,7 @@ COUNTRIES = [
     "slug": "greece", "name": "Greece", "adjective": "Greek",
     "hero_video": True,
     "title": "Greece Tailor-Made Trips & Island Itineraries | Travel Personally",
-    "description": "Private, tailor-made Greece trips planned by a local expert: Athens, the Cyclades, Crete and the Peloponnese. See an example itinerary and start planning yours.",
+    "description": "Private, tailor-made Greece trips planned by a local travel planner: Athens, the Cyclades, Crete and the Peloponnese. See an example itinerary and start planning yours.",
     "h1": "Greece, <em>A Country That Has Never Quite Learned to Be Ordinary</em>", "h1_long": True,
     "lede": "Island-hopping without the queues, ruins before the crowds and tavernas with no website. A Greece trip written from scratch by someone who lives it.",
     # Greece's intro and "story" are Christos's own text, word for word (see STORIES below).
@@ -240,7 +240,7 @@ COUNTRIES = [
   {
     "slug": "italy", "name": "Italy", "adjective": "Italian",
     "title": "Italy Tailor-Made Trips: Amalfi, Tuscany & Sicily | Travel Personally",
-    "description": "Bespoke Italy itineraries from a local planner: the Amalfi Coast, Tuscany, Sicily and the lakes. See an example trip and start planning yours.",
+    "description": "Bespoke Italy itineraries from a local travel planner: the Amalfi Coast, Tuscany, Sicily and the lakes. See an example trip and start planning yours.",
     "h1": "Italy, <em>con calma</em>",
     # Hero video (see build_pages.py hero_media): files live in videos/<slug>.mp4,
     # <slug>-portrait.mp4 (9:16 crop for phones) and matching .jpg first frames.
@@ -249,7 +249,7 @@ COUNTRIES = [
     "intro": [
       "Italy rewards the traveller who slows down. Rush from Rome to Florence to Venice and you see the queues; give each place room and you find the family trattoria, the hill town at dusk and the boat that takes you to a cove no road reaches.",
       "Our Italy trips are built around that pace. We time the Amalfi Coast for the early boats, book the Uffizi and the Vatican at the quiet hours, and find the agriturismo in the Val d'Orcia where dinner comes from the garden.",
-      "From a first visit to a return to the Sicilian baroque, your planner writes each day for you, and stays a message away while you travel.",
+      "From a first visit to a return to the Sicilian baroque, your travel planner writes each day for you, and stays a message away while you travel.",
     ],
     "glance": [
       ("Best time to go", "April to June and September to October. August is hot and many Italians are on holiday too."),
@@ -299,13 +299,13 @@ COUNTRIES = [
     "slug": "spain", "name": "Spain", "adjective": "Spanish",
     "hero_video": True,
     "title": "Spain Tailor-Made Trips: Andalusia & Beyond | Travel Personally",
-    "description": "Private Spain trips designed by a local planner: Seville, Granada, Córdoba, the Basque Country and the Balearics. See an example itinerary and plan yours.",
+    "description": "Private Spain trips designed by a local travel planner: Seville, Granada, Córdoba, the Basque Country and the Balearics. See an example itinerary and plan yours.",
     "h1": "Spain, <em>after dark</em> and before noon",
     "lede": "Flamenco in a Seville courtyard, the Alhambra in the cool of the morning and dinner at ten. Spain, planned to its own clock.",
     "intro": [
       "Spain runs on its own timetable, and the best trips follow it. Mornings for the Moorish palaces before the heat, long lunches, a siesta, and then the cities come alive after dark.",
       "We plan Andalusia around that rhythm: the Alhambra at opening time with a guide who tells its stories, the white villages by car, and tapas in Seville with someone who knows which bar does what best.",
-      "Further north, the Basque Country offers some of the best eating in Europe, and the Balearics give you calm coves and quiet villages away from the party towns. Your planner fits them together around you.",
+      "Further north, the Basque Country offers some of the best eating in Europe, and the Balearics give you calm coves and quiet villages away from the party towns. Your travel planner fits them together around you.",
     ],
     "glance": [
       ("Best time to go", "March to May and late September to November. Andalusia is very hot in July and August."),
@@ -355,13 +355,13 @@ COUNTRIES = [
     "slug": "croatia", "name": "Croatia", "adjective": "Croatian",
     "hero_video": True,
     "title": "Croatia Tailor-Made Trips & Island Hopping | Travel Personally",
-    "description": "Tailor-made Croatia vacations from a local planner: Dubrovnik, Split, Hvar, Vis and Plitvice Lakes. See an example trip and start planning yours.",
+    "description": "Tailor-made Croatia vacations from a local travel planner: Dubrovnik, Split, Hvar, Vis and Plitvice Lakes. See an example trip and start planning yours.",
     "h1": "Croatia, <em>island by island</em>",
     "lede": "Medieval walls, a thousand islands and coves you can only reach by boat. The Dalmatian Coast, planned by someone who sails it every season.",
     "intro": [
       "Croatia's coast is made for exploring by sea. More than a thousand islands sit off the Dalmatian Coast, and the best of them still have fishing villages, family wineries and coves with no road.",
       "We plan the coast around the boats: a private skipper between Split, Hvar and Vis, Dubrovnik's walls early in the morning before the cruise ships arrive, and dinners at konobas where the menu is whatever came in that day.",
-      "Inland, the waterfalls of Plitvice and the hill towns of Istria are worth the detour. Your planner fits them in without turning the trip into a road race.",
+      "Inland, the waterfalls of Plitvice and the hill towns of Istria are worth the detour. Your travel planner fits them in without turning the trip into a road race.",
     ],
     "glance": [
       ("Best time to go", "May, June and September: warm sea, calmer towns. July and August are busy."),
@@ -398,7 +398,7 @@ COUNTRIES = [
           ("08:00", "Walk the city walls at opening", "Two kilometres of walls before the heat and the crowds."),
           ("12:00", "Kayak to Lokrum", "Swim off the rocks of the island across the bay."),
           ("19:30", "Cable car at sunset", "The old town and the islands from Mount Srđ."),
-        ], None, "Cruise ships in port? Your planner checks the schedule and moves the walls to the evening."),
+        ], None, "Cruise ships in port? Your travel planner checks the schedule and moves the walls to the evening."),
       ],
     },
     "images": [
@@ -411,13 +411,13 @@ COUNTRIES = [
     "slug": "portugal", "name": "Portugal", "adjective": "Portuguese",
     "hero_video": True,
     "title": "Portugal Tailor-Made Trips: Lisbon, Douro & Algarve | Travel Personally",
-    "description": "Private Portugal trips from a local planner: Lisbon, Sintra, Porto and the Douro Valley, the Alentejo and the Algarve. See an example itinerary and plan yours.",
+    "description": "Private Portugal trips from a local travel planner: Lisbon, Sintra, Porto and the Douro Valley, the Alentejo and the Algarve. See an example itinerary and plan yours.",
     "h1": "Portugal, <em>slow and golden</em>",
     "lede": "Tiled cities, port lodges on the Douro and the wild Atlantic coast. Portugal, planned by someone who grew up with it.",
     "intro": [
       "Portugal packs a lot into a small country: two of Europe's most charming cities, terraced wine valleys, cork forests and hundreds of kilometres of Atlantic coast.",
       "We like to plan it slowly. Lisbon and Sintra by tram and on foot, the Douro Valley from a quinta among the vines, and the Alentejo's quiet villages and wild beaches instead of the busiest stretch of the Algarve.",
-      "Your planner books the tastings, the river cruise and the fish lunch on the beach, and keeps it all at a pace that leaves room for a second glass.",
+      "Your travel planner books the tastings, the river cruise and the fish lunch on the beach, and keeps it all at a pace that leaves room for a second glass.",
     ],
     "glance": [
       ("Best time to go", "April to June and September to October. The Atlantic stays cool even in summer."),
@@ -467,13 +467,13 @@ COUNTRIES = [
     "slug": "france", "name": "France", "adjective": "French",
     "hero_video": True,
     "title": "France Tailor-Made Trips: Provence, Riviera & Paris | Travel Personally",
-    "description": "Bespoke France itineraries from a local planner: Paris, Provence, the Côte d'Azur and the Loire Valley. See an example trip and start planning yours.",
+    "description": "Bespoke France itineraries from a local travel planner: Paris, Provence, the Côte d'Azur and the Loire Valley. See an example trip and start planning yours.",
     "h1": "France, <em>village by village</em>",
     "lede": "Hilltop villages, lavender in July, markets on a Sunday morning and the Riviera at golden hour. France, planned around the good life.",
     "intro": [
       "France is a country of regions, each with its own food, wine and pace. Paris is the classic start, but the trips people remember are often in the countryside: Provence's markets and hill towns, the perched villages above the Riviera, the châteaux of the Loire.",
       "We plan France around the small things that make it: the right market day in each village, a table booked at a family bistro, a driver who knows the back roads through the lavender, and Paris museums at the quiet hours.",
-      "Your planner shapes it to you, from a first trip to Paris and Provence to a slow week on the Côte d'Azur.",
+      "Your travel planner shapes it to you, from a first trip to Paris and Provence to a slow week on the Côte d'Azur.",
     ],
     "glance": [
       ("Best time to go", "May to June and September. Lavender blooms from late June to late July."),
@@ -521,13 +521,13 @@ COUNTRIES = [
     "slug": "turkey", "name": "Turkey", "adjective": "Turkish",
     "hero_video": True,
     "title": "Turkey Tailor-Made Trips: Istanbul, Cappadocia & Coast | Travel Personally",
-    "description": "Private Turkey trips planned by a local expert: Istanbul, Cappadocia's balloons and the Turquoise Coast by gulet. See an example itinerary and plan yours.",
+    "description": "Private Turkey trips planned by a local travel planner: Istanbul, Cappadocia's balloons and the Turquoise Coast by gulet. See an example itinerary and plan yours.",
     "h1": "Turkey, <em>two continents</em> in one trip",
     "lede": "Istanbul's bazaars and the Bosphorus, balloons over Cappadocia at dawn and a wooden gulet on the Turquoise Coast.",
     "intro": [
       "Turkey sits where Europe meets Asia, and a good trip shows you both. Istanbul's mosques, bazaars and ferries across the Bosphorus; the fairy chimneys and cave hotels of Cappadocia; and the Turquoise Coast, where ancient ruins sit above clear bays.",
       "The distances are big, so the planning matters. We fly you between regions, book the balloon flight for your first morning so there's a spare day if the wind is wrong, and find a gulet with the right crew for your group.",
-      "Your planner handles the timing, the guides and the tables, so you can spend your days on the good parts.",
+      "Your travel planner handles the timing, the guides and the tables, so you can spend your days on the good parts.",
     ],
     "glance": [
       ("Best time to go", "April to June and September to October. The coast is warm into late October."),
@@ -577,13 +577,13 @@ COUNTRIES = [
     "slug": "austria", "name": "Austria", "adjective": "Austrian",
     "hero_video": True,
     "title": "Austria Tailor-Made Trips: Vienna, Salzburg & the Alps | Travel Personally",
-    "description": "Bespoke Austria itineraries from a local planner: Vienna, Salzburg, Hallstatt and the lakes and peaks of the Alps. See an example trip and plan yours.",
+    "description": "Bespoke Austria itineraries from a local travel planner: Vienna, Salzburg, Hallstatt and the lakes and peaks of the Alps. See an example trip and plan yours.",
     "h1": "Austria, <em>coffee house to alpine lake</em>",
     "lede": "Imperial Vienna, Mozart's Salzburg and lakeside villages under the peaks. Austria, planned with the same care as a good Sachertorte.",
     "intro": [
       "Austria combines grand cities with some of the most beautiful mountain scenery in Europe, and the trains between them are a pleasure in themselves.",
       "We plan Vienna around its coffee houses, palaces and concerts, Salzburg around its old town and music, and the Salzkammergut lakes for slow days on the water. In winter, the Christmas markets and the Alps take over.",
-      "Your planner books the concert seats, the lake boats and the mountain huts, and builds in time to simply sit with a coffee and watch the city go by.",
+      "Your travel planner books the concert seats, the lake boats and the mountain huts, and builds in time to simply sit with a coffee and watch the city go by.",
     ],
     "glance": [
       ("Best time to go", "May to September for the lakes and mountains; late November to December for Christmas markets."),
@@ -633,13 +633,13 @@ COUNTRIES = [
     "slug": "switzerland", "name": "Switzerland", "adjective": "Swiss",
     "hero_video": True,
     "title": "Switzerland Tailor-Made Trips: Alps, Lakes & Scenic Trains | Travel Personally",
-    "description": "Bespoke Switzerland itineraries from a local planner: Zermatt and the Matterhorn, the Bernese Oberland, Lucerne and the scenic rail routes. See an example trip and plan yours.",
+    "description": "Bespoke Switzerland itineraries from a local travel planner: Zermatt and the Matterhorn, the Bernese Oberland, Lucerne and the scenic rail routes. See an example trip and plan yours.",
     "h1": "Switzerland, <em>above the clouds</em>",
     "lede": "Glacier trains, lakeside towns and mountain huts with a view of the Matterhorn. Switzerland, planned by someone who knows which cable car to take first.",
     "intro": [
       "Switzerland fits more scenery into a small country than almost anywhere in Europe: waterfalls pouring off cliffs, glacier lakes, car-free mountain villages and cities on the water.",
       "Getting around is famously easy, but the best days still take planning. We time the high summits for clear mornings, book the panoramic trains in the right direction, and find the family-run hotels and mountain restaurants that make a trip feel personal.",
-      "Summer hiking, a winter week in the snow or a slow journey by rail from lake to lake: your planner writes it around you, with a plan B for the days the clouds come down.",
+      "Summer hiking, a winter week in the snow or a slow journey by rail from lake to lake: your travel planner writes it around you, with a plan B for the days the clouds come down.",
     ],
     "glance": [
       ("Best time to go", "June to September for hiking and the lakes; December to March for snow and Christmas markets."),
@@ -688,13 +688,13 @@ COUNTRIES = [
   {
     "slug": "belgium", "name": "Belgium", "adjective": "Belgian",
     "title": "Belgium Tailor-Made Trips: Bruges, Ghent & Brussels | Travel Personally",
-    "description": "Private Belgium trips from a local planner: Brussels, Bruges, Ghent, Antwerp and the Ardennes. Chocolate, beer, art and canals. See an example itinerary and plan yours.",
+    "description": "Private Belgium trips from a local travel planner: Brussels, Bruges, Ghent, Antwerp and the Ardennes. Chocolate, beer, art and canals. See an example itinerary and plan yours.",
     "h1": "Belgium, <em>canal by canal</em>",
     "lede": "Medieval squares, Flemish masters, chocolate makers and abbey beer. Belgium, planned by someone who knows where the locals eat.",
     "intro": [
       "Belgium is small enough to cross in a couple of hours and rich enough to fill weeks. Its cities are among the best preserved in Europe, its painters changed the history of art, and its kitchens take chocolate, beer and frites very seriously.",
       "We plan it at an unhurried pace: Bruges early in the morning and after the day-trippers leave, Ghent by boat, Brussels' Grand-Place at night, and tables at the brasseries and estaminets that never make the lists.",
-      "Add the Ardennes for forests, castles and river valleys, or the battlefields of Flanders for a quieter, moving day. Your planner fits it all together around you.",
+      "Add the Ardennes for forests, castles and river valleys, or the battlefields of Flanders for a quieter, moving day. Your travel planner fits it all together around you.",
     ],
     "glance": [
       ("Best time to go", "April to June and September; late November to December for Christmas markets."),
@@ -744,13 +744,13 @@ COUNTRIES = [
     "slug": "hungary", "name": "Hungary", "adjective": "Hungarian",
     "hero_video": True,
     "title": "Hungary Tailor-Made Trips: Budapest, the Danube & Tokaj | Travel Personally",
-    "description": "Private, tailor-made Hungary trips from a local planner: Budapest's thermal baths, the Danube Bend, Lake Balaton and the Tokaj wine region. See an example itinerary and start planning yours.",
+    "description": "Private, tailor-made Hungary trips from a local travel planner: Budapest's thermal baths, the Danube Bend, Lake Balaton and the Tokaj wine region. See an example itinerary and start planning yours.",
     "h1": "Hungary, <em>where the Danube slows down</em>",
     "lede": "Thermal baths under painted domes, coffee houses built like palaces and wine cellars cut into volcanic hills. Hungary, planned by someone who knows its rhythm.",
     "intro": [
       "Hungary is easy to love and surprisingly easy to underestimate. Budapest gets the headlines, with its Parliament on the river, its castle on the hill and its thermal baths, but the country around it is full of quieter pleasures: painted river towns, a lake the size of a small sea, and wine regions that were famous centuries before anyone had heard of Napa.",
       "We plan Hungary around its rhythms: the baths in the early morning when the steam is still rising, coffee and cake in a grand café in the afternoon, a boat up the Danube Bend, and a cellar in Tokaj where the winemaker pours the sweet Aszú himself.",
-      "Whether it is a long weekend in Budapest or a week that takes in the river, the lake and the vineyards, your planner writes each day around you.",
+      "Whether it is a long weekend in Budapest or a week that takes in the river, the lake and the vineyards, your travel planner writes each day around you.",
     ],
     "glance": [
       ("Best time to go", "April to June and September to October. Summer is hot and lively; December brings the Christmas markets."),

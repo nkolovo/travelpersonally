@@ -1,13 +1,13 @@
 ---
 title: Paros itinerary: 4 days of harbours, villages and Antiparos
 meta_title: Paros Itinerary: 4 Days on Paros (and a Day on Antiparos)
-description: A 4-day Paros itinerary from our Greek planner: Parikia, Naoussa and Kolymbithres, Lefkes and the Byzantine path, the east-coast beaches and a day on Antiparos.
+description: A 4-day Paros itinerary from our Greek travel planner: Parikia, Naoussa and Kolymbithres, Lefkes and the Byzantine path, the east-coast beaches and a day on Antiparos.
 keyword: paros itinerary
 ---
 
 This Paros itinerary gives you four days on the island at the centre of the Cyclades: a day in the old port town of Parikia, a day in the fishing harbour of Naoussa and its granite-boulder beaches, a day in the mountain village of Lefkes and along the east coast, and a day on Antiparos, the little island next door. Paros has the whitewashed lanes and blue doors of the postcards, good beaches, excellent food and lively evenings, without the prices or the crowds of its famous neighbours. It's the island that does almost everything well and is far too polite to brag about it.
 
-Paros is an easy island to reach in the Cyclades. Almost every ferry from Athens stops here, which makes it a perfect first or second stop on an island-hopping trip. Here's the four-day plan our Greece planner, Christos, builds most often.
+Paros is an easy island to reach in the Cyclades. Almost every ferry from Athens stops here, which makes it a perfect first or second stop on an island-hopping trip. Here's the four-day plan our Greece travel planner, Christos, builds most often.
 
 ## Paros itinerary at a glance
 

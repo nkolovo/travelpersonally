@@ -1,7 +1,7 @@
 ---
 title: Bodrum itinerary: 3 days in Bodrum, plus day trips
 meta_title: Bodrum Itinerary: 3 Days in Bodrum, Plus Day Trips
-description: A Bodrum itinerary from our Turkey planner: 3 days with the castle, the Mausoleum, Gümüşlük and Bitez, and a gulet day around the bays.
+description: A Bodrum itinerary from our Turkey travel planner: 3 days with the castle, the Mausoleum, Gümüşlük and Bitez, and a gulet day around the bays.
 keyword: bodrum itinerary
 ---
 

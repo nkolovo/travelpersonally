@@ -256,4 +256,4 @@ And perhaps that is the most important ingredient of all: time. Time to learn, t
 
 You may arrive in Italy intending to visit its museums and monuments. You will certainly do that. But do not be surprised if, on the journey home, the memory that stays with you is a bowl of pasta you made yourself, a glass of wine poured by the person who produced it, or a long lunch in a farmhouse where nobody seemed remotely interested in checking the time.
 
-Ready to plan your trip? [Tell our Italy planner what you'd love to eat and drink](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from pasta classes to winery days. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner what you'd love to eat and drink](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from pasta classes to winery days. The first conversation is free and there's no commitment.

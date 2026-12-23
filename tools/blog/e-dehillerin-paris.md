@@ -7,7 +7,7 @@ keyword: e dehillerin paris
 
 E. Dehillerin in Paris is the kind of cookware shop that turns a quick errand into a small adventure. At Travel Personally, we believe that discovering a city means looking beyond its famous monuments and familiar shopping streets. It means finding the independent boutiques, historic family businesses and specialist shops that give a destination its personality. These are often the places that make a trip memorable — and where you are most likely to find something genuinely unusual to take home.
 
-With Christmas approaching, our [France specialist](https://travelpersonally.com/france/) Emilie has a particularly interesting suggestion for anyone visiting Paris: E. Dehillerin, a legendary kitchenware shop tucked away in the historic Les Halles district. Established in 1820, this extraordinary store is a treasure trove of professional cookware, traditional copper pots, pastry moulds, knives and all manner of culinary curiosities. It is a wonderful destination for anyone who loves food, cooking or simply appreciates beautifully made objects.
+With Christmas approaching, our [France travel planner](https://travelpersonally.com/france/) Emilie has a particularly interesting suggestion for anyone visiting Paris: E. Dehillerin, a legendary kitchenware shop tucked away in the historic Les Halles district. Established in 1820, this extraordinary store is a treasure trove of professional cookware, traditional copper pots, pastry moulds, knives and all manner of culinary curiosities. It is a wonderful destination for anyone who loves food, cooking or simply appreciates beautifully made objects.
 
 Forget the predictable Christmas gift sets and the crowds of the major department stores. Here you can find a traditional French madeleine mould for an enthusiastic baker, a handsome copper saucepan for a serious cook or an unusual kitchen utensil that might just become someone's favourite possession. Some gifts are practical, some are beautiful, and some are simply so unexpected that you cannot imagine finding them anywhere else.
 
@@ -19,7 +19,7 @@ E. Dehillerin is one of those Parisian establishments that seems to have resiste
 
 The shop has long been associated with professional kitchens, supplying restaurants, chefs and culinary schools with equipment that is designed to work rather than simply look attractive. Its reputation has also travelled well beyond France. American culinary icon Julia Child was among its admirers, and the shop has become something of a pilgrimage site for serious cooks visiting Paris.
 
-Our France specialist Emilie particularly recommends E. Dehillerin to visitors who want to experience a different side of Parisian shopping. It is a place where the city's culinary traditions are reflected not in a restaurant menu, but in the tools and utensils that have helped generations of cooks bring those traditions to life.
+Our France travel planner Emilie particularly recommends E. Dehillerin to visitors who want to experience a different side of Parisian shopping. It is a place where the city's culinary traditions are reflected not in a restaurant menu, but in the tools and utensils that have helped generations of cooks bring those traditions to life.
 
 ## What to Buy: Christmas Presents for Food Lovers
 
@@ -61,7 +61,7 @@ Do not expect the polished displays and carefully arranged shelves of a modern l
 
 The basement is particularly worth exploring, and the sheer quantity of merchandise can make the shop feel more like a working warehouse than a retail establishment. Some items are marked with catalogue references rather than prominently displayed prices, so do not hesitate to ask the staff for assistance.
 
-Our France specialist Emilie recommends allowing yourself enough time to browse rather than treating the visit as a quick shopping stop. Part of the attraction is the pleasure of discovering things unexpectedly, and the shop is much more interesting when you are not in a hurry.
+Our France travel planner Emilie recommends allowing yourself enough time to browse rather than treating the visit as a quick shopping stop. Part of the attraction is the pleasure of discovering things unexpectedly, and the shop is much more interesting when you are not in a hurry.
 
 **We can arrange this:** a private guide for Les Halles and Rue Montorgueil, a market visit followed by a French cooking or pastry class, and restaurant tables for the evening.
 
@@ -92,6 +92,6 @@ Paris has no shortage of places to buy beautiful gifts, but some of its most mem
 
 For a Christmas present that is a little more imaginative than the usual perfume, fashion accessory or box of chocolates, it is well worth a visit. A copper saucepan, a traditional French pastry mould or even a small professional kitchen utensil can become a lasting reminder of a trip to Paris.
 
-At Travel Personally, we believe that discovering places like E. Dehillerin is part of what makes travelling so rewarding. Our France specialist Emilie recommends it not only as a shopping destination, but as a small piece of living Parisian history — and a particularly good place to find a Christmas gift that is both unusual and genuinely useful.
+At Travel Personally, we believe that discovering places like E. Dehillerin is part of what makes travelling so rewarding. Our France travel planner Emilie recommends it not only as a shopping destination, but as a small piece of living Parisian history — and a particularly good place to find a Christmas gift that is both unusual and genuinely useful.
 
 Ready for Paris? [Tell Emilie a little about your trip](https://travelpersonally.com/france/#start) and you'll get back a few ideas for your days in the city. The first conversation is free and there's no commitment.

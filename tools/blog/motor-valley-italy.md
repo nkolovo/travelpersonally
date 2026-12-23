@@ -173,4 +173,4 @@ The most memorable experiences are often those that go beyond simply looking at 
 
 You may come for Ferrari. You may stay for Formula One. But somewhere between the roaring engines, the beautiful cars, the handmade pasta and the glass of Lambrusco, you may discover that Motor Valley is not simply a destination for petrolheads. It is one of the most fascinating expressions of Italian ingenuity, craftsmanship and passion.
 
-Ready to plan your trip? [Tell our Italy planner about your Motor Valley trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from museums to a Grand Prix weekend. The first conversation is free and there's no commitment.
+Ready to plan your trip? [Tell our Italy travel planner about your Motor Valley trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from museums to a Grand Prix weekend. The first conversation is free and there's no commitment.

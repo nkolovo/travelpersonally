@@ -1,7 +1,7 @@
 ---
 title: 15 must-see things in Greece (and how to fit them into one trip)
 meta_title: 15 Must-See Things in Greece, Chosen by a Local
-description: The must-see things in Greece, chosen by our Greek planner: the Acropolis, Santorini, Delphi, Meteora, Crete and more, and how to fit them into one trip.
+description: The must-see things in Greece, chosen by our Greek travel planner: the Acropolis, Santorini, Delphi, Meteora, Crete and more, and how to fit them into one trip.
 keyword: must see things in greece
 ---
 

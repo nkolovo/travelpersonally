@@ -1,7 +1,7 @@
 ---
 title: Naxos itinerary: 5 days, plus our Naxos travel guide
 meta_title: Naxos Itinerary: 5 Days + a Local's Naxos Travel Guide
-description: A 5-day Naxos itinerary from our Greek planner, plus a Naxos travel guide: the best beaches, mountain villages, food, where to stay and getting around.
+description: A 5-day Naxos itinerary from our Greek travel planner, plus a Naxos travel guide: the best beaches, mountain villages, food, where to stay and getting around.
 keyword: naxos itinerary
 ---
 

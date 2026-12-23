@@ -1,13 +1,13 @@
 ---
 title: Things to do in Thessaloniki: 15 favourites, from Roman ruins to bougatsa
-meta_title: 15 Best Things to Do in Thessaloniki, From a Greek Planner
+meta_title: 15 Best Things to Do in Thessaloniki, From a Greek Travel Planner
 description: The best things to do in Thessaloniki: the White Tower, the Rotunda, Byzantine churches, Ano Poli, the markets and bougatsa, plus day trips to Vergina and Halkidiki.
 keyword: things to do in thessaloniki
 ---
 
 The best things to do in Thessaloniki are a mix of 2,300 years of history and a great deal of eating: Roman arches and Byzantine churches, an Ottoman bathhouse and a fortress on the hill, morning bougatsa, long lunches of mezedes and a seafront walk at sunset with half the city. Greece's second city is younger than Athens, more relaxed, a little less expensive and, if you ask anyone who lives there, the place where Greeks really know how to eat. People in Athens will dispute this. They will dispute it at length, and then come to Thessaloniki for the weekend.
 
-Thessaloniki was founded in 315 BC and named after Alexander the Great's half-sister. It was the second city of the Byzantine Empire, a great Ottoman port and, for centuries, one of the largest Jewish cities in Europe. All of it is layered into one compact, walkable city on a bay, with Mount Olympus visible across the water on clear days. Here's what our Greece planner, Christos, tells every first-time visitor to do.
+Thessaloniki was founded in 315 BC and named after Alexander the Great's half-sister. It was the second city of the Byzantine Empire, a great Ottoman port and, for centuries, one of the largest Jewish cities in Europe. All of it is layered into one compact, walkable city on a bay, with Mount Olympus visible across the water on clear days. Here's what our Greece travel planner, Christos, tells every first-time visitor to do.
 
 ## The top 10 things to do in Thessaloniki
 

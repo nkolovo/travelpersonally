@@ -140,8 +140,8 @@ One week in Italy is enough for two or three places, as long as you travel in on
 
 The most important thing is to use your limited time well. A hotel in the right neighbourhood, a private transfer waiting when you arrive, a guide who has organised your museum visits and a train connection that fits naturally into the day can save hours of unnecessary effort.
 
-A local planner can take care of these details before you travel, while also recommending experiences that match your interests: a food tour in Rome, a cooking class in Florence, a private guide at the Vatican or a water taxi in Venice. And if a train strike, a change in weather or an unexpected disruption affects your plans, you have someone familiar with Italy who can help find a solution.
+A local travel planner can take care of these details before you travel, while also recommending experiences that match your interests: a food tour in Rome, a cooking class in Florence, a private guide at the Vatican or a water taxi in Venice. And if a train strike, a change in weather or an unexpected disruption affects your plans, you have someone familiar with Italy who can help find a solution.
 
 We'll help you choose the right hotels, organise the private transfers and train connections, arrange knowledgeable local guides and plan visits to the major sights at the best available times. The result is a trip that feels relaxed and personal, even when your time is limited. You spend less time organising logistics and more time enjoying Italy.
 
-Ready to start planning? [Tell our Italy planner about your week in Italy](https://travelpersonally.com/italy/#start) and the kind of holiday you enjoy. The first conversation is free and there's no commitment.
+Ready to start planning? [Tell our Italy travel planner about your week in Italy](https://travelpersonally.com/italy/#start) and the kind of holiday you enjoy. The first conversation is free and there's no commitment.

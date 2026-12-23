@@ -1,13 +1,13 @@
 ---
 title: Split itinerary: 3 days in Split, plus islands and day trips
 meta_title: Split Itinerary: 3 Days in Split, Plus Islands & Day Trips
-description: A Split itinerary from our local Croatia planner: 3 days in Split with Diocletian's Palace, Marjan and the beaches, plus day trips to Trogir, Krka and the islands.
+description: A Split itinerary from our local Croatia travel planner: 3 days in Split with Diocletian's Palace, Marjan and the beaches, plus day trips to Trogir, Krka and the islands.
 keyword: split itinerary
 ---
 
 This Split itinerary is built around three days: one for the city, one for the islands and one for a day trip inland or along the coast. Split is the easiest base on the Dalmatian Coast, with catamarans to the islands, an airport twenty-five minutes away and an old town that happens to be a Roman emperor's palace. Most visitors give it one night on their way to the islands. It deserves more.
 
-Split is also a proper city, not a museum. People live inside the palace walls, argue about football on the Riva and play a game in the shallows at Bačvice beach that no visitor has ever fully understood. Here's how our Croatia planner, Robi, would spend three days.
+Split is also a proper city, not a museum. People live inside the palace walls, argue about football on the Riva and play a game in the shallows at Bačvice beach that no visitor has ever fully understood. Here's how our Croatia travel planner, Robi, would spend three days.
 
 ## Split itinerary at a glance
 
@@ -44,7 +44,7 @@ planb: Sea too rough? Swap with day 3 and go inland instead.
 == Day 3 | A day trip | Trogir, <em>Krka or Omiš</em>
 - Morning | Trogir or Krka | A walled island town, or the waterfalls.
 - Afternoon | Swim at Bačvice | Or a lazy afternoon on the Riva.
-note: Ask your planner about the Cetina river at Omiš if you like canyons and rafting.
+note: Ask your travel planner about the Cetina river at Omiš if you like canyons and rafting.
 [[/itinerary]]
 
 ### Day 1: Diocletian's Palace, the Riva and Marjan

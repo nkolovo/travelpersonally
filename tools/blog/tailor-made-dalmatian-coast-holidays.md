@@ -13,7 +13,7 @@ The coast runs all the way from Zadar down to Dubrovnik, with hundreds of island
 
 A package tour of Dalmatia follows the same line as everyone else: Split, Hvar, Dubrovnik, with the ferry timetables setting the pace. A tailor-made holiday starts from you instead. Do you want to swim every day or walk Roman streets? Party in Hvar or eat oysters in a village of two hundred people? Move every three nights or unpack once and explore by boat?
 
-Our Croatia planner, Robi, was born in Dubrovnik and grew up on the Pelješac peninsula. Robi is a licensed guide and skipper, and plans the coast around the things that actually shape a day here: the sea, the wind, the boat timetables and the people who run the best konobas. That's what tailor-made means on this coast. Not a fancier hotel, but a better-timed day.
+Our Croatia travel planner, Robi, was born in Dubrovnik and grew up on the Pelješac peninsula. Robi is a licensed guide and skipper, and plans the coast around the things that actually shape a day here: the sea, the wind, the boat timetables and the people who run the best konobas. That's what tailor-made means on this coast. Not a fancier hotel, but a better-timed day.
 
 ## Choosing your base: the Dalmatian Coast at a glance
 
@@ -74,7 +74,7 @@ note: Robi grew up here. Ask about the cellars that don't have signs.
 - Day 11 | Lokrum and the old town | Kayak or ferry to Lokrum for a swim, the Stradun after dark.
 - Day 12 | The Elafiti islands | Koločep, Lopud and Šipan by boat, car-free and sleepy.
 - Day 13 | Fly home | A last swim before the airport, if your flight allows.
-planb: Cruise ships in port? Your planner checks the schedule and moves the walls to the quieter hours.
+planb: Cruise ships in port? Your travel planner checks the schedule and moves the walls to the quieter hours.
 [[/itinerary]]
 
 ### Days 1 to 3: Split

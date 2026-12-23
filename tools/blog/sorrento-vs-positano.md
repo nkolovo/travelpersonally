@@ -93,4 +93,4 @@ You might also consider staying further along the coast: Amalfi for its central 
 
 The Amalfi Coast rewards a little thought before you arrive. The right hotel can save you a great deal of walking; a well-planned day can combine a coastal village with a boat excursion or a visit inland; and the best experiences are often the ones that suit your interests rather than a standard sightseeing schedule.
 
-Still deciding between Sorrento and Positano? [Tell our Italy planner what sort of holiday you have in mind](https://travelpersonally.com/italy/#start) and you'll receive ideas for where to stay and how to spend your days. The first conversation is free and there's no commitment.
+Still deciding between Sorrento and Positano? [Tell our Italy travel planner what sort of holiday you have in mind](https://travelpersonally.com/italy/#start) and you'll receive ideas for where to stay and how to spend your days. The first conversation is free and there's no commitment.

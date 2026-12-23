@@ -1,13 +1,13 @@
 ---
 title: 10 Day Turkey Trip: Two Itineraries, Cappadocia or the Ancient Aegean
 meta_title: 10 Day Turkey Trip: Two Itineraries Compared
-description: Two 10 day Turkey itineraries from our planner: Istanbul, Cappadocia and Antalya, or Istanbul, Gallipoli, Troy, Ephesus and Pamukkale.
+description: Two 10 day Turkey itineraries from our travel planner: Istanbul, Cappadocia and Antalya, or Istanbul, Gallipoli, Troy, Ephesus and Pamukkale.
 keyword: 10 day turkey trip
 ---
 
 A 10 day Turkey trip is long enough to discover some of the country's greatest treasures, but only if you choose your route carefully. Turkey is enormous, and the distances between its great cities, archaeological sites and coastlines can be deceptive. Ten days gives you Istanbul plus either the extraordinary landscapes of Cappadocia and the Mediterranean coast, or a fascinating journey through the ancient civilizations of western Anatolia.
 
-So below are two complete 10 day Turkey itineraries, the two our Turkey planner would recommend for a first visit. The first combines Istanbul, Cappadocia and Antalya, with spectacular scenery, cave hotels, ancient history and a little time beside the Mediterranean. The second follows the historic route west of Istanbul, taking in Gallipoli, Troy, Pergamon, Ephesus and Pamukkale. Both begin in Istanbul, but finish in different parts of the country.
+So below are two complete 10 day Turkey itineraries, the two our Turkey travel planner would recommend for a first visit. The first combines Istanbul, Cappadocia and Antalya, with spectacular scenery, cave hotels, ancient history and a little time beside the Mediterranean. The second follows the historic route west of Istanbul, taking in Gallipoli, Troy, Pergamon, Ephesus and Pamukkale. Both begin in Istanbul, but finish in different parts of the country.
 
 ## Which 10 day Turkey trip is right for you?
 
@@ -19,7 +19,7 @@ So below are two complete 10 day Turkey itineraries, the two our Turkey planner 
 
 This first route combines three very different parts of Turkey. Spend three nights in Istanbul, three in Cappadocia and three in Antalya. A domestic flight takes you from Istanbul to Cappadocia, and another flight connection takes you south to Antalya. The result is a wonderfully varied holiday without spending days travelling overland.
 
-Our Turkey planner can arrange private guides in Istanbul and Cappadocia, a balloon experience, private transfers and excursions along the Mediterranean coast.
+Our Turkey travel planner can arrange private guides in Istanbul and Cappadocia, a balloon experience, private transfers and excursions along the Mediterranean coast.
 
 [[itinerary]]
 title: Istanbul, Cappadocia and Antalya
@@ -174,4 +174,4 @@ You won't see everything, of course. Turkey has the Black Sea mountains, the eas
 
 Our list of [Turkey's must-see attractions and experiences](../things-to-do-in-turkey/) offers plenty of ideas for your next trip.
 
-Ready to plan your ten days? [Tell our Turkey planner a little about your interests](https://travelpersonally.com/turkey/#start) and we'll come back with a few ideas for your route. Whether you prefer the landscapes of Cappadocia, the ancient cities of the Aegean, the Mediterranean coast or a combination of all three, we'll help you put together a journey that makes the most of your time. Contact us now. There is no commitment until you are ready to book your trip!
+Ready to plan your ten days? [Tell our Turkey travel planner a little about your interests](https://travelpersonally.com/turkey/#start) and we'll come back with a few ideas for your route. Whether you prefer the landscapes of Cappadocia, the ancient cities of the Aegean, the Mediterranean coast or a combination of all three, we'll help you put together a journey that makes the most of your time. Contact us now. There is no commitment until you are ready to book your trip!

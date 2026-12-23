@@ -150,7 +150,7 @@ Transfer to Van Ferit Melen Airport for your onward flight, normally connecting 
 
 If you have additional time, consider adding Amasya or Trabzon as a separate journey through the northern part of Anatolia. Both offer a different architectural and cultural landscape.
 
-For travellers especially interested in archaeology, the eastern region has further Urartian sites and historic fortresses. However, these should be planned carefully with a local specialist, as distances are long and some areas require additional attention to current travel advice.
+For travellers especially interested in archaeology, the eastern region has further Urartian sites and historic fortresses. However, these should be planned carefully with a local travel planner, as distances are long and some areas require additional attention to current travel advice.
 
 ## Where to stay
 

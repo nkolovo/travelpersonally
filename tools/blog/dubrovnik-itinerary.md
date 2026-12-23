@@ -1,13 +1,13 @@
 ---
 title: Dubrovnik itinerary: 3 days in Dubrovnik, plus day trips
 meta_title: Dubrovnik Itinerary: 3 Days in Dubrovnik, Plus Day Trips
-description: A Dubrovnik itinerary from a planner born in the city: 3 days in Dubrovnik with the walls, Lokrum and the cable car, plus day trips to Ston, the Elafiti islands and Kotor.
+description: A Dubrovnik itinerary from a travel planner born in the city: 3 days in Dubrovnik with the walls, Lokrum and the cable car, plus day trips to Ston, the Elafiti islands and Kotor.
 keyword: dubrovnik itinerary
 ---
 
 This Dubrovnik itinerary is built around three days, which is the right amount of time to see the old town properly, swim off its rocks and take one day trip along the coast. Dubrovnik is beautiful, and it knows it. It is also small, very popular and at the mercy of the cruise ship timetable. The secret to a good stay is not what you see, but when you see it.
 
-Our Croatia planner, Robi, was born in Dubrovnik, so this is a local's plan: the walls when they open, the Stradun after dark, the beaches the day visitors don't find and the best day trips when the old town is at its busiest.
+Our Croatia travel planner, Robi, was born in Dubrovnik, so this is a local's plan: the walls when they open, the Stradun after dark, the beaches the day visitors don't find and the best day trips when the old town is at its busiest.
 
 ## Dubrovnik itinerary at a glance
 

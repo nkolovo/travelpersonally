@@ -43,7 +43,7 @@ Built on the site of an ancient stadium, Piazza Navona is one of the city's most
 
 ### 8. The Borghese Gallery
 
-The gallery houses extraordinary works by Bernini, Caravaggio and other masters. Entry is by timed reservation, so your planner can arrange the ticket and an appropriate visiting time.
+The gallery houses extraordinary works by Bernini, Caravaggio and other masters. Entry is by timed reservation, so your travel planner can arrange the ticket and an appropriate visiting time.
 
 ### 9. Trastevere
 
@@ -78,4 +78,4 @@ Choose a hotel around the Pantheon, Piazza Navona or Campo de' Fiori if you want
 
 Rome is not a city to conquer with a checklist. Leave space for a second coffee, an unexpected church and a dinner that lasts longer than intended. Our [3 days in Rome](../3-days-in-rome/) plan puts the top ten in order, and our [1 week Rome itinerary](../1-week-rome-itinerary/) adds the best day trips.
 
-Ready to start planning? [Tell our Italy planner what you'd like to do in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make ancient Rome come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.
+Ready to start planning? [Tell our Italy travel planner what you'd like to do in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas, from guides who make ancient Rome come alive to the trattorias where Romans eat. The first conversation is free and there's no commitment.

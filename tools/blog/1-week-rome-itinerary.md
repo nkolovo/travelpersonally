@@ -54,7 +54,7 @@ Your guide can arrange the tickets and select the most suitable available visiti
 
 Visit the **Vatican Museums**, the **Sistine Chapel** and **St Peter's Basilica**. The collections are vast, and a guide can help you concentrate on the masterpieces and understand their significance.
 
-Your planner can coordinate tickets and timing, including an early visit if one is available. In the afternoon, walk toward **Castel Sant'Angelo** and enjoy the views along the Tiber.
+Your travel planner can coordinate tickets and timing, including an early visit if one is available. In the afternoon, walk toward **Castel Sant'Angelo** and enjoy the views along the Tiber.
 
 ### Day 4: Rome's neighbourhoods
 
@@ -80,7 +80,7 @@ You have two very different choices.
 
 **Ostia Antica** was the ancient port of Rome. Its remarkably preserved streets, houses, baths and public buildings provide an absorbing picture of everyday life in the Roman world. It can be reached by public transport from Rome, and a private guide is recommended.
 
-Alternatively, take the train to **Orvieto**, a beautiful hill town in Umbria. Its cathedral is one of Italy's finest Gothic buildings, and the town is famous for its underground passages, wine and local food. Your planner can coordinate the rail journey, station connections and a local guide.
+Alternatively, take the train to **Orvieto**, a beautiful hill town in Umbria. Its cathedral is one of Italy's finest Gothic buildings, and the town is famous for its underground passages, wine and local food. Your travel planner can coordinate the rail journey, station connections and a local guide.
 
 ### Day 7: Pompeii
 
@@ -108,4 +108,4 @@ A local travel planner can organise the hotel, rail tickets, airport transfers, 
 
 A week in Rome is a wonderful introduction to Italy. And if you still haven't seen enough, the city will be perfectly happy to have you back. For the hour-by-hour version of the city days, see our [3 days in Rome](../3-days-in-rome/) plan, and for more ideas, our list of the [things to do in Rome](../things-to-do-in-rome/).
 
-Ready to plan your week? [Tell our Italy planner about your week in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your trip. The first conversation is free and there's no commitment.
+Ready to plan your week? [Tell our Italy travel planner about your week in Rome](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for your trip. The first conversation is free and there's no commitment.

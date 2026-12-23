@@ -1,13 +1,13 @@
 ---
 title: Greece road trip: a 14-day loop from Athens to the mountains and back
 meta_title: Greece Road Trip: 14-Day Mainland Itinerary From Athens
-description: A two-week Greece road trip from our Greek planner: Delphi, Meteora, Zagori, Parga, Olympia and Nafplio, with drive times, where to stay and driving tips.
+description: A two-week Greece road trip from our Greek travel planner: Delphi, Meteora, Zagori, Parga, Olympia and Nafplio, with drive times, where to stay and driving tips.
 keyword: greece road trip
 ---
 
 A Greece road trip is the best way to see the half of the country most visitors fly straight over. While everyone else queues for the ferry, you'll have oracles, monasteries on pillars of rock, stone villages in deep gorges and Ionian beaches the colour of mouthwash, often with only a goat for company. The goat will not be impressed by you. It has seen a lot of rental cars.
 
-This is the two-week loop our Greece planner, Christos, builds for travellers who love driving: north from Athens to Delphi and Meteora, west into the mountains of Zagori, down to the coast at Parga, then south across the Gulf of Corinth to Olympia and Nafplio. It starts and ends in Athens, and no driving day is longer than about four hours.
+This is the two-week loop our Greece travel planner, Christos, builds for travellers who love driving: north from Athens to Delphi and Meteora, west into the mountains of Zagori, down to the coast at Parga, then south across the Gulf of Corinth to Olympia and Nafplio. It starts and ends in Athens, and no driving day is longer than about four hours.
 
 ## Greece road trip at a glance
 

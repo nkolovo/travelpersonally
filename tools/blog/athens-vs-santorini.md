@@ -1,7 +1,7 @@
 ---
 title: Athens vs Santorini: city or island, and how to split your days
 meta_title: Athens vs Santorini: Where to Spend Your Time in Greece
-description: Athens vs Santorini compared by our Greek planner: sights, food, views, pace, beaches and cost, plus how many days to give each and how to travel between them.
+description: Athens vs Santorini compared by our Greek travel planner: sights, food, views, pace, beaches and cost, plus how many days to give each and how to travel between them.
 keyword: athens vs santorini
 ---
 

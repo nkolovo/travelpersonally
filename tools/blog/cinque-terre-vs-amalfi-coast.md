@@ -78,4 +78,4 @@ Both regions can become very busy in July and August, so **May, June and Septemb
 
 A travel planner can recommend the right village and hotel, arrange rail journeys and private transfers, and coordinate walking guides or boat excursions. If you have enough time, both destinations can fit into a longer Italian itinerary, with Florence and Rome providing natural links between the two regions. Our [Amalfi Coast itinerary](../amalfi-coast-itinerary/) has plans for three to seven days.
 
-Still deciding between Cinque Terre and the Amalfi Coast? [Tell our Italy planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for which coast fits your dates and style. The first conversation is free and there's no commitment.
+Still deciding between Cinque Terre and the Amalfi Coast? [Tell our Italy travel planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for which coast fits your dates and style. The first conversation is free and there's no commitment.

@@ -1,7 +1,7 @@
 ---
 title: Santorini itinerary: 3 or 4 days, plus our Santorini travel guide
 meta_title: Santorini Itinerary: 3 to 4 Days + Santorini Travel Guide
-description: A 3 or 4 day Santorini itinerary from our Greek planner, plus a Santorini travel guide: where to stay, the caldera hike, beaches, wine and avoiding crowds.
+description: A 3 or 4 day Santorini itinerary from our Greek travel planner, plus a Santorini travel guide: where to stay, the caldera hike, beaches, wine and avoiding crowds.
 keyword: santorini itinerary
 ---
 

@@ -131,4 +131,4 @@ Private guides can arrange attraction tickets and choose suitable visiting times
 
 Italy is rewarding throughout the year, but choosing the right season, and arranging the practical details properly, can make an enormous difference to the experience. For the coast, see our guide to the [best time to visit the Amalfi Coast](../best-time-to-visit-the-amalfi-coast/), and once you have your dates, our [2 week Italy itinerary](../2-week-italy-itinerary/) is a good place to start.
 
-Not sure when to go? [Tell our Italy planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for the best time to visit Italy for you. The first conversation is free and there's no commitment.
+Not sure when to go? [Tell our Italy travel planner about your trip](https://travelpersonally.com/italy/#start) and you'll get back a few ideas for the best time to visit Italy for you. The first conversation is free and there's no commitment.
