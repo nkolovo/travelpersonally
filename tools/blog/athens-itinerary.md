@@ -50,7 +50,7 @@ note: Sit on the rocks just below the temple. Same sunset, half the people.
 
 ### Day 2: ancient Agora, markets and the modern city
 
-**Morning.** Visit the Ancient Agora, the heart of ancient Athens, where Socrates once walked. The Temple of Hephaestus there is one of the best-preserved Greek temples anywhere. From there it's a short walk to Monastiraki Square and its flea market.
+**Morning.** Visit the Ancient Agora, the heart of ancient Athens, where Socrates once walked. The Temple of Hephaestus there is one of the best-preserved Greek temples anywhere. From there it's a short walk to Monastiraki Square and its flea market. If you'd like to bring something home, see what to buy in Athens.
 
 **Midday.** Head up Athinas Street to the Central Market, a noisy, wonderful hall of butchers, fishmongers and spice shops. Eat lunch at one of the simple tavernas around it.
 

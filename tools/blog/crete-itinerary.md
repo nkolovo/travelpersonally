@@ -1,7 +1,7 @@
 ---
 title: Crete itinerary: 1 week in Crete, plus a 5 day version
 meta_title: Crete Itinerary: 1 Week in Crete (and a 5 Day Plan)
-description: A Crete itinerary from our Greek travel planner: one week from Heraklion to Chania, with Knossos, Rethymno, Balos and Samaria, plus a shorter 5 day Crete itinerary.
+description: A Crete itinerary from our Greek planner: one week from Heraklion to Chania, with Knossos, Rethymno, Balos and Samaria, plus a shorter 5 day Crete itinerary.
 keyword: crete itinerary
 ---
 
@@ -55,7 +55,7 @@ On day 5, take a boat from Kissamos to the islet of Gramvousa, with its Venetian
 
 **A local tip:** the Samaria Gorge is open from about May to October, and closes on days of heavy rain or high wind. Organised day trips from Chania handle the buses and the boat, which makes it much easier.
 
-Plan private guided tours for the most important sites: Knossos, the museum in Heraklion and the old town of Chania. And make time on your trip for Crete's wonderful wines and olive oils. Many wineries and mills offer tastings and tours, so ask your travel planner to fit them in.
+Plan private guided tours for the most important sites: Knossos, the museum in Heraklion and the old town of Chania. And make time on your trip for Crete's wonderful wines and olive oils. Many wineries and mills offer tastings and tours, so ask your travel planner to fit them in. For pottery, olive wood and honey to take home, see what to buy in Crete.
 
 **We can arrange this:** a licensed guide for Knossos, a driver to the top of the Samaria Gorge at dawn, a boat to Balos, and a cooking class with winery and olive mill visits.
 

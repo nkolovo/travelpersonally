@@ -33,7 +33,7 @@ Thessaloniki's signature breakfast is bougatsa, filo pastry filled with custard 
 
 ### 6. Shop and have a morning coffee at the Kapani and Modiano markets
 
-The city's old markets are noisy, colourful and delicious: fishmongers, butchers, spices, olives, cheese and little eateries. Have a mid-morning snack in Kapani, then look into the restored Modiano covered market nearby.
+The city's old markets are noisy, colourful and delicious: fishmongers, butchers, spices, olives, cheese and little eateries. Have a mid-morning snack in Kapani, then look into the restored Modiano covered market nearby. For gifts and antiques too, see what to buy in Thessaloniki.
 
 ### 7. Stroll in Aristotelous Square
 
