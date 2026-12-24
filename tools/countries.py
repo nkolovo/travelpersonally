@@ -113,7 +113,7 @@ EMILIE = {"name": "Emilie", "initials": "E", "color": "p1", "region": "France ·
                  "to discover beyond the well-known destinations!"}
 VALENTINE = {"name": "Valentine", "initials": "V", "color": "p1",
              "region": "Switzerland · between the French & Swiss Alps",
-             "photo": "images/planners/Valentine-Switzerland-Belgium.jpeg",
+             "photo": "images/planners/Valentine-Switzerland.jpeg",
              "bio": "Your local travel planner, a girl from the Alps!\n\n"
                     "I grew up between the French and Swiss Alps, where my passion for mountains, nature, and travel began. "
                     "With extensive experience designing tailor-made journeys across Switzerland, I love sharing my "

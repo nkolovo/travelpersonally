@@ -23,7 +23,7 @@ PLANNERS = {
     "france": ("Emilie", "images/planners/Emilie-France.jpeg"),
     "austria": ("Clemens", "images/planners/Clemens-Austria-Hungary-Slovakia.jpg"),
     "hungary": ("Clemens", "images/planners/Clemens-Austria-Hungary-Slovakia.jpg"),
-    "switzerland": ("Valentine", "images/planners/Valentine-Switzerland-Belgium.jpeg"),
+    "switzerland": ("Valentine", "images/planners/Valentine-Switzerland.jpeg"),
     "belgium": ("Mathilde", "images/planners/mathilde-face.jpg"),
     "turkey": ("Koray", "images/planners/Koray-Turkey.jpeg"),
 }
