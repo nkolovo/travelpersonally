@@ -341,11 +341,22 @@
           <span class="link-arrow">Plan with Maria <span>→</span></span>
         </div>
       </a>
+      <a href="spain/" class="planner big reveal">
+        <div class="portrait"><img src="images/planners/Mariana-Spain.jpg" alt="Mariana, Spain travel planner" loading="lazy"/></div>
+        <div>
+          <h3>Mariana</h3>
+          <div class="planner-region">Spain · Madrid, Barcelona &amp; Beyond</div>
+          <p class="planner-bio">My connection to Spain has been shaped by years of living, working, and building a career immersed in its vibrant culture. Having lived in both Madrid and Barcelona, my relationship with the country goes far beyond professional expertise—it is deeply personal and rooted in everyday experience.</p>
+          <p class="planner-bio">My journey in tourism began in the hospitality sector in Madrid in 2017. Since then, I have had the privilege of growing across every side of the guest experience—from guiding visitors and training tour experts to leading destination operations as Portugal &amp; Spain Travel Manager.</p>
+          <p class="planner-bio">I specialize in Spanish culture, heritage, and authentic local experiences.</p>
+          <span class="link-arrow">Plan with Mariana <span>→</span></span>
+        </div>
+      </a>
       <a href="portugal/" class="planner big reveal">
-        <div class="portrait p4"><img src="images/planners/Nuno-Portugal.jpeg" alt="Nuno, Portugal and Spain travel planner" loading="lazy"/></div>
+        <div class="portrait p4"><img src="images/planners/Nuno-Portugal.jpeg" alt="Nuno, Portugal travel planner" loading="lazy"/></div>
         <div>
           <h3>Nuno</h3>
-          <div class="planner-region">Portugal &amp; Spain · based just outside Porto</div>
+          <div class="planner-region">Portugal · based just outside Porto</div>
           <p class="planner-bio">Born and raised in Porto, my connection to this city has always been deeply personal. I was born, grew up, studied, and built my professional life here. Today, I live in a nearby village, a small place rich in culture, traditions, and Portuguese heritage.</p>
           <p class="planner-bio">Throughout my life, I have worked in several different fields, but my true passions have always been history and tourism. Becoming a tour guide was a lifelong ambition, and since 2017, I have had the pleasure of turning that dream into my profession.</p>
           <p class="planner-bio">I specialize in Portuguese history, cultural heritage, and religious heritage.</p>
@@ -732,24 +743,24 @@ const CHRIS = {name:'Christos', role:'your Greece travel planner', photo:'images
 const CLEMENS = {name:'Clemens', role:'your Austria travel planner', photo:'images/planners/clemens-face.jpg', link:'austria/'};
 const CLEMENS_HU = {...CLEMENS, role:'your Hungary travel planner', link:'hungary/'};
 const MARIA = {name:'Maria', role:'your Italy travel planner', photo:'images/planners/maria-face.jpg', link:'italy/'};
+const MARIANA = {name:'Mariana', role:'your Spain travel planner', photo:'images/planners/mariana-face.jpg', link:'spain/'};
 const NUNO = {name:'Nuno', role:'your Portugal travel planner', photo:'images/planners/Nuno-Portugal.jpeg', link:'portugal/'};
 const VALENTINE = {name:'Valentine', role:'your Switzerland travel planner', photo:'images/planners/Valentine-Switzerland-Belgium.jpeg', link:'switzerland/'};
 const MATHILDE = {name:'Mathilde', role:'your Belgium travel planner', photo:'images/planners/mathilde-face.jpg', link:'belgium/'};
 const KORAY = {name:'Koray', role:'your Turkey travel planner', photo:'images/planners/Koray-Turkey.jpeg', link:'turkey/'};
 const V = name => `videos/home/${name}.mp4`;
-const NUNO_ES = {...NUNO, role:'your Spain travel planner', link:'spain/'};
 const slides = [
   {word:'Greek',      place:"Oia, Santorini",             video:V('greek'), alt:"Blue-domed church above the caldera at Oia, Santorini", planner:CHRIS},
   {word:'Italian',    place:"Venice, Italy",              video:V('italian'), alt:"A gondola gliding down a narrow canal in Venice", planner:MARIA},
   {word:'Dalmatian',  place:"The Dalmatian coast",        video:V('dalmatian'), alt:"A sailing boat passing a green, village-lined shore on the Adriatic", planner:ROBI},
-  {word:'Spanish',    place:"Sagrada Família, Barcelona", video:V('spanish'), alt:"The carved facade and spires of the Sagrada Família in Barcelona", planner:NUNO_ES},
+  {word:'Spanish',    place:"Sagrada Família, Barcelona", video:V('spanish'), alt:"The carved facade and spires of the Sagrada Família in Barcelona", planner:MARIANA},
   {word:'Alpine',     place:"The Alps",                   video:V('alpine'), alt:"Two hikers on a bench looking out at snowy Alpine peaks", planner:CLEMENS},
   {word:'French',     place:"The Eiffel Tower, Paris",    video:V('french'), alt:"The Eiffel Tower seen past a Seine bridge, Paris", planner:EMILIE},
   {word:'Aegean',     place:"The Cyclades, Greece",       video:V('aegean'), alt:"A whitewashed lane with café tables leading down to a turquoise sea", planner:CHRIS},
   {word:'Tuscan',     place:"Tuscany, Italy",             video:V('tuscan'), alt:"Scooters parked on a cypress-lined road in Tuscany", planner:MARIA},
   {word:'Croatian',   place:"Dubrovnik, Croatia",         video:V('croatian'), alt:"Dubrovnik's city walls and red roofs above the Adriatic", planner:ROBI},
   {word:'Turkish',    place:"Istanbul, Turkey",           video:V('turkish'), alt:"Gulls over the Golden Horn with a mosque on the Istanbul skyline", planner:KORAY},
-  {word:'Andalusian', place:"The Alhambra, Granada",      video:V('andalusian'), alt:"The Court of the Myrtles reflected in its long pool at the Alhambra", planner:NUNO_ES},
+  {word:'Andalusian', place:"The Alhambra, Granada",      video:V('andalusian'), alt:"The Court of the Myrtles reflected in its long pool at the Alhambra", planner:MARIANA},
   {word:'Austrian',   place:"Hallstatt, Austria",         video:V('austrian'), alt:"A boat crossing the still lake in front of Hallstatt", planner:CLEMENS},
   {word:'Portuguese', place:"Praça do Comércio, Lisbon",  video:V('portuguese'), alt:"A vintage tram passing the yellow arcades of Praça do Comércio in Lisbon", planner:NUNO},
   {word:'Provençal',  place:"Lavender fields, Provence",  video:V('provencal'), alt:"A butterfly over a field of lavender in Provence", planner:EMILIE},
