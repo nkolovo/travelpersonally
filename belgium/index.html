@@ -163,8 +163,10 @@
   </div>
 </nav>
 
-<header class="c-hero" id="top">
-  <img class="c-hero-img" src="../images/photos/belgique-bruxelles-grand-place-cote-nord-est.jpg" alt="The ornate guildhalls of the Grand-Place in Brussels" fetchpriority="high"/>
+<header class="c-hero has-video" id="top">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="../videos/belgium-portrait.jpg"/><img class="c-hero-img" src="../videos/belgium.jpg" alt="" fetchpriority="high"/></picture>
+  <video class="c-hero-video" muted loop playsinline preload="none" aria-hidden="true" data-src="../videos/belgium.mp4" data-src-portrait="../videos/belgium-portrait.mp4"></video>
+  <button class="c-hero-pause" type="button" aria-label="Pause background video" hidden><span aria-hidden="true"></span></button>
   <div class="wrap">
     <h1 class="long"><span class="c-name">Belgium</span><br><em>A Small Country with an Extraordinary Appetite for Life</em></h1>
     <div class="hero-actions">
@@ -173,7 +175,6 @@
     </div>
     <a class="c-hero-planner" href="#planners"><img src="../images/planners/mathilde-face.jpg" alt=""/><span><small>Your Belgium travel planner</small><b>Mathilde</b></span></a>
   </div>
-  <p class="photo-credit">The Grand-Place, Brussels. Photo: <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Grand-Place_-_C%C3%B4t%C3%A9_nord-est.jpg" rel="noopener" target="_blank">EmDee / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a></p>
 </header>
 
 <section class="c-intro">

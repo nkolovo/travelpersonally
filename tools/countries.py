@@ -687,6 +687,7 @@ COUNTRIES = [
   },
   {
     "slug": "belgium", "name": "Belgium", "adjective": "Belgian",
+    "hero_video": True,
     "title": "Belgium Tailor-Made Trips: Bruges, Ghent & Brussels | Travel Personally",
     "description": "Private Belgium trips from a local travel planner: Brussels, Bruges, Ghent, Antwerp and the Ardennes. Chocolate, beer, art and canals. See an example itinerary and plan yours.",
     "h1": "Belgium, <em>canal by canal</em>",
