@@ -19,11 +19,11 @@ PLANNERS = {
     "italy": ("Maria", "images/planners/Maria-Italy.jpg"),
     "croatia": ("Robi", "images/planners/Robi-Croatia.jpg"),
     "portugal": ("Nuno", "images/planners/Nuno-Portugal.jpeg"),
-    "spain": ("Nuno", "images/planners/Nuno-Portugal.jpeg"),
+    "spain": ("Mariana", "images/planners/mariana-face.jpg"),
     "france": ("Emilie", "images/planners/Emilie-France.jpeg"),
     "austria": ("Clemens", "images/planners/Clemens-Austria-Hungary-Slovakia.jpg"),
     "hungary": ("Clemens", "images/planners/Clemens-Austria-Hungary-Slovakia.jpg"),
-    "switzerland": ("Valentine", "images/planners/Valentine-Switzerland-Belgium.jpeg"),
+    "switzerland": ("Valentine", "images/planners/Valentine-Switzerland.jpeg"),
     "belgium": ("Mathilde", "images/planners/mathilde-face.jpg"),
     "turkey": ("Koray", "images/planners/Koray-Turkey.jpeg"),
 }

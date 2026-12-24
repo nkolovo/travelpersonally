@@ -66,7 +66,7 @@ MARIA = {"name": "Maria", "initials": "M", "color": "p2", "region": "Italy · ba
                 "part of every trip I’ve planned! Of course, offering 24/7 concierge assistance to all my travelers is "
                 "very important.\n\n"
                 "I’ll make your long awaited trip to Italy come true!"}
-NUNO = {"name": "Nuno", "initials": "N", "color": "p4", "region": "Portugal & Spain · based just outside Porto",
+NUNO = {"name": "Nuno", "initials": "N", "color": "p4", "region": "Portugal · based just outside Porto",
         "photo": "images/planners/Nuno-Portugal.jpeg",
         "bio": "Born and raised in Porto, my connection to this city has always been deeply personal. I was born, grew up, "
                "studied, and built my professional life here. Today, I live in a nearby village, a small place rich in "
@@ -83,16 +83,25 @@ NUNO = {"name": "Nuno", "initials": "N", "color": "p4", "region": "Portugal & Sp
                "Whether you're looking to explore Porto's historic streets, uncover the stories behind Portugal's most "
                "iconic landmarks, discover its culinary traditions, or experience the country's coastal charm, I will be "
                "delighted to show you Portugal through the eyes of someone who truly loves it!"}
-# Spain page: his own bio without the Portugal-only parts.
-NUNO_ES = {**NUNO,
-           "bio": "Born and raised in Porto, my connection to this city has always been deeply personal. I was born, grew up, "
-                  "studied, and built my professional life here. Today, I live in a nearby village, a small place rich in "
-                  "culture, traditions, and Portuguese heritage.\n\n"
-                  "Throughout my life, I have worked in several different fields, but my true passions have always been "
-                  "history and tourism. Becoming a tour guide was a lifelong ambition, and since 2017, I have had the pleasure "
-                  "of turning that dream into my profession.\n\n"
-                  "Whether you're looking to explore historic streets, uncover the stories behind iconic landmarks, discover "
-                  "culinary traditions, or experience coastal charm, I will be delighted to help you plan your trip to Spain!"}
+MARIANA = {"name": "Mariana", "initials": "M", "color": "p4", "region": "Spain · Madrid, Barcelona & Beyond",
+           "photo": "images/planners/Mariana-Spain.jpg", "face": "images/planners/mariana-face.jpg",
+           "bio": "My connection to Spain has been shaped by years of living, working, and building a career immersed "
+                  "in its vibrant culture. Having lived in both Madrid and Barcelona, my relationship with the country "
+                  "goes far beyond professional expertise—it is deeply personal and rooted in everyday experience.\n\n"
+                  "My journey in tourism began in the hospitality sector in Madrid in 2017. Since then, I have had the "
+                  "privilege of growing across every side of the guest experience—from guiding visitors and training "
+                  "tour experts to leading destination operations as Portugal & Spain Travel Manager.\n\n"
+                  "I specialize in Spanish culture, heritage, and authentic local experiences, with a deep appreciation "
+                  "for the contrasts that define Spain's regions—from the royal history and art of Madrid to the "
+                  "modernist architecture and Mediterranean spirit of Barcelona, as well as the Moorish legacy and "
+                  "timeless charm of Andalusia.\n\n"
+                  "As a travel planner, I love sharing everything that makes Spain so captivating. From world-renowned "
+                  "gastronomy, tapas culture, and celebrated wines to iconic monuments, flamenco traditions, coastal "
+                  "escapes, and vibrant city life, I enjoy helping visitors uncover the many faces of this "
+                  "extraordinary country.\n\n"
+                  "Whether you're looking to explore Barcelona's architectural wonders, wander through Madrid's "
+                  "historic squares, discover Andalusia's cultural treasures, or taste Spain's culinary traditions, I "
+                  "will be delighted to show you Spain through the eyes of someone who truly knows and loves it!"}
 EMILIE = {"name": "Emilie", "initials": "E", "color": "p1", "region": "France · based in Beaujolais",
           "photo": "images/planners/Emilie-France.jpeg",
           "bio": "Bonjour! I'm Emilie, from the Beaujolais region in France. Having grown up exploring the country with my "
@@ -104,7 +113,7 @@ EMILIE = {"name": "Emilie", "initials": "E", "color": "p1", "region": "France ·
                  "to discover beyond the well-known destinations!"}
 VALENTINE = {"name": "Valentine", "initials": "V", "color": "p1",
              "region": "Switzerland · between the French & Swiss Alps",
-             "photo": "images/planners/Valentine-Switzerland-Belgium.jpeg",
+             "photo": "images/planners/Valentine-Switzerland.jpeg",
              "bio": "Your local travel planner, a girl from the Alps!\n\n"
                     "I grew up between the French and Swiss Alps, where my passion for mountains, nature, and travel began. "
                     "With extensive experience designing tailor-made journeys across Switzerland, I love sharing my "
@@ -319,7 +328,7 @@ COUNTRIES = [
       ("The Basque Country", "San Sebastián's pintxos bars and Bilbao's Guggenheim."),
       ("The Balearics", "Mallorca's mountain villages and Menorca's quiet coves."),
     ],
-    "experts": [NUNO_ES],
+    "experts": [MARIANA],
     "itinerary": {
       "title": "Andalusia in spring", "meta": "Example · 8 days · Seville, Córdoba, Granada",
       "days": [
