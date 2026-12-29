@@ -53,7 +53,7 @@ Nice is the easy option. It has an airport, a train line along the coast and mor
 
 ## Who each one suits
 
-- **Couples:** Provence, for a farmhouse and long dinners. The Riviera, for a sea view and a cocktail.
+- **Couples:** Provence, for a farmhouse and long dinners. The Riviera, for a sea view and a cocktail. Our France honeymoon itinerary has room for both.
 - **Families:** the Riviera around Antibes, or a Provençal villa with a pool.
 - **Food lovers:** Provence, by a clear margin.
 - **People who get bored easily:** the Riviera.

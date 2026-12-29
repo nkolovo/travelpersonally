@@ -93,7 +93,7 @@ Down by the lakes, it's lovely: magnolias, blossom and boats back in service. Hi
 - **Scenic trains:** June to September, or January and February for snow. See Glacier Express vs Bernina Express.
 - **Skiing:** January to mid-March.
 - **Cities and lakes:** May to October.
-- **Honeymoons:** June and September.
+- **Honeymoons:** June and September. Our Switzerland honeymoon itinerary shows the route.
 - **Lower prices:** November, and mid-April to mid-May.
 
 ## So when should you go?

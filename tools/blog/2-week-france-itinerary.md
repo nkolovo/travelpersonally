@@ -76,6 +76,6 @@ Drop the Loire and one night in Paris, and you have our 10-day France itinerary,
 
 ## Planning your two weeks in France
 
-Start with a museum, end with a swim, and in between eat your way south. It's not a complicated plan, and it's worked very well for centuries.
+Start with a museum, end with a swim, and in between eat your way south. It's not a complicated plan, and it's worked very well for centuries. If you've just got married, our France honeymoon itinerary is slower still.
 
 Ready to plan it? [Tell Emilie a little about your two weeks in France](https://travelpersonally.com/france/#start) and you'll get back a few ideas for your route. The first conversation is free and there's no commitment.

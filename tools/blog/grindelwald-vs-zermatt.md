@@ -64,7 +64,7 @@ Zermatt has some of the best mountain restaurants in the Alps, several of them r
 
 - **First trip, one week:** Grindelwald.
 - **Ten days or more:** both.
-- **Couples:** Zermatt.
+- **Couples:** Zermatt. It's the last stop in our Switzerland honeymoon itinerary.
 - **Families:** Grindelwald.
 - **Skiers:** Zermatt.
 - **Photographers:** Zermatt at sunrise, Grindelwald at sunset.
