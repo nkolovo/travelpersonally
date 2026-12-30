@@ -1,4 +1,43 @@
 {
+ "0 Gordes sur son piton rocheux.jpg": {
+  "attribution_required": true,
+  "author": "Jean-Pol GRANDMONT",
+  "credit": "Own work",
+  "file": "0 Gordes sur son piton rocheux.jpg",
+  "height": 4128,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/0-gordes-sur-son-piton-rocheux.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Gordes_sur_son_piton_rocheux.jpg",
+  "restrictions": "",
+  "width": 6248
+ },
+ "0 Riquewihr (1).jpg": {
+  "attribution_required": true,
+  "author": "Jean-Pol GRANDMONT",
+  "credit": "Own work",
+  "file": "0 Riquewihr (1).jpg",
+  "height": 4304,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/0-riquewihr-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Riquewihr_(1).jpg",
+  "restrictions": "",
+  "width": 6336
+ },
+ "001 Chateau de Chillon and Dents du Midi Photo by Giles Laurent.jpg": {
+  "attribution_required": true,
+  "author": "Giles Laurent",
+  "credit": "Own work, from gileslaurent.com",
+  "file": "001 Chateau de Chillon and Dents du Midi Photo by Giles Laurent.jpg",
+  "height": 5304,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/001-chateau-de-chillon-and-dents-du-midi-photo-by-giles-laurent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+  "restrictions": "",
+  "width": 7952
+ },
  "043 Lauterbrunnen Photo by Giles Laurent.jpg": {
   "attribution_required": true,
   "author": "Giles Laurent",
@@ -38,6 +77,19 @@
   "restrictions": "",
   "width": 4032
  },
+ "1012 Hôtel-Dieu des Hospices civils de Beaune Photo by Giles Laurent.jpg": {
+  "attribution_required": true,
+  "author": "Giles Laurent",
+  "credit": "Own work",
+  "file": "1012 Hôtel-Dieu des Hospices civils de Beaune Photo by Giles Laurent.jpg",
+  "height": 5760,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/1012-hotel-dieu-des-hospices-civils-de-beaune-photo-by-giles-laurent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1012_H%C3%B4tel-Dieu_des_Hospices_civils_de_Beaune_Photo_by_Giles_Laurent.jpg",
+  "restrictions": "",
+  "width": 8640
+ },
  "1022 Monasteries of St. Nicholas Anapausas, Rousanou, Great Meteoron and Varlaam in Meteora Photo by Giles Laurent.jpg": {
   "attribution_required": true,
   "author": "Giles Laurent",
@@ -50,6 +102,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:1022_Monasteries_of_St._Nicholas_Anapausas,_Rousanou,_Great_Meteoron_and_Varlaam_in_Meteora_Photo_by_Giles_Laurent.jpg",
   "restrictions": "",
   "width": 7620
+ },
+ "1027 Grote Markt in Antwerp Photo by Giles Laurent.jpg": {
+  "attribution_required": true,
+  "author": "Giles Laurent",
+  "credit": "Own work",
+  "file": "1027 Grote Markt in Antwerp Photo by Giles Laurent.jpg",
+  "height": 5304,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/1027-grote-markt-in-antwerp-photo-by-giles-laurent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1027_Grote_Markt_in_Antwerp_Photo_by_Giles_Laurent.jpg",
+  "restrictions": "",
+  "width": 7952
  },
  "1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg": {
   "attribution_required": true,
@@ -90,6 +155,45 @@
   "restrictions": "",
   "width": 2592
  },
+ "2017 Total Solar Eclipse (AFRC2017-0233-013).jpg": {
+  "attribution_required": false,
+  "author": "NASA/Carla Thomas",
+  "credit": "https://www.flickr.com/photos/nasahqphoto/36678775996/",
+  "file": "2017 Total Solar Eclipse (AFRC2017-0233-013).jpg",
+  "height": 6250,
+  "license": "Public domain",
+  "license_url": "",
+  "local": "images/photos/2017-total-solar-eclipse-afrc2017-0233-013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-013).jpg",
+  "restrictions": "",
+  "width": 8333
+ },
+ "20190502 Fő tér Szentendre 1250 2069 DxO.jpg": {
+  "attribution_required": true,
+  "author": "Jakub Hałun",
+  "credit": "Own work",
+  "file": "20190502 Fő tér Szentendre 1250 2069 DxO.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/20190502-fo-ter-szentendre-1250-2069-dxo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20190502_F%C5%91_t%C3%A9r_Szentendre_1250_2069_DxO.jpg",
+  "restrictions": "",
+  "width": 6016
+ },
+ "20220524.Honfleur.-044.jpg": {
+  "attribution_required": true,
+  "author": "Bybbisch94, Christian Gebhardt",
+  "credit": "Own work",
+  "file": "20220524.Honfleur.-044.jpg",
+  "height": 6497,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/20220524-honfleur-044.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20220524.Honfleur.-044.jpg",
+  "restrictions": "",
+  "width": 8180
+ },
  "2023-01-17 Old Town, Antalya 1.jpg": {
   "attribution_required": true,
   "author": "Maksym Kozlenko",
@@ -112,6 +216,58 @@
   "page": "https://commons.wikimedia.org/wiki/File:2023-09-19_Symi_Hafenviertel_Gialos_9.jpg",
   "restrictions": "",
   "width": 5100
+ },
+ "20230502.Danube in Dürnstein.-013.jpg": {
+  "attribution_required": true,
+  "author": "Bybbisch94, Christian Gebhardt",
+  "credit": "Own work",
+  "file": "20230502.Danube in Dürnstein.-013.jpg",
+  "height": 6078,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/20230502-danube-in-durnstein-013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230502.Danube_in_D%C3%BCrnstein.-013.jpg",
+  "restrictions": "",
+  "width": 9248
+ },
+ "2025-08-22 - Grindelwald - 001.jpg": {
+  "attribution_required": true,
+  "author": "Oleg Yunakov",
+  "credit": "Own work",
+  "file": "2025-08-22 - Grindelwald - 001.jpg",
+  "height": 4284,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/2025-08-22-grindelwald-001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2025-08-22_-_Grindelwald_-_001.jpg",
+  "restrictions": "",
+  "width": 5712
+ },
+ "2026-09-03 - Plaza Mayor in Madrid Spain.jpg": {
+  "attribution_required": true,
+  "author": "Matt Joseph",
+  "credit": "Own work",
+  "file": "2026-09-03 - Plaza Mayor in Madrid Spain.jpg",
+  "height": 10652,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/2026-09-03-plaza-mayor-in-madrid-spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2026-09-03_-_Plaza_Mayor_in_Madrid_Spain.jpg",
+  "restrictions": "",
+  "width": 14204
+ },
+ "31084 Roman temple and St. John church facade (55047812604).jpg": {
+  "attribution_required": true,
+  "author": "Panegyrics of Granovetter",
+  "credit": "31084: Roman temple and St. John church facade",
+  "file": "31084 Roman temple and St. John church facade (55047812604).jpg",
+  "height": 5504,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/31084-roman-temple-and-st-john-church-facade-55047812604.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:31084_Roman_temple_and_St._John_church_facade_(55047812604).jpg",
+  "restrictions": "",
+  "width": 8256
  },
  "A closer view of the windmills in Little Venice in Mykonos, Greece.jpg": {
   "attribution_required": true,
@@ -138,6 +294,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:A_view_from_above_to_the_Sea_Organ_in_Zadar,_Croatia_(48607627926).jpg",
   "restrictions": "",
   "width": 5464
+ },
+ "Abbaye d'Orval 9-9-2018.jpg": {
+  "attribution_required": true,
+  "author": "LionelCallewaert",
+  "credit": "Own work",
+  "file": "Abbaye d'Orval 9-9-2018.jpg",
+  "height": 4912,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/abbaye-d-orval-9-9-2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abbaye_d%27Orval_9-9-2018.jpg",
+  "restrictions": "",
+  "width": 7360
  },
  "Abbaye de Sénanque.jpg": {
   "attribution_required": false,
@@ -174,6 +343,19 @@
   "local": "images/photos/acropolis-columns-of-pergamon.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Acropolis_columns_of_Pergamon.jpg",
   "restrictions": ""
+ },
+ "Acueducto, Segovia, España, 2024-06-14, DD 12.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Acueducto, Segovia, España, 2024-06-14, DD 12.jpg",
+  "height": 5791,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/acueducto-segovia-espana-2024-06-14-dd-12.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Acueducto,_Segovia,_Espa%C3%B1a,_2024-06-14,_DD_12.jpg",
+  "restrictions": "",
+  "width": 8687
  },
  "Adatepe Köyü (48907883512).jpg": {
   "attribution_required": true,
@@ -243,6 +425,45 @@
   "local": "images/photos/alacat-sokak-04.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Ala%C3%A7at%C4%B1_sokak_04.jpg",
   "restrictions": ""
+ },
+ "Albaizin, part, from Alhambra, Granada, Andalusia, Spain.jpg": {
+  "attribution_required": false,
+  "author": "Jebulon",
+  "credit": "Own work",
+  "file": "Albaizin, part, from Alhambra, Granada, Andalusia, Spain.jpg",
+  "height": 3056,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/albaizin-part-from-alhambra-granada-andalusia-spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albaizin,_part,_from_Alhambra,_Granada,_Andalusia,_Spain.jpg",
+  "restrictions": "",
+  "width": 4592
+ },
+ "Albarracín (Teruel) -- 12.jpg": {
+  "attribution_required": true,
+  "author": "Fedoce1",
+  "credit": "Own work",
+  "file": "Albarracín (Teruel) -- 12.jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/albarracin-teruel-12.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn_(Teruel)_--_12.jpg",
+  "restrictions": "",
+  "width": 5472
+ },
+ "Alcazar Toledo Mirador Valle.jpg": {
+  "attribution_required": true,
+  "author": "Rafa Esteve",
+  "credit": "Own work",
+  "file": "Alcazar Toledo Mirador Valle.jpg",
+  "height": 3456,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/alcazar-toledo-mirador-valle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alcazar_Toledo_Mirador_Valle.jpg",
+  "restrictions": "",
+  "width": 5184
  },
  "Aletsch Glacier from Jungfraujoch (2).jpg": {
   "attribution_required": true,
@@ -365,6 +586,19 @@
   "restrictions": "",
   "width": 3872
  },
+ "Antwerp station (interior).jpg": {
+  "attribution_required": true,
+  "author": "FromMorningToMidnight",
+  "credit": "Own work",
+  "file": "Antwerp station (interior).jpg",
+  "height": 3301,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/antwerp-station-interior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antwerp_station_(interior).jpg",
+  "restrictions": "",
+  "width": 4382
+ },
  "Anıtkabir 2025.jpg": {
   "attribution_required": false,
   "author": "Nicoleon",
@@ -470,6 +704,19 @@
   "restrictions": "",
   "width": 3968
  },
+ "Atomium Brussels 2023.jpg": {
+  "attribution_required": true,
+  "author": "Asif Masimov masimovasif.net",
+  "credit": "Own work",
+  "file": "Atomium Brussels 2023.jpg",
+  "height": 3712,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/atomium-brussels-2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Atomium_Brussels_2023.jpg",
+  "restrictions": "",
+  "width": 5568
+ },
  "Atrani (Costiera Amalfitana, 23-8-2011).jpg": {
   "attribution_required": true,
   "author": "Paolo Costa Baldi",
@@ -508,6 +755,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bagno_Vignoni_Piazza_delle_Sorgenti_01.jpg",
   "restrictions": "",
   "width": 14408
+ },
+ "Baie de San Sebastian.jpg": {
+  "attribution_required": true,
+  "author": "Handelsgeselschaft",
+  "credit": "Own work",
+  "file": "Baie de San Sebastian.jpg",
+  "height": 3120,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/baie-de-san-sebastian.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baie_de_San_Sebastian.jpg",
+  "restrictions": "",
+  "width": 4160
  },
  "Baklava sunumu.jpg": {
   "attribution_required": true,
@@ -562,6 +822,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Band%C4%B1rma_Vapuru_Samsun.jpg",
   "restrictions": ""
  },
+ "Barcelona Parc Güell el drac.jpg": {
+  "attribution_required": true,
+  "author": "Isiwal",
+  "credit": "Own work",
+  "file": "Barcelona Parc Güell el drac.jpg",
+  "height": 2345,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/barcelona-parc-guell-el-drac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Parc_G%C3%BCell_el_drac.jpg",
+  "restrictions": "",
+  "width": 3530
+ },
  "Barolo - chiesa di San Donato - vista dall'alto della chiesa e dei vigneti.JPG": {
   "attribution_required": true,
   "author": "Monica_Rondoni",
@@ -574,6 +847,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Barolo_-_chiesa_di_San_Donato_-_vista_dall%27alto_della_chiesa_e_dei_vigneti.JPG",
   "restrictions": "",
   "width": 5184
+ },
+ "Barra de pintxos Donosti 01.JPG": {
+  "attribution_required": true,
+  "author": "Basotxerri",
+  "credit": "Own work",
+  "file": "Barra de pintxos Donosti 01.JPG",
+  "height": 3000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/barra-de-pintxos-donosti-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barra_de_pintxos_Donosti_01.JPG",
+  "restrictions": "",
+  "width": 4000
  },
  "Basilica Cistern after restoration 2022 (7).jpg": {
   "attribution_required": true,
@@ -637,6 +923,19 @@
   "restrictions": "",
   "width": 3560
  },
+ "Benagil Cave (1).jpg": {
+  "attribution_required": true,
+  "author": "Joseolgon",
+  "credit": "Own work",
+  "file": "Benagil Cave (1).jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/benagil-cave-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Benagil_Cave_(1).jpg",
+  "restrictions": "",
+  "width": 5472
+ },
  "Bern Altstadt.jpg": {
   "attribution_required": true,
   "author": "WillYs Fotowerkstatt",
@@ -650,6 +949,32 @@
   "restrictions": "",
   "width": 2000
  },
+ "Beynac-et-Cazenac - View from South - 01.jpg": {
+  "attribution_required": true,
+  "author": "Benjamin Smith",
+  "credit": "Own work",
+  "file": "Beynac-et-Cazenac - View from South - 01.jpg",
+  "height": 4454,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/beynac-et-cazenac-view-from-south-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beynac-et-Cazenac_-_View_from_South_-_01.jpg",
+  "restrictions": "",
+  "width": 6676
+ },
+ "Bilbao Guggenheim 3.jpg": {
+  "attribution_required": true,
+  "author": "Tiia Monto",
+  "credit": "Own work",
+  "file": "Bilbao Guggenheim 3.jpg",
+  "height": 3632,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/bilbao-guggenheim-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bilbao_Guggenheim_3.jpg",
+  "restrictions": "",
+  "width": 5230
+ },
  "Birgi ve tarihi taş evler 11.jpg": {
   "attribution_required": true,
   "author": "Thecatcherintherye",
@@ -659,6 +984,19 @@
   "local": "images/photos/birgi-ve-tarihi-tas-evler-11.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Birgi_ve_tarihi_ta%C5%9F_evler_11.jpg",
   "restrictions": ""
+ },
+ "Blick auf Innsbruck von der Nordkette 04.jpg": {
+  "attribution_required": true,
+  "author": "Kstipek",
+  "credit": "Own work",
+  "file": "Blick auf Innsbruck von der Nordkette 04.jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/blick-auf-innsbruck-von-der-nordkette-04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_Innsbruck_von_der_Nordkette_04.jpg",
+  "restrictions": "",
+  "width": 5472
  },
  "Blick auf Parga.jpg": {
   "attribution_required": true,
@@ -672,6 +1010,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_Parga.jpg",
   "restrictions": "",
   "width": 5339
+ },
+ "Blick auf einen Teil von Deià, Mallorca II.jpg": {
+  "attribution_required": true,
+  "author": "GerritR",
+  "credit": "Own work",
+  "file": "Blick auf einen Teil von Deià, Mallorca II.jpg",
+  "height": 4248,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/blick-auf-einen-teil-von-deia-mallorca-ii.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_einen_Teil_von_Dei%C3%A0,_Mallorca_II.jpg",
+  "restrictions": "",
+  "width": 5664
  },
  "Boat in Urla.jpg": {
   "attribution_required": true,
@@ -716,6 +1067,32 @@
   "restrictions": "",
   "width": 4374
  },
+ "Bom Jesus do Monte sanctuary in Braga (27).jpg": {
+  "attribution_required": true,
+  "author": "Tournasol7",
+  "credit": "Own work",
+  "file": "Bom Jesus do Monte sanctuary in Braga (27).jpg",
+  "height": 3709,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/bom-jesus-do-monte-sanctuary-in-braga-27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bom_Jesus_do_Monte_sanctuary_in_Braga_(27).jpg",
+  "restrictions": "",
+  "width": 7278
+ },
+ "Bouchon lyonnais (1).jpg": {
+  "attribution_required": true,
+  "author": "Ji-Elle",
+  "credit": "Own work",
+  "file": "Bouchon lyonnais (1).jpg",
+  "height": 3240,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/bouchon-lyonnais-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bouchon_lyonnais_(1).jpg",
+  "restrictions": "",
+  "width": 4320
+ },
  "Boğsak Koyu, Mersin.jpg": {
   "attribution_required": true,
   "author": "Zeynel Cebeci",
@@ -738,6 +1115,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bruegge_View_from_Rozenhoedkaai.jpg",
   "restrictions": "",
   "width": 2738
+ },
+ "Budapest Szimpla Kert (54329834519).jpg": {
+  "attribution_required": true,
+  "author": "Jorge Franganillo",
+  "credit": "Budapest: Szimpla Kert",
+  "file": "Budapest Szimpla Kert (54329834519).jpg",
+  "height": 3542,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/budapest-szimpla-kert-54329834519.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budapest_Szimpla_Kert_(54329834519).jpg",
+  "restrictions": "",
+  "width": 5314
+ },
+ "Budimpešta, Božični sajam 2023.jpg": {
+  "attribution_required": false,
+  "author": "Silverije",
+  "credit": "Own work",
+  "file": "Budimpešta, Božični sajam 2023.jpg",
+  "height": 3827,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/budimpesta-bozicni-sajam-2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budimpe%C5%A1ta,_Bo%C5%BEi%C4%8Dni_sajam_2023.jpg",
+  "restrictions": "",
+  "width": 5103
  },
  "Burano Venice 17.jpg": {
   "attribution_required": true,
@@ -777,6 +1180,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Cabo_Espichel,_Portugal,_2012-08-18,_DD_08.JPG",
   "restrictions": "",
   "width": 5058
+ },
+ "Cabo Sardão ao largo do Farol.jpg": {
+  "attribution_required": true,
+  "author": "Silas Szwarcberg Cunha",
+  "credit": "Own work",
+  "file": "Cabo Sardão ao largo do Farol.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/cabo-sardao-ao-largo-do-farol.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cabo_Sard%C3%A3o_ao_largo_do_Farol.jpg",
+  "restrictions": "",
+  "width": 6000
  },
  "Café Central Interior1.jpg": {
   "attribution_required": true,
@@ -895,6 +1311,19 @@
   "restrictions": "",
   "width": 3810
  },
+ "Casa Batlló (50257834956).jpg": {
+  "attribution_required": true,
+  "author": "Jose Ramirez from Barcelona.",
+  "credit": "Casa Batlló",
+  "file": "Casa Batlló (50257834956).jpg",
+  "height": 3264,
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "local": "images/photos/casa-batllo-50257834956.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3_(50257834956).jpg",
+  "restrictions": "",
+  "width": 4928
+ },
  "Casa Diego - Puerta del Sol.JPG": {
   "attribution_required": true,
   "author": "Tamorlan",
@@ -1011,6 +1440,19 @@
   "restrictions": "",
   "width": 7729
  },
+ "Catedral de Santa Maria (Palma de Mallorca) -- 03.jpg": {
+  "attribution_required": true,
+  "author": "Fedoce1 (Fernando Domínguez Cerejido)",
+  "credit": "Own work",
+  "file": "Catedral de Santa Maria (Palma de Mallorca) -- 03.jpg",
+  "height": 3282,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/catedral-de-santa-maria-palma-de-mallorca-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_Maria_(Palma_de_Mallorca)_--_03.jpg",
+  "restrictions": "",
+  "width": 4923
+ },
  "Cefalù BW 2025-05-01 09-35-46.jpg": {
   "attribution_required": true,
   "author": "Berthold Werner",
@@ -1050,6 +1492,19 @@
   "restrictions": "",
   "width": 15605
  },
+ "Chamonix Mont-Blanc (30371189158).jpg": {
+  "attribution_required": true,
+  "author": "Fred Romero from Paris, France",
+  "credit": "Chamonix Mont-Blanc",
+  "file": "Chamonix Mont-Blanc (30371189158).jpg",
+  "height": 3456,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/chamonix-mont-blanc-30371189158.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chamonix_Mont-Blanc_(30371189158).jpg",
+  "restrictions": "",
+  "width": 5184
+ },
  "Chania, old harbour 2019b.jpg": {
   "attribution_required": true,
   "author": "Cayambe",
@@ -1062,6 +1517,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Chania,_old_harbour_2019b.jpg",
   "restrictions": "",
   "width": 5908
+ },
+ "Chenonceaux - Château de Chenonceau -.jpg": {
+  "attribution_required": true,
+  "author": "Matteo_Pappadopoli",
+  "credit": "Own work",
+  "file": "Chenonceaux - Château de Chenonceau -.jpg",
+  "height": 4481,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/chenonceaux-chateau-de-chenonceau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chenonceaux_-_Ch%C3%A2teau_de_Chenonceau_-.jpg",
+  "restrictions": "",
+  "width": 6720
  },
  "Chimera flames at night-1.jpg": {
   "attribution_required": true,
@@ -1138,6 +1606,19 @@
   "restrictions": "",
   "width": 8256
  },
+ "City of Arts and Sciences Valencia in 2014.jpg": {
+  "attribution_required": true,
+  "author": "Choinowski",
+  "credit": "Own work",
+  "file": "City of Arts and Sciences Valencia in 2014.jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/city-of-arts-and-sciences-valencia-in-2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_Arts_and_Sciences_Valencia_in_2014.jpg",
+  "restrictions": "",
+  "width": 5472
+ },
  "City walls with Mali Ston in the background, Ston, Croatia (PPL1-Enhanced) julesvernex2.jpg": {
   "attribution_required": true,
   "author": "Jules Verne Times Two",
@@ -1150,6 +1631,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:City_walls_with_Mali_Ston_in_the_background,_Ston,_Croatia_(PPL1-Enhanced)_julesvernex2.jpg",
   "restrictions": "",
   "width": 6240
+ },
+ "Cloth Hall, Ypres - panoramio.jpg": {
+  "attribution_required": true,
+  "author": "JamesWoolley",
+  "credit": "https://web.archive.org/web/20161017225032/http://www.panoramio.com/photo/42657457",
+  "file": "Cloth Hall, Ypres - panoramio.jpg",
+  "height": 4053,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/cloth-hall-ypres-panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cloth_Hall,_Ypres_-_panoramio.jpg",
+  "restrictions": "",
+  "width": 8225
+ },
+ "Coasts of Cabo da Roca 13.jpg": {
+  "attribution_required": true,
+  "author": "Kent Wang",
+  "credit": "Own work",
+  "file": "Coasts of Cabo da Roca 13.jpg",
+  "height": 6048,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/coasts-of-cabo-da-roca-13.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coasts_of_Cabo_da_Roca_13.jpg",
+  "restrictions": "",
+  "width": 8064
  },
  "Colline del chianti Gaiole in Chianti.jpg": {
   "attribution_required": true,
@@ -1200,6 +1707,19 @@
   "restrictions": "",
   "width": 3888
  },
+ "Corte, veduta dal belvedere, la cittadella 01.jpg": {
+  "attribution_required": true,
+  "author": "Sailko",
+  "credit": "Own work",
+  "file": "Corte, veduta dal belvedere, la cittadella 01.jpg",
+  "height": 3648,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/corte-veduta-dal-belvedere-la-cittadella-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Corte,_veduta_dal_belvedere,_la_cittadella_01.jpg",
+  "restrictions": "",
+  "width": 5472
+ },
  "Croatia-00534 - St. Mark's Church (9314571591).jpg": {
   "attribution_required": true,
   "author": "Dennis G. Jarvis",
@@ -1248,6 +1768,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:D01.12_Kor%C4%8Dula,_Altstadthalbinsel.jpg",
   "restrictions": "",
   "width": 5607
+ },
+ "DS Stadt Luzern (2025).jpg": {
+  "attribution_required": true,
+  "author": "Arkelin",
+  "credit": "Own work",
+  "file": "DS Stadt Luzern (2025).jpg",
+  "height": 3403,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "local": "images/photos/ds-stadt-luzern-2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DS_Stadt_Luzern_(2025).jpg",
+  "restrictions": "",
+  "width": 4965
  },
  "Delphi tholos.jpg": {
   "attribution_required": true,
@@ -1423,6 +1956,32 @@
   "local": "images/photos/eski-halfeti.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Eski_Halfeti.jpg",
   "restrictions": ""
+ },
+ "Estanque del Retiro, Parque del Retiro, Madrid, España, 2017-05-18, DD 16.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Estanque del Retiro, Parque del Retiro, Madrid, España, 2017-05-18, DD 16.jpg",
+  "height": 5669,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/estanque-del-retiro-parque-del-retiro-madrid-espana-2017-05-18-dd-16.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Estanque_del_Retiro,_Parque_del_Retiro,_Madrid,_Espa%C3%B1a,_2017-05-18,_DD_16.jpg",
+  "restrictions": "",
+  "width": 8503
+ },
+ "Evening on the Guadalquivir.jpg": {
+  "attribution_required": true,
+  "author": "Dslcards",
+  "credit": "Own work",
+  "file": "Evening on the Guadalquivir.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/evening-on-the-guadalquivir.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Evening_on_the_Guadalquivir.jpg",
+  "restrictions": "",
+  "width": 6016
  },
  "Faloria Cortina d'Ampezzo 10.jpg": {
   "attribution_required": true,
@@ -1645,6 +2204,19 @@
   "restrictions": "",
   "width": 7035
  },
+ "Gante, Korenlei 2.jpg": {
+  "attribution_required": true,
+  "author": "LBM1948",
+  "credit": "Own work",
+  "file": "Gante, Korenlei 2.jpg",
+  "height": 4222,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/gante-korenlei-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gante,_Korenlei_2.jpg",
+  "restrictions": "",
+  "width": 7555
+ },
  "Gaziantep Zeugma museum Gypsy Girl mosaic Gypsy mosaic in 2019 4110.jpg": {
   "attribution_required": true,
   "author": "Dosseman",
@@ -1654,6 +2226,19 @@
   "local": "images/photos/gaziantep-zeugma-museum-gypsy-girl-mosaic-gypsy-mosaic-in-2019-4110.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Gaziantep_Zeugma_museum_Gypsy_Girl_mosaic_Gypsy_mosaic_in_2019_4110.jpg",
   "restrictions": ""
+ },
+ "Gaztelugache, Bermeo, País Vasco, España, 2019-08-13, DD 01.jpg": {
+  "attribution_required": true,
+  "author": "Diego Delso",
+  "credit": "Own work",
+  "file": "Gaztelugache, Bermeo, País Vasco, España, 2019-08-13, DD 01.jpg",
+  "height": 5792,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/gaztelugache-bermeo-pais-vasco-espana-2019-08-13-dd-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gaztelugache,_Bermeo,_Pa%C3%ADs_Vasco,_Espa%C3%B1a,_2019-08-13,_DD_01.jpg",
+  "restrictions": "",
+  "width": 8688
  },
  "Gent - Graslei (48188680771).jpg": {
   "attribution_required": true,
@@ -1665,6 +2250,32 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "local": "images/photos/gent-graslei-48188680771.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Gent_-_Graslei_(48188680771).jpg",
+  "restrictions": "",
+  "width": 5184
+ },
+ "Gerês (29942126738).jpg": {
+  "attribution_required": true,
+  "author": "Pedro Silva from Vila do Conde",
+  "credit": "Gerês",
+  "file": "Gerês (29942126738).jpg",
+  "height": 4000,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/geres-29942126738.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ger%C3%AAs_(29942126738).jpg",
+  "restrictions": "",
+  "width": 6000
+ },
+ "Giralda and North facade of Cathedral of Seville.JPG": {
+  "attribution_required": true,
+  "author": "José Luiz",
+  "credit": "Own work",
+  "file": "Giralda and North facade of Cathedral of Seville.JPG",
+  "height": 3456,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/giralda-and-north-facade-of-cathedral-of-seville.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giralda_and_North_facade_of_Cathedral_of_Seville.JPG",
   "restrictions": "",
   "width": 5184
  },
@@ -1725,6 +2336,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner.jpg",
   "restrictions": "",
   "width": 4738
+ },
+ "Gruyères et sa cité médiévale.jpg": {
+  "attribution_required": true,
+  "author": "Christian David",
+  "credit": "Own work",
+  "file": "Gruyères et sa cité médiévale.jpg",
+  "height": 3460,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/gruyeres-et-sa-cite-medievale.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gruy%C3%A8res_et_sa_cit%C3%A9_m%C3%A9di%C3%A9vale.jpg",
+  "restrictions": "",
+  "width": 6151
  },
  "Gulyásleves.jpg": {
   "attribution_required": true,
@@ -1801,6 +2425,19 @@
   "restrictions": "",
   "width": 6656
  },
+ "Hallstatt in warm morning light across the lake (December 2026).jpg": {
+  "attribution_required": true,
+  "author": "Ludovic Delot",
+  "credit": "Own work",
+  "file": "Hallstatt in warm morning light across the lake (December 2026).jpg",
+  "height": 4640,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/hallstatt-in-warm-morning-light-across-the-lake-december-2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hallstatt_in_warm_morning_light_across_the_lake_(December_2026).jpg",
+  "restrictions": "",
+  "width": 6960
+ },
  "Hamsilos Bay.jpg": {
   "attribution_required": true,
   "author": "Nedim Ardoğa",
@@ -1823,6 +2460,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Harbour_of_Hydra_island_Greece_(43058400180).jpg",
   "restrictions": "",
   "width": 6240
+ },
+ "Heuriger Weingut Müller Eingang.jpg": {
+  "attribution_required": true,
+  "author": "Geolina163",
+  "credit": "Own work",
+  "file": "Heuriger Weingut Müller Eingang.jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/heuriger-weingut-muller-eingang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heuriger_Weingut_M%C3%BCller_Eingang.jpg",
+  "restrictions": "",
+  "width": 5472
  },
  "Hot air balloons over Cappadocia 1.jpg": {
   "attribution_required": true,
@@ -1873,6 +2523,19 @@
   "restrictions": "",
   "width": 1561
  },
+ "Ieper 3.jpg": {
+  "attribution_required": true,
+  "author": "Urbex84",
+  "credit": "Own work",
+  "file": "Ieper 3.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/ieper-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ieper_3.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Imerovigli and crater rim - Santorini - Greece - 02.jpg": {
   "attribution_required": true,
   "author": "Norbert Nagel",
@@ -1911,6 +2574,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:In_Val_d%27Orcia.jpg",
   "restrictions": "",
   "width": 4256
+ },
+ "Innsbruck 03.07.2021.jpg": {
+  "attribution_required": true,
+  "author": "Mark265",
+  "credit": "Own work",
+  "file": "Innsbruck 03.07.2021.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/innsbruck-03-07-2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_03.07.2021.jpg",
+  "restrictions": "",
+  "width": 6000
  },
  "Interior de la Mezquita de Córdoba.jpg": {
   "attribution_required": true,
@@ -1960,6 +2636,19 @@
   "local": "images/photos/izmir-agora-archs-6998765708.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Izmir_Agora_Archs_%286998765708%29.jpg",
   "restrictions": ""
+ },
+ "Jerez de la Frontera - Bodegas González Byass 04.jpg": {
+  "attribution_required": false,
+  "author": "Zarateman",
+  "credit": "Own work",
+  "file": "Jerez de la Frontera - Bodegas González Byass 04.jpg",
+  "height": 1835,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/jerez-de-la-frontera-bodegas-gonzalez-byass-04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jerez_de_la_Frontera_-_Bodegas_Gonz%C3%A1lez_Byass_04.jpg",
+  "restrictions": "",
+  "width": 2500
  },
  "KAL - Panoramic view of Kalekoy and Simena Castle, Turkey, 2021.jpg": {
   "attribution_required": true,
@@ -2112,6 +2801,19 @@
   "restrictions": "",
   "width": 7119
  },
+ "La Roque-Gageac - 01.jpg": {
+  "attribution_required": true,
+  "author": "Benjamin Smith",
+  "credit": "Own work",
+  "file": "La Roque-Gageac - 01.jpg",
+  "height": 4358,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/la-roque-gageac-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Roque-Gageac_-_01.jpg",
+  "restrictions": "",
+  "width": 6531
+ },
  "Lago di Braies South Tyrol 3.jpg": {
   "attribution_required": true,
   "author": "kallerna",
@@ -2137,6 +2839,45 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lago_di_Sorapis_1.jpg",
   "restrictions": "",
   "width": 6300
+ },
+ "Lagoa Azul - Ilha de São Miguel (Portugal) (58479111).jpg": {
+  "attribution_required": true,
+  "author": "Vitor Oliveira",
+  "credit": "Lagoa Azul - Ilha de São Miguel (Portugal)",
+  "file": "Lagoa Azul - Ilha de São Miguel (Portugal) (58479111).jpg",
+  "height": 7584,
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "local": "images/photos/lagoa-azul-ilha-de-sao-miguel-portugal-58479111.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lagoa_Azul_-_Ilha_de_S%C3%A3o_Miguel_(Portugal)_(58479111).jpg",
+  "restrictions": "",
+  "width": 10128
+ },
+ "Lagoa das Furnas framed by two shore trees - 2026-05-27 - A6701453.jpg": {
+  "attribution_required": true,
+  "author": "Norbert Nagel",
+  "credit": "Own work",
+  "file": "Lagoa das Furnas framed by two shore trees - 2026-05-27 - A6701453.jpg",
+  "height": 4128,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lagoa-das-furnas-framed-by-two-shore-trees-2026-05-27-a6701453.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lagoa_das_Furnas_framed_by_two_shore_trees_-_2026-05-27_-_A6701453.jpg",
+  "restrictions": "",
+  "width": 6192
+ },
+ "Laguardia Bodegas Ysios.jpg": {
+  "attribution_required": true,
+  "author": "Txo",
+  "credit": "Own work",
+  "file": "Laguardia Bodegas Ysios.jpg",
+  "height": 3024,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/laguardia-bodegas-ysios.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laguardia_Bodegas_Ysios.jpg",
+  "restrictions": "",
+  "width": 4032
  },
  "Lake Pamvotida, Ioannina Greece.jpg": {
   "attribution_required": true,
@@ -2164,6 +2905,19 @@
   "restrictions": "",
   "width": 1920
  },
+ "Lauterbrunnen view from Mürren.jpg": {
+  "attribution_required": true,
+  "author": "Deralpinbergsteiger",
+  "credit": "Own work",
+  "file": "Lauterbrunnen view from Mürren.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lauterbrunnen-view-from-murren.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_view_from_M%C3%BCrren.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Lavaux.jpg": {
   "attribution_required": true,
   "author": "Zacharie Grossen",
@@ -2176,6 +2930,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lavaux.jpg",
   "restrictions": "",
   "width": 2048
+ },
+ "Lavender field and Mont Ventoux.jpg": {
+  "attribution_required": true,
+  "author": "Robert Brink",
+  "credit": "own work, photo taken during a vacation in July 2005",
+  "file": "Lavender field and Mont Ventoux.jpg",
+  "height": 1363,
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "local": "images/photos/lavender-field-and-mont-ventoux.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lavender_field_and_Mont_Ventoux.jpg",
+  "restrictions": "",
+  "width": 2044
+ },
+ "Lavender fileds in Valensole.jpg": {
+  "attribution_required": true,
+  "author": "Nuno Alves",
+  "credit": "Own work",
+  "file": "Lavender fileds in Valensole.jpg",
+  "height": 4016,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lavender-fileds-in-valensole.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lavender_fileds_in_Valensole.jpg",
+  "restrictions": "",
+  "width": 6016
  },
  "Le orecchiette di Bari.jpg": {
   "attribution_required": true,
@@ -2202,6 +2982,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lefkes_(Paros)_Village_View.jpg",
   "restrictions": "",
   "width": 4420
+ },
+ "Levada walk to Caldeirão Verde (48806701828).jpg": {
+  "attribution_required": true,
+  "author": "Sebastian",
+  "credit": "Levada walk to Caldeirão Verde",
+  "file": "Levada walk to Caldeirão Verde (48806701828).jpg",
+  "height": 3000,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/levada-walk-to-caldeirao-verde-48806701828.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Levada_walk_to_Caldeir%C3%A3o_Verde_(48806701828).jpg",
+  "restrictions": "",
+  "width": 4496
  },
  "Limeni from above.JPG": {
   "attribution_required": true,
@@ -2252,6 +3045,19 @@
   "restrictions": "",
   "width": 3000
  },
+ "Lisbon city view - Miradouro das Portas do Sol.jpg": {
+  "attribution_required": true,
+  "author": "Aurelia Teslaru",
+  "credit": "Own work",
+  "file": "Lisbon city view - Miradouro das Portas do Sol.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lisbon-city-view-miradouro-das-portas-do-sol.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lisbon_city_view_-_Miradouro_das_Portas_do_Sol.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Liston (Corfu), 2008 (01).jpg": {
   "attribution_required": true,
   "author": "Bahnfrend",
@@ -2301,6 +3107,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lycian_rock-cut_tombs_in_Hellenistic_style_-_Dalyan%2C_Turkey.jpg",
   "restrictions": ""
  },
+ "Lyon vu depuis la Basilique Notre-Dame de Fourvières.jpg": {
+  "attribution_required": true,
+  "author": "Celeda",
+  "credit": "Own work",
+  "file": "Lyon vu depuis la Basilique Notre-Dame de Fourvières.jpg",
+  "height": 3589,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/lyon-vu-depuis-la-basilique-notre-dame-de-fourvieres.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lyon_vu_depuis_la_Basilique_Notre-Dame_de_Fourvi%C3%A8res.jpg",
+  "restrictions": "",
+  "width": 4785
+ },
  "Macarons at sprungli confiserie.jpg": {
   "attribution_required": true,
   "author": "Misaochan",
@@ -2312,6 +3131,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Macarons_at_sprungli_confiserie.jpg",
   "restrictions": "",
   "width": 1920
+ },
+ "Madrid Gran Via Metropolis (28895530633).jpg": {
+  "attribution_required": true,
+  "author": "Nan Palmero",
+  "credit": "Madrid Gran Via Metropolis",
+  "file": "Madrid Gran Via Metropolis (28895530633).jpg",
+  "height": 4320,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/madrid-gran-via-metropolis-28895530633.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Madrid_Gran_Via_Metropolis_(28895530633).jpg",
+  "restrictions": "",
+  "width": 6480
  },
  "Manarola NW Cinque Terre Sep23 A7C 07233.jpg": {
   "attribution_required": true,
@@ -2325,6 +3157,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg",
   "restrictions": "",
   "width": 5364
+ },
+ "Marché de Noël de Colmar 2026.jpg": {
+  "attribution_required": true,
+  "author": "Célian",
+  "credit": "Own work",
+  "file": "Marché de Noël de Colmar 2026.jpg",
+  "height": 5635,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/marche-de-noel-de-colmar-2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_de_Colmar_2026.jpg",
+  "restrictions": "",
+  "width": 7484
  },
  "Marina Grande, Sorrento.jpg": {
   "attribution_required": true,
@@ -2441,6 +3286,19 @@
   "restrictions": "",
   "width": 5376
  },
+ "Mirabellgarten Salzburg 2023-09-28 02.jpg": {
+  "attribution_required": false,
+  "author": "Leonhard Lenz",
+  "credit": "Own work",
+  "file": "Mirabellgarten Salzburg 2023-09-28 02.jpg",
+  "height": 5612,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/mirabellgarten-salzburg-2023-09-28-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mirabellgarten_Salzburg_2023-09-28_02.jpg",
+  "restrictions": "",
+  "width": 8384
+ },
  "Modena - Piazza Grande - Duomo.jpg": {
   "attribution_required": true,
   "author": "Gerolamondo",
@@ -2519,6 +3377,19 @@
   "restrictions": "",
   "width": 4000
  },
+ "Montanha do Pico, Açores.jpg": {
+  "attribution_required": true,
+  "author": "Pedroemanuelp",
+  "credit": "Own work",
+  "file": "Montanha do Pico, Açores.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/montanha-do-pico-acores.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Montanha_do_Pico,_A%C3%A7ores.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Mosteiro dos Jeronimos - Cloister - Arcades.jpg": {
   "attribution_required": true,
   "author": "Ingo Mehling",
@@ -2567,6 +3438,19 @@
   "local": "images/photos/mount-nemrut-national-park-statues-light.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_National_Park_Statues_light.jpg",
   "restrictions": ""
+ },
+ "Murallas de Cáceres, Torre de Bujaco y Ermita de la Paz.jpg": {
+  "attribution_required": true,
+  "author": "D.Rovchak",
+  "credit": "Own work",
+  "file": "Murallas de Cáceres, Torre de Bujaco y Ermita de la Paz.jpg",
+  "height": 3120,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/murallas-de-caceres-torre-de-bujaco-y-ermita-de-la-paz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Murallas_de_C%C3%A1ceres,_Torre_de_Bujaco_y_Ermita_de_la_Paz.jpg",
+  "restrictions": "",
+  "width": 4160
  },
  "Museo Lamborghini (Sant'Agata Bolognese, Bologna, Italy) 004.jpg": {
   "attribution_required": true,
@@ -2640,6 +3524,19 @@
   "restrictions": "",
   "width": 8000
  },
+ "New York Cafe Budapest.jpg": {
+  "attribution_required": true,
+  "author": "Asif Masimov",
+  "credit": "masimov.de",
+  "file": "New York Cafe Budapest.jpg",
+  "height": 2252,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/new-york-cafe-budapest.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_Cafe_Budapest.jpg",
+  "restrictions": "",
+  "width": 4000
+ },
  "Noto Cathedral BW 2025-04-26 11-08-40.jpg": {
   "attribution_required": true,
   "author": "Berthold Werner",
@@ -2704,6 +3601,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Old_vines_at_Domaine_Sigalas_in_Santorini,_Greece.jpg",
   "restrictions": "",
   "width": 4000
+ },
+ "Omaha Beach vom Widerstandsnest 62 - Sektoren Easy Red und Fox Green.jpg": {
+  "attribution_required": true,
+  "author": "Rolf Kranz",
+  "credit": "Own work",
+  "file": "Omaha Beach vom Widerstandsnest 62 - Sektoren Easy Red und Fox Green.jpg",
+  "height": 5866,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/omaha-beach-vom-widerstandsnest-62-sektoren-easy-red-und-fox-green.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Omaha_Beach_vom_Widerstandsnest_62_-_Sektoren_Easy_Red_und_Fox_Green.jpg",
+  "restrictions": "",
+  "width": 12000
  },
  "Ordu-Boztepe.jpg": {
   "attribution_required": true,
@@ -2832,6 +3742,19 @@
   "restrictions": "",
   "width": 5387
  },
+ "Panorama of Eger from the Dobó bastion 2015.jpg": {
+  "attribution_required": true,
+  "author": "Armagan",
+  "credit": "Own work",
+  "file": "Panorama of Eger from the Dobó bastion 2015.jpg",
+  "height": 1952,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/panorama-of-eger-from-the-dobo-bastion-2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Eger_from_the_Dob%C3%B3_bastion_2015.jpg",
+  "restrictions": "",
+  "width": 3264
+ },
  "Panoramic view of Oia, Santorini island (Thira), Greece.jpg": {
   "attribution_required": true,
   "author": "Mstyslav Chernov",
@@ -2923,6 +3846,19 @@
   "restrictions": "",
   "width": 4288
  },
+ "Parque Monserrate (6).jpg": {
+  "attribution_required": true,
+  "author": "Jorge Lobo",
+  "credit": "Own work",
+  "file": "Parque Monserrate (6).jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/parque-monserrate-6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parque_Monserrate_(6).jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Pastel de nata.jpg": {
   "attribution_required": true,
   "author": "Fitri Penyalai",
@@ -2945,6 +3881,19 @@
   "local": "images/photos/patara-the-beach-from-the-sand-dunes-panoramio.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Patara_-_the_beach_from_the_sand_dunes_-_panoramio.jpg",
   "restrictions": ""
+ },
+ "Patio de la acequia in Generalife, Granada, Spain.jpg": {
+  "attribution_required": false,
+  "author": "Jebulon",
+  "credit": "Own work",
+  "file": "Patio de la acequia in Generalife, Granada, Spain.jpg",
+  "height": 3052,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "local": "images/photos/patio-de-la-acequia-in-generalife-granada-spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Patio_de_la_acequia_in_Generalife,_Granada,_Spain.jpg",
+  "restrictions": "",
+  "width": 4600
  },
  "Paxos-Gaios-Agios Nikolaos.jpg": {
   "attribution_required": true,
@@ -3011,6 +3960,19 @@
   "restrictions": "",
   "width": 6016
  },
+ "Pico do Areeiro (53362801662).jpg": {
+  "attribution_required": true,
+  "author": "Michael Gaylard from Horsham, UK",
+  "credit": "Pico do Areeiro",
+  "file": "Pico do Areeiro (53362801662).jpg",
+  "height": 4024,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/pico-do-areeiro-53362801662.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pico_do_Areeiro_(53362801662).jpg",
+  "restrictions": "",
+  "width": 6048
+ },
  "Plaza de España (Sevilla) - 01.jpg": {
   "attribution_required": true,
   "author": "Carlos Delgado",
@@ -3023,6 +3985,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
   "restrictions": "",
   "width": 3888
+ },
+ "Plaça Reial, Barcelona, July 2014 (01).JPG": {
+  "attribution_required": true,
+  "author": "Ardfern",
+  "credit": "Own work",
+  "file": "Plaça Reial, Barcelona, July 2014 (01).JPG",
+  "height": 3672,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/placa-reial-barcelona-july-2014-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Reial,_Barcelona,_July_2014_(01).JPG",
+  "restrictions": "",
+  "width": 4896
+ },
+ "Ponta da Piedade (53802072322).jpg": {
+  "attribution_required": true,
+  "author": "Keith Yahl",
+  "credit": "Ponta da Piedade",
+  "file": "Ponta da Piedade (53802072322).jpg",
+  "height": 5504,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/ponta-da-piedade-53802072322.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ponta_da_Piedade_(53802072322).jpg",
+  "restrictions": "",
+  "width": 8256
  },
  "Ponte Vecchio at sunset from Piazzale Michelangelo Florence 2023 dllu.jpg": {
   "attribution_required": true,
@@ -3099,6 +4087,19 @@
   "restrictions": "",
   "width": 5449
  },
+ "Porto Moniz 780 9545 (53822297016).jpg": {
+  "attribution_required": true,
+  "author": "Michael Gaylard from Horsham, UK",
+  "credit": "780_9545.jpg",
+  "file": "Porto Moniz 780 9545 (53822297016).jpg",
+  "height": 4024,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/porto-moniz-780-9545-53822297016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Porto_Moniz_780_9545_(53822297016).jpg",
+  "restrictions": "",
+  "width": 6048
+ },
  "Positano Sea.JPG": {
   "attribution_required": true,
   "author": "JeCCo",
@@ -3124,6 +4125,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Positano,_Italia,_2023-03-26,_DD_13.jpg",
   "restrictions": "",
   "width": 8307
+ },
+ "Praia Odeceixe.jpg": {
+  "attribution_required": true,
+  "author": "Paulrocha",
+  "credit": "Own work",
+  "file": "Praia Odeceixe.jpg",
+  "height": 5152,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/praia-odeceixe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_Odeceixe.jpg",
+  "restrictions": "",
+  "width": 10058
  },
  "Praia da Marinha.jpg": {
   "attribution_required": false,
@@ -3216,6 +4230,32 @@
   "restrictions": "",
   "width": 3855
  },
+ "RhB ABe 4-4 III mit Bernina-Express am Lago Bianco.jpg": {
+  "attribution_required": true,
+  "author": "Kabelleger / David Gubler",
+  "credit": "Own work: https://www.bahnbilder.ch/picture/6835",
+  "file": "RhB ABe 4-4 III mit Bernina-Express am Lago Bianco.jpg",
+  "height": 2594,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/rhb-abe-4-4-iii-mit-bernina-express-am-lago-bianco.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RhB_ABe_4-4_III_mit_Bernina-Express_am_Lago_Bianco.jpg",
+  "restrictions": "",
+  "width": 4202
+ },
+ "RhB Ge 4-4 II 614 Glacier Express on Landwasser Viaduct.jpg": {
+  "attribution_required": true,
+  "author": "Kabelleger / David Gubler",
+  "credit": "Own work, also available at https://bahnbilder.ch/picture/28717",
+  "file": "RhB Ge 4-4 II 614 Glacier Express on Landwasser Viaduct.jpg",
+  "height": 4205,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/rhb-ge-4-4-ii-614-glacier-express-on-landwasser-viaduct.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RhB_Ge_4-4_II_614_Glacier_Express_on_Landwasser_Viaduct.jpg",
+  "restrictions": "",
+  "width": 6307
+ },
  "Riomaggiore From Ferry Cinque Terre Italy Sep23 A7C 07414.jpg": {
   "attribution_required": true,
   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
@@ -3242,6 +4282,19 @@
   "restrictions": "",
   "width": 1024
  },
+ "Sa Calobra R04.jpg": {
+  "attribution_required": true,
+  "author": "Marc Ryckaert (MJJR)",
+  "credit": "Own work",
+  "file": "Sa Calobra R04.jpg",
+  "height": 3237,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/sa-calobra-r04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sa_Calobra_R04.jpg",
+  "restrictions": "",
+  "width": 4876
+ },
  "Sachertorte DSC03027.JPG": {
   "attribution_required": true,
   "author": "David Monniaux",
@@ -3255,6 +4308,19 @@
   "restrictions": "",
   "width": 2592
  },
+ "Sacra Capilla del Salvador, en Úbeda (Jaén, España).jpg": {
+  "attribution_required": true,
+  "author": "Mihael Grmek",
+  "credit": "Own work",
+  "file": "Sacra Capilla del Salvador, en Úbeda (Jaén, España).jpg",
+  "height": 1829,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/sacra-capilla-del-salvador-en-ubeda-jaen-espana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sacra_Capilla_del_Salvador,_en_%C3%9Abeda_(Ja%C3%A9n,_Espa%C3%B1a).jpg",
+  "restrictions": "",
+  "width": 3250
+ },
  "Sagrada Familia 01.jpg": {
   "attribution_required": true,
   "author": "Bernard Gagnon",
@@ -3267,6 +4333,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_01.jpg",
   "restrictions": "",
   "width": 2188
+ },
+ "Saint-Émilion 03.jpg": {
+  "attribution_required": true,
+  "author": "FrDr",
+  "credit": "Own work",
+  "file": "Saint-Émilion 03.jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/saint-emilion-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint-%C3%89milion_03.jpg",
+  "restrictions": "",
+  "width": 5472
  },
  "Salzburg Altstadt Panorama 20170409 02.jpg": {
   "attribution_required": true,
@@ -3306,6 +4385,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sarakiniko_Beach_on_the_island_of_Milos,_Greece.jpg",
   "restrictions": "",
   "width": 6074
+ },
+ "Sarlat - Place de la Liberté.jpg": {
+  "attribution_required": true,
+  "author": "Jean-Christophe BENOIST",
+  "credit": "Own work",
+  "file": "Sarlat - Place de la Liberté.jpg",
+  "height": 3917,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/sarlat-place-de-la-liberte.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sarlat_-_Place_de_la_Libert%C3%A9.jpg",
+  "restrictions": "",
+  "width": 5904
+ },
+ "Schloss Hellbrunn - Wasserspiele (21).jpg": {
+  "attribution_required": true,
+  "author": "© 1971markus",
+  "credit": "Own work",
+  "file": "Schloss Hellbrunn - Wasserspiele (21).jpg",
+  "height": 3672,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/schloss-hellbrunn-wasserspiele-21.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Schloss_Hellbrunn_-_Wasserspiele_(21).jpg",
+  "restrictions": "",
+  "width": 4896
  },
  "Schloss Schönbrunn Wien 2014 (Zuschnitt 1).jpg": {
   "attribution_required": true,
@@ -3368,6 +4473,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sentiero_degli_Dei_15_Campania.jpg",
   "restrictions": "",
   "width": 15835
+ },
+ "Sierra Cantabria Davalillo.jpg": {
+  "attribution_required": true,
+  "author": "Colsandsol",
+  "credit": "Own work",
+  "file": "Sierra Cantabria Davalillo.jpg",
+  "height": 2264,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/sierra-cantabria-davalillo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sierra_Cantabria_Davalillo.jpg",
+  "restrictions": "",
+  "width": 4000
  },
  "Sintra Portugal Palácio da Pena-01.jpg": {
   "attribution_required": true,
@@ -3476,6 +4594,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Stiniva_beach,_island_of_Vis,_Croatia_(2).jpg",
   "restrictions": "",
   "width": 2048
+ },
+ "Straßburg (Frankreich), Petite France -- 2011 -- 1759.jpg": {
+  "attribution_required": true,
+  "author": "Dietmar Rabich",
+  "credit": "Own work",
+  "file": "Straßburg (Frankreich), Petite France -- 2011 -- 1759.jpg",
+  "height": 3393,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/strassburg-frankreich-petite-france-2011-1759.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fburg_(Frankreich),_Petite_France_--_2011_--_1759.jpg",
+  "restrictions": "",
+  "width": 5089
  },
  "Street in Apeiranthos, Naxos, 091405.jpg": {
   "attribution_required": true,
@@ -3590,6 +4721,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Syrakus_BW_2012-10-06_15-01-55.JPG",
   "restrictions": "",
   "width": 3260
+ },
+ "Szigliget, Hungary - panoramio.jpg": {
+  "attribution_required": true,
+  "author": "Verőczi Zoltán",
+  "credit": "https://web.archive.org/web/20161019224156/http://www.panoramio.com/photo/55593718",
+  "file": "Szigliget, Hungary - panoramio.jpg",
+  "height": 1232,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "local": "images/photos/szigliget-hungary-panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Szigliget,_Hungary_-_panoramio.jpg",
+  "restrictions": "",
+  "width": 2048
  },
  "Széchenyi Thermal Bath.jpg": {
   "attribution_required": true,
@@ -3780,6 +4924,19 @@
   "restrictions": "",
   "width": 4496
  },
+ "The approach to Reims Cathedral (29749843918).jpg": {
+  "attribution_required": true,
+  "author": "Winniepix",
+  "credit": "The approach to Reims Cathedral",
+  "file": "The approach to Reims Cathedral (29749843918).jpg",
+  "height": 3355,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/the-approach-to-reims-cathedral-29749843918.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_approach_to_Reims_Cathedral_(29749843918).jpg",
+  "restrictions": "",
+  "width": 5026
+ },
  "The castle of Akronaplia and the old town of Nafplio from the fortress of Palamidi on 30 March 2019.jpg": {
   "attribution_required": false,
   "author": "George E. Koronaios",
@@ -3893,6 +5050,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Thira_(Santorini)_-_Fira-01.jpg",
   "restrictions": "",
   "width": 9082
+ },
+ "Thirteen trappist beer and glasses.jpg": {
+  "attribution_required": true,
+  "author": "Joxean",
+  "credit": "Own work",
+  "file": "Thirteen trappist beer and glasses.jpg",
+  "height": 1960,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/thirteen-trappist-beer-and-glasses.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thirteen_trappist_beer_and_glasses.jpg",
+  "restrictions": "",
+  "width": 4032
  },
  "Tihany Abbey Balaton panorama at sunset.jpg": {
   "attribution_required": true,
@@ -4076,6 +5246,19 @@
   "restrictions": "",
   "width": 3072
  },
+ "Tyne Cot Cemetery, Passchendaele, Belgium.jpg": {
+  "attribution_required": true,
+  "author": "Charles J. Sharp",
+  "credit": "Own work",
+  "file": "Tyne Cot Cemetery, Passchendaele, Belgium.jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/tyne-cot-cemetery-passchendaele-belgium.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tyne_Cot_Cemetery,_Passchendaele,_Belgium.jpg",
+  "restrictions": "",
+  "width": 5472
+ },
  "Urtijëi dal pas de Pinëi.JPG": {
   "attribution_required": true,
   "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
@@ -4180,6 +5363,19 @@
   "restrictions": "",
   "width": 2595
  },
+ "View of Puente Nuevo bridge in Ronda Spain.jpg": {
+  "attribution_required": true,
+  "author": "Wolfgang Moroder",
+  "credit": "Own work",
+  "file": "View of Puente Nuevo bridge in Ronda Spain.jpg",
+  "height": 4800,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/view-of-puente-nuevo-bridge-in-ronda-spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg",
+  "restrictions": "",
+  "width": 9453
+ },
  "View of Sassi di Matera, Matera, Italy (PPL1-Corrected) julesvernex2.jpg": {
   "attribution_required": true,
   "author": "Jules Verne Times Two",
@@ -4192,6 +5388,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:View_of_Sassi_di_Matera,_Matera,_Italy_(PPL1-Corrected)_julesvernex2.jpg",
   "restrictions": "",
   "width": 4701
+ },
+ "View of the historic walled city from the Port of Ibiza, Illes Balears, España (53980359183).jpg": {
+  "attribution_required": true,
+  "author": "Charles",
+  "credit": "View of the historic walled city from the Port of Ibiza, Illes Balears, España",
+  "file": "View of the historic walled city from the Port of Ibiza, Illes Balears, España (53980359183).jpg",
+  "height": 4000,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/view-of-the-historic-walled-city-from-the-port-of-ibiza-illes-balears-espana-539.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_historic_walled_city_from_the_Port_of_Ibiza,_Illes_Balears,_Espa%C3%B1a_(53980359183).jpg",
+  "restrictions": "",
+  "width": 6000
+ },
+ "View of Église Saint-Martin (43833049001).jpg": {
+  "attribution_required": true,
+  "author": "--sinava-- from Berlin",
+  "credit": "View of Église Saint-Martin",
+  "file": "View of Église Saint-Martin (43833049001).jpg",
+  "height": 3915,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "local": "images/photos/view-of-eglise-saint-martin-43833049001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_%C3%89glise_Saint-Martin_(43833049001).jpg",
+  "restrictions": "",
+  "width": 5463
  },
  "View west along Duomo roof, Milan.jpg": {
   "attribution_required": true,
@@ -4232,6 +5454,32 @@
   "restrictions": "",
   "width": 3264
  },
+ "Vila Nova Milfontes.jpg": {
+  "attribution_required": true,
+  "author": "Bernardo Costa Carneiro",
+  "credit": "Own work",
+  "file": "Vila Nova Milfontes.jpg",
+  "height": 3323,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/vila-nova-milfontes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vila_Nova_Milfontes.jpg",
+  "restrictions": "",
+  "width": 5908
+ },
+ "Villandry Garden Overlook.jpg": {
+  "attribution_required": true,
+  "author": "Eric Kilby",
+  "credit": "https://www.flickr.com/photos/ekilby/55433074423/",
+  "file": "Villandry Garden Overlook.jpg",
+  "height": 4525,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/villandry-garden-overlook.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Villandry_Garden_Overlook.jpg",
+  "restrictions": "",
+  "width": 8045
+ },
  "Vista de Varenna, lago de Como, Italia, 2016-06-25, DD 10.jpg": {
   "attribution_required": true,
   "author": "Diego Delso",
@@ -4271,6 +5519,19 @@
   "restrictions": "",
   "width": 4608
  },
+ "Vorderer Gosausee mit Dachstein.jpg": {
+  "attribution_required": true,
+  "author": "AtterseeMM",
+  "credit": "Own work",
+  "file": "Vorderer Gosausee mit Dachstein.jpg",
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/vorderer-gosausee-mit-dachstein.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vorderer_Gosausee_mit_Dachstein.jpg",
+  "restrictions": "",
+  "width": 6000
+ },
  "Vue de la ville (Montepulciano).jpg": {
   "attribution_required": true,
   "author": "Gzen92",
@@ -4283,6 +5544,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Vue_de_la_ville_(Montepulciano).jpg",
   "restrictions": "",
   "width": 5472
+ },
+ "Vue générale de Villefranche sur Mer.jpg": {
+  "attribution_required": true,
+  "author": "JChevall",
+  "credit": "Own work",
+  "file": "Vue générale de Villefranche sur Mer.jpg",
+  "height": 3888,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/vue-generale-de-villefranche-sur-mer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vue_g%C3%A9n%C3%A9rale_de_Villefranche_sur_Mer.jpg",
+  "restrictions": "",
+  "width": 5833
  },
  "Walls of Lucca, May 2013 (02).JPG": {
   "attribution_required": true,
@@ -4309,6 +5583,32 @@
   "page": "https://commons.wikimedia.org/wiki/File:Water_flowing_through_a_narrow_passage_at_Plitvice_Lakes_National_Park_in_Croatia_(DSC_0348).jpg",
   "restrictions": "",
   "width": 6000
+ },
+ "Wien Innere Stadt Beethoven-Denkmal 919.jpg": {
+  "attribution_required": true,
+  "author": "GFreihalter",
+  "credit": "Own work",
+  "file": "Wien Innere Stadt Beethoven-Denkmal 919.jpg",
+  "height": 3264,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "local": "images/photos/wien-innere-stadt-beethoven-denkmal-919.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wien_Innere_Stadt_Beethoven-Denkmal_919.jpg",
+  "restrictions": "",
+  "width": 4896
+ },
+ "Wiener Christkindlmarkt und Christbaum.jpg": {
+  "attribution_required": true,
+  "author": "Burkhard Mücke",
+  "credit": "Own work",
+  "file": "Wiener Christkindlmarkt und Christbaum.jpg",
+  "height": 3648,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/wiener-christkindlmarkt-und-christbaum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wiener_Christkindlmarkt_und_Christbaum.jpg",
+  "restrictions": "",
+  "width": 4864
  },
  "Zagori - Kipi bridge.JPG": {
   "attribution_required": true,
@@ -4388,6 +5688,32 @@
   "local": "images/photos/izmir-kordon.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Kordon.jpg",
   "restrictions": ""
+ },
+ "Καθεδρικός του Σαντιάγο ντε Κομποστέλα 2026-08-09 2490.jpg": {
+  "attribution_required": true,
+  "author": "C messier",
+  "credit": "Own work",
+  "file": "Καθεδρικός του Σαντιάγο ντε Κομποστέλα 2026-08-09 2490.jpg",
+  "height": 3888,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/2026-08-09-2490.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B1%CE%B8%CE%B5%CE%B4%CF%81%CE%B9%CE%BA%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%A3%CE%B1%CE%BD%CF%84%CE%B9%CE%AC%CE%B3%CE%BF_%CE%BD%CF%84%CE%B5_%CE%9A%CE%BF%CE%BC%CF%80%CE%BF%CF%83%CF%84%CE%AD%CE%BB%CE%B1_2026-08-09_2490.jpg",
+  "restrictions": "",
+  "width": 5184
+ },
+ "Καθεδρικός του Σαντιάγο ντε Κομποστέλα 2026-08-09 2781.jpg": {
+  "attribution_required": true,
+  "author": "C messier",
+  "credit": "Own work",
+  "file": "Καθεδρικός του Σαντιάγο ντε Κομποστέλα 2026-08-09 2781.jpg",
+  "height": 3888,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "local": "images/photos/2026-08-09-2781.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B1%CE%B8%CE%B5%CE%B4%CF%81%CE%B9%CE%BA%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%A3%CE%B1%CE%BD%CF%84%CE%B9%CE%AC%CE%B3%CE%BF_%CE%BD%CF%84%CE%B5_%CE%9A%CE%BF%CE%BC%CF%80%CE%BF%CF%83%CF%84%CE%AD%CE%BB%CE%B1_2026-08-09_2781.jpg",
+  "restrictions": "",
+  "width": 5184
  },
  "Λαδάδικα 1942.jpg": {
   "attribution_required": true,

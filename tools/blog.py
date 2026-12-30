@@ -615,6 +615,13 @@ COUNTRY_PICKS = {
     "italy": ["2-week-italy-itinerary", "best-time-to-visit-italy", "rome-vs-florence"],
     "croatia": ["croatia-itinerary", "best-time-to-visit-croatia", "split-vs-dubrovnik"],
     "turkey": ["10-day-turkey-trip", "things-to-do-in-turkey", "things-to-do-in-istanbul"],
+    "spain": ["spain-itinerary", "best-time-to-visit-spain", "madrid-vs-barcelona"],
+    "france": ["france-itinerary", "best-time-to-visit-france", "provence-vs-french-riviera"],
+    "portugal": ["portugal-itinerary", "best-time-to-visit-portugal", "lisbon-vs-porto"],
+    "switzerland": ["switzerland-itinerary", "best-time-to-visit-switzerland", "interlaken-vs-lucerne"],
+    "austria": ["austria-itinerary", "best-time-to-visit-austria", "3-days-in-vienna"],
+    "belgium": ["belgium-itinerary", "best-time-to-visit-belgium", "bruges-vs-ghent"],
+    "hungary": ["hungary-itinerary", "3-days-in-budapest", "best-thermal-baths-in-budapest"],
 }
 TEASER_COUNT = 3
 
